@@ -1,0 +1,200 @@
+[
+  {
+    "tag": "basic",
+    "id": "q-003",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-019",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-011",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-012",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-030",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-004",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-014",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-016",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-026",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-009",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-027",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-034",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-024",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-040",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-032",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-018",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-045",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-029",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-015",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-008",
+    "status": "executed"
+  },
+  {
+    "tag": "basic",
+    "id": "q-043",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-001",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-002",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-006",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-010",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-026",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-031",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-004",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-045",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-039",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-033",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-007",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-023",
+    "status": "executed"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-040",
+    "status": "syntax_checked",
+    "reason": "requires business fetch functions; top-level async context"
+  },
+  {
+    "tag": "advanced",
+    "id": "q-044",
+    "status": "syntax_checked",
+    "reason": "requires request ContextVar and request handler"
+  },
+  {
+    "tag": "practice",
+    "id": "q-020",
+    "status": "syntax_checked",
+    "reason": "configures a file logger; covered by isolated runtime below"
+  },
+  {
+    "tag": "practice",
+    "id": "q-007",
+    "status": "executed"
+  },
+  {
+    "tag": "practice",
+    "id": "q-009",
+    "status": "executed"
+  },
+  {
+    "tag": "practice",
+    "id": "q-015",
+    "status": "executed"
+  }
+]

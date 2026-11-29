@@ -1,1081 +1,664 @@
 # 目录
 
-- [1.Python是解释语言还是编译语言？](#1.python是解释语言还是编译语言？)
-- [2.Python里有多线程吗？](#2.python里有多线程吗？)
-- [3.Python中range和xrange的区别？](#3.python中range和xrange的区别？)
-- [4.Python中列表和元组的区别？](#4.python中列表和元组的区别？)
-- [5.Python中dict（字典）的底层结构？](#5.python中dict（字典）的底层结构？)
-- [6.常用的深度学习框架有哪些，都是哪家公司开发的？](#6.常用的深度学习框架有哪些，都是哪家公司开发的？)
-- [7.PyTorch动态图和TensorFlow静态图的区别？](#7.pytorch动态图和tensorflow静态图的区别？)
-- [8.Python中assert的作用？](#8.python中assert的作用？)
-- [9.Python中互换变量有不用创建临时变量的方法吗？](#9.python中互换变量有不用创建临时变量的方法吗？)
-- [10.Python中的主要数据结构都有哪些？](#10.python中的主要数据结构都有哪些？)
-- [11.Python中的可变对象和不可变对象？](#11.python中的可变对象和不可变对象？)
-- [12.Python中None代表什么含义？](#12.python中none代表什么含义？)
-- [13.Python中的实例方法、静态方法和类方法三者区别？](#13.python中的实例方法、静态方法和类方法三者区别？)
-- [14.Python中常见的切片操作](#14.python中常见的切片操作)
-- [15.Python中如何进行异常处理？](#15.python中如何进行异常处理？)
-- [16.Python中remove，del以及pop之间的区别？](#16.python中remove，del以及pop之间的区别？)
-- [17.Python中PIL和OpenCV处理图像的区别？](#17.python中pil和opencv处理图像的区别？)
-- [18.Python中全局变量与局部变量之间的区别？](#18.python中全局变量与局部变量之间的区别？)
-- [19.Python中`if "__name__" == __main__'`的作用?](#19.python中name==main?)
-- [20.Python中assert的作用?](#20.python中assert的作用?)
-- [21.python中如何无损打开图像，并无损保存图像?](#21.python中如何无损打开图像，并无损保存图像?)
-- [22.PyTorch中张量操作Clone与Detach的区别?（腾讯实习二面）](#22.pytorch中张量操作clone与detach的区别?（腾讯实习二面）)
-- [23.Python多进程中的fork和spawn模式有什么区别？](#23.python多进程中的fork和spawn模式有什么区别？)
-- [24.什么是Python中的推导式？Python的推导式一共有多少种？](#24.什么是python中的推导式？python的推导式一共有多少种？)
-- [25.python中一共都有哪些数据结构？](#25.python中一共都有哪些数据结构？)
-- [26.python中index使用注意事项](#26.python中index使用注意事项)
-- [27.Python中函数传参时会改变参数本身吗？](#27.python中函数传参时会改变参数本身吗？)
-- [28.什么是python的全局解释器锁GIL？](#28.什么是python的全局解释器锁gil？)
-- [29.什么是python的字符串格式化技术？](#29.什么是python的字符串格式化技术？)
-- [30.Python中is和==的区别？](#30.python中is和==的区别？)
-- [31.Python中type()和isinstance()的区别？](#31.python中type和isinstance的区别？)
-- [32.Python中switch-case语句的实现？](#32.python中switch-case语句的实现？)
-- [33.介绍一下Python中耦合和解耦的代码设计思想](#33.介绍一下python中耦合和解耦的代码设计思想)
-- [34.Python中的函数参数有哪些类型与规则？](#34.python中的函数参数有哪些类型与规则？)
-- [35.什么是Python中的魔术方法?](#35.什么是python中的魔术方法？)
-- [36.介绍一下Python中常用的标准库以及功能](#36.介绍一下python中常用的标准库以及功能)
-- [37.python中有哪些内建数据类型？](#37.python中有哪些内建数据类型？)
-- [38.python中文件有哪些打开模式，它们的区别是什么？](#38.python中文件有哪些打开模式，它们的区别是什么？)
-- [39.python中eval函数的作用？](#39.python中eval函数的作用？)
-- [40.python中海象运算符的介绍](#40.python中海象运算符的介绍)
-- [41.Python中tuple、list和dict有什么区别？](#41.python中tuple、list和dict有什么区别？)
-- [42.为什么说Python是动态语言？](#42.为什么说python是动态语言？)
-- [43.介绍一下Python中logging库的作用](#43.介绍一下python中logging库的作用)
-- [44.Python中单下划线、双下划线、前后双下划线分别代表什么？](#44.python中单下划线双下划线前后双下划线分别代表什么)
-- [45.Python中类变量和实例变量有什么区别？](#45.python中类变量和实例变量有什么区别)
-- [46.Python中__new__和__init__有什么区别？](#46.python中__new__和__init__有什么区别)
-- [47.Python中文件读取read、readline、readlines和迭代文件对象有什么区别？](#47.python中文件读取readreadlinereadlines和迭代文件对象有什么区别)
-- [48.Python中的类型注解、dataclass和Pydantic在AI工程中有什么价值？](#48.python中的类型注解dataclass和pydantic在ai工程中有什么价值)
-- [49.Python 3.13/3.14之后，GIL、JIT、t-string、延迟注解有哪些新变化？](#49.python-313314之后giljitt-string延迟注解有哪些新变化)
-- [50.AIGC和AI Agent项目中，Python基础能力应该重点掌握哪些？](#50.aigc和ai-agent项目中python基础能力应该重点掌握哪些)
+[1.语言与执行环境](#q-901)
+  - [面试问题：Python 是解释型语言还是编译型语言？](#q-001)
+  - [面试问题：Python 3 中 range 与 Python 2 的 xrange 有什么关系？](#q-003)
+  - [面试问题：if __name__ == "__main__" 为什么重要？](#q-019)
+  - [面试问题：动态类型、强类型与类型注解是什么关系？](#q-042)
+  - [面试问题：截至 2026 年 11 月，Python 3.13～3.15 哪些变化值得长期关注？](#q-049)
 
+[2.对象、类型与容器](#q-902)
+  - [面试问题：Python 的内建类型应怎样按语义理解？](#q-037)
+  - [面试问题：可变对象、不可变对象与变量绑定有什么区别？](#q-011)
+  - [面试问题：None 表示什么？何时需要单独的“未提供”哨兵？](#q-012)
+  - [面试问题：is 与 == 的区别是什么？为什么不应依赖小整数缓存？](#q-030)
+  - [面试问题：type 与 isinstance 如何选择？鸭子类型是不是完全不检查接口？](#q-031)
+  - [面试问题：列表与元组的区别是什么？元组一定可哈希吗？](#q-004)
+  - [面试问题：CPython 的字典如何实现？为什么平均查询很快？](#q-005)
+  - [面试问题：__eq__ 与 __hash__ 必须满足什么契约？](#q-051)
+  - [面试问题：面对一个任务，怎样选择 Python 的基础容器？](#q-010)
+  - [面试问题：collections、heapq 与 array 补充了哪些基础数据结构？](#q-025)
+  - [面试问题：tuple、list 与 dict 的访问成本和接口含义如何比较？](#q-041)
+  - [面试问题：Python 切片有哪些边界行为？什么时候发生复制？](#q-014)
+  - [面试问题：remove、pop 和 del 各自删除什么？](#q-016)
+  - [面试问题：index、find 与 NumPy 索引的常见误区是什么？](#q-026)
+  - [面试问题：浮点误差、NaN 与近似比较为什么会影响业务正确性？](#q-053)
+  - [面试问题：Unicode、str 与 bytes 为什么必须在接口处明确转换？](#q-052)
 
-<h2 id="1.python是解释语言还是编译语言？">1.Python是解释语言还是编译语言？</h2>
+[3.函数、作用域与对象设计](#q-903)
+  - [面试问题：交换两个变量为什么可以直接写 a, b = b, a？](#q-009)
+  - [面试问题：Python 函数传参会改变调用方的对象吗？](#q-027)
+  - [面试问题：Python 函数参数有哪些类别？默认值何时创建？](#q-034)
+  - [面试问题：列表、集合、字典推导式与生成器表达式怎样取舍？](#q-024)
+  - [面试问题：海象运算符 := 适合解决什么问题？](#q-040)
+  - [面试问题：Python 怎样实现多分支选择？match-case 有哪些特别之处？](#q-032)
+  - [面试问题：Python 如何查找名字？global 与 nonlocal 改变什么？](#q-018)
+  - [面试问题：实例方法、类方法和静态方法如何绑定参数？](#q-013)
+  - [面试问题：魔术方法如何让自定义对象接入 Python 语法？](#q-035)
+  - [面试问题：单下划线、双下划线与两端双下划线分别表示什么？](#q-044)
+  - [面试问题：类变量与实例变量为什么容易产生共享状态问题？](#q-045)
+  - [面试问题：__new__ 与 __init__ 分别负责什么？](#q-046)
+  - [面试问题：Python 中的解耦，应该从哪里入手？](#q-033)
+  - [面试问题：类型注解、dataclass 与 Pydantic 如何分工？](#q-048)
 
-准确说：Python 是<font color=DeepSkyBlue>先编译成字节码，再由虚拟机解释执行</font>，日常语境下归为解释型语言。
+[4.文本、文件与失败处理](#q-904)
+  - [面试问题：f-string、format、百分号格式化和 t-string 分别适合什么？](#q-029)
+  - [面试问题：文件打开模式如何选择？文本与二进制模式改变什么？](#q-038)
+  - [面试问题：read、readline、readlines 与文件迭代怎样控制内存？](#q-047)
+  - [面试问题：try、except、else 和 finally 如何组织异常处理？](#q-015)
+  - [面试问题：assert 的语义是什么？它与普通异常判断有什么不同？](#q-008)
+  - [面试问题：断言怎样用于测试？为什么不能把一次 assert 当作充分验证？](#q-020)
+  - [面试问题：eval、exec 与 ast.literal_eval 的能力和边界是什么？](#q-039)
+  - [面试问题：logging 如何组织日志？怎样避免重复输出和无效开销？](#q-043)
+  - [面试问题：pickle、JSON 与模型检查点的信任边界怎样区分？](#q-054)
 
-- 源码 `.py` 会被编译成 `.pyc`（字节码），由 CPython 解释器逐条执行。
-- 优点：跨平台、迭代快、胶水能力强。
-- 缺点：纯 Python 热路径比 C/C++/Rust 慢。
+[5.AI 框架与工程基础](#q-905)
+  - [面试问题：常用深度学习框架如何分工？只记开发公司够用吗？](#q-006)
+  - [面试问题：动态图与静态图如何理解？今天还能简单地用 PyTorch 对比 TensorFlow 吗？](#q-007)
+  - [面试问题：Pillow 与 OpenCV 处理图像时，哪些差异最容易导致错误？](#q-017)
+  - [面试问题：图像“无损打开、无损保存”需要区分哪些层次？](#q-021)
+  - [面试问题：PyTorch 的 clone 与 detach 分别改变存储还是梯度关系？](#q-022)
+  - [面试问题：Python 支持多线程吗？线程什么时候能加速程序？](#q-002)
+  - [面试问题：GIL 保护什么？为什么它不能替代业务锁？](#q-028)
+  - [面试问题：fork、spawn 与 forkserver 如何选择？默认值是否固定？](#q-023)
+  - [面试问题：哪些标准库值得优先掌握，如何避免工具清单式学习？](#q-036)
+  - [面试问题：AIGC 与 Agent 项目最应该练熟哪些 Python 基础能力？](#q-050)
 
-一线常见分工：Python 负责编排与业务，计算密集部分交给 NumPy/Torch/CUDA/C++ 扩展。
+---
 
+<h1 id="q-901">1.语言与执行环境</h1>
 
-<h2 id="2.python里有多线程吗？">2.Python里有多线程吗？</h2>
+<h2 id="q-001">面试问题：Python 是解释型语言还是编译型语言？</h2>
 
-<font color=DeepSkyBlue>有，但 CPython 长期受 GIL 影响，同一时刻只有一个线程执行 Python 字节码</font>。
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-- **I/O 密集**：多线程有效（等网络/磁盘时会释放 GIL）。
-- **CPU 密集**：多线程几乎无收益，应使用多进程、原生库或 GPU。
-- **高并发网络调用**：一线更推荐 `asyncio`，而不是开大量线程。
+<a id="1.python是解释语言还是编译语言？"></a>
 
-```python
-import threading, time
+**Python 是语言，编译和解释是实现它的方式。** 面试里通常讨论 CPython：源代码先经过解析和编译，生成代码对象，其中包含字节码；解释器再执行这些指令。因而“先编译”和“由解释器执行”可以同时成立。
 
-def io_task():
-    time.sleep(1)  # 模拟 I/O，会释放 GIL
+导入模块时，CPython 可以把字节码缓存到 `__pycache__` 下的 `.pyc` 文件，后续在缓存有效时减少解析与编译开销。直接运行脚本也会编译，但不意味着必须先在磁盘上生成 `.pyc`。缓存主要改善启动与导入时间，不会把 Python 的循环自动变成高效的原生数值内核。
 
-threads = [threading.Thread(target=io_task) for _ in range(10)]
-for t in threads: t.start()
-for t in threads: t.join()
-```
+这一区分对 AI 工程很有用：Python 循环、NumPy 的原生计算、CUDA kernel 可能位于同一段程序中，却采用不同执行路径。性能分析应定位时间究竟花在解释器、数据搬运还是算子执行上。PyPy 的 JIT、CPython 的实验性 JIT、PyTorch 的图编译，也分别属于不同层次的优化，不能只用“解释型慢、编译型快”下结论。
 
-缓解路径：多进程、协程/异步、把计算下沉到 C/CUDA、以及 3.13+ 的 free-threaded 构建（生态仍在完善）。
+参考：[Python 执行模型](https://docs.python.org/3/reference/executionmodel.html)。
 
+<h2 id="q-003">面试问题：Python 3 中 range 与 Python 2 的 xrange 有什么关系？</h2>
 
-<h2 id="3.python中range和xrange的区别？">3.Python中range和xrange的区别？</h2>
+**难度评分：⭐ (1/5)  |  考察频率：⭐⭐⭐ (3/5)**
 
-这是 Python 2 时代的考点。在 **Python 3 中只有 `range`，没有 `xrange`**。
+<a id="3.python中range和xrange的区别？"></a>
 
-| | Python 2 `range` | Python 2 `xrange` | Python 3 `range` |
-|--|------------------|-------------------|------------------|
-| 返回 | list | xrange 对象（惰性） | range 对象（惰性） |
-| 内存 | 大 | 小 | 小 |
+Python 3 已没有内建的 `xrange`。当前 `range` 用起点、终点和步长描述一个整数序列，内存不随序列长度线性增长；Python 2 的 `range` 则直接创建列表，`xrange` 才提供类似惰性的整数范围。
+
+`range(1, 8, 2)` 表示 `1、3、5、7`，终点不包含在内。它支持索引、切片、成员判断和重复遍历，因此是一个不可变序列，**不是只能消费一次的迭代器**。`iter(range(4))` 才产生带游标状态的迭代器。
 
 ```python
-# Python 3
-r = range(10)
-print(type(r))       # <class 'range'>
-print(list(r))       # [0, 1, ..., 9]
-print(r[3], 3 in r)  # 支持索引和成员判断，O(1)
-
-for i in range(0, 10, 2):
-    print(i)
+values = range(1, 8, 2)
+assert values[-1] == 7
+assert list(values[1:]) == [3, 5, 7]
 ```
 
-面试可答：`xrange` 是 Py2 遗留；Py3 的 `range` 已融合其惰性优点。
+步长不能为零；方向与边界不匹配时得到空范围。`range` 适用于整数步进，不负责浮点网格，数值计算中通常使用 NumPy 的 `arange` 或 `linspace`，并考虑浮点舍入。将 `range` 再包成 `list` 会重新付出全部元素的内存成本，应在确实需要可修改容器时再转换。
 
+<h2 id="q-019">面试问题：if __name__ == "__main__" 为什么重要？</h2>
 
-<h2 id="4.python中列表和元组的区别？">4.Python中列表和元组的区别？</h2>
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-1. <font color=DeepSkyBlue>列表可变</font>，创建后可增删改。
-2. <font color=DeepSkyBlue>元组不可变</font>，可作只读序列，也常作 dict 的 key。
-3. 元组内存通常更省、构造更快（尤其作为返回值打包）。
-4. 元组不是“不能赋值给变量”，而是“不能原地修改内部结构”。
+<a id="19.Python中name==main?"></a>
+<a id="19.python中name==main?"></a>
 
-```python
-coords = (10.0, 20.0)          # 不可变，适合做 key / 常量
-batch = [1, 2, 3]              # 可变，适合累积
-batch.append(4)
-
-# 函数返回多值时本质是元组
-def min_max(xs):
-    return min(xs), max(xs)
-```
-
-一线建议：配置常量、坐标、API 返回结构优先 tuple；需要动态修改用 list。
-
-
-<h2 id="5.python中dict（字典）的底层结构？">5.Python中dict（字典）的底层结构？</h2>
-
-dict 是<font color=DeepSkyBlue>哈希表</font>，平均查找 O(1)。CPython 使用开放寻址 + 紧凑字典（节省内存），并保持插入顺序（3.7+ 语言保证）。
-
-要点：
-
-1. key 必须可哈希（`__hash__` 且 `__eq__` 稳定）。
-2. 冲突通过探测解决；装载因子过高会扩容。
-3. 查找/插入/删除均摊 O(1)。
-
-```python
-# 常见用法：配置合并、索引、缓存
-cfg = {"lr": 1e-4}
-cfg.update({"epochs": 3})
-print(cfg.get("batch_size", 32))  # 安全读取
-
-# 成员判断用 dict/set，不要用 list
-allowed = {"gpt-4o", "claude-3", "qwen"}
-if model_name in allowed:
-    ...
-```
-
-
-<h2 id="6.常用的深度学习框架有哪些，都是哪家公司开发的？">6.常用的深度学习框架有哪些，都是哪家公司开发的？</h2>
-
-| 框架 | 主导方 | 现状备注 |
-|------|--------|----------|
-| PyTorch | Meta（原 Facebook） | 学术与大模型训练主流 |
-| TensorFlow / Keras | Google | TF2 统一 Keras API；工业部署仍有存量 |
-| JAX | Google | 函数式变换，高性能研究向 |
-| PaddlePaddle | 百度 | 国内产业落地较多 |
-| MindSpore | 华为 | 昇腾生态 |
-| MXNet | Apache（曾 Amazon 主导） | 维护已明显减弱 |
-| OneFlow | OneFlow 国产开源 | 分布式训练方向 |
-
-推理/服务侧常见：vLLM、TensorRT / TensorRT-LLM、ONNX Runtime、OpenVINO、llama.cpp 等。
-
-一线现状：<font color=DeepSkyBlue>训练侧 PyTorch 占绝对主导；推理侧多框架并存，按硬件与延迟要求选型</font>。
-
-
-<h2 id="7.PyTorch动态图和TensorFlow静态图的区别？">7.PyTorch动态图和TensorFlow静态图的区别？</h2>
-
-这是 TF1.x 时代的经典对比。现状是：**PyTorch 默认 eager（动态图）；TensorFlow 2.x 默认 eager，也可用 `tf.function` 转静态图**。
-
-| | 动态图（Eager） | 静态图（Graph） |
-|--|----------------|----------------|
-| 定义方式 | 命令式，边执行边构图 | 先定义计算图再运行 |
-| 调试 | 接近普通 Python，易断点 | 较难，需要图调试工具 |
-| 灵活性 | 控制流随数据变 | 需特殊算子（tf.cond 等） |
-| 优化/部署 | 依赖 trace/script | 图优化、算子融合友好 |
-
-```python
-import torch
-
-def f(x):
-    if x.sum() > 0:
-        return x * 2
-    return x / 2
-
-x = torch.randn(4)
-print(f(x))  # 动态图：Python if 直接可用
-
-# 需要部署/编译时再静态化
-compiled = torch.compile(f)  # PyTorch 2.x
-```
-
-面试结论：不要背“PyTorch 动态、TF 静态”的旧结论；应答<font color=DeepSkyBlue>两边现在都支持 eager + 静态化/编译路径</font>，核心差异在生态与调试体验。
-
-
-<h2 id="8.Python中assert的作用？">8.Python中assert的作用？</h2>
-
-`assert` 用于断言条件为真，失败时抛 `AssertionError`。用来表达“开发者认为这里必然成立”的不变量。
-
-```python
-def softmax(x):
-    assert x.ndim >= 1, "expect at least 1-d input"
-    ...
-```
-
-注意：
-
-1. `python -O` 会去掉 assert，<font color=DeepSkyBlue>不要用它做对外输入校验</font>。
-2. 对外参数、用户输入、API 边界应用显式 `if` + 业务异常，或 Pydantic。
-3. assert 适合内部契约、单测、算法前置条件。
-
-```python
-# 坏：生产校验用 assert
-assert user_age >= 0  # -O 下消失
-
-# 好
-if user_age < 0:
-    raise ValueError("age must be >= 0")
-```
-
-
-<h2 id="9.Python中互换变量有不用创建临时变量的方法吗？">9.Python中互换变量有不用创建临时变量的方法吗？</h2>
-
-有，Python 元组打包/解包是最常见写法：
-
-```python
-a, b = 1, 2
-a, b = b, a
-print(a, b)  # 2 1
-```
-
-也可用异或（仅整数演示，可读性差，工程不推荐）：
-
-```python
-a ^= b
-b ^= a
-a ^= b
-```
-
-一线常用场景：
-
-```python
-left, right = right, left
-key, value = mapping.popitem()
-```
-
-
-<h2 id="10.Python中的主要数据结构都有哪些？">10.Python中的主要数据结构都有哪些？</h2>
-
-内置：`list`、`tuple`、`dict`、`set`、`frozenset`、`str`、`bytes`、`bytearray`、`range`。
-
-标准库补充：`collections.deque`、`Counter`、`defaultdict`、`OrderedDict`、`heapq`、`queue`、`dataclasses`。
-
-| 结构 | 有序 | 可变 | 典型用途 |
-|------|------|------|----------|
-| list | 是 | 是 | 通用序列 |
-| tuple | 是 | 否 | 不可变记录、dict key |
-| dict | 插入序 | 是 | 键值索引、配置 |
-| set | 否 | 是 | 去重、成员判断 |
-| deque | 是 | 是 | 两端 O(1) 操作、滑动窗口 |
-| Counter | 插入序 | 是 | 计数 |
-
-```python
-from collections import Counter, deque, defaultdict
-import heapq
-
-tokens = ["a", "b", "a"]
-print(Counter(tokens))          # Counter({'a': 2, 'b': 1})
-
-recent = deque(maxlen=100)      # 无界日志的替代
-scores = [3, 1, 2]
-heapq.heapify(scores)           # 最小堆
-```
-
-
-<h2 id="11.Python中的可变对象和不可变对象？">11.Python中的可变对象和不可变对象？</h2>
-
-- <font color=DeepSkyBlue>不可变</font>：`int`、`float`、`str`、`bytes`、`tuple`、`frozenset`。修改即新建对象。
-- <font color=DeepSkyBlue>可变</font>：`list`、`dict`、`set`、`bytearray`、自定义实例。可原地修改。
-
-```python
-a = (1, 2, [3])
-a[2].append(4)     # 合法：元组外壳不可变，内部 list 可变
-print(a)           # (1, 2, [3, 4])
-```
-
-工程影响：
-
-1. 可变默认参数陷阱。
-2. 多处引用同一 list/dict 会互相影响（拷贝语义）。
-3. 可变对象不能做 dict key / set 元素。
-
-
-<h2 id="12.Python中None代表什么含义？">12.Python中None代表什么含义？</h2>
-
-`None` 是 `NoneType` 的唯一实例，表示“无值/空/未初始化”。
-
-```python
-x = None
-print(x is None)      # 推荐
-# print(x == None)    # 不推荐，自定义 __eq__ 可能干扰
-
-def find_model(name: str):
-    return registry.get(name)  # 不存在返回 None
-
-model = find_model("llama")
-if model is None:
-    raise KeyError("model not found")
-```
-
-一线建议：能用哨兵就用哨兵区分“缺省”和“合法空值”；API 边界用 Optional/None + 显式校验（Pydantic）。
-
-
-<h2 id="13.Python中的实例方法、静态方法和类方法三者区别？">13.Python中的实例方法、静态方法和类方法三者区别？</h2>
-
-| | 实例方法 | classmethod | staticmethod |
-|--|---------|-------------|--------------|
-| 首参 | `self` | `cls` | 无 |
-| 绑定 | 实例 | 类 | 不绑定 |
-| 典型 | 业务逻辑 | 工厂、缓存、多态构造 | 纯工具函数 |
-
-```python
-import torch
-
-class Engine:
-    _cache = {}
-
-    def __init__(self, name: str):
-        self.name = name
-
-    def infer(self, x):
-        return x  # 实例方法
-
-    @classmethod
-    def from_pretrained(cls, name: str):
-        if name not in cls._cache:
-            cls._cache[name] = cls(name)
-        return cls._cache[name]
-
-    @staticmethod
-    def validate_name(name: str) -> bool:
-        return bool(name) and name.isalnum()
-```
-
-详见进阶篇第 8 题（模型重复加载案例）。
-
-
-<h2 id="14.Python中常见的切片操作">14.Python中常见的切片操作</h2>
-
-语法：`seq[start:stop:step]`（含 start，不含 stop）。
-
-```python
-s = "hello world"
-print(s[0:5])     # hello
-print(s[::-1])    # dlrow olleh
-print(s[::2])     # hlowrd
-
-xs = list(range(10))
-print(xs[2:8:2])  # [2, 4, 6]
-print(xs[-3:])    # [7, 8, 9]
-
-# 切片产生浅拷贝
-a = [1, 2, 3]
-b = a[:]          # 新 list，元素引用相同
-a[0] = 99
-print(b)          # [1, 2, 3]
-```
-
-注意：切片不会 IndexError，越界返回空序列；步长为负表示反向。
-
-
-<h2 id="15.Python中如何进行异常处理？">15.Python中如何进行异常处理？</h2>
-
-使用 `try/except/else/finally`，可多层 except，自定义异常继承 `Exception`。
-
-```python
-import httpx
-
-def call_api(url: str):
-    try:
-        resp = httpx.get(url, timeout=5)
-        resp.raise_for_status()
-    except httpx.TimeoutException:
-        return None, "timeout"
-    except httpx.HTTPStatusError as e:
-        return None, f"http {e.response.status_code}"
-    except Exception:
-        raise
-    else:
-        return resp.json(), None
-    finally:
-        # 无论成败都执行：释放连接、打点
-        pass
-```
-
-工程原则：
-
-1. 捕获尽量窄的异常类型，避免裸 `except:`。
-2. 不要用异常做普通控制流。
-3. 日志要带上下文（request_id、model、trace）。
-4. 对外服务统一错误模型（FastAPI `HTTPException`）。
-
-
-<h2 id="16.Python中remove，del以及pop之间的区别？">16.Python中remove，del以及pop之间的区别？</h2>
-
-| 操作 | 作用 | 返回 | 失败行为 |
-|------|------|------|----------|
-| `list.remove(x)` | 删除第一个值为 x 的元素 | None | ValueError |
-| `del lst[i]` | 删除下标 i | None | IndexError |
-| `list.pop(i=-1)` | 删除并返回下标 i | 元素值 | IndexError |
-| `dict.pop(k)` | 删键并返回值 | 值 | KeyError（可给默认值） |
-
-```python
-xs = [1, 2, 3, 2]
-xs.remove(2)     # [1, 3, 2]
-last = xs.pop()  # 2
-del xs[0]        # [3]
-
-d = {"a": 1}
-print(d.pop("b", None))  # None，安全
-```
-
-
-<h2 id="17.Python中PIL和OpenCV处理图像的区别？">17.Python中PIL和OpenCV处理图像的区别？</h2>
-
-| | Pillow (PIL) | OpenCV |
-|--|--------------|--------|
-| 定位 | 通用图像读写/简单处理 | 计算机视觉全栈 |
-| 颜色 | RGB | 默认 BGR |
-| 依赖 | 轻 | 较重（含大量 CV 算子） |
-| 与深度学习 | torchvision 常用 | 传统视觉、部署前处理常见 |
-
-```python
-from PIL import Image
-import numpy as np
-
-img = Image.open("cat.jpg").convert("RGB")
-arr = np.asarray(img)  # HWC, RGB
-
-# 训练前处理更常见 torch/PIL；传统视觉流水线常用 cv2
-```
-
-注意通道顺序：`cv2.imread` 得到 BGR，进 torch 前常要 `[:, :, ::-1]` 或 `cv2.cvtColor`。
-
-
-<h2 id="18.Python中全局变量与局部变量之间的区别？">18.Python中全局变量与局部变量之间的区别？</h2>
-
-- 局部变量：函数内定义，作用域仅函数。
-- 全局变量：模块顶层定义，整个模块可见。
-- 函数内默认读全局；写全局需 `global`；嵌套函数改外层需 `nonlocal`。
-
-```python
-cache = {}  # 模级全局，慎用
-
-def put(key, value):
-    global cache
-    cache[key] = value
-
-def make_counter():
-    n = 0
-    def inc():
-        nonlocal n
-        n += 1
-        return n
-    return inc
-```
-
-一线建议：少用可变全局状态；用类、依赖注入、模块级常量、上下文对象传递。多线程共享可变全局要加锁。
-
-
-<h2 id="19.Python中name==main?">19.Python中`if "__name__" == __main__'`的作用?</h2>
-
-当模块被直接运行时 `__name__` 为 `"__main__"`；被 import 时为模块名。
-
-作用：
-
-1. 脚本入口与可复用库代码分离。
-2. **Windows/macOS spawn 多进程必须保护入口**，否则子进程会再次执行主逻辑。
+模块作为入口执行时，`__name__` 为 `"__main__"`；作为模块导入时，它通常是模块的导入名。这个判断把“定义可复用能力”和“启动程序”区分开，避免测试或其他模块导入时立即执行命令行解析、启动服务或创建进程。
 
 ```python
 def main():
-    print("run as script")
+    print("启动任务")
 
 if __name__ == "__main__":
     main()
 ```
 
-```python
-# 多进程模板（Windows 必写）
-from multiprocessing import Process
+使用 multiprocessing 的 `spawn` 时尤其重要：子进程会重新导入入口模块以建立环境。如果进程创建语句直接写在模块顶层，导入过程可能再次创建子进程，形成递归启动或触发运行时错误。工作函数还应定义在可导入模块的顶层，不能只给进程池传一个局部闭包。
 
-def worker():
-    print("hi")
+`python -m package.module` 也采用入口语义；它与直接运行文件在包路径解析上可能不同。入口保护不会阻止所有导入副作用：保护块外的模型加载、网络请求仍会执行。完整示例见[进程池模块](codes/src/interview_python/processes.py)。
 
-if __name__ == "__main__":
-    Process(target=worker).start()
-```
+<h2 id="q-042">面试问题：动态类型、强类型与类型注解是什么关系？</h2>
 
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-<h2 id="20.Python中assert的作用?">20.Python中assert的作用?</h2>
+<a id="42.为什么说python是动态语言？"></a>
 
-与第 8 题相同：断言内部不变量；`-O` 会移除；不用于对外校验。
+Python 的类型主要附着在对象上，名字可以先后绑定不同类型的对象，因此属于动态类型语言。很多类型检查发生在运行时，例如把整数和字符串直接相加会抛出 `TypeError`。
 
-```python
-def top_k(scores, k):
-    assert 0 < k <= len(scores)
-    ...
-```
+“动态类型”不等于“弱类型”，也不等于“没有类型”。Python 不会普遍把不相容值自动转换成期望类型，但某些库会主动转换，数值类型之间也有约定好的混合运算规则。理解具体运算和库的契约，比争论强弱类型标签更有用。
 
-测试中很常用：
+类型注解向读者、IDE 和静态检查器表达意图，通常不会自动阻止运行时传错值。`def size(text: str) -> int:` 并不让解释器在每次调用时验证 `text` 必须是字符串。运行时验证要显式编写，或使用 Pydantic 等机制。
 
-```python
-def test_chunk():
-    assert len(chunk("abc", 2)) == 2
-```
+AI 项目常见的错误来自“形状正确但语义错误”，例如整数 token ID 与浮点 embedding 混用。基础类型注解只能覆盖其中一部分，还需要形状、dtype、设备、值域与业务不变量检查。类型系统、运行时校验和测试互相补充，各自不能包办全部正确性。
 
+<h2 id="q-049">面试问题：截至 2026 年 11 月，Python 3.13～3.15 哪些变化值得长期关注？</h2>
 
-<h2 id="21.python中如何无损打开图像，并无损保存图像?">21.python中如何无损打开图像，并无损保存图像?</h2>
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-“无损”取决于格式与参数，不是所有保存都无损。
+<a id="49.python-313314之后giljitt-string延迟注解有哪些新变化"></a>
 
-```python
-from PIL import Image
+**值得跟进的是并行边界、初始化成本、类型运行时与工具链的变化，而非把每个新语法都搬进项目。** 本题按 2026-11-28 核验的 Python 3.15.2 文档讨论，部署仍应以依赖库支持范围为准。
 
-# PNG/WebP(lossless)/BMP 相对无损；JPEG 本身有损
-img = Image.open("input.png")
-img.save("output.png", optimize=True)           # 无损
-img.save("output.webp", lossless=True, quality=100)
+<div align="center">
 
-# 避免不必要的模式转换
-img = Image.open("input.png")  # 保持 mode，别无谓 convert RGB
-img.save("output.png")
-```
+| 变化 | 版本主线 | 长期影响与使用条件 |
+|---|---|---|
+| free-threaded CPython | 3.13 实验起步，3.14 进入支持阶段 | 纯 Python 线程可获得并行机会，但共享状态、扩展兼容性和内存开销仍需验证 |
+| 实验性 JIT | 3.13 起逐步演进 | 是否可用、启用及收益取决于构建与负载，不能承诺固定加速倍数 |
+| t-string、延迟注解、多解释器池 | 3.14 | 将模板结构、注解求值与并行隔离变成明确接口 |
+| 显式 lazy import | 3.15 | 延迟模块加载，改善某些启动路径，同时改变导入失败和注册副作用的发生时机 |
+| sentinel、frozendict、默认 UTF-8 模式 | 3.15 | 改善缺失值、稳定映射和文本编码的表达，仍需处理嵌套可变值及外部编码 |
+| free-threaded 稳定 ABI 与 profiling 工具演进 | 3.15 | 降低部分扩展分发和性能诊断成本，具体支持按平台和构建检查 |
 
-注意：
+</div>
 
-1. JPEG `quality=95` 仍是有损；要无损请换 PNG/WebP lossless。
-2. 处理浮点图像（科学数据）用 NumPy/`tifffile`，别走 8-bit JPEG。
-3. 元数据（EXIF）可能在重编码时丢失，需要 `exif`/`pnginfo` 显式保留。
+迁移建议分两步：先保持行为不变地升级解释器、运行测试和依赖检查，再逐项启用新能力并测量收益。对冷启动优化，应连同首次调用成本一起测；对线程并行，应连同错误率和峰值内存一起测。
 
+参考：[3.14 变化](https://docs.python.org/3.14/whatsnew/3.14.html)、[3.15 变化](https://docs.python.org/3.15/whatsnew/3.15.html)、[PEP 779](https://peps.python.org/pep-0779/)。
 
-<h2 id="22.pytorch中张量操作clone与detach的区别?（腾讯实习二面）">22.PyTorch中张量操作Clone与Detach的区别?（腾讯实习二面）</h2>
+<h1 id="q-902">2.对象、类型与容器</h1>
 
-```python
-import torch
+<h2 id="q-037">面试问题：Python 的内建类型应怎样按语义理解？</h2>
 
-x = torch.tensor([1.0, 2.0], requires_grad=True)
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-y = x.clone()       # 复制数据，仍可参与梯度（若有）
-z = x.detach()      # 不复制底层数据，共享 storage，脱离计算图
-w = x.detach().clone()  # 常见组合：断梯度 + 独立副本
-```
+<a id="37.python中有哪些内建数据类型？"></a>
 
-| | clone | detach | detach().clone() |
-|--|-------|--------|------------------|
-| 复制数据 | 是 | 否（共享存储） | 是 |
-| 梯度 | 保留原 requires_grad 语义 | 永远不需要梯度 | 不需要梯度 |
-| 改副本影响原张量？ | 否 | 是（共享内存时） | 否 |
+内建类型可以按数值、序列、映射、集合、二进制数据与特殊值理解。整数支持任意精度但受内存限制；浮点数通常对应双精度二进制浮点；`bool` 是整数的子类。字符串表示 Unicode 文本，`bytes` 表示不可变字节序列，`bytearray` 可修改。
 
-一线高频坑：只 `detach()` 后改副本，原张量也被改；只 `clone()` 可能仍挂在计算图上。推断保存中间结果常用 `x.detach().cpu()` 或 `x.detach().clone()`。
+序列包括列表、元组、字符串、范围等，但“都能迭代”不表示操作成本一样。列表随机索引通常为 O(1)，迭代器可能根本不支持索引；字符串索引得到一个长度为一的字符串，也不是底层编码里的单个字节。
 
+映射以键定位值，集合表达成员关系。Python 3.15 还提供 `frozendict`：映射条目不可修改，所有键值可哈希时整体才可哈希。它同样不会递归冻结内层对象，适合表达稳定配置时仍要检查成员。
 
-<h2 id="23.python多进程中的fork和spawn模式有什么区别？">23.Python多进程中的fork和spawn模式有什么区别？</h2>
+类型会决定表达式的语义。例如整数除法 `/` 返回浮点结果，`//` 向负无穷取整；`-3 // 2` 为 `-2`。处理批量数值时，还应把 Python 数值对象与 NumPy/Torch 的固定 dtype 区分开，后者可能溢出或发生精度转换。
 
-1. Windows/macOS 默认 **spawn**（Windows 仅支持 spawn）；Linux 默认 **fork**。
-2. spawn：不继承父进程内存与状态，启动慢，更安全（尤其有线程/Qt/CUDA 时）。
-3. fork：复制父进程，启动快，但可能继承锁、线程、文件描述符，导致诡异死锁。
+<h2 id="q-011">面试问题：可变对象、不可变对象与变量绑定有什么区别？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="11.Python中的可变对象和不可变对象？"></a>
+<a id="11.python中的可变对象和不可变对象？"></a>
+
+变量名绑定到对象，对象本身具有类型和状态。`list`、`dict`、`set` 可以原地修改；`int`、`str`、`tuple` 等对象不允许按其类型接口修改已有值。给变量重新赋值，则是改变绑定，不论它原来指向哪种对象。
 
 ```python
-import multiprocessing as mp
-
-# 显式指定
-ctx = mp.get_context("spawn")  # 推荐跨平台写法
-p = ctx.Process(target=worker, args=(...))
-```
-
-实践：跨平台库统一 `spawn`；入口必须 `if __name__ == "__main__":`；CUDA 上不要 fork。
-
-
-<h2 id="24.什么是Python中的推导式？Python的推导式一共有多少种？">24.什么是Python中的推导式？Python的推导式一共有多少种？</h2>
-
-共 4 种：列表、字典、集合、生成器推导式。
-
-```python
-# 列表
-squares = [x ** 2 for x in range(10)]
-# 字典
-mapping = {x: x ** 2 for x in range(5)}
-# 集合
-unique = {x % 3 for x in range(10)}
-# 生成器（惰性）
-gen = (x ** 2 for x in range(10))
-```
-
-带条件与嵌套：
-
-```python
-pairs = [(i, j) for i in range(3) for j in range(3) if i < j]
-```
-
-一线注意：推导式过长会伤可读性，改写成普通循环或具名函数；大数据优先生成器，避免一次性物化。
-
-
-<h2 id="25.python中一共都有哪些数据结构？">25.python中一共都有哪些数据结构？</h2>
-
-与第 10 题互补，再补几个 AI 工程高频结构：
-
-```python
-from collections import defaultdict, Counter, deque
-from dataclasses import dataclass, field
-import heapq
-
-# 检索候选
-cand = defaultdict(list)
-cand["query1"].append({"doc": "d1", "score": 0.8})
-
-# 滑动窗口指标
-window = deque(maxlen=100)
-window.append(0.12)
-
-# TopK
-top = heapq.nlargest(3, scores)
-
-@dataclass
-class Message:
-    role: str
-    content: str
-    tool_calls: list = field(default_factory=list)
-```
-
-
-<h2 id="26.python中index使用注意事项">26.python中index使用注意事项</h2>
-
-`list.index(x)` 返回第一个匹配下标；找不到抛 `ValueError`。
-
-```python
-xs = [1, 2, 3, 2]
-print(xs.index(2))       # 1（只返回首次出现）
-print(xs.index(2, 2))    # 3（从下标 2 起找）
-
-# 安全写法
-i = xs.index(2) if 2 in xs else -1
-# 或
-try:
-    i = xs.index(9)
-except ValueError:
-    i = None
-```
-
-注意：
-
-1. 有重复元素时别假设“唯一索引”。
-2. 查多个匹配用列表推导/`enumerate`。
-3. dict 键查找 O(1)，比在 list 上反复 `index` 快得多。
-
-
-<h2 id="27.python中函数传参时会改变参数本身吗？">27.Python中函数传参时会改变参数本身吗？</h2>
-
-Python 是<font color=DeepSkyBlue>对象引用传递</font>（既不是纯值拷贝，也不是 C++ 意义上的引用引用）。
-
-- 重新绑定参数名（`x = ...`）不影响外部。
-- 原地修改可变对象（`x.append`）会影响外部。
-
-```python
-def rebind(x):
-    x = [9, 9]          # 不影响外部
-
-def mutate(x):
-    x.append(9)         # 影响外部
-
 a = [1]
-rebind(a)
-print(a)                # [1]
-
-mutate(a)
-print(a)                # [1, 9]
+b = a
+a.append(2)  # 两个名字都观察到 [1, 2]
+a = [3]     # 只重新绑定 a，b 仍指向原列表
 ```
 
-默认参数陷阱：
+`+=` 也需要按类型理解：列表通常原地扩展，整数则计算结果后重新绑定。把 `+=` 机械理解为“总是修改原对象”会误判函数参数、闭包和共享配置的行为。
+
+可变性与可哈希性相关，但不完全等价。包含列表的元组不可哈希；一个按身份实现相等和哈希的普通自定义对象，即使属性可变，也可以作为字典键。真正的要求是对象在键的生命周期里遵守哈希与相等契约。嵌套结构是否共享，应通过引用关系分析，详见[浅复制与深复制](Python进阶知识高频考点.md#q-004)。
+
+<h2 id="q-012">面试问题：None 表示什么？何时需要单独的“未提供”哨兵？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="12.Python中None代表什么含义？"></a>
+<a id="12.python中none代表什么含义？"></a>
+
+`None` 是 `NoneType` 的唯一实例，通常表示缺省、没有结果或值暂不可用。函数未显式 `return` 时返回 `None`。判断它应写 `value is None`，避免触发用户定义的相等比较，也不能用 `if not value` 替代，因为零、空字符串和空容器也是假值。
+
+如果 `None` 本身就是合法输入，例如“清空已有配置”，接口还需要区分“调用方没有提供参数”。Python 3.11 等版本可使用模块级 `MISSING = object()`，并以身份判断；不要每次调用时重新创建哨兵。
+
+Python 3.15 新增内建 `sentinel`，支持更清晰的表示，并在满足模块名与名称可导入的条件下保持序列化后的身份。它解决的是缺失值的语义与传递问题，并不会替代字段校验。
 
 ```python
-# 错误
-def add_item(item, bucket=[]):
-    bucket.append(item)
-    return bucket
+MISSING = object()
 
-# 正确
-def add_item(item, bucket=None):
-    if bucket is None:
-        bucket = []
-    bucket.append(item)
-    return bucket
+def choose(value=MISSING):
+    return "使用默认配置" if value is MISSING else value
+
+assert choose(None) is None
 ```
 
+普通 `object()` 哨兵不要假设跨进程 pickle 后仍保持同一身份；跨进程协议可采用明确枚举、字段是否存在或受支持的 sentinel。配套的[3.15 示例](codes/examples/modern315/features.py)验证复制与 pickle 的边界。
 
-<h2 id="28.什么是python的全局解释器锁gil？">28.什么是python的全局解释器锁GIL？</h2>
+<h2 id="q-030">面试问题：is 与 == 的区别是什么？为什么不应依赖小整数缓存？</h2>
 
-GIL 是 CPython 的全局解释器锁，保证同一时刻只有一个线程执行 Python 字节码。
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-影响：
+<a id="30.Python中is和==的区别？"></a>
+<a id="30.python中is和==的区别？"></a>
 
-1. CPU 密集多线程无法吃满多核。
-2. I/O 时会释放 GIL，所以 I/O 多线程仍有效。
-3. 许多 C 扩展（NumPy、加密、压缩）在内部计算时会主动释放 GIL。
+`is` 判断是否为同一个对象，不能由用户类重载；`==` 判断值是否相等，通常会调用类型的相等协议。两个独立列表可以值相等但身份不同，一个对象也可能通过特殊相等语义使值比较表现不同。
 
 ```python
-# CPU 密集：用进程
-from concurrent.futures import ProcessPoolExecutor
-
-def heavy(n):
-    return sum(i * i for i in range(n))
-
-if __name__ == "__main__":
-    with ProcessPoolExecutor(4) as ex:
-        list(ex.map(heavy, [10**6] * 4))
+a, b = [1, 2], [1, 2]
+assert a == b
+assert a is not b
 ```
 
-新进展：3.13+ 提供 free-threaded 构建（实验/逐步生产可用），但 C 扩展兼容性仍需评估。
+判断 `None` 或独立哨兵时用 `is`。比较整数、字符串和业务值通常用 `==`。CPython 可能缓存某些整数或驻留字符串，但复用范围与编译方式、运行环境有关，不能因为交互环境里 `a is b` 返回真，就把身份比较写进业务逻辑。
 
+NumPy 数组与 PyTorch 张量的 `==` 往往返回逐元素结果；检查整体相等需要相应的数组比较方法，并考虑浮点误差。自定义 `__eq__` 还可能返回 `NotImplemented` 以让另一侧类型尝试比较。理解这层协议，可以避免把对象身份、值相等、逐元素比较和近似相等混成一个问题。
 
-<h2 id="29.什么是python的字符串格式化技术？">29.什么是python的字符串格式化技术？</h2>
+<h2 id="q-031">面试问题：type 与 isinstance 如何选择？鸭子类型是不是完全不检查接口？</h2>
 
-主流演进：
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="31.Python中type和isinstance的区别？"></a>
+<a id="31.python中type和isinstance的区别？"></a>
+
+`type(obj) is T` 检查精确运行时类型，`isinstance(obj, T)` 允许子类并遵循相应类型协议。多数面向对象接口应接受合法子类；确实要求排除子类时，才使用精确类型检查。
+
+一个常见边界是 `bool` 继承自 `int`：`isinstance(True, int)` 为真。如果接口要求用户提供计数，且布尔值不应该被当作 1，就应明确拒绝它，而不是只写 `isinstance(value, int)`。
+
+鸭子类型强调对象能否提供所需行为。例如函数只需要迭代输入，就不必要求它一定是 `list`；但错误处理、长度限制和元素约束仍然需要明确。`Protocol` 能帮助静态检查结构接口，`collections.abc` 也提供常见抽象，但它们不会自动证明每个方法的语义都正确。
+
+外部输入适合在边界集中校验，内部算法则尽量面向最小能力编程。这样既允许生成器、视图等高效实现进入接口，也避免在调用链中到处重复类型判断。
+
+<h2 id="q-004">面试问题：列表与元组的区别是什么？元组一定可哈希吗？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="4.python中列表和元组的区别？"></a>
+
+列表适合数量或内容需要变化的集合；元组适合表达位置有固定含义的一组值。两者都保存对象引用，都支持索引和切片。元组的不可变性约束的是“这些位置引用谁”，不会递归冻结被引用的对象。
 
 ```python
-name, score = "model", 0.91
-
-# 1) % 格式化（老）
-print("score=%.2f" % score)
-
-# 2) str.format
-print("name={} score={:.2f}".format(name, score))
-
-# 3) f-string（推荐）
-print(f"name={name} score={score:.2f}")
-
-# 4) 模板/安全场景可考虑 template string（3.14 t-string）或 string.Template
+record = ("task-1", [])
+record[1].append("done")  # 合法：修改内层列表
+# record[0] = "task-2"  # TypeError：不能替换元组成员
 ```
 
+元组只有在所有成员都可哈希时才可哈希，所以上面的 `record` 不能作为字典键。`(1, "a")` 可以作为键，但这不表示“所有不可变对象都可哈希”。元组里的列表虽然位置固定，仍然破坏了哈希所需的稳定性。
+
+在接口设计上，返回 `(height, width)` 简洁明了；字段较多时，`NamedTuple` 或 `dataclass` 能避免调用方记错下标。也不要只因元组可能占用更少空间就机械替换列表：容器表达的语义、后续修改方式与实际负载，应先于微小的分配差异。
+
+<h2 id="q-005">面试问题：CPython 的字典如何实现？为什么平均查询很快？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="5.python中dict（字典）的底层结构？"></a>
+
+CPython 的 `dict` 使用哈希表。查找先计算键的哈希值，再定位候选槽位，必要时通过相等比较确认键；不同键发生哈希冲突时继续探测。哈希分布较好、负载适当的情况下，查询、插入和删除平均为 O(1)，大量冲突时可能明显退化。
+
+现代 CPython 采用紧凑表示，将索引与条目信息配合存储。字典从 Python 3.7 起在语言层面保证插入顺序：更新已有键不会改变位置，删除后重新插入会移到末尾。**插入有序不代表按键排序，也不改变相等比较忽略顺序的语义。**
+
+键必须可哈希，且满足相等键具有相同哈希值。`True`、`1` 和 `1.0` 相等，也会对应同一个字典键；把它们当作三个不同类别标识会产生覆盖。自定义键的哈希相关字段若在插入后改变，可能使条目无法按预期查到。
+
+字典扩容、碰撞、稀疏槽位都会带来空间成本。缓存系统除了查询快，还要控制最大容量与过期策略；用一个永不淘汰的全局字典保存请求结果，往往比哈希表本身更容易成为问题。
+
+参考：[内建映射类型](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict)。
+
+<h2 id="q-051">面试问题：__eq__ 与 __hash__ 必须满足什么契约？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+哈希容器先用哈希值缩小查找范围，再通过相等比较确定键。它要求：如果 `a == b`，则 `hash(a) == hash(b)`；反过来不成立，不相等对象可以哈希碰撞。作为键期间，参与相等和哈希的状态还必须保持稳定。
+
+只自定义 `__eq__` 而未正确提供 `__hash__` 时，Python 通常将类设为不可哈希，避免身份哈希与值相等互相矛盾。`dataclass` 会结合 `eq`、`frozen` 等选项生成或禁用哈希，不能把 `unsafe_hash=True` 当作通用修复按钮。
+
+例如以任务 ID 作为值对象的身份，就应让相等和哈希使用同一稳定 ID；不要把可变的进度列表也塞进哈希。`frozen=True` 只阻止常规字段重新赋值，字段里若有可变成员，仍需进一步约束。
+
+哈希还不是持久化标识。字符串等类型的哈希可能在不同进程运行间变化，普通 `hash()` 不适合生成长期缓存键或文件指纹。跨进程稳定标识应使用规范化序列化加明确的摘要算法，并明确字段顺序、编码和版本。
+
+参考：[数据模型中的哈希协议](https://docs.python.org/3/reference/datamodel.html#object.__hash__)。
+
+<h2 id="q-010">面试问题：面对一个任务，怎样选择 Python 的基础容器？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="10.Python中的主要数据结构都有哪些？"></a>
+<a id="10.python中的主要数据结构都有哪些？"></a>
+
+选择容器时先看最常见的操作。需要顺序遍历、随机访问和末尾追加，通常从 `list` 开始；按业务标识查找记录，用 `dict`；判断成员、去重和集合运算，用 `set`；固定位置的一组值，可用 `tuple`。
+
+<div align="center">
+
+| 需求 | 合适起点 | 容易遗漏的代价 |
+|---|---|---|
+| 按位置访问样本 | `list` | 头部插入和删除需要移动后续引用 |
+| 按任务 ID 找状态 | `dict` | 键的哈希契约、空间占用、缓存淘汰 |
+| 判断文档是否处理过 | `set` | 去重集合本身也可能持续增长 |
+| 表达坐标或形状 | `tuple` | 成员可能仍是可变对象 |
+| 先进先出任务 | `deque` / 队列 | `deque` 本身不提供完整的等待、关闭协议 |
+
+</div>
+
+例如把待处理任务存进列表，并反复 `pop(0)`，总移动量会随任务数增长。改为 `deque.popleft()` 能消除这类头部搬移；若消费者要阻塞等待生产者，还应使用 `queue.Queue` 或 `asyncio.Queue`。
+
+大量同类型数值则应考虑连续数组，而不是给每个数值都建立 Python 对象。容器选择是在操作复杂度、内存布局和并发协议之间取舍，不是背一张“哪个最快”的排行榜。
+
+<h2 id="q-025">面试问题：collections、heapq 与 array 补充了哪些基础数据结构？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="25.python中一共都有哪些数据结构？"></a>
+
+基础容器足够表达很多任务，但专用结构能让操作意图与代价更明确。`collections.deque` 支持高效的两端操作；`Counter` 用于计数；`defaultdict` 在缺键访问时按工厂创建默认值；`heapq` 在普通列表上维护堆；`array.array` 紧凑存储某种原生数值类型。
+
+例如从大量检索候选中保留少量最高分结果，可维护 K 个元素的堆，避免排序全部 N 个候选；但 K 接近 N 时，全排序可能更快。堆也不自动稳定，分数相同且对象不可比较时，需要额外的序号作为排序条件。配套[稳定 Top-K](codes/src/interview_python/algorithms.py)明确保留输入次序。
+
+`defaultdict(list)` 简化分组，但读取缺失键会创建新条目；如果只是查询，用 `get` 可能更符合语义。`deque(maxlen=n)` 在满容量继续追加时会自动丢弃另一端数据，它不是“满了就等待”的任务队列。
+
+把这些差异说清楚，比罗列十几个类名更有价值。专用结构解决的是某类操作的成本和语义，仍需要由业务定义容量、淘汰、错误与并发规则。
+
+<h2 id="q-041">面试问题：tuple、list 与 dict 的访问成本和接口含义如何比较？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="41.python中tuple、list和dict有什么区别？"></a>
+
+`tuple` 与 `list` 都以位置定位成员，`dict` 以键定位成员。前两者适合顺序数据，后者适合关联数据。不要因为都能装对象，就把它们当作可以随意互换的存储壳。
+
+<div align="center">
+
+| 操作或语义 | tuple | list | dict |
+|---|---|---|---|
+| 访问某个位置/键 | 索引通常 O(1) | 索引通常 O(1) | 哈希查找平均 O(1) |
+| 修改结构 | 不支持 | 支持 | 支持 |
+| 查找某个值 | 通常线性扫描 | 通常线性扫描 | `value in d.values()` 仍需扫描 |
+| 合适含义 | 固定位置记录 | 可变顺序集合 | 命名字段或键值索引 |
+
+</div>
+
+`value in mapping` 检查的是键，不是值；字典插入顺序也不使它支持“第几个键”的常量时间位置访问。需要字段语义的记录可以使用 dataclass，避免散落的字符串键；需要动态协议字段时，字典更方便。
+
+CPython 容器通常保存引用，容器大小不包含所有被引用对象的完整内存。比较内存时不能只看一次 `sys.getsizeof`；还要考虑对象共享、嵌套结构和总驻留集。性能结论必须对应实际操作，而不是给三个类型排一个固定名次。
+
+<h2 id="q-014">面试问题：Python 切片有哪些边界行为？什么时候发生复制？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="14.Python中常见的切片操作"></a>
+<a id="14.python中常见的切片操作"></a>
+
+切片写作 `sequence[start:stop:step]`，包含起点、不包含终点；缺省边界会结合步长方向计算，负下标从末尾计数。`items[::-1]` 反转访问顺序，`step=0` 会抛出 `ValueError`。
+
+越界索引与越界切片不同：`items[100]` 可能抛出 `IndexError`，但 `items[:100]` 通常截断到有效范围，不会一律返回空。空结果还可能来自步长方向和起止位置不匹配。
+
 ```python
-# 结构化日志不要靠 f-string 拼大 SQL/HTML
-import logging
-logging.info("request done", extra={"model": name, "score": score})
+items = [0, 1, 2, 3]
+assert items[1:99] == [1, 2, 3]
+assert items[3:0:-1] == [3, 2, 1]
+assert items[1:3:-1] == []
 ```
 
-一线：日志与业务字符串优先 f-string；对外拼接关注注入风险（SQL/HTML/Shell）。
+列表切片创建新的外层列表，元素仍是原对象的引用，因此属于浅复制。NumPy 的基本切片通常返回共享底层数据的视图，修改可能影响原数组；高级索引则通常产生复制。把列表经验直接套到张量或数组上，会造成不必要的拷贝，或意外修改共享数据。
 
+切片赋值会改变列表内容；带非单位步长时，左右元素数量必须匹配。设计数据接口时，应明确返回的是独立副本还是共享视图。
 
-<h2 id="30.Python中is和==的区别？">30.Python中is和==的区别？</h2>
+<h2 id="q-016">面试问题：remove、pop 和 del 各自删除什么？</h2>
 
-- `is`：比较身份（`id`），是否同一对象。
-- `==`：比较值（可重载 `__eq__`）。
+**难度评分：⭐ (1/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="16.Python中remove，del以及pop之间的区别？"></a>
+<a id="16.python中remove，del以及pop之间的区别？"></a>
+
+对列表而言，`remove(value)` 删除第一个相等的元素，没有匹配项时抛出 `ValueError`；`pop(index)` 删除并返回指定位置的元素，默认是末尾，越界时抛出 `IndexError`。`del` 是语句，可删除下标、切片、字典键或名字绑定，本身没有返回值。
 
 ```python
-a = [1, 2]
-b = [1, 2]
-print(a == b)   # True
-print(a is b)   # False
-
-x = None
-print(x is None)  # True，推荐
-
-# 小整数/驻留字符串可能 is 也为 True，但不可依赖
+values = [1, 2, 2, 3]
+values.remove(2)       # [1, 2, 3]
+last = values.pop()   # last == 3
+del values[:1]        # [2]
 ```
 
-经验：判断 None/True/False/哨兵对象用 `is`；比较业务值用 `==`。
+字典的 `pop(key, default)` 可以返回被删除值，并在键缺失时使用默认值；`del mapping[key]` 则在缺失时抛出 `KeyError`。删除变量名只是移除一条引用，不能命令所有其他引用一起失效，更不等于立即归还进程或 GPU 内存。
 
+性能上，列表中间删除要移动后续元素，反复 `remove` 还需要重复搜索。批量过滤时用一次推导式构建结果，往往更清晰，也避免边遍历边删除造成跳项；队列头部出队用 `deque` 更合适。
 
-<h2 id="31.Python中type和isinstance的区别？">31.Python中type()和isinstance()的区别？</h2>
+<h2 id="q-026">面试问题：index、find 与 NumPy 索引的常见误区是什么？</h2>
 
-- `type(x)` 返回精确类型。
-- `isinstance(x, T)` 接受继承关系，更常用。
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="26.python中index使用注意事项"></a>
+
+列表和元组的 `index(value)` 返回第一个相等元素的位置，找不到时抛出 `ValueError`；字符串 `index` 也如此，`find` 则返回 `-1`。因此不能写 `if text.find(word):` 判断是否找到：位置零是假值，未找到时的 `-1` 反而是真值。
 
 ```python
-class Animal: ...
-class Dog(Animal): ...
-
-d = Dog()
-print(type(d) is Dog)          # True
-print(isinstance(d, Animal))   # True
-print(type(d) is Animal)       # False
+text = "python"
+assert text.find("py") == 0
+assert text.find("java") == -1
+assert "py" in text
 ```
 
-需要严格类型时用 `type(x) is T`；大多数业务判断用 `isinstance`。多重类型：`isinstance(x, (int, float))`。
+如果只判断存在性，用 `in` 更直观。对列表反复调用 `index` 会重复线性扫描；需要频繁按键定位时，应建立字典索引，并先定义重复值的处理方式。
+
+NumPy 的索引则是另一套语义：整数索引、切片、整数数组和布尔掩码的结果形状与共享存储行为不同。不要因为两个对象都支持方括号，就假设它们的赋值、复制和越界规则完全一样。数组还可能出现“多个元素的真值不明确”的异常，应使用明确的 `any()`、`all()` 或逐元素比较，避免把一个数组结果当作单个布尔值。
+
+<h2 id="q-053">面试问题：浮点误差、NaN 与近似比较为什么会影响业务正确性？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
 
-<h2 id="32.Python中switch-case语句的实现？">32.Python中switch-case语句的实现？</h2>
+二进制浮点不能精确表示所有十进制小数，因此 `0.1 + 0.2 == 0.3` 通常为假。误差会在不同计算顺序、dtype 与并行归约中累积，判断结果时应结合绝对误差和相对误差，而不是只增加显示的小数位数。
 
-Python 3.10+ 有 `match-case`（结构模式匹配）；更早版本用 if-elif、dict 分发或策略对象。
+`math.isclose(a, b, rel_tol=..., abs_tol=...)` 适合标量近似比较。接近零时，只有相对误差往往不够，需要与业务尺度匹配的绝对容差。容差不能为了让测试通过随意放大，应反映量纲、输入范围与算法误差。
+
+NaN 不等于自身，普通大小比较也不能给出合理全序。它进入排序、Top-K 或缓存键后，可能破坏调用方对顺序的期待。配套[Top-K 实现](codes/src/interview_python/algorithms.py)选择拒绝非有限分数，明确暴露上游数值问题；另一种系统也可以定义 NaN 排在末尾，但必须把规则写清楚。
+
+金额等要求十进制精确表达的场景可用整数最小货币单位或 `decimal.Decimal`，并约定舍入规则；把已有二进制浮点传给 Decimal，并不会自动恢复原始十进制意图。数值类型选择应服务于误差契约。
+
+<h2 id="q-052">面试问题：Unicode、str 与 bytes 为什么必须在接口处明确转换？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+`str` 表示 Unicode 文本，`bytes` 表示字节。编码把文字变成字节，解码按指定规则恢复文字。网络、文件和压缩接口通常传递字节，业务代码通常处理文本；边界不明确时，就会出现乱码、重复编码或长度判断错误。
+
+`len("中文")` 是 2，但 UTF-8 编码需要 6 个字节。Unicode 码点数也不一定等于用户看到的字符数，组合附加符号和某些 emoji 可以由多个码点组成。限制请求体大小应按字节，界面字符计数与 tokenizer 的 token 数则是另外的指标。
+
+分块读取网络内容时，一个 UTF-8 字符可能被切成两块。不能独立解码每块并忽略错误，应使用增量解码器，让它保留未完成字节序列，并在结束时进行 final 检查。`errors="ignore"` 会静默丢数据，只有在业务明确接受损失时才适用。
+
+规范化与编码也不同：视觉相同的文字可能有不同码点序列，去重和匹配可按业务考虑 Unicode normalization；但规范化不应任意改变需要保留原始证据的文本。Python 3.15 默认 UTF-8 模式减少环境差异，仍不替代协议声明与真实数据检查。
+
+<h1 id="q-903">3.函数、作用域与对象设计</h1>
+
+<h2 id="q-009">面试问题：交换两个变量为什么可以直接写 a, b = b, a？</h2>
+
+**难度评分：⭐ (1/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="9.Python中互换变量有不用创建临时变量的方法吗？"></a>
+<a id="9.python中互换变量有不用创建临时变量的方法吗？"></a>
+
+Python 的赋值先求右侧表达式，再把结果绑定给左侧目标。因此 `a, b = b, a` 读取的是交换前的两个对象，随后完成重新绑定，不会因为先覆盖 `a` 而丢失原值。
 
 ```python
-# 3.10+ match
-def handle(action: str):
-    match action:
-        case "search":
-            return do_search()
-        case "calc":
-            return do_calc()
+a, b = [1], [2]
+a, b = b, a
+assert a == [2] and b == [1]
+```
+
+这次交换改变变量与对象的关联，不会复制两个列表的内容，也不会修改列表本身。至于解释器是否真的分配临时元组，属于版本与优化细节；语言层面只保证求值和赋值语义，不应据此承诺“完全没有临时对象”。
+
+解包赋值还可用于 `first, *middle, last = values`，其中星号目标会收集为一个列表。目标个数与元素个数不匹配时会抛出 `ValueError`。如果左侧包含下标、属性或带副作用的表达式，需要进一步关注目标赋值的从左到右顺序，不能把复杂解包一概当作数据库式原子操作。
+
+<h2 id="q-027">面试问题：Python 函数传参会改变调用方的对象吗？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="27.python中函数传参时会改变参数本身吗？"></a>
+
+Python 通过对象共享传参：函数形参获得实参对象的引用，但形参本身是函数作用域里的名字。**重新绑定形参不会替换调用方的变量，原地修改共享的可变对象则会被调用方观察到。**
+
+```python
+def update(items):
+    items.append(2)
+    items = [99]
+    return items
+
+values = [1]
+result = update(values)
+assert values == [1, 2] and result == [99]
+```
+
+默认参数还有单独的生命周期：`def add(x, items=[]): ...` 中的列表在函数定义时创建，后续调用可能共享它。更常用的写法是以 `None` 或专用哨兵表示缺省，再在函数内部创建列表；若 `None` 是合法业务值，则需要独立哨兵。
+
+API 应清楚说明是否原地修改。比如 NumPy 的 `out=`、列表 `sort()` 与 `sorted()` 代表不同的数据所有权选择。为了省一次复制而隐式修改调用方数组，可能让性能收益被排错成本抵消；为了“安全”对所有数据做深复制，又可能造成显著的内存与延迟开销。
+
+<h2 id="q-034">面试问题：Python 函数参数有哪些类别？默认值何时创建？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="34.python中的函数参数有哪些类型与规则？"></a>
+
+参数可以按位置传递、按关键字传递，或限定为仅位置、仅关键字；`*args` 收集额外的位置参数，`**kwargs` 收集额外的关键字参数。`/` 左侧是仅位置参数，`*` 或 `*args` 之后是仅关键字参数。
+
+```python
+def infer(data, /, model="demo", *, timeout=3.0, **options):
+    return data, model, timeout, options
+
+assert infer("hello", timeout=2)[2] == 2
+```
+
+仅关键字参数能减少误传，例如超时、重试次数、是否覆盖文件，不宜让调用方猜位置。仅位置参数则可稳定接口，避免形参名字成为兼容性承诺。重复给同一参数赋值、缺少必需参数或提供未知关键字，通常会抛出 `TypeError`。
+
+默认值在函数定义执行时求值，不是每次调用都重新创建。可变默认对象、包含当前时间的默认值，可能因此与直觉不同。`**kwargs` 也不应该成为无限接收拼写错误的口袋；参数最终交给哪一层、哪些字段允许出现，应有清楚的校验规则。
+
+<h2 id="q-024">面试问题：列表、集合、字典推导式与生成器表达式怎样取舍？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="24.什么是Python中的推导式？Python的推导式一共有多少种？"></a>
+<a id="24.什么是python中的推导式？python的推导式一共有多少种？"></a>
+
+推导式把映射与过滤写在一个表达式里，常见形式是列表推导式、集合推导式和字典推导式；圆括号形式通常是生成器表达式，不会立刻构建全部结果。
+
+```python
+items = [1, 2, 2, 3]
+squares = [x * x for x in items if x > 1]
+unique = {x * x for x in items}
+lookup = {x: x * x for x in items}
+total = sum(x * x for x in items)
+```
+
+集合会去重，字典重复键会被后来的值覆盖，列表保留顺序和重复项。生成器适合逐项消费，但一旦消费完成，不能重新从头遍历；它引用的外部状态也可能在实际求值前改变。
+
+嵌套推导式的循环顺序与对应的嵌套 `for` 一致。若包含多层分支、异常恢复或副作用，拆成具名函数和普通循环通常更容易维护。推导式只是表达方式，不自动解决算法复杂度；先把所有结果生成成列表再求和，仍然付出了整批内存成本。Python 3 的推导式变量通常不会泄漏到外围作用域，但赋值表达式等细节应单独分析。
+
+<h2 id="q-040">面试问题：海象运算符 := 适合解决什么问题？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐ (3/5)**
+
+<a id="40.python中海象运算符的介绍"></a>
+
+赋值表达式 `:=` 在计算值的同时绑定一个名字，适合避免同一表达式重复计算，或在循环条件里直接取得下一块数据。例如 `while chunk := stream.read(65536): ...` 同时完成读取和结束判断。
+
+普通赋值语句 `=` 不产生可嵌入表达式的值，`:=` 则会返回被赋的值。但它的目标受限制，不能写任意属性或下标赋值，优先级也需要注意。复杂条件里显式加括号，通常更容易读对。
+
+```python
+text = "hello"
+if (length := len(text)) > 3:
+    assert length == 5
+```
+
+如果写成 `length := len(text) > 3`，绑定的会是比较结果。推导式中的赋值表达式还有特殊作用域规则，不能照搬普通循环变量的作用域直觉。
+
+它适合一次表达清楚“取得值，再判断”的场景。若一行里同时完成多个赋值、过滤和副作用，拆开反而更好。性能收益来自避免重复工作，不来自符号本身；对一次廉价函数调用的微优化，不应牺牲控制流的清晰度。
+
+<h2 id="q-032">面试问题：Python 怎样实现多分支选择？match-case 有哪些特别之处？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="32.Python中switch-case语句的实现？"></a>
+<a id="32.python中switch-case语句的实现？"></a>
+
+简单条件分支用 `if/elif/else`，按固定键选择函数可使用字典分派。Python 3.10 引入的 `match/case` 是结构化模式匹配，能够匹配序列、映射、类及嵌套结构，其能力超过传统 switch。
+
+```python
+def classify(message):
+    match message:
+        case {"type": "text", "text": str(text)}:
+            return text
         case _:
-            raise ValueError(action)
+            raise ValueError("不支持的消息结构")
 ```
+
+这里的映射模式通常允许额外键，它不是“字段完全相同”的严格校验。裸名字模式通常会捕获值，而不是与同名常量比较；匹配枚举常量宜使用 `Kind.TEXT` 这样的限定名。匹配成功后不会像某些语言的 switch 那样继续贯穿后面的分支。
+
+结构匹配适合协议解析后的分派，但对外部请求仍应独立校验数值范围、长度、字段权限与版本。分支很多时，字典注册表便于插件扩展；条件之间有明显顺序依赖时，普通 `if` 往往最清楚。可读性来自规则表达是否直接，而非语法越新越好。
+
+<h2 id="q-018">面试问题：Python 如何查找名字？global 与 nonlocal 改变什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="18.Python中全局变量与局部变量之间的区别？"></a>
+<a id="18.python中全局变量与局部变量之间的区别？"></a>
+
+普通函数中的名字查找可用 LEGB 理解：局部作用域、外层函数作用域、模块全局作用域、内建作用域。这里的“全局”是模块级，不代表跨进程共享；类体、推导式和注解作用域还有各自规则，LEGB 不能替代所有细节。
+
+函数中出现对某名字的赋值时，通常会把它判定为局部名字。即使赋值之前试图读取同名全局变量，也可能抛出 `UnboundLocalError`。`global` 声明后修改模块绑定；`nonlocal` 修改最近外层函数中已经存在的绑定。
 
 ```python
-# dict 分发（配置化更友好）
-handlers = {
-    "search": do_search,
-    "calc": do_calc,
-}
-
-def handle(action: str):
-    fn = handlers.get(action)
-    if fn is None:
-        raise ValueError(action)
-    return fn()
+def counter():
+    value = 0
+    def next_value():
+        nonlocal value
+        value += 1
+        return value
+    return next_value
 ```
 
-Agent 工具路由场景更推荐 dict/注册表，便于插件化扩展。
+修改全局列表的内容，例如 `items.append(x)`，与重新绑定 `items = [...]` 不同，前者不一定需要 `global`。但隐含共享状态仍会增加测试和并发难度。服务中优先通过对象、参数或请求上下文传递状态；进程间共享需要显式 IPC，不能依赖同名变量。
 
+<h2 id="q-013">面试问题：实例方法、类方法和静态方法如何绑定参数？</h2>
 
-<h2 id="33.介绍一下python中耦合和解耦的代码设计思想">33.介绍一下Python中耦合和解耦的代码设计思想</h2>
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-- **耦合**：模块间依赖过紧，改一处牵一发动全身。
-- **解耦**：通过接口、依赖注入、事件、策略等降低直接依赖。
+<a id="13.Python中的实例方法、静态方法和类方法三者区别？"></a>
+<a id="13.python中的实例方法、静态方法和类方法三者区别？"></a>
 
-```python
-# 紧耦合：内部直接 new 具体实现
-class RAG:
-    def __init__(self):
-        self.llm = OpenAIClient()  # 写死
+三者的关键差别是访问时是否自动绑定接收者。实例方法通过对象访问时，将对象作为第一个参数，惯例命名为 `self`；`classmethod` 绑定当前访问类，惯例命名为 `cls`；`staticmethod` 不自动附加参数。
 
-# 解耦：依赖注入
-class RAG:
-    def __init__(self, llm, retriever):
-        self.llm = llm
-        self.retriever = retriever
+<div align="center">
 
-rag = RAG(llm=LocalLLM(), retriever=FaissRetriever())
-```
+| 方法 | 典型用途 | 设计判断 |
+|---|---|---|
+| 实例方法 | 读取和维护某个模型客户端的状态 | 行为是否依赖这一实例 |
+| 类方法 | `from_config` 等替代构造器 | 是否需要保留子类的构造行为 |
+| 静态方法 | 与类紧密相关的纯工具逻辑 | 若无类语义，模块函数往往更直接 |
 
-其他手段：Protocol/ABC 定义接口、回调/事件总线、配置驱动工厂、把副作用放到边界。
+</div>
 
+例如继承 `Client` 的 `SpecialClient` 调用继承来的 `from_config`，若方法返回 `cls(...)`，就有机会构造子类；写死 `Client(...)` 则失去这一扩展点。
 
-<h2 id="34.python中的函数参数有哪些类型与规则？">34.Python中的函数参数有哪些类型与规则？</h2>
+静态方法不是“不能访问类或实例”，而是不会自动得到它们。它仍可通过显式参数或全局名字修改对象。类方法也不天然线程安全；修改共享类属性时仍要分析并发。方法装饰器表达的是绑定协议，不是权限或隔离机制。
 
-顺序：位置参数 → 默认参数 → `*args` → 仅关键字参数 → `**kwargs`。
+<h2 id="q-035">面试问题：魔术方法如何让自定义对象接入 Python 语法？</h2>
 
-```python
-def train(data, epochs=1, *, lr=1e-4, **kwargs):
-    ...
-```
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-| 类型 | 示例 | 说明 |
-|------|------|------|
-| 位置 | `f(a, b)` | 必需 |
-| 默认 | `f(a=1)` | 可省略 |
-| 可变位置 | `*args` | 打包为 tuple |
-| 仅关键字 | `*` 之后 | 必须用关键字 |
-| 可变关键字 | `**kwargs` | 打包为 dict |
+<a id="35.什么是python中的魔术方法？"></a>
 
-注意：可变默认参数不要写 `[]`/`{}`。
+魔术方法是语言协议入口。例如 `len(x)` 对应长度协议，`x[key]` 对应索引协议，`for` 依赖迭代协议，`with` 依赖上下文管理协议。它们让自定义对象与内建语法协作，而不是靠调用方记住另一套 API。
 
+常见关系包括 `__repr__` 提供开发者表示、`__str__` 提供用户文字、`__iter__` 返回迭代器、`__enter__/__exit__` 管理资源。隐式特殊方法查找通常发生在类型上，给某个实例临时塞一个同名属性，不一定能改变相应语法行为。
 
-<h2 id="35.什么是python中的魔术方法？">35.什么是Python中的魔术方法?</h2>
+实现协议时要遵守语义：`__len__` 应返回非负整数；`__eq__` 不支持某类型时可返回 `NotImplemented`；可哈希对象要维护相等与哈希的约束。不要让 `__repr__` 为了展示对象而发起网络请求，也不要让简单属性访问隐藏昂贵推理。
 
-双下划线方法，用于接入 Python 数据模型。
+AI 数据集适合实现长度与取样协议，模型客户端适合实现上下文管理，流式结果适合实现迭代协议。只有这些行为符合读者预期时，语法糖才真正改善可读性。
 
-```python
-class Vector:
-    def __init__(self, x, y):
-        self.x, self.y = x, y
-    def __add__(self, other):
-        return Vector(self.x + other.x, self.y + other.y)
-    def __repr__(self):
-        return f"Vector({self.x}, {self.y})"
-    def __len__(self):
-        return 2
-    def __getitem__(self, i):
-        return (self.x, self.y)[i]
-```
+<h2 id="q-044">面试问题：单下划线、双下划线与两端双下划线分别表示什么？</h2>
 
-常见：`__init__`/`__new__`/`__call__`/`__enter__`/`__exit__`/`__iter__`/`__next__`/`__eq__`/`__hash__`/`__str__`/`__repr__`。
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-自定义可迭代工具、上下文管理器、可调用策略对象时几乎必用。
+<a id="44.python中单下划线双下划线前后双下划线分别代表什么"></a>
 
+`_name` 通常表示模块或类的内部实现，是约定而非访问控制；模块中的这类名字默认不会被 `from module import *` 导入，除非 `__all__` 等配置改变行为。`name_` 常用来避开关键字，如 `class_`。
 
-<h2 id="36.介绍一下python中常用的标准库以及功能">36.介绍一下Python中常用的标准库以及功能</h2>
+类体中的 `__name` 会触发名称改写，例如变成 `_ClassName__name`，主要用于减少继承中与子类同名属性碰撞。它并不保密，也不能阻止有意访问。`__name__` 这种两端双下划线的名字通常用于语言协议，不应随意发明与内建协议相似的名字。
 
-| 模块 | 用途 |
-|------|------|
-| `os`/`sys`/`pathlib` | 路径、环境、解释器 |
-| `json`/`csv`/`sqlite3` | 数据序列化与存储 |
-| `re` | 正则 |
-| `datetime`/`time` | 时间 |
-| `logging` | 日志 |
-| `typing`/`dataclasses` | 类型与数据类 |
-| `collections`/`heapq`/`itertools`/`functools` | 容器与函数工具 |
-| `asyncio`/`threading`/`multiprocessing`/`concurrent.futures` | 并发 |
-| `subprocess`/`shutil` | 进程与文件 |
-| `unittest`/`doctest` | 测试 |
-| `argparse`/`tomllib` | CLI 与配置 |
+单独的 `_` 常表示“不关心这个值”；在交互解释器中也可能指向上一次结果，在国际化代码中还可能是翻译函数。模式匹配里的 `_` 则是通配模式，不进行一般名字捕获。
 
-```python
-from pathlib import Path
-import json
+因此下划线需要结合上下文解释。需要真正的权限边界时，应在接口和运行环境中实现；靠私有命名隐藏 API Key 或阻止不可信插件访问对象，都不成立。命名约定服务于协作，不能替代隔离与授权。
 
-for p in Path("data").glob("*.jsonl"):
-    with p.open(encoding="utf-8") as f:
-        for line in f:
-            rec = json.loads(line)
-```
+<h2 id="q-045">面试问题：类变量与实例变量为什么容易产生共享状态问题？</h2>
 
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-<h2 id="37.python中有哪些内建数据类型？">37.python中有哪些内建数据类型？</h2>
+<a id="45.python中类变量和实例变量有什么区别"></a>
 
-- 数值：`int`、`float`、`complex`、`bool`
-- 序列：`list`、`tuple`、`range`、`str`、`bytes`、`bytearray`
-- 映射：`dict`
-- 集合：`set`、`frozenset`
-- 其他：`None`、函数、类、模块、异常等对象类型
-
-```python
-print(type(True), isinstance(True, int))  # bool 是 int 子类
-```
-
-
-<h2 id="38.python中文件有哪些打开模式，它们的区别是什么？">38.python中文件有哪些打开模式，它们的区别是什么？</h2>
-
-| 模式 | 含义 |
-|------|------|
-| `r` | 只读（默认） |
-| `w` | 写，清空原文件 |
-| `a` | 追加 |
-| `x` | 独占创建，已存在则失败 |
-| `b` | 二进制 |
-| `t` | 文本（默认） |
-| `+` | 读写 |
-
-```python
-with open("log.txt", "a", encoding="utf-8") as f:
-    f.write("line\n")
-
-with open("model.bin", "rb") as f:
-    data = f.read()
-```
-
-注意：Windows 换行、编码显式 `encoding="utf-8"`、大文件别一次 `read()`。
-
-
-<h2 id="39.python中eval函数的作用？">39.python中eval函数的作用？</h2>
-
-`eval(expr)` 执行字符串表达式并返回结果。极度危险，等同于执行任意代码。
-
-```python
-# 不要用在用户输入上
-# result = eval(user_input)
-
-# 安全替代
-import ast
-# 仅解析字面量
-config = ast.literal_eval("{'lr': 0.1}")  # 仍只应来自可信来源
-```
-
-一线规则：<font color=DeepSkyBlue>生产代码禁止对不可信输入 eval/exec</font>。配置用 JSON/YAML+schema；表达式求值用专用解析器。
-
-
-<h2 id="40.python中海象运算符的介绍">40.python中海象运算符的介绍</h2>
-
-`:=` 在表达式中赋值（Python 3.8+）。
-
-```python
-while (n := len(data)) > 0:
-    print(n)
-    data.pop()
-
-if (m := re.search(r"\d+", text)) is not None:
-    print(m.group())
-```
-
-适合：避免重复计算/重复调用、条件内赋值。过度使用会伤可读性。
-
-
-<h2 id="41.python中tuple、list和dict有什么区别？">41.Python中tuple、list和dict有什么区别？</h2>
-
-| | tuple | list | dict |
-|--|-------|------|------|
-| 可变性 | 否 | 是 | 是 |
-| 有序 | 是 | 是 | 插入序（3.7+） |
-| 访问 | 下标 | 下标 | 键 |
-| 可作 key | 是（元素需可哈希） | 否 | 键本身需可哈希 |
-| 典型 | 记录、坐标、多返回值 | 动态序列 | 索引、配置、缓存 |
-
-
-<h2 id="42.为什么说python是动态语言？">42.为什么说Python是动态语言？</h2>
-
-1. 变量无静态类型声明，类型在运行时绑定。
-2. 对象类型运行时确定，鸭子类型普遍。
-3. 可动态增删属性/方法，自省与元编程能力强。
-
-```python
-x = 1
-x = "now a string"  # 合法
-
-def greet(obj):
-    return obj.speak()  # 只要求有 speak
-```
-
-类型注解/Pydantic 可以补上“工程上的静态约束”，但不改变动态语言本质。
-
-
-<h2 id="43.介绍一下python中logging库的作用">43.介绍一下Python中logging库的作用</h2>
-
-标准库日志：分级（DEBUG/INFO/WARNING/ERROR/CRITICAL）、Handler、Formatter、过滤器、层级 logger。
-
-```python
-import logging
-
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s %(levelname)s %(name)s %(message)s",
-)
-logger = logging.getLogger("agent")
-
-logger.info("tool finished", extra={"tool": "search", "latency_ms": 120})
-```
-
-一线建议：
-
-1. 库代码只 `getLogger(__name__)`，不要 `basicConfig`。
-2. 服务统一 JSON 日志 + request_id/trace_id。
-3. 不要只靠 print；敏感信息（key、完整 prompt）要脱敏。
-
-
-<h2 id="44.python中单下划线双下划线前后双下划线分别代表什么">44.Python中单下划线、双下划线、前后双下划线分别代表什么？</h2>
-
-| 写法 | 含义 |
-|------|------|
-| `_x` | 约定“内部使用” |
-| `__x` | 类私有（name mangling：`_Class__x`） |
-| `__x__` | 魔术方法/特殊属性，不要自造 |
-| `_` | 一次性占位/无关变量 |
-
-```python
-class Client:
-    def __init__(self):
-        self.api_key = "public-ish"   # 公开
-        self._session = None          # 内部
-        self.__secret = "s"           # 真·类私有
-
-    def __repr__(self):               # 魔术方法
-        return "Client(...)"
-```
-
-
-<h2 id="45.python中类变量和实例变量有什么区别">45.Python中类变量和实例变量有什么区别？</h2>
-
-- 类变量：属于类，所有实例共享。
-- 实例变量：属于实例，定义在 `__init__`/`self.x`。
-
-可变对象做成类变量是经典事故源：
-
-```python
-class BadSession:
-    messages = []          # 类变量，共享！
-
-    def add(self, msg):
-        self.messages.append(msg)
-
-a, b = BadSession(), BadSession()
-a.add("userA")
-b.add("userB")
-print(a.messages)  # ['userA', 'userB'] 串了
-```
-
-正确：
+类变量属于类对象，实例属性通常保存在各自对象中。通过实例读取属性时，如果实例没有相应属性，可能沿类型查找；因此在类体里放一个列表，会让多个实例看到同一个列表。
 
 ```python
 class Session:
@@ -1083,113 +666,380 @@ class Session:
         self.messages = []
 ```
 
-会话、Agent 记忆、请求上下文必须放实例变量或外部存储，不能误用类变量。
+这种写法为每个会话创建独立消息列表。若改成在类体写 `messages = []`，再通过实例执行 `messages.append(...)`，就可能把不同用户会话混到一起。给某个实例重新赋值 `session.messages = []` 则通常创建或遮蔽实例属性，与修改共享列表不同。
 
+类级常量、注册表或共享连接资源可以合理存在，但必须定义初始化、并发访问和释放边界。dataclass 的可变字段应使用 `field(default_factory=list)`，而不是共享一个预先创建的列表。
 
-<h2 id="46.python中__new__和__init__有什么区别">46.Python中__new__和__init__有什么区别？</h2>
+类变量也不是跨进程单例。Web 服务启动多个 worker 后，每个进程可能拥有自己的类状态、缓存和模型实例；需要一致共享的数据应放入明确的共享存储或独立服务。配套[语义示例](codes/examples/language_semantics.py)检查两个请求对象之间的列表隔离。
 
-- `__new__`：创建并返回实例（静态方法语义）。
-- `__init__`：初始化已创建的实例，不能返回非 None。
+<h2 id="q-046">面试问题：__new__ 与 __init__ 分别负责什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="46.python中__new__和__init__有什么区别"></a>
+
+调用类创建对象时，`__new__` 负责创建并返回实例；当返回的是相应类的实例时，随后通常调用 `__init__` 完成初始化。`__init__` 不负责返回新对象，它必须返回 `None`。
+
+大多数业务类只需要实现 `__init__`。修改不可变类型子类的创建过程，例如继承 `str` 并规范化字符串，才可能需要在 `__new__` 中处理输入，因为对象的不可变值在创建时就已经确定。
+
+若 `__new__` 返回另一个类型的对象，当前类的 `__init__` 可能不会执行；若采用缓存复用实例，重复构造时还需考虑 `__init__` 是否会再次初始化旧对象。用这两个方法手写单例，往往会把并发、继承与生命周期问题一起引入。
+
+服务中的昂贵模型通常更适合由应用生命周期显式加载、注入与释放。这样测试能替换资源，初始化失败能被观察，多进程部署时也能清楚判断实例数量。理解对象构造协议，是为了选择合适的资源边界，而不是让每个业务类都重写 `__new__`。
+
+<h2 id="q-033">面试问题：Python 中的解耦，应该从哪里入手？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="33.介绍一下python中耦合和解耦的代码设计思想"></a>
+
+解耦的目标是让变化局部化。例如模型供应商从本地推理切换到远程 API，若路由层、重试层和业务层都直接依赖某个 SDK，就需要同时修改多个地方。将调用收敛到一个明确接口，能把供应商差异限制在适配器里。
+
+边界应围绕稳定的责任设计：请求校验负责输入契约，模型客户端负责调用与资源生命周期，业务服务负责流程决策，存储适配器负责持久化。接口既要定义返回值，也要定义超时、取消、错误和是否可能产生副作用。
+
+测试时注入一个确定性的 Fake 客户端，就可以验证流程，而不消耗真实模型调用。配套[FastAPI 服务](codes/src/interview_python/service.py)使用简单的字符计数替身，示范生命周期与接口行为；它没有把假结果包装成真实模型能力。
+
+解耦也有成本。只有一个简单调用点时，层层抽象反而增加理解负担；只改类名而把全局单例、配置读取和网络请求藏在内部，也没有真正降低依赖。先找变化方向和副作用边界，再决定是否需要类、函数、协议或模块。
+
+<h2 id="q-048">面试问题：类型注解、dataclass 与 Pydantic 如何分工？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="48.python中的类型注解dataclass和pydantic在ai工程中有什么价值"></a>
+
+三者分别服务于接口说明与静态检查、领域对象组织、运行时边界校验。合理分工可以让数据在进入系统时严格检查，在内部流动时保持简洁，而不必每层都重新解析。
+
+<div align="center">
+
+| 工具 | 主要作用 | 不自动保证什么 |
+|---|---|---|
+| 类型注解 | 表达参数、返回值与泛型关系 | 不自动执行运行时校验 |
+| `dataclass` | 生成初始化、表示、比较等常用方法 | 不自动递归验证字段类型；`frozen` 也不深度冻结成员 |
+| Pydantic v2 | 按模型验证、转换与序列化输入 | 默认配置可能进行转换；不替代业务权限与数据库约束 |
+
+</div>
+
+例如 API 请求可用 `ConfigDict(strict=True, extra="forbid")` 限制类型转换和未知字段，再用 `Field` 限定长度、范围。验证后转成内部不可变记录，能减少业务逻辑对 Web 框架的依赖。字符串通过校验，也不表示它适合直接放进 SQL 或 shell。
+
+Python 3.14 改变了注解求值方式，读取注解也可能触发求值和副作用，框架应使用合适的注解 API 并考虑前向引用。完整的[Pydantic 模型](codes/src/interview_python/schemas.py)与[3.14+ 示例](codes/examples/modern314/features.py)分别演示这两层机制。
+
+<h1 id="q-904">4.文本、文件与失败处理</h1>
+
+<h2 id="q-029">面试问题：f-string、format、百分号格式化和 t-string 分别适合什么？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="29.什么是python的字符串格式化技术？"></a>
+
+格式化首先解决“值如何显示”。f-string 适合代码中就地构造文字，表达式在执行时求值；`str.format` 可复用格式模板；百分号格式化仍广泛存在于日志接口等场景。对齐、精度和数值表示应与最终用途一致。
 
 ```python
-class ModelClient:
-    _instance = None
-
-    def __new__(cls, *args, **kwargs):
-        if cls._instance is None:
-            cls._instance = super().__new__(cls)
-        return cls._instance
-
-    def __init__(self, endpoint):
-        self.endpoint = endpoint  # 每次构造仍会跑
+latency_ms = 12.345
+message = f"延迟 {latency_ms:.2f} ms"
+assert message == "延迟 12.35 ms"
 ```
 
-注意：单例 + `__init__` 每次都会执行，需用 `_inited` 防护重复初始化。业务代码更推荐模块级单例/依赖注入。
+Python 3.14 的 t-string 产生 `Template`，保留静态文字与插值信息，供处理器解释。它提供的是结构，不会自动完成 HTML 转义、SQL 参数绑定或日志脱敏。相同模板进入不同输出上下文时，需要不同的处理规则，见[模板处理器题](AI行业常用Python代码案例考频考点.md#q-044)。
 
+格式化字符串也不是数据协议。SQL 参数应交给驱动绑定，JSON 应由序列化器编码，不能手工拼接引号。日志中 `logger.debug("value=%s", value)` 可推迟格式化；`f"{expensive()}"` 则会先执行函数，即便 DEBUG 被关闭。是否延迟、是否转义、是否保持类型，应分别判断。
 
-<h2 id="47.python中文件读取readreadlinereadlines和迭代文件对象有什么区别">47.Python中文件读取read、readline、readlines和迭代文件对象有什么区别？</h2>
+<h2 id="q-038">面试问题：文件打开模式如何选择？文本与二进制模式改变什么？</h2>
 
-| 方法 | 行为 | 内存 | 场景 |
-|------|------|------|------|
-| `read()` | 全读 | 高 | 小配置文件 |
-| `readline()` | 读一行 | 低 | 自控流程 |
-| `readlines()` | 全行列表 | 高 | 小文本 |
-| `for line in f` | 惰性逐行 | 低 | 日志/JSONL/大语料 |
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="38.python中文件有哪些打开模式，它们的区别是什么？"></a>
+
+`r` 读取已有文件，`w` 写入并在打开时截断已有内容，`a` 追加，`x` 仅在文件不存在时创建。`+` 增加读写能力，但不会取消主模式的行为，例如 `w+` 仍然截断。误用 `w` 的损失发生在写入之前，应在打开前确认意图。
+
+文本模式将字节按指定编码解码为字符串，并可能进行换行转换；二进制模式返回原始字节，不接受文本编码参数。`with path.open("r", encoding="utf-8") as stream:` 能明确编码与关闭时机。Python 3.15 默认启用 UTF-8 模式，也不意味着外部文件一定是 UTF-8，旧文件仍需按实际编码解释。
+
+更新配置或 checkpoint 时，直接写目标文件可能留下半份内容。通常应在同目录写临时文件、刷新并按需要同步磁盘，再用 `os.replace` 替换；“原子可见”与“掉电后持久化”还要分开处理。
+
+多进程追加同一文件也不能仅凭 `a` 就推断完整记录永不交错，它涉及操作系统、一次写入大小和缓冲方式。更稳妥的日志架构是单一写入者或专门的日志收集端。
+
+<h2 id="q-047">面试问题：read、readline、readlines 与文件迭代怎样控制内存？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="47.python中文件读取readreadlinereadlines和迭代文件对象有什么区别"></a>
+
+`read()` 无大小限制时读取剩余全部内容；`read(size)` 读取至多指定数量，文本模式下数量通常按字符而非底层字节理解；`readline()` 读取一行；`readlines()` 构建行列表。直接遍历文件对象按行读取，通常更适合大文本。
+
+不过“按行”不意味着内存一定小。如果输入文件只有一行且长达数 GB，不限制长度的 `readline()` 仍会尝试读取巨量数据。文本解码、JSON 解析和下游缓存也都会占用额外内存。
+
+配套[JSONL 读取器](codes/src/interview_python/records.py)在二进制模式下调用 `readline(max_line_bytes + 1)`，先检查字节上限，再按 UTF-8 解码和解析；超过上限就失败，不先读完整行再检查。生成器还会在消费期间持有文件，应完整消费、显式关闭，或在提前退出时使用 `contextlib.closing`。
+
+如果下游最终执行 `list(iterator)`，流式读取节省的内存又会被结果物化抵消。完整预算应覆盖读取缓冲、解析后的对象、队列、批次和输出，不只看文件 API 的名称。
+
+<h2 id="q-015">面试问题：try、except、else 和 finally 如何组织异常处理？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="15.Python中如何进行异常处理？"></a>
+<a id="15.python中如何进行异常处理？"></a>
+
+`try` 包含可能失败的操作，`except` 处理能够在这一层恢复的异常，`else` 在 `try` 正常结束时执行，`finally` 用于退出时的清理。将成功路径放进 `else`，还能避免把成功处理阶段的异常误当成原操作失败。
+
+捕获范围应尽量窄。例如读取配置失败可以补充文件位置再用 `raise ... from exc` 保留原因；数据库连接暂时不可用可以交给有预算的重试；程序中的拼写错误则不应该被 `except Exception: return None` 悄悄吞掉。
 
 ```python
-from pathlib import Path
-
-with Path("traces.jsonl").open(encoding="utf-8") as f:
-    for line in f:
-        if "error" in line:
-            print(line.strip())
+try:
+    value = int("42")
+except ValueError as exc:
+    raise ValueError("配置字段必须是整数") from exc
+else:
+    assert value == 42
 ```
 
-RAG 切分、训练数据扫描、Agent trace 分析一律优先流式，避免 OOM。
+`finally` 中的 `return` 会覆盖原返回值，甚至掩盖正在传播的异常，通常应避免。资源管理优先采用 `with`，让获取和释放在同一结构中表达。`KeyboardInterrupt`、`SystemExit` 不属于普通 `Exception`；异步取消也需要保留传播，不能按一般业务错误吞掉。
 
+“退出时清理”仍有系统边界：进程被强制杀死、机器掉电时，Python 级 `finally` 不保证执行，持久化协议不能只依赖它。
 
-<h2 id="48.python中的类型注解dataclass和pydantic在ai工程中有什么价值">48.Python中的类型注解、dataclass和Pydantic在AI工程中有什么价值？</h2>
+<h2 id="q-008">面试问题：assert 的语义是什么？它与普通异常判断有什么不同？</h2>
 
-类型注解不改变动态语言本质，但能提升可维护性、IDE、静态检查和接口可靠性。
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="8.Python中assert的作用？"></a>
+<a id="8.python中assert的作用？"></a>
+
+`assert condition, message` 表达开发者认为此处必须成立的不变量。条件为假时抛出 `AssertionError`，常用于测试和内部一致性检查。例如，重排批次后断言样本总数不变，可以较早发现代码缺陷。
 
 ```python
-from dataclasses import dataclass
-
-@dataclass
-class GenerationConfig:
-    prompt: str
-    steps: int = 30
-    guidance_scale: float = 7.5
+def normalize_weights(weights):
+    total = sum(weights)
+    if total <= 0:
+        raise ValueError("权重总和必须为正")
+    result = [value / total for value in weights]
+    assert len(result) == len(weights)
+    return result
 ```
+
+这里的 `ValueError` 是输入契约的一部分；断言检查的是函数实现没有意外改变元素数量。示例还假设权重已通过有限值与非负校验，完整接口应显式处理这些条件。
+
+**Python 使用 `-O` 优化模式时会移除断言。** 因而不能将鉴权、请求参数验证、文件存在性检查或业务状态转移只写成 `assert`；也不能把必须发生的函数调用放进断言表达式。断言消失之后，程序仍应保持业务行为和安全边界完整。关于测试策略，见[断言在测试中的使用](#q-020)。
+
+<h2 id="q-020">面试问题：断言怎样用于测试？为什么不能把一次 assert 当作充分验证？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="20.Python中assert的作用?"></a>
+<a id="20.python中assert的作用?"></a>
+
+断言的价值在于明确一个可检验的不变量，例如“Top-K 的结果与排序参考实现一致”“取消后活跃 worker 数量回到零”。只检查函数返回了某个固定值，很容易漏掉空输入、并列分数、异常和资源泄漏。
+
+针对容器和数值算法，测试应覆盖边界输入与等价性；针对文件操作，应在序列化失败或替换失败时检查旧文件仍在；针对并发代码，应检查失败传播、容量上限和清理完成。这里的断言验证的是外部契约，不应仅重复实现内部的每一步。
+
+正式库代码中的输入检查要用显式异常，因为 `python -O` 会删除普通断言。测试运行器也不应默认在优化模式下执行依赖 `assert` 的测试。配套代码使用 `unittest` 的断言方法，并保留独立的运行命令和环境记录。
+
+测试通过代表已覆盖条件下的行为符合预期，不意味着在所有解释器、GPU、驱动与网络环境中都正确。测试报告应把本地 CPU 验证、可选依赖验证和真实外部系统验证分开，不能将 Mock 成功写成数据库或模型服务已联调。
+
+<h2 id="q-039">面试问题：eval、exec 与 ast.literal_eval 的能力和边界是什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="39.python中eval函数的作用？"></a>
+
+`eval` 求值一个表达式并返回结果，`exec` 执行一段语句代码。它们运行的是 Python 程序，可能调用函数、访问文件、导入模块或产生其他副作用，不能直接承接用户输入或模型输出。
+
+`ast.literal_eval` 只解析受限的 Python 字面量与容器结构，不能执行一般函数调用，因此适合某些可信、规模受控的文本转换。但它仍可能因输入过深或过大消耗 CPU、栈和内存，**不是对抗性输入的安全沙箱**。
+
+如果需要解析标准 JSON，用 `json.loads`；如果需要分派工具，用名称白名单与参数校验；如果只允许有限算术，可设计专门的语法与资源限制。把 `__builtins__` 设为空、禁止几种 AST 节点或做正则替换，都不等于可靠隔离任意 Python 代码。
+
+真实的代码执行服务应由操作系统层隔离、资源上限、文件和网络边界组成，并考虑超时后的进程组清理。该系统问题见[Agent 代码执行题](AI行业常用Python代码案例考频考点.md#q-034)。语言内的字符串求值便利性，不能代替运行不可信程序所需的执行边界。
+
+<h2 id="q-043">面试问题：logging 如何组织日志？怎样避免重复输出和无效开销？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="43.介绍一下python中logging库的作用"></a>
+
+`logging` 将日志产生、级别过滤、格式化和输出目的地分开。业务模块通常使用 `logging.getLogger(__name__)` 获取命名 logger，由应用入口配置 handler 与 formatter。库在导入时反复配置根 logger，容易覆盖宿主设置或造成重复输出。
+
+日志沿 logger 层级传播：如果子 logger 和祖先都挂了 handler，又没有合理设置传播规则，同一条记录可能输出多次。排查重复日志时，应检查 handler 数量与 `propagate`，而不是简单到处调用 `basicConfig`。
 
 ```python
-from pydantic import BaseModel, Field
-
-class ToolArgs(BaseModel):
-    query: str = Field(min_length=1)
-    top_k: int = Field(default=5, ge=1, le=20)
+import logging
+logger = logging.getLogger(__name__)
+logger.debug("batch_size=%s", 32)
 ```
 
-AI 工程价值：
+这种参数化写法可以推迟文字格式化，但函数实参仍先求值。若参数需要昂贵计算，应在 `logger.isEnabledFor(logging.DEBUG)` 成立时再计算。
 
-1. 工具参数校验（LLM 会传错字段）。
-2. 结构化输出 schema 与重试。
-3. 多模型服务的稳定请求/响应协议。
-4. RAG/审核/日志链路的数据契约。
+服务日志宜包含请求 ID、阶段、耗时、结果类型与异常链，避免默认记录完整提示词、凭据或用户上传内容。多进程写同一轮转文件需要专门协调，可采用队列集中写入。日志帮助解释事件，指标帮助统计趋势，trace 关联调用链，三者不能完全互相替代。
 
-金句：Python 可以动态，AI 工程不能随意；类型边界把不确定的 LLM 输出接入确定性系统。
+<h2 id="q-054">面试问题：pickle、JSON 与模型检查点的信任边界怎样区分？</h2>
 
-
-<h2 id="49.python-313314之后giljitt-string延迟注解有哪些新变化">49.Python 3.13/3.14之后，GIL、JIT、t-string、延迟注解有哪些新变化？</h2>
-
-截至 2026 年，3.14 已是稳定大版本。对 AI 工程有实际影响的变化：
-
-1. **Free-threaded Python**：3.13 起可选关闭 GIL，3.14 继续推进；生态与 C 扩展兼容性仍需评估。
-2. **实验性 JIT**：持续改进解释器性能，但不替代 CUDA/C++。
-3. **t-string（3.14）**：模板字符串，返回可处理模板对象，适合安全 SQL/HTML/日志模板/DSL。
-4. **延迟注解与多解释器**：类型注解求值更友好；标准库出现 `InterpreterPoolExecutor` 等方向，为 CPU 并行提供新选项。
-
-误区：
-
-- free-threaded ≠ 所有项目应立刻关 GIL。
-- JIT ≠ Python 取代 GPU 内核；瓶颈常在矩阵计算与 IO 架构。
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
 
-<h2 id="50.aigc和ai-agent项目中python基础能力应该重点掌握哪些">50.AIGC和AI Agent项目中，Python基础能力应该重点掌握哪些？</h2>
+JSON 适合跨语言交换基本数据，不能直接保留任意 Python 对象身份、共享引用和类实例。pickle 能表达更丰富的 Python 对象关系，但反序列化过程中可能执行代码，**只能加载来源与完整性都可信的 pickle 数据**。
 
-AIGC/Agent 项目考的不是“会不会语法”，而是能不能把 Python 写成可靠工程。
+数字签名或校验和可以帮助确认文件来自谁、是否被修改，却不能把一个本来不可信的对象反序列化协议变成安全格式。检查点工具若提供只加载权重的受限选项，也应按具体框架版本核对支持对象与边界，不能泛化为“所有模型文件都安全”。
 
-高频清单：
+选择格式还要考虑 dtype、形状、设备、版本与资源预算。一个合法文件可以声明极大的数组或深层嵌套结构，造成内存和计算消耗；限制下载大小不一定等于限制解码后大小。
 
-- **数据结构**：list、dict、set、tuple、deque、heapq、Counter
-- **对象模型**：传参、作用域、闭包、装饰器、类方法、魔术方法
-- **IO 序列化**：JSON/JSONL、pathlib、流式读写
-- **并发**：threading、multiprocessing、asyncio、池
-- **类型校验**：typing、dataclass、Pydantic
-- **服务化**：FastAPI、校验、异常、日志、健康检查
-- **数据处理**：NumPy、Pillow、OpenCV、Torch Tensor
-- **安全**：禁滥用 eval、不拼接 SQL、密钥进环境变量
-- **可观测**：logging、request_id、token 用量、延迟、工具调用日志
-- **工程化**：venv/uv、pyproject、依赖锁定、可复现部署
+JSON 同样需要业务校验。默认解析器对重复键、非标准 NaN 等行为可能与你的协议预期不同。配套[strict_loads](codes/src/interview_python/records.py)拒绝重复键、非有限常量和非对象根节点，但并未把这种格式检查称为沙箱。输入规模和字段语义仍由上层控制。
 
-面试总结句：<font color=DeepSkyBlue>基础扎实 = 数据结构选对 + 并发模型选对 + 边界校验到位 + 可观测可复现。</font>
+参考：[pickle 安全说明](https://docs.python.org/3/library/pickle.html)、[JSON 编解码](https://docs.python.org/3/library/json.html)。
+
+<h1 id="q-905">5.AI 框架与工程基础</h1>
+
+<h2 id="q-006">面试问题：常用深度学习框架如何分工？只记开发公司够用吗？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="6.常用的深度学习框架有哪些，都是哪家公司开发的？"></a>
+
+框架选择首先取决于模型生态、自动微分、设备支持和部署约束。知道项目起源有助于理解生态，但开源项目的长期维护通常涉及基金会、企业与社区，不能把它等同于某家公司的单一产品。
+
+<div align="center">
+
+| 框架 | 起源或主要生态 | 需要理解的技术取向 |
+|---|---|---|
+| PyTorch | 起源于 Meta，现由 PyTorch Foundation 承载项目治理 | eager 编程体验、自动微分、图捕获与编译、广泛的训练生态 |
+| TensorFlow | Google 发起 | eager 执行、`tf.function` 图化，以及配套部署工具链 |
+| JAX | Google 发起的研究生态 | 数组程序与 `jit`、`grad`、`vmap` 等可组合变换 |
+| PaddlePaddle | 百度发起 | 训练、产业应用模型与部署工具链 |
+
+</div>
+
+真正影响工程成本的是：目标模型是否已有可靠实现，算子能否落在目标设备，checkpoint 和预处理能否一致复现，以及导出后的数值与性能能否验证。例如，研究代码使用 Python 控制流很方便，但部署系统需要静态形状或特定算子集合时，就必须检查编译边界。
+
+“哪个框架最快”缺少完整条件。比较时至少要固定模型、精度、输入形状、批量、设备和编译预热状态。框架名称不能代替对执行路径的理解。
+
+<h2 id="q-007">面试问题：动态图与静态图如何理解？今天还能简单地用 PyTorch 对比 TensorFlow 吗？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="7.PyTorch动态图和TensorFlow静态图的区别？"></a>
+<a id="7.pytorch动态图和tensorflow静态图的区别？"></a>
+
+动态图通常随程序执行构造计算关系，便于使用条件分支、循环与调试器；静态图把计算表示先交给执行系统，使其有机会做融合、内存规划和跨设备调度。两者解决的是开发灵活性与整体优化之间的取舍。
+
+过去常把 PyTorch 对应动态图、TensorFlow 对应静态图，这只适合说明早期特征。当前 PyTorch 有 `torch.compile` 等编译路径，TensorFlow 2 默认支持 eager，并通过 `tf.function` 进入图执行。JAX 也通过程序变换与编译组织计算。因此更准确的问题是：**哪一段程序被捕获、哪些输入变化会重编译、哪些行为会退出图执行。**
+
+例如，逐 token 解码时 Python 分支依赖张量数值，可能引入同步、图中断或重编译。把计算移入图并不自动消除数据依赖；还需要合适的张量表达、缓存策略和形状设计。
+
+自动微分图与部署计算图也不能混为一谈：前者记录求导关系，后者面向执行优化与导出。选择执行方式后，应同时验证输出误差、梯度、首次编译时间和稳态延迟，避免只报告预热后的最佳值。
+
+<h2 id="q-017">面试问题：Pillow 与 OpenCV 处理图像时，哪些差异最容易导致错误？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="17.Python中PIL和OpenCV处理图像的区别？"></a>
+<a id="17.python中pil和opencv处理图像的区别？"></a>
+
+Pillow 擅长图片文件、模式转换、文字和常见二维操作，主要接口是 `Image` 对象；OpenCV 覆盖图像处理、视频与计算机视觉算法，Python 接口通常使用 NumPy 数组。二者可以组合使用，但必须明确数据的解释方式。
+
+最常见的区别是颜色通道：Pillow 的 RGB/RGBA 与 OpenCV 常用的 BGR/BGRA 顺序不同。OpenCV 也可以处理 RGB 数组，只是调用时应选择匹配的转换常量，不能说“OpenCV 中的所有数组都是 BGR”。
+
+还应核对形状、dtype、数值范围与透明度：灰度图通常是二维，彩色图通常为 HWC；`uint8` 的 0～255 与浮点 0～1 不能混用；调色板 PNG 的透明度可能存放在元数据里。Pillow 打开文件通常是惰性解码，应在文件作用域内加载或复制需要的数据。
+
+处理真实图片还涉及 EXIF 方向、ICC 色彩配置和解压后的像素预算。颜色看起来不对时，先检查这些契约，再怀疑模型。配套[图像转换实现](codes/src/interview_python/images.py)把通道、范围与数据所有权写进函数接口。
+
+<h2 id="q-021">面试问题：图像“无损打开、无损保存”需要区分哪些层次？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="21.python中如何无损打开图像，并无损保存图像?"></a>
+
+“无损”至少有三个不同目标：原文件字节不变、解码后的像素不变、颜色与元数据完整。若要求字节完全一致，应直接复制文件并校验哈希，不要先解码再编码。
+
+PNG 等格式可以无损保存支持的像素表示，但把 JPEG 重新保存成 PNG，只能保留本次解码后的像素，无法恢复 JPEG 已丢失的信息。JPEG 即使 `quality=100` 也不能作为普遍的无损重编码方案；某些专门的 JPEG 变换工具有自己的无损条件。
+
+像素相同也不保证外观一致：EXIF 方向可能决定显示旋转，ICC profile 决定颜色解释；把 16 位图转成 8 位、调色板图转 RGB、RGBA 转 RGB，都可能改变信息。动画图还需要保留全部帧、时长与循环信息。
+
+因此应先定义交付契约，再验收。例如“输出单帧 RGBA PNG，已应用 EXIF 方向，保留解码后 8 位像素与 Alpha”，可以逐像素验证；“完整保存原始拍摄数据”则不是一次 `Image.save()` 能保证的。配套[图像模块](codes/src/interview_python/images.py)明确采用显示用 RGBA 规范化，而没有声称它保留原文件全部元数据。
+
+<h2 id="q-022">面试问题：PyTorch 的 clone 与 detach 分别改变存储还是梯度关系？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="22.pytorch中张量操作clone与detach的区别?（腾讯实习二面）"></a>
+
+**`clone()` 创建新存储，并通常保留自动微分关系；`detach()` 切断求导关系，但与原张量共享存储。** 这两个维度应分开判断。
+
+<div align="center">
+
+| 操作 | 与原张量共享数据存储 | 是否保留连接到原张量的梯度路径 |
+|---|---|---|
+| `x.clone()` | 否 | 在梯度模式下且输入需要梯度时保留 |
+| `x.detach()` | 是 | 不保留 |
+| `x.detach().clone()` | 否 | 不保留 |
+
+</div>
+
+例如把训练输出直接存入长期列表，可能连同计算图一起保存；使用 `detach()` 能去掉梯度追踪，但张量数据仍然占用原设备存储。需要转到 CPU 时应再进行设备迁移，并控制保存量。修改 detached 张量还可能影响原值，或触发 autograd 的原地修改检查。
+
+`model.eval()` 只改变 Dropout、BatchNorm 等模块的训练行为，不等同于禁用梯度；推理通常还需要 `torch.no_grad()` 或条件合适的 `torch.inference_mode()`。两者各自的张量使用限制也应遵守。
+
+配套[存储与梯度示例](codes/examples/torch_semantics.py)同时检查 `data_ptr()` 与反向传播结果。参考：[Autograd mechanics](https://docs.pytorch.org/docs/2.15/notes/autograd.html)。
+
+<h2 id="q-002">面试问题：Python 支持多线程吗？线程什么时候能加速程序？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="2.python里有多线程吗？"></a>
+
+Python 支持多线程，`threading` 和 `ThreadPoolExecutor` 都能创建并发执行单元。**能否缩短总耗时，要看线程等待什么、计算在哪里执行，以及解释器是否启用 GIL。**
+
+在常规启用 GIL 的 CPython 中，同一解释器通常只有一个线程执行 Python 字节码。下载文件、等待数据库和网络响应时，线程可以在阻塞期间让其他线程工作；但大量纯 Python 算术循环通常无法靠增加线程充分利用多核。NumPy、压缩库等原生扩展若释放 GIL，仍可能在线程中并行计算。
+
+free-threaded CPython 可以关闭 GIL，让 Python 代码真正并行，但需要匹配的解释器构建和扩展支持，并承担同步与内存开销。不能从版本号直接推断 GIL 已关闭。
+
+还要区分并发正确性：两个线程都执行“检查缓存不存在，再写入”时，检查与写入之间可能插入另一个线程。无论是否有 GIL，都应使用锁、线程安全队列或单一状态拥有者维护业务不变量。线程数应由等待比例、连接池容量和实测吞吐决定；盲目扩大线程池可能只增加排队和上下文切换。
+
+<h2 id="q-028">面试问题：GIL 保护什么？为什么它不能替代业务锁？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="28.什么是python的全局解释器锁gil？"></a>
+
+GIL 是常规 CPython 中协调解释器执行的全局解释器锁。它帮助实现对象操作与内存管理，但不会把任意多条 Python 语句组合成一个不可分割的业务事务。网络 I/O、原生扩展调用等还可能释放 GIL。
+
+例如“余额足够就扣款”包含读取、判断和写入。两个线程若都观察到扣款前的余额，就可能重复通过检查。应由同一把锁保护完整状态转移，或将操作放进具有相应隔离保证的数据库事务，而不是依赖某个 CPython 版本的字节码调度细节。
+
+容器的一次操作是否在当前实现中保持内存安全，与多个操作之间是否符合业务不变量，是两个层次。对 `dict` 或 `list` 的实现观察不能直接推广为语言层面的并发承诺。
+
+Python 3.13 起提供 free-threaded 构建，3.14 将其推进到正式支持阶段；这不表示常规构建默认关闭 GIL。3.15 的扩展 ABI 工作进一步改善分发条件，但扩展兼容性仍要验证。判断当前进程应同时检查构建能力和 `sys._is_gil_enabled()` 等运行时状态。详见[无 GIL 并发问题](Python进阶知识高频考点.md#q-042)。
+
+<h2 id="q-023">面试问题：fork、spawn 与 forkserver 如何选择？默认值是否固定？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="23.python多进程中的fork和spawn模式有什么区别？"></a>
+
+`fork` 从父进程复制进程状态，通常先利用写时复制共享物理页；它也继承锁和原生运行时状态，多线程进程中使用容易遇到子进程无法恢复的锁状态。`spawn` 启动新解释器，通过可序列化的数据建立环境，启动开销较大，但初始化边界更清楚。`forkserver` 由专用服务进程派生子进程，减少从复杂父进程直接 fork 的风险。
+
+默认方式随平台与版本变化。macOS 从 Python 3.8 起默认 `spawn`，Windows 也使用 `spawn`；Python 3.14 起，Linux 等支持相应机制的平台默认转向 `forkserver`，macOS 仍使用 `spawn`，`fork` 已不再是任何平台的默认方式。应用仍应读取 `multiprocessing.get_start_method()`，不要只凭“Linux”推断。
+
+库代码宜接收或创建局部 context，例如 `mp.get_context("spawn")`，避免擅自修改整个程序的全局启动方式。队列、锁等对象也应来自兼容的 context。
+
+涉及 CUDA 时，不要依赖 fork 后继续使用父进程已经初始化的 CUDA 状态；在子进程中明确加载设备与模型，并按框架要求选择启动方式。进程池例子见[processes.py](codes/src/interview_python/processes.py)，参考[官方 multiprocessing 文档](https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods)。
+
+<h2 id="q-036">面试问题：哪些标准库值得优先掌握，如何避免工具清单式学习？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="36.介绍一下python中常用的标准库以及功能"></a>
+
+标准库应沿工程任务学习。路径与文件生命周期对应 `pathlib`、`tempfile`、`contextlib`；序列化对应 `json`、`csv`；函数与迭代组合对应 `functools`、`itertools`；并发对应 `threading`、`concurrent.futures`、`asyncio`；诊断对应 `logging`、`traceback`、`tracemalloc` 和性能分析工具。
+
+例如构建 JSONL 数据管道时，`Path` 负责路径，生成器负责逐项消费，`json` 负责语法编码，`tempfile` 与 `os.replace` 负责可靠写入。每个工具解决一个明确问题，组合之后才能形成可维护的处理链。
+
+计时还要选择正确时钟：用户时间戳可使用带时区的 `datetime`，计算耗时与截止时间应使用单调时钟，例如 `time.perf_counter()` 或事件循环的 `time()`，避免系统时钟调整影响超时判断。
+
+标准库不是所有场景的最优实现，但它能建立通用契约和最小依赖。先用可解释的实现测出瓶颈，再决定是否引入额外库；不要因为某个库流行，就在本来只需几行明确代码的地方增加复杂依赖。
+
+<h2 id="q-050">面试问题：AIGC 与 Agent 项目最应该练熟哪些 Python 基础能力？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="50.aigc和ai-agent项目中python基础能力应该重点掌握哪些"></a>
+
+最有价值的基础能力，是把模型能力变成可重复、可观察、可恢复的程序行为。一个 Agent 演示能调用工具，距离可靠服务还差输入边界、资源管理、并发控制、持久化和测试。
+
+可以沿一条任务链练习：先读取受控大小的文档，校验与切片；再用有界队列调用工具；使用总截止时间约束等待和重试；把结果按明确格式写入；最后保留请求 ID、错误原因和可复现测试。这条链会自然用到对象引用、迭代器、异常、上下文管理器、类型与异步协议。
+
+性能方面，先掌握算法复杂度与数据移动。一次多余的模型加载、重复的全量排序或无界任务创建，往往比几处语法微调更值得解决。正确性方面，先确认输入、输出和副作用契约，再研究更激进的优化。
+
+本板块的[代码入口](codes/README.md)按这一思路组织。练习时可以故意让下游变慢、让 JSONL 出现超大行、让写文件失败，观察系统是否仍能在有限资源内结束。能解释这些失败路径，比只会粘贴一次成功调用更能体现工程能力。

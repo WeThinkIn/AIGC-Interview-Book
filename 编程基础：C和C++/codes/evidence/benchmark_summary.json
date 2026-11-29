@@ -1,0 +1,182 @@
+[
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "checked_loop",
+    "size": 32,
+    "metric": "ns_per_op",
+    "median": 8.29413,
+    "minimum": 7.87707,
+    "maximum": 8.64564,
+    "rounds": 7
+  },
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "checked_loop",
+    "size": 1024,
+    "metric": "ns_per_op",
+    "median": 17.2918,
+    "minimum": 17.0692,
+    "maximum": 17.451,
+    "rounds": 7
+  },
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "checked_loop",
+    "size": 65536,
+    "metric": "ns_per_op",
+    "median": 1726.25,
+    "minimum": 1511.68,
+    "maximum": 1839.81,
+    "rounds": 7
+  },
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "libc_memcpy",
+    "size": 32,
+    "metric": "ns_per_op",
+    "median": 8.26024,
+    "minimum": 8.0974,
+    "maximum": 8.75127,
+    "rounds": 7
+  },
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "libc_memcpy",
+    "size": 1024,
+    "metric": "ns_per_op",
+    "median": 11.4102,
+    "minimum": 11.3399,
+    "maximum": 16.0204,
+    "rounds": 7
+  },
+  {
+    "benchmark": "copy_hot_buffer",
+    "variant": "libc_memcpy",
+    "size": 65536,
+    "metric": "ns_per_op",
+    "median": 1674.82,
+    "minimum": 1472.64,
+    "maximum": 1712.55,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_hits",
+    "variant": "rebuild",
+    "size": 64,
+    "metric": "ns_per_op",
+    "median": 68.1956,
+    "minimum": 67.2112,
+    "maximum": 69.9607,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_hits",
+    "variant": "rebuild",
+    "size": 4096,
+    "metric": "ns_per_op",
+    "median": 100.682,
+    "minimum": 83.5688,
+    "maximum": 165.913,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_hits",
+    "variant": "splice",
+    "size": 64,
+    "metric": "ns_per_op",
+    "median": 6.05325,
+    "minimum": 5.59712,
+    "maximum": 6.68088,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_hits",
+    "variant": "splice",
+    "size": 4096,
+    "metric": "ns_per_op",
+    "median": 9.37405,
+    "minimum": 8.07033,
+    "maximum": 13.1007,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_mixed",
+    "variant": "rebuild",
+    "size": 64,
+    "metric": "ns_per_op",
+    "median": 87.1684,
+    "minimum": 86.0442,
+    "maximum": 91.4812,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_mixed",
+    "variant": "rebuild",
+    "size": 4096,
+    "metric": "ns_per_op",
+    "median": 141.679,
+    "minimum": 133.237,
+    "maximum": 166.954,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_mixed",
+    "variant": "splice",
+    "size": 64,
+    "metric": "ns_per_op",
+    "median": 58.3814,
+    "minimum": 57.3657,
+    "maximum": 63.0799,
+    "rounds": 7
+  },
+  {
+    "benchmark": "lru_mixed",
+    "variant": "splice",
+    "size": 4096,
+    "metric": "ns_per_op",
+    "median": 92.2343,
+    "minimum": 78.8241,
+    "maximum": 102.568,
+    "rounds": 7
+  },
+  {
+    "benchmark": "vector_allocations",
+    "variant": "growth",
+    "size": 100000,
+    "metric": "allocations_per_build",
+    "median": 18,
+    "minimum": 18,
+    "maximum": 18,
+    "rounds": 7
+  },
+  {
+    "benchmark": "vector_allocations",
+    "variant": "reserve",
+    "size": 100000,
+    "metric": "allocations_per_build",
+    "median": 1,
+    "minimum": 1,
+    "maximum": 1,
+    "rounds": 7
+  },
+  {
+    "benchmark": "vector_build_and_scan",
+    "variant": "growth",
+    "size": 100000,
+    "metric": "ns_per_op",
+    "median": 154046,
+    "minimum": 136962,
+    "maximum": 164690,
+    "rounds": 7
+  },
+  {
+    "benchmark": "vector_build_and_scan",
+    "variant": "reserve",
+    "size": 100000,
+    "metric": "ns_per_op",
+    "median": 113671,
+    "minimum": 110400,
+    "maximum": 141376,
+    "rounds": 7
+  }
+]

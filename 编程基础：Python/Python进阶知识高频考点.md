@@ -1,2794 +1,845 @@
 # 目录
 
-- [1.Python中迭代器的概念？](#1.python中迭代器的概念？)
-- [2.Python中生成器的相关知识](#2.python中生成器的相关知识)
-- [3.Python中装饰器的相关知识](#3.python中装饰器的相关知识)
-- [4.Python的深拷贝与浅拷贝？](#4.python的深拷贝与浅拷贝？)
-- [5.Python的垃圾回收机制](#5.python的垃圾回收机制)
-- [6.Python中 $ *args $ 和 $ **kwargs $ 的区别？](#6.python中args和kwargs的区别？)
-- [7.Python中Numpy的broadcasting机制？](#7.python中numpy的broadcasting机制？)
-- [8.python中@staticmethod和@classmethod使用注意事项](#8.python中@staticmethod和@classmethod使用注意事项)
-- [9.Python中有哪些常用的设计模式？](#9.Python中有哪些常用的设计模式？)
-- [10.Python中的lambda表达式？](#10.Python中的lambda表达式？)
-- [11.介绍一下Python中的引用计数原理，如何消除一个变量上的所有引用计数?](#11.介绍一下Python中的引用计数原理，如何消除一个变量上的所有引用计数?)
-- [12.有哪些提高python运行效率的方法?](#12.有哪些提高python运行效率的方法?)
-- [13.线程池与进程池的区别是什么?](#13.线程池与进程池的区别是什么?)
-- [14.multiprocessing模块怎么使用?](#14.multiprocessing模块怎么使用?)
-- [15.ProcessPoolExecutor怎么使用?](#15.ProcessPoolExecutor怎么使用?)
-- [16.Python中什么情况下会产生内存泄漏?](#16.Python中什么情况下会产生内存泄漏?)
-- [17.介绍一下Python中的封装(Encapsulation)思想](#17.介绍一下Python中的封装(Encapsulation)思想)
-- [18.介绍一下Python中的继承（Inheritance）思想](#18.介绍一下Python中的继承（Inheritance）思想)
-- [19.介绍一下Python中的多态（Polymorphism）思想](#19.介绍一下Python中的多态（Polymorphism）思想)
-- [20.介绍一下Python的自省特性](#20.介绍一下Python的自省特性)
-- [21.介绍一下Python中的sequence和mapping代表的数据结构](#21.介绍一下Python中的sequence和mapping代表的数据结构)
-- [22.Python中使用async def定义函数有什么作用？](#22.Python中使用async-def定义函数有什么作用？)
-- [23.Python中布尔索引有哪些用法？](#23.Python中布尔索引有哪些用法？)
-- [24.Python中有哪些高级的逐元素矩阵级计算操作？](#24.Python中有哪些高级的逐元素矩阵级计算操作？)
-- [25.Python中使用迭代器遍历和非迭代器遍历有什么区别？](#25.Python中使用迭代器遍历和非迭代器遍历有什么区别？)
-- [26.介绍一下Python中map与reduce函数的用法](#26.介绍一下Python中map与reduce函数的用法)
-- [27.介绍一下Python中高阶函数的原理](#27.介绍一下Python中高阶函数的原理)
-- [28.Python与C++有哪些区别？](#28.Python与C++有哪些区别？)
-- [29.Python与C语言有哪些区别？](#29.Python与C语言有哪些区别？)
-- [30.在AI行业中，Python编程中的动态库和静态库的含义是什么？两者之间什么差异？](#30.在AI行业中，Python编程中的动态库和静态库的含义是什么？两者之间什么差异？)
-- [31.Python中的闭包是什么？在AI工程中有什么用？](#31.Python中的闭包是什么在AI工程中有什么用)
-- [32.Python中的元类metaclass是什么？](#32.Python中的元类metaclass是什么)
-- [33.Python中的上下文管理器with和__enter__/__exit__有什么价值？](#33.Python中的上下文管理器with和__enter____exit__有什么价值)
-- [34.Python协程、asyncio和异步IO在AI Agent中如何使用？](#34.Python协程asyncio和异步IO在AI-Agent中如何使用)
-- [35.Python设计模式在AI Agent系统中如何落地？](#35.Python设计模式在AI-Agent系统中如何落地)
-- [36.Python对象池、连接池和模型池在AI服务中有什么区别？](#36.Python对象池连接池和模型池在AI服务中有什么区别)
-- [37.Python中如何设计插件化工具注册机制？](#37.Python中如何设计插件化工具注册机制)
-
-
-<h2 id="1.python中迭代器的概念？">1.Python中迭代器的概念？</h2>
-
-<font color=DeepSkyBlue>可迭代对象是迭代器、生成器和装饰器的基础。</font>简单来说，可以使用for来循环遍历的对象就是可迭代对象。比如常见的list、set和dict。
-
-注意：Python 3.10 起应从 `collections.abc` 导入抽象基类，`from collections import Iterable` 已废弃：
+[1.迭代、函数与属性协议](#q-901)
+  - [面试问题：可迭代对象与迭代器有什么区别？for 循环如何工作？](#q-001)
+  - [面试问题：生成器如何保存执行状态？yield 与 return 有什么区别？](#q-002)
+  - [面试问题：流式遍历与先构建列表，真正的差异在哪里？](#q-025)
+  - [面试问题：*args 与 **kwargs 怎样参与收集、解包和接口演进？](#q-006)
+  - [面试问题：lambda 有什么限制？闭包的延迟绑定为何容易踩坑？](#q-010)
+  - [面试问题：map 与 reduce 的惰性、边界和替代方案是什么？](#q-026)
+  - [面试问题：高阶函数怎样帮助表达策略与复用行为？](#q-027)
+  - [面试问题：闭包捕获的是什么？如何避免意外保留大对象？](#q-031)
+  - [面试问题：装饰器的执行时机、参数转发与异步兼容性怎样理解？](#q-003)
+  - [面试问题：Python 自省能看到什么？为什么读取属性也可能执行代码？](#q-020)
+  - [面试问题：Sequence、Mapping 与 Iterable 的接口边界是什么？](#q-021)
+  - [面试问题：描述符与 property 如何参与属性查找？](#q-038)
 
-```python
-from collections.abc import Iterable, Iterator
-
-print(isinstance('abcddddd', Iterable))     # str是否可迭代
-print(isinstance([1, 2, 3, 4, 5, 6], Iterable))  # list是否可迭代
-print(isinstance(12345678, Iterable))       # 整数是否可迭代
-
--------------结果如下----------------
-True
-True
-False
-```
-
-当对所有的可迭代对象调用 dir() 方法时，会发现他们都实现了 `__iter__` 方法。这样就可以通过 `iter(object)` 来返回一个迭代器。
-
-```python
-x = [1, 2, 3]
-y = iter(x)
-print(type(x))
-print(type(y))
-
-------------结果如下------------
-<class 'list'>
-<class 'list_iterator'>
-```
-
-可以看到调用 `iter()` 之后，变成了一个 `list_iterator` 的对象，并且多了 `__next__` 方法。<font color=DeepSkyBlue>所有实现了 `__iter__` 和 `__next__` 两个方法的对象，都是迭代器</font>。
-
-<font color=DeepSkyBlue>迭代器是带状态的对象，它会记录当前迭代所在的位置</font>。`__iter__` 返回迭代器自身，`__next__` 返回容器中的下一个值，如果容器中没有更多元素了，则抛出 `StopIteration` 异常。
-
-```python
-x = [1, 2, 3]
-y = iter(x)
-print(next(y))
-print(next(y))
-print(next(y))
-print(next(y))
-
-----------结果如下----------
-1
-2
-3
-Traceback (most recent last):
-  File "test.py", line 6, in <module>
-    print(next(y))
-StopIteration
-```
-
-Python的for循环本质上就是通过不断调用 `next()` 函数实现的。<font color=DeepSkyBlue>迭代器只有在调用 `next()` 时才实际计算下一个值，因此可显著节省内存</font>。
-
-```python
-x = [1, 2, 3]
-for elem in x:
-    ...
-```
-
-### 一线实践：为什么要关心迭代器？
-
-1. **流式读取大数据/日志**：按行读取 GB 级日志或数据集，避免一次性加载进内存。
-2. **DataLoader 与 batch 拼装**：训练/推理时按 batch 拉取数据，本质就是自定义迭代器。
-3. **LLM 流式输出**：`stream=True` 时，SDK 返回的就是 token 级迭代器。
-
-```python
-def read_jsonl(path):
-    """按行读取 jsonl，内存占用 O(1)"""
-    with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            if line.strip():
-                yield __import__("json").loads(line)
-
-# 训练数据批量迭代
-def batch_iter(items, batch_size):
-    batch = []
-    for item in items:
-        batch.append(item)
-        if len(batch) >= batch_size:
-            yield batch
-            batch = []
-    if batch:
-        yield batch
-```
-
-itertools 库提供了很多常见迭代器的使用：
-
-```python
-from itertools import count, islice, chain
-
-counter = count(start=13)
-print(next(counter))  # 13
-print(next(counter))  # 14
-
-# 无限迭代器用 islice 截断
-first_5 = list(islice(count(100), 5))  # [100, 101, 102, 103, 104]
-
-# 多数据源拼接成一个迭代流
-stream = chain(train_files, val_files)
-```
-
-
-<h2 id="2.python中生成器的相关知识">2.Python中生成器的相关知识</h2>
-
-创建列表时受内存限制，容量有限。列表生成式「定义即生成」，对大体量数据非常浪费。
-
-如果列表元素可以按某种算法推算出来，就可以在循环过程中不断推算后续元素，不必创建完整 list。这种一边循环一边计算的机制称为生成器（generator）。
-
-最简单的创建方式是把列表生成式的 `[]` 改成 `()`：
-
-```python
-a = [x * x for x in range(10)]
-print(a)
-b = (x * x for x in range(10))
-print(b)
-
---------结果如下--------------
-[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
-<generator object <genexpr> at 0x10557da50>
-```
-
-另一种方式是生成器函数：用 `def` 定义，函数体里用 `yield`：
-
-```python
-def spam():
-    yield "first"
-    yield "second"
-    yield "third"
-
-for x in spam():
-    print(x)
-
--------结果如下---------
-first
-second
-third
-```
-
-调用生成器函数时不会立刻执行函数体，而是返回一个生成器对象。执行到 `yield` 就暂停并返回，下次 `next()` 时从断点继续。
-
-generator 还有 `send()`、`throw()`、`close()` 方法，只能在生成器处于挂起状态时使用。`send()` 可以把值注入到 `yield` 表达式的结果，这是实现简单协程的基础。
-
-### 一线实践：生成器的典型场景
-
-**1. 流式处理 LLM 返回**
-
-```python
-import openai
-
-client = openai.OpenAI()
-
-def stream_chat(prompt: str):
-    stream = client.chat.completions.create(
-        model="gpt-4o-mini",
-        messages=[{"role": "user", "content": prompt}],
-        stream=True,
-    )
-    for chunk in stream:
-        delta = chunk.choices[0].delta.content
-        if delta:
-            yield delta  # 边收边用，不等全部生成完
-
-for token in stream_chat("介绍一下生成器"):
-    print(token, end="", flush=True)
-```
-
-**2. 大文件 ETL / 预处理**
-
-```python
-import json
-
-def transform_logs(path):
-    with open(path, encoding="utf-8") as f:
-        for line in f:
-            rec = json.loads(line)
-            if rec.get("level") == "ERROR":
-                yield {"ts": rec["ts"], "msg": rec["msg"][:200]}
-```
-
-**3. 管道式组合（惰性求值）**
-
-```python
-def numbers(n):
-    for i in range(n):
-        yield i
-
-def square(seq):
-    for x in seq:
-        yield x * x
-
-def is_even(seq):
-    for x in seq:
-        if x % 2 == 0:
-            yield x
-
-# 全程不落地中间 list
-result = list(is_even(square(numbers(100))))
-```
-
-<font color=DeepSkyBlue>生成器适合「流式、大体量、不需要反复访问」的数据；需要随机访问或多次遍历时，应转成 list</font>。
-
-
-<h2 id="3.python中装饰器的相关知识">3.Python中装饰器的相关知识</h2>
-
-装饰器允许在不修改原函数代码的前提下，向函数添加额外功能。本质是一个接收函数、返回新函数的高阶函数。
-
-### 从手动封装到 @ 语法糖
-
-```python
-import logging
-
-def use_log(func):
-    def wrapper(*args, **kwargs):
-        logging.warning("%s is running", func.__name__)
-        return func(*args, **kwargs)
-    return wrapper
-
-@use_log
-def bar():
-    print("I am bar")
-
-bar()
-------------结果如下------------
-WARNING:root:bar is running
-I am bar
-```
-
-`@use_log` 等价于 `bar = use_log(bar)`。
-
-### 带参数的装饰器
-
-```python
-import time
-from functools import wraps
-
-def retry(max_retries: int = 3, delay: float = 1.0):
-    def decorator(func):
-        @wraps(func)  # 保留原函数元信息，避免被 IDE/文档/监控搞混
-        def wrapper(*args, **kwargs):
-            last_exc = None
-            for i in range(max_retries):
-                try:
-                    return func(*args, **kwargs)
-                except Exception as e:
-                    last_exc = e
-                    time.sleep(delay * (2 ** i))  # 简单指数退避
-            raise last_exc
-        return wrapper
-    return decorator
-
-@retry(max_retries=3, delay=0.5)
-def call_llm(prompt: str):
-    ...
-```
-
-### 一线实践中装饰器几乎无处不在
-
-| 场景 | 典型装饰器 | 作用 |
-|------|-----------|------|
-| Web 框架路由 | `@app.get("/health")` | 注册路由 |
-| 缓存 | `@lru_cache` / `@cache` | 避免重复计算（embedding、配置解析） |
-| 重试/超时 | `@retry`、`tenacity` | 外部 API 不稳定时的容错 |
-| 鉴权 | `@login_required` | FastAPI 依赖注入 / Flask before |
-| 日志与追踪 | `@trace`、OpenTelemetry | 记录耗时、入参、异常 |
-| 权限与配额 | 自定义 `@rate_limit` | LLM 服务限流 |
-| torch.no_grad | `@torch.no_grad()` | 推理时关闭梯度 |
-
-### 类装饰器与装饰器类
-
-```python
-# 用类实现装饰器（可带状态，适合统计调用次数、耗时）
-class CountCalls:
-    def __init__(self, func):
-        self.func = func
-        self.count = 0
-
-    def __call__(self, *args, **kwargs):
-        self.count += 1
-        return self.func(*args, **kwargs)
-
-@CountCalls
-def inference(x):
-    return x * 2
-
-inference(1)
-print(inference.count)  # 1
-```
-
-<font color=DeepSkyBlue>工程建议：装饰器里务必用 `functools.wraps` 保留原函数的 `__name__`/`__doc__`/签名，否则类型检查、文档生成和 APM 链路都会出问题。</font>
-
-
-<h2 id="4.python的深拷贝与浅拷贝？">4.Python的深拷贝与浅拷贝？</h2>
-
-在Python中，用一个变量给另一个变量赋值，其实就是给当前内存中的对象增加一个「标签」。
-
-```python
->>> a = [6, 6, 6, 6]
->>> b = a
->>> print(id(a), id(b), sep='\n')
-66668888
-66668888
->>> a is b
-True  # a和b指向内存中同一个对象
-```
-
-<font color=DeepSkyBlue>浅拷贝</font>创建一个新对象，其内容是原对象中元素的引用（新对象与原对象共享子对象）。
-
-注：浅拷贝和深拷贝的差异只体现在组合对象（列表、dict、类实例等）上。数字、字符串等原子类型没有拷贝一说，赋值都是引用。
-
-常见浅拷贝：切片 `a[:]`、`list(a)`、`dict(d)`、`.copy()`、`copy.copy()`。
-
-```python
->>> import copy
->>> a = [[6, 6], [8, 8], [9, 9]]
->>> b = a[:]          # 浅拷贝
->>> c = copy.deepcopy(a)  # 深拷贝
->>> a[0] is b[0]      # True，共享子对象
-True
->>> a[0] is c[0]      # False，完全独立
-False
->>> a[0][0] = 999
->>> print(a[0], b[0], c[0])
-[999, 6] [999, 6] [6, 6]
-```
-
-<font color=DeepSkyBlue>深拷贝</font>递归拷贝所有子对象，与原对象完全独立。实现方式只有 `copy.deepcopy()`。
-
-### 一线实践：什么时候必须分清？
-
-**1. 配置/超参对象被多个组件共享时**
-
-```python
-base_cfg = {"lr": 1e-4, "layers": [12, 24, 36]}
-
-# 错误：改 trainer 的 layers 会同时改掉 eval 的
-trainer_cfg = base_cfg
-eval_cfg = base_cfg
-
-# 正确：需要独立可变副本时用深拷贝
-import copy
-trainer_cfg = copy.deepcopy(base_cfg)
-eval_cfg = copy.deepcopy(base_cfg)
-trainer_cfg["layers"].append(48)
-# eval_cfg["layers"] 不受影响
-```
-
-**2. 缓存历史消息 / 对话上下文**
-
-```python
-history = [{"role": "user", "content": "hi"}]
-snapshot = history.copy()       # 浅拷贝：append 历史不影响 snapshot 长度
-# 但若原地改 history[0]["content"]，snapshot 也会变
-snapshot = copy.deepcopy(history)  # 彻底隔离
-```
-
-**3. Torch 张量与自定义对象**
-
-```python
-import torch
-
-a = torch.randn(3, 3)
-b = a.clone()              # 推荐：张量自己的拷贝语义
-c = copy.deepcopy(a)       # 也可用，但 clone/ detach 语义更清晰
-d = a.detach().clone()     # 断梯度 + 拷贝
-```
-
-<font color=DeepSkyBlue>经验法则：默认优先浅拷贝；只有当子对象会被原地修改且不希望波及副本时，才用 deepcopy（深拷贝大对象成本高）。</font>
-
-
-<h2 id="5.python的垃圾回收机制">5.Python的垃圾回收机制</h2>
-
-在Python中，使用<font color=DeepSkyBlue>引用计数</font>进行主路径回收；通过<font color=DeepSkyBlue>标记-清除</font>解决容器对象的循环引用；再通过<font color=DeepSkyBlue>分代回收</font>提高扫描效率。
-
-### 1. 引用计数（主机制）
-
-对象被引用时 `ob_refcnt+1`，引用消失时 `-1`，降为 0 立即销毁。触发点包括赋值、传参、放入容器等。
-
-```python
-import sys
-a = [1, 2, 3]
-print(sys.getrefcount(a))  # 通常比你数出来的多 1（getrefcount 自己的临时引用）
-```
-
-### 2. 标记-清除（处理循环引用）
-
-两个对象互相引用时，引用计数永远不会到 0。GC 会定期扫描容器对象（list/dict/实例等），找出不可达的环并回收。
-
-### 3. 分代回收
-
-新创建对象大多朝生夕死，所以把对象分成 0/1/2 代，年轻代回收更频繁，老年代更少打扰。
-
-### 一线实践：和 AI 服务相关的关键点
-
-```python
-import gc
-import torch
-
-# 1) 大对象用完及时断开，别指望 GC 立刻帮你收 GPU 显存
-model = None
-gc.collect()
-torch.cuda.empty_cache()
-
-# 2) 循环引用常见于：回调闭包、双向链表、缓存对象图
-# 可用 weakref 打破环
-import weakref
-class Node:
-    def __init__(self):
-        self.parent = None
-        self.children = []
-
-parent = Node()
-child = Node()
-parent.children.append(child)
-child.parent = weakref.ref(parent)  # 弱引用，不增加引用计数
-
-# 3) 长驻服务里不要滥用 gc.disable()；必要时用 gc.freeze() 减少全量扫描
-```
-
-<font color=DeepSkyBlue>注意：Python GC 只管 CPU 侧对象；CUDA 显存、C 扩展里的原生内存需要显式释放（`.detach()`、`del`、`empty_cache`、上下文退出）。</font>
-
-
-<h2 id="6.python中args和kwargs的区别？">6.Python中$*args$和$**kwargs$的区别？</h2>
-
-$*args$ 和 $**kwargs$ 主要用于函数定义，把不定数量的参数传给函数。
-
-### $*args$
-
-$*args$ 接收<font color=DeepSkyBlue>非键值对的可变位置参数</font>，在函数内是 tuple。
-
-```python
-def test_var_args(f_arg, *argv):
-    print("first normal arg:", f_arg)
-    for arg in argv:
-        print("another arg through *argv:", arg)
-
-test_var_args('hello', 'python', 'ddd', 'test')
-
------------------结果如下-----------------------
-first normal arg: hello
-another arg through *argv: python
-another arg through *argv: ddd
-another arg through *argv: test
-```
-
-### $**kwargs$
-
-$**kwargs$ 接收<font color=DeepSkyBlue>不定长度的键值对参数</font>，在函数内是 dict。
-
-```python
-def greet_me(**kwargs):
-    for key, value in kwargs.items():
-        print("{0} == {1}".format(key, value))
-
-greet_me(name="yasoob")
-
------------结果如下-------------
-name == yasoob
-```
-
-### 一线实践：包装、透传与签名对齐
-
-**1. 写通用 wrapper 时必须透传**
-
-```python
-import time
-from functools import wraps
-
-def timer(func):
-    @wraps(func)
-    def wrapper(*args, **kwargs):
-        t0 = time.perf_counter()
-        result = func(*args, **kwargs)
-        print(f"{func.__name__} took {time.perf_counter()-t0:.3f}s")
-        return result
-    return wrapper
-```
-
-**2. 调用第三方 SDK 时组装参数**
-
-```python
-def chat(prompt: str, **kwargs):
-    defaults = {"model": "gpt-4o-mini", "temperature": 0.7}
-    defaults.update(kwargs)
-    return client.chat.completions.create(
-        messages=[{"role": "user", "content": prompt}],
-        **defaults,
-    )
-
-chat("hi", temperature=0.2, max_tokens=64)
-```
-
-**3. 强制关键字参数与位置限定（Python 3）**
-
-```python
-def train(data, *, lr: float = 1e-4, batch_size: int = 32):
-    ...
-
-# train(data, 1e-3)          # TypeError
-train(data, lr=1e-3)          # 正确，意图更清晰
-```
-
-<font color=DeepSkyBlue>面试常问：函数调用时 `f(*seq, **mapping)` 是「解包」；定义时是「收集」。二者方向相反。</font>
-
-
-<h2 id="7.python中numpy的broadcasting机制？">7.Python中Numpy的broadcasting机制？</h2>
-
-NumPy 的 broadcasting 让不同形状的数组在算术运算时自动对齐，避免显式循环或 `tile`/`repeat`。
-
-```python
->>> import numpy as np
->>> a = np.array([1, 2, 3])
->>> b = np.array([6, 6, 6])
->>> c = a + b
->>> c
-array([7, 8, 9])
-```
-
-形状不一致时，broadcasting 会把标量/低维数组扩展到兼容形状（<font color=DeepSkyBlue>不真正分配复制内存</font>）：
-
-```python
->>> d = a + 5
->>> d
-array([6, 7, 8])
-```
-
-多维示例：
-
-```python
->>> e = np.ones((3, 3))
->>> e + a   # a.shape=(3,) 被广播成 (3,3)
-array([[2., 3., 4.],
-       [2., 3., 4.],
-       [2., 3., 4.]])
-
->>> b = np.arange(3).reshape((3, 1))
->>> b + a
-array([[1, 2, 3],
-       [2, 3, 4],
-       [3, 4, 5]])
-```
-
-### 规则总结
-
-1. 从右向左对齐 shape；缺的维度用 1 补齐。
-2. 长度为 1 的维度被扩展成另一数组对应维度的长度。
-3. 两边对应维度既不相等、也不为 1，则报错。
-
-```python
->>> a = np.arange(3)          # (3,)
->>> b = np.ones((3, 2))       # (3, 2)
->>> a + b
-ValueError: operands could not be broadcast together with shapes (3,) (3,2)
-```
-
-### 一线实践：broadcasting 在 AI 里的真实用法
-
-```python
-import numpy as np
-
-# 1) 批量归一化：减均值除标准差（mean/std 形状 (C,) 或 (C,1,1)）
-x = np.random.randn(32, 3, 224, 224)  # NCHW
-mean = x.mean(axis=(0, 2, 3), keepdims=True)
-std = x.std(axis=(0, 2, 3), keepdims=True) + 1e-6
-x_norm = (x - mean) / std
-
-# 2) 注意力 mask：把 (B,1,1,T) 广播到 (B,H,T,T)
-scores = np.random.randn(2, 8, 16, 16)  # B,H,T,T
-mask = np.ones((2, 1, 1, 16)) * -1e9
-masked = scores + mask
-
-# 3) 余弦相似度批量计算
-emb = np.random.randn(1000, 512)
-emb = emb / np.linalg.norm(emb, axis=1, keepdims=True)  # keepdims 才能广播
-query = np.random.randn(1, 512)
-query = query / np.linalg.norm(query, axis=1, keepdims=True)
-sims = emb @ query.T  # (1000, 1)
-```
-
-<font color=DeepSkyBlue>Torch 中 broadcasting 规则相同，是写自定义层、loss、mask 时必须吃透的基础。</font>
-
-
-<h2 id="8.python中@staticmethod和@classmethod使用注意事项">8.python中@staticmethod和@classmethod使用注意事项</h2>
-
-### @staticmethod
-
-1. 静态方法：把普通函数放进类命名空间，不接收 `self`/`cls`。
-2. 不能修改类或实例状态，只是「归类放在一起」的工具函数。
-3. 适合与类相关、但不依赖类/实例数据的纯逻辑。
-
-### @classmethod
-
-1. 类方法：第一个参数是 `cls`，指向类本身。
-2. 可以读写类属性，常用于替代构造器（alternate constructor）。
-3. 适合需要访问/修改类级状态，或按类创建实例的场景。
-
-### 对比
-
-| | 实例方法 | classmethod | staticmethod |
-|--|---------|-------------|--------------|
-| 第一参数 | `self` | `cls` | 无 |
-| 能否访问实例状态 | 能 | 否 | 否 |
-| 能否访问类状态 | 能 | 能 | 否 |
-| 常见用途 | 业务逻辑 | 工厂、缓存、多态构造 | 纯工具函数 |
-
-```python
-import torch
-
-class ModelRegistry:
-    _cache: dict = {}
-
-    def __init__(self, cfg: dict):
-        self.cfg = cfg
-        self.model = self._load()
-
-    def _load(self):
-        key = self.cfg["name"]
-        # 类级缓存，全局只加载一次
-        if key not in ModelRegistry._cache:
-            ModelRegistry._cache[key] = torch.load(self.cfg["path"])
-        return ModelRegistry._cache[key]
-
-    @classmethod
-    def from_pretrained(cls, name: str):
-        # 多态构造：不同配置来源统一入口
-        return cls({"name": name, "path": f"ckpt/{name}.pt"})
-
-    @staticmethod
-    def validate_cfg(cfg: dict) -> bool:
-        return "name" in cfg and "path" in cfg
-```
-
-### 真实踩坑：模型被重复加载
-
-在 Flask/FastAPI 中，若每次请求都 `Infer()`，`__init__` 会反复加载权重，导致接口「推理很快、整请求很慢」。
-
-```python
-class Infer:
-    _model = None
-
-    def __init__(self, cfg: dict):
-        self.cfg = cfg
-        if Infer._model is None:
-            Infer._model = self.load_model(cfg)
-        self.model = Infer._model
-
-    @classmethod
-    def load_model(cls, cfg: dict):
-        # 类属性做单例缓存
-        if not hasattr(cls, "model") or cls.model is None:
-            cls.model = torch.load(cfg["path"])
-        return cls.model
-```
-
-更干净的一线做法是在应用生命周期里只加载一次：
-
-```python
-from contextlib import asynccontextmanager
-from fastapi import FastAPI
-
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    app.state.engine = load_engine()   # 启动时加载
-    yield
-    app.state.engine = None            # 关闭时释放
-
-app = FastAPI(lifespan=lifespan)
-```
-
-
-<h2 id="9.Python中有哪些常用的设计模式？">9.Python中有哪些常用的设计模式？</h2>
-
-Python 支持多种设计模式。下面按创建型 / 结构型 / 行为型给出在 AI 工程中真正常用的几类。
-
-### 创建型模式
-
-**1. 单例模式（Singleton）**
-
-保证全局唯一实例。AI 服务里常见于：全局配置、tokenizer、模型缓存、客户端连接。
-
-```python
-class Settings:
-    _instance = None
-
-    def __new__(cls, *args, **kwargs):
-        if cls._instance is None:
-            cls._instance = super().__new__(cls)
-            cls._instance._loaded = False
-        return cls._instance
-
-    def __init__(self):
-        if self._loaded:
-            return
-        self.api_key = "..."
-        self._loaded = True
-```
-
-更推荐用模块级变量、`lru_cache` 或 FastAPI 的 `lifespan`/依赖注入，而不是手写 `__new__` 单例。
-
-**2. 工厂方法（Factory Method）**
-
-按类型创建对象。多模型路由、多数据源适配时非常常见。
-
-```python
-def build_model(cfg: dict):
-    kind = cfg["type"]
-    if kind == "hf":
-        from transformers import AutoModel
-        return AutoModel.from_pretrained(cfg["name"])
-    if kind == "torch":
-        return TorchModel(cfg)
-    raise ValueError(f"unknown model type: {kind}")
-```
-
-**3. 抽象工厂（Abstract Factory）**
-
-创建一组相关对象。例如：不同后端（OpenAI / 本地 vLLM）各自提供 client + tokenizer + encoder。
-
-### 结构型模式
-
-**1. 适配器（Adapter）**
-
-统一不同 SDK/接口。把各家 LLM API 适配成同一个 `chat(messages) -> str`。
-
-```python
-class OpenAIAdapter:
-    def __init__(self, client, model: str):
-        self.client = client
-        self.model = model
-
-    def chat(self, messages: list[dict]) -> str:
-        resp = self.client.chat.completions.create(
-            model=self.model, messages=messages
-        )
-        return resp.choices[0].message.content
-
-class VLLMAdapter:
-    def __init__(self, base_url: str, model: str):
-        ...
-    def chat(self, messages: list[dict]) -> str:
-        ...
-
-def get_adapter(cfg) -> object:
-    return OpenAIAdapter(...) if cfg["provider"] == "openai" else VLLMAdapter(...)
-```
-
-**2. 装饰器模式（Decorator）**
-
-动态叠加能力：重试、缓存、打点、脱敏，而不改核心调用链。
-
-**3. 代理（Proxy）**
-
-控制访问：懒加载模型、权限校验、远程调用封装。
-
-```python
-class LazyModelProxy:
-    def __init__(self, factory):
-        self._factory = factory
-        self._model = None
-
-    def __getattr__(self, name):
-        if self._model is None:
-            self._model = self._factory()
-        return getattr(self._model, name)
-```
-
-### 行为型模式
-
-**1. 观察者（Observer）**
-
-事件总线：训练完成、评测结束、webhook 回调。
-
-```python
-class EventBus:
-    def __init__(self):
-        self._subs: dict[str, list] = {}
-
-    def on(self, event: str, fn):
-        self._subs.setdefault(event, []).append(fn)
-
-    def emit(self, event: str, payload):
-        for fn in self._subs.get(event, []):
-            fn(payload)
-
-bus = EventBus()
-bus.on("train_done", lambda p: print("save ckpt", p["step"]))
-bus.emit("train_done", {"step": 1000})
-```
-
-**2. 策略（Strategy）**
-
-可替换算法：不同重试策略、不同采样策略、不同 chunk 切分策略。
-
-```python
-class ChunkStrategy:
-    def split(self, text: str) -> list[str]:
-        raise NotImplementedError
-
-class FixedSizeChunk(ChunkStrategy):
-    def __init__(self, size: int = 512):
-        self.size = size
-    def split(self, text: str):
-        return [text[i:i+self.size] for i in range(0, len(text), self.size)]
-
-class RecursiveChunk(ChunkStrategy):
-    def split(self, text: str):
-        # 按段落/句子优先切分
-        ...
-
-def chunk(text: str, strategy: ChunkStrategy):
-    return strategy.split(text)
-```
-
-**3. 模板方法（Template Method）**
-
-训练/评测骨架固定，步骤由子类实现：`load_data` → `forward` → `loss` → `optimize`。
-
-
-<h2 id="10.Python中的lambda表达式？">10.Python中的lambda表达式？</h2>
-
-Lambda 表达式即匿名函数，语法为：
-
-```python
-lambda 参数: 表达式
-```
-
-### 主要特征
-
-1. 可有任意数量参数，但只能有一个表达式（不能写语句）。
-2. 适合简短、一次性的逻辑。
-3. 调用时求值并返回表达式结果。
-
-### 示例
-
-```python
-f = lambda x: x * 2
-print(f(3))  # 6
-
-g = lambda x, y: x + y
-print(g(2, 3))  # 5
-
-words = ["apple", "hi", "banana"]
-print(sorted(words, key=lambda w: len(w)))
-# ['hi', 'apple', 'banana']
-```
-
-### 一线实践
-
-```python
-# 1) pandas / 结果排序
-df["score"] = df["text"].apply(lambda t: len(t.split()))
-
-# 2) 按置信度排序评测结果
-results.sort(key=lambda r: r["confidence"], reverse=True)
-
-# 3) 简单默认工厂（注意：默认参数求值时机）
-handlers = {
-    "sum": lambda xs: sum(xs),
-    "mean": lambda xs: sum(xs) / len(xs),
-}
-```
-
-### 优点与局限
-
-- 优点：简洁、便于和 `sorted`/`map`/`filter` 组合。
-- 局限：只能单表达式；复杂逻辑请用 `def`，否则可读性变差。
-
-<font color=DeepSkyBlue>不要写过长的 lambda；需要复用、调试或加文档时，升级成命名函数。</font>
-
-
-<h2 id="11.介绍一下Python中的引用计数原理，如何消除一个变量上的所有引用计数?">11.介绍一下Python中的引用计数原理，如何消除一个变量上的所有引用计数?</h2>
-
-引用计数是 CPython 垃圾回收的主路径，用来跟踪对象被多少地方引用。
-
-### 原理
-
-1. **创建**：对象出生时引用计数为 1。
-2. **增加**：新引用指向它时 +1（赋值、传参、放入容器）。
-3. **减少**：引用消失时 -1（重新赋值、del、离开作用域）。
-4. **销毁**：计数降到 0 时立即释放内存。
-
-```python
-a = [1, 2, 3]   # 1
-b = a           # 2
-c = a           # 3
-del b           # 2
-c = None        # 1
-del a           # 0 → 释放
-```
-
-```python
-import sys
-a = [1, 2, 3]
-print(sys.getrefcount(a))  # 多 1：getrefcount 自己的临时引用
-```
-
-### 如何消除一个变量上的所有引用
-
-1. 删除所有指向它的变量（`del`）。
-2. 从容器中移除（list/dict/set/自定义缓存）。
-3. 打破循环引用（`weakref` 或等 GC 扫描）。
-
-```python
-import gc
-
-a = [1, 2, 3]
-b = a
-c = {"key": a}
-
-del a, b
-del c["key"]
-gc.collect()
-```
-
-### 循环引用
-
-```python
-class Node:
-    def __init__(self, value):
-        self.value = value
-        self.next = None
-
-node1 = Node(1)
-node2 = Node(2)
-node1.next = node2
-node2.next = node1  # 环
-
-del node1, node2
-gc.collect()  # 需要 GC 兜底
-```
-
-一线更推荐主动避免环：
-
-```python
-import weakref
-
-class Session:
-    def __init__(self):
-        self._tools = []
-
-class Tool:
-    def __init__(self, session: Session):
-        self.session = weakref.ref(session)  # 不阻止 session 回收
-```
-
-<font color=DeepSkyBlue>长生命周期缓存（tokenizer、模型、连接）最容易造成「内存泄漏式」引用堆积；用 weakref.WeakValueDictionary 或显式失效策略。</font>
-
-
-<h2 id="12.有哪些提高python运行效率的方法?">12.有哪些提高python运行效率的方法?</h2>
-
-## 一、优化代码结构
-
-### 1. 合适的数据结构与算法
-
-- 查找用 `set`/`dict`，不要在 list 上做 `in`（O(n)）。
-- 频繁两端操作用 `collections.deque`。
-- 计数用 `Counter`，去重保持顺序用 `dict.fromkeys`。
-
-### 2. 减少重复计算
-
-```python
-from functools import lru_cache
-
-@lru_cache(maxsize=1024)
-def embed_text(text: str):
-    ...  # 调 embedding API 前先查缓存
-```
-
-### 3. 向量化优先于 Python 循环
-
-```python
-# 慢
-result = [x * 2 for x in huge_list]
-
-# 快：NumPy / Torch 向量化
-import numpy as np
-arr = np.asarray(huge_list)
-result = arr * 2
-```
-
-### 4. 生成器流式处理
-
-大文件、大结果集用 yield，避免一次性 materialize。
-
-## 二、高性能库与工具
-
-| 工具 | 适用场景 |
-|------|----------|
-| NumPy / Pandas | 数值计算、表格处理 |
-| PyTorch | GPU 张量与自动微分 |
-| `torch.compile` | 编译加速热点模型 |
-| Numba | 数值热循环 JIT |
-| Cython / C 扩展 | 真正的计算瓶颈 |
-| PyPy | 纯 CPU 的 Python 脚本（兼容性需验证） |
-| polars / duckdb | 大规模列式数据分析 |
-
-## 三、并发模型选择
-
-- **I/O 密集**：`asyncio` + 异步 HTTP（调 LLM API、爬取、写库）优先。
-- **CPU 密集**：多进程（`ProcessPoolExecutor`）或把计算下沉到 NumPy/原生库/GPU。
-- **多线程**：受 GIL 限制，适合 I/O，不适合纯 Python CPU 并行。
-
-```python
-import asyncio
-import httpx
-
-async def fetch(client, url):
-    r = await client.get(url)
-    return r.json()
-
-async def main(urls):
-    async with httpx.AsyncClient(timeout=30) as client:
-        tasks = [fetch(client, u) for u in urls]
-        return await asyncio.gather(*tasks)
-```
-
-## 四、性能分析先行
-
-```bash
-python -m cProfile -o out.prof train.py
-python -m pstats out.prof  # 交互查看热点
-
-# 逐行分析
-pip install line_profiler
-kernprof -l -v hot_script.py
-```
-
-```python
-# 内存
-# pip install memory_profiler scalene
-```
-
-## 五、代码级微优化
-
-1. 局部变量快于全局/属性查找：`range_ = range`、缓存 `self.x` 到局部。
-2. 字符串拼接用 `"".join(parts)`，不要在循环里 `s += t`。
-3. 异常控制流有成本，不要用异常做普通分支。
-4. 批量 I/O：一次读 1MB，不要一次读 1 字节。
-
-## 六、核心思想
-
-1. **先 profiling，再优化**，避免猜热点。
-2. **算法与数据结构优先**，然后向量化，最后才是并行/编译。
-3. **I/O 用异步，计算用原生/GPU**。
-4. **可读性与正确性优先于过早的微优化**。
-
-
-<h2 id="13.线程池与进程池的区别是什么?">13.线程池与进程池的区别是什么?</h2>
-
-#### 1. 线程池
-
-维护一组可复用线程，降低创建/销毁开销。线程共享内存，切换轻量。
-
-- **适用**：I/O 密集（网络请求、磁盘、数据库）。
-- **限制**：受 GIL，纯 Python CPU 代码无法真正并行。
-
-#### 2. 进程池
-
-维护一组进程，各自独立地址空间，不受 GIL，可吃满多核。
-
-- **适用**：CPU 密集（图像处理、特征计算、大量 Python 逻辑）。
-- **代价**：进程创建贵，进程间通信要 pickle，共享状态复杂。
-
-### 对比表
-
-| 特性 | 线程池 | 进程池 |
-|------|--------|--------|
-| 任务类型 | I/O 密集 | CPU 密集 |
-| GIL | 受限 | 不受限 |
-| 内存 | 共享 | 隔离 |
-| 切换开销 | 小 | 大 |
-| 通信 | 直接共享变量（需锁） | Queue/Pipe/Manager |
-| 典型场景 | 调 API、读写文件 | 解码图像、数值计算 |
-
-### 如何选择
-
-1. 任务大部分时间在等网络/磁盘 → 线程池或 asyncio。
-2. 任务大部分时间在算 → 进程池，或把计算下沉到 C/GPU。
-3. 混合负载：异步调度 I/O，进程池处理 CPU 段。
-
-### 延伸：asyncio 何时优于线程池？
-
-高并发网络调用（几百路 LLM API）时，单线程事件循环 + 异步客户端通常比开几百个线程更省内存、更易控超时与重试。线程池更适合「第三方库只有同步接口」的场景。
-
-
------
-
-Q: ProcessPoolExecutor 是线程还是进程？
-
-A: `ProcessPoolExecutor` 属于**进程**。它创建进程池，每个任务在独立进程中执行，不受 GIL 限制，适合 CPU 密集型任务。相比 `ThreadPoolExecutor`，创建与切换更贵，但能真正并行执行 Python 字节码。
-
-
-<h2 id="14.multiprocessing模块怎么使用?">14.multiprocessing模块怎么使用?</h2>
-
-在需要绕过 GIL 做 CPU 并行时，`multiprocessing` 提供完整工具链。注意：Windows/macOS 默认 spawn，主模块必须放在 `if __name__ == "__main__":` 下，否则会递归创建进程。
-
-### 1. Process：直接起进程
-
-```python
-from multiprocessing import Process
-import time
-
-def worker(name):
-    print(f"Worker {name} started")
-    time.sleep(1)
-    print(f"Worker {name} finished")
-
-if __name__ == "__main__":
-    p = Process(target=worker, args=("A",))
-    p.start()
-    p.join()
-```
-
-### 2. Pool：进程池 map
-
-```python
-from multiprocessing import Pool
-
-def square(x):
-    return x * x
-
-if __name__ == "__main__":
-    with Pool(4) as p:
-        print(p.map(square, [1, 2, 3, 4]))  # [1, 4, 9, 16]
-```
-
-### 3. Queue / Pipe：进程间通信
-
-```python
-from multiprocessing import Process, Queue
-
-def worker(q):
-    q.put("hello")
-
-if __name__ == "__main__":
-    q = Queue()
-    p = Process(target=worker, args=(q,))
-    p.start()
-    print(q.get())
-    p.join()
-```
-
-### 4. Lock：保护共享资源
-
-```python
-from multiprocessing import Process, Lock
-
-def worker(lock, num):
-    with lock:
-        print(f"Process {num} working")
-
-if __name__ == "__main__":
-    lock = Lock()
-    ps = [Process(target=worker, args=(lock, i)) for i in range(5)]
-    for p in ps: p.start()
-    for p in ps: p.join()
-```
-
-### 5. Value / Array / Manager：共享数据
-
-```python
-from multiprocessing import Manager, Process
-
-def worker(shared_dict, key, value):
-    shared_dict[key] = value
-
-if __name__ == "__main__":
-    with Manager() as manager:
-        shared = manager.dict()
-        ps = [Process(target=worker, args=(shared, i, i * i)) for i in range(5)]
-        for p in ps: p.start()
-        for p in ps: p.join()
-        print(dict(shared))
-```
-
-### 6. Event / Semaphore：同步与限流
-
-```python
-from multiprocessing import Event, Semaphore, Process
-import time
-
-def worker(sem, num):
-    with sem:
-        print(f"Worker {num} access")
-        time.sleep(1)
-
-if __name__ == "__main__":
-    sem = Semaphore(2)
-    ps = [Process(target=worker, args=(sem, i)) for i in range(4)]
-    for p in ps: p.start()
-    for p in ps: p.join()
-```
-
-### 一线实践建议
-
-1. **现代代码优先 `concurrent.futures.ProcessPoolExecutor`**，接口更干净，和线程池统一。
-2. **传给子进程的参数必须可 pickle**；大数组考虑共享内存 `shared_memory` 或先落盘再传路径。
-3. **CUDA 张量不要跨进程直接传**；用独立进程加载模型，或走共享显存/文件。
-4. **与 async 混用时**，用 `loop.run_in_executor` 把 CPU 任务丢进进程池。
-
-
-<h2 id="15.ProcessPoolExecutor怎么使用?">15.ProcessPoolExecutor怎么使用?</h2>
-
-`ProcessPoolExecutor` 是 `concurrent.futures` 中的进程池封装，比 `multiprocessing.Pool` 更高层，和 `ThreadPoolExecutor` 接口几乎一致，适合快速把 CPU 密集任务并行化。
-
-### 基本用法
-
-```python
-from concurrent.futures import ProcessPoolExecutor, as_completed
-import time
-
-def cpu_task(n: int) -> int:
-    time.sleep(0.5)  # 模拟计算
-    return n * n
-
-if __name__ == "__main__":
-    numbers = list(range(8))
-
-    with ProcessPoolExecutor(max_workers=4) as ex:
-        # 方式 1：map，保持输入顺序
-        print(list(ex.map(cpu_task, numbers)))
-
-    with ProcessPoolExecutor(max_workers=4) as ex:
-        # 方式 2：submit + as_completed，谁先完成谁先处理
-        futs = [ex.submit(cpu_task, n) for n in numbers]
-        for fut in as_completed(futs):
-            print(fut.result())
-```
-
-### 主要 API
-
-- `submit(fn, *args, **kwargs)` → 返回 `Future`
-- `map(func, iterable)` → 惰性结果迭代器
-- `shutdown(wait=True)` → `with` 退出时自动调用
-- `Future.result(timeout=...)` / `Future.add_done_callback(...)`
-
-### 与 multiprocessing.Pool 的比较
-
-| | ProcessPoolExecutor | multiprocessing.Pool |
-|--|---------------------|---------------------|
-| 接口风格 | Future / concurrent.futures | map/apply_async |
-| 与线程池一致性 | 高 | 低 |
-| 取消任务 | Future.cancel（已运行的不可取消） | 终止较麻烦 |
-| 推荐度（新代码） | 更推荐 | 维护旧代码时仍常见 |
-
-### 一线场景
-
-**1. 批量图像预处理 / 解码**
-
-```python
-from concurrent.futures import ProcessPoolExecutor
-from PIL import Image
-
-def process_image(path: str):
-    img = Image.open(path).convert("RGB").resize((224, 224))
-    return path, list(img.getdata())  # 或返回 numpy bytes
-
-if __name__ == "__main__":
-    paths = [...]  # 上千张
-    with ProcessPoolExecutor(max_workers=8) as ex:
-        for path, pixels in ex.map(process_image, paths, chunksize=16):
-            ...
-```
-
-**2. 与 asyncio 组合**
-
-```python
-import asyncio
-from concurrent.futures import ProcessPoolExecutor
-
-def heavy(x):
-    return sum(i * i for i in range(x))
-
-async def main():
-    loop = asyncio.get_running_loop()
-    with ProcessPoolExecutor(max_workers=4) as pool:
-        tasks = [loop.run_in_executor(pool, heavy, 10**6) for _ in range(4)]
-        print(await asyncio.gather(*tasks))
-
-asyncio.run(main())
-```
-
-<font color=DeepSkyBlue>注意：worker 函数必须定义在可导入模块顶层；Windows 下主模块加 `if __name__ == "__main__":`。`chunksize` 对大量小任务能显著降低调度开销。</font>
-
-
-<h2 id="16.Python中什么情况下会产生内存泄漏?">16.Python中什么情况下会产生内存泄漏?</h2>
-
-CPython 有引用计数兜底，但仍会「逻辑泄漏」或原生资源泄漏。AI 服务中最常见的是缓存无限增长和 GPU 显存未释放。
-
-### 常见原因
-
-**1. 无界缓存 / 全局字典只增不减**
-
-```python
-# 危险：每个请求都往里塞
-_embedding_cache = {}
-
-def embed(text: str):
-    if text not in _embedding_cache:
-        _embedding_cache[text] = model.encode(text)
-    return _embedding_cache[text]
-
-# 修复：限制大小
-from functools import lru_cache
-
-@lru_cache(maxsize=4096)
-def embed(text: str):
-    return model.encode(text)
-```
-
-**2. 循环引用 + 带 `__del__` 的对象**
-
-自定义 `__del__` 的循环引用对象可能无法被 GC 回收。尽量用 `weakref`、上下文管理器，而不是 `__del__` 做资源释放。
-
-**3. 闭包捕获大对象**
-
-```python
-def make_handler(huge_array):
-    def handler(x):
-        return huge_array[x]  # 闭包一直持有 huge_array
-    return handler
-
-# 长生命周期注册表里挂满 handler → 内存下不去
-```
-
-修复：只捕获需要的切片，或改用弱引用/显式释放。
-
-**4. 全局 list 只 append**
-
-```python
-LOGS = []
-def on_request(rec):
-    LOGS.append(rec)  # 服务跑一周就炸
-
-# 修复：deque(maxlen=10000)
-from collections import deque
-LOGS = deque(maxlen=10_000)
-```
-
-**5. GPU 显存：引用未断开**
-
-```python
-# 推理后
-outputs = model(batch)
-loss = outputs.loss
-# 若 outputs / 中间激活被缓存进 list 或日志系统，显存一直占着
-
-# 实践
-with torch.no_grad():
-    outputs = model(batch)
-result = outputs.cpu()
-del outputs
-torch.cuda.empty_cache()
-```
-
-**6. 未关闭的原生资源**
-
-文件、socket、数据库连接、mmap、C 扩展句柄。用 `with` 或显式 `close()`。
-
-**7. 线程/进程对象未 join，队列引用堆积**
-
-生产者往 `Queue` 塞、消费者挂了，队列和 payload 全留住。
-
-### 排查手段
-
-```python
-import gc, tracemalloc
-
-tracemalloc.start()
-# ... 跑一段业务 ...
-snapshot = tracemalloc.take_snapshot()
-for stat in snapshot.statistics("lineno")[:10]:
-    print(stat)
-
-# 对象数量突增
-print(len(gc.get_objects()))
-gc.collect()
-```
-
-生产上还可以用 `filprofiler`、`memray`、`pympler`，以及 cgroup/PSS 监控容器内存。
-
-<font color=DeepSkyBlue>经验：80% 的「Python 内存泄漏」其实是无界缓存、日志列表和未释放的 GPU 张量，而不是 GC bug。</font>
-
-
-<h2 id="17.介绍一下Python中的封装(Encapsulation)思想">17.介绍一下Python中的封装(Encapsulation)思想</h2>
-
-封装把数据和操作数据的方法绑在一起，并对外隐藏实现细节，只暴露稳定接口。
-
-### Python 中的「约定式封装」
+[2.引用、复制与内存生命周期](#q-902)
+  - [面试问题：赋值、浅复制与深复制如何影响嵌套对象的共享关系？](#q-004)
+  - [面试问题：CPython 如何组合引用计数与循环垃圾回收？](#q-005)
+  - [面试问题：引用计数是什么？为什么不能“清空一个变量的所有引用”？](#q-011)
+  - [面试问题：Python 程序内存持续增长，怎样区分泄漏、缓存与碎片？](#q-016)
+  - [面试问题：buffer protocol 与 memoryview 怎样实现少复制？生命周期由谁负责？](#q-045)
 
-- `name`：公开
-- `_name`：受保护（约定内部使用）
-- `__name`：类私有，触发 name mangling（`_ClassName__name`）
-- 没有 C++/Java 那种强制访问控制
+[3.对象协作与资源组织](#q-903)
+  - [面试问题：staticmethod 与 classmethod 在继承、工厂方法中有哪些陷阱？](#q-008)
+  - [面试问题：Python 封装如何维护对象不变量？](#q-017)
+  - [面试问题：继承什么时候合适？为什么“能复用代码”还不够？](#q-018)
+  - [面试问题：多态、鸭子类型、ABC 与 Protocol 如何配合？](#q-019)
+  - [面试问题：MRO 与 super 如何解决多继承中的方法调用顺序？](#q-039)
+  - [面试问题：元类如何参与类创建？什么时候用 __init_subclass__ 更合适？](#q-032)
+  - [面试问题：上下文管理器如何保证资源释放？ExitStack 有什么价值？](#q-033)
+  - [面试问题：Python 的设计模式怎样避免过度抽象？](#q-009)
+  - [面试问题：设计模式在 Agent 系统里应落到哪些具体边界？](#q-035)
+  - [面试问题：对象池、连接池与模型池分别复用什么？](#q-036)
+  - [面试问题：插件化工具注册怎样兼顾扩展与可控分派？](#q-037)
 
-```python
-class Tokenizer:
-    def __init__(self, vocab: dict):
-        self._vocab = vocab          # 内部实现，外部不应直接改
-        self.__version = "1.0"       # 名称改写
-
-    def encode(self, text: str) -> list[int]:
-        return [self._vocab.get(t, 0) for t in text.split()]
-
-    def vocab_size(self) -> int:
-        return len(self._vocab)
-```
-
-### 属性与描述符
-
-```python
-from pydantic import BaseModel, Field
-
-class TrainConfig(BaseModel):
-    lr: float = Field(1e-4, gt=0, le=1)
-    batch_size: int = Field(32, ge=1)
-
-# Pydantic 用类型注解 + 校验做封装，比手写 setter 更省事
-cfg = TrainConfig(lr=0.001, batch_size=64)
-```
-
-### 一线价值
-
-1. **模型服务对外只暴露 `predict`/`chat`**，内部权重、设备、批处理逻辑可随意改。
-2. **配置对象不可随意改字段**，避免运行中被旁路修改导致不可复现。
-3. **测试与替换实现更容易**：只要接口不变，内部可以重写。
-
-
-<h2 id="18.介绍一下Python中的继承（Inheritance）思想">18.介绍一下Python中的继承（Inheritance）思想</h2>
-
-继承让子类复用父类的属性和方法，并可扩展或覆盖。
-
-### 基本语法
-
-```python
-class BaseModel:
-    def __init__(self, name: str):
-        self.name = name
-
-    def forward(self, x):
-        raise NotImplementedError
-
-class MLP(BaseModel):
-    def __init__(self, name: str, dims: list[int]):
-        super().__init__(name)   # 推荐 super()，支持多继承
-        self.dims = dims
-
-    def forward(self, x):
-        return x  # 实现
-```
-
-### 方法解析顺序（MRO）
-
-多重继承时用 C3 线性化决定查找顺序：
-
-```python
-class A: ...
-class B(A): ...
-class C(A): ...
-class D(B, C): ...
-
-print(D.mro())
-# [D, B, C, A, object]
-```
-
-`super()` 按 MRO 前进，而不是简单地「调父类」。
-
-### 私有属性不被子类直接访问
-
-```python
-class Parent:
-    def __init__(self):
-        self.__private = 1  # _Parent__private
-
-class Child(Parent):
-    def get(self):
-        # return self.__private  # AttributeError
-        return self._Parent__private  # 能绕，但别这么写
-```
-
-### 一线建议
-
-1. **优先组合而不是深继承**：`class Trainer: def __init__(self, model, data, optim)` 往往比三层继承更清晰。
-2. **用 ABC/Protocol 定义接口**，而不是靠「继承某个具体类」来表达能力。
-3. **框架扩展点**（HuggingFace Trainer、LightningModule）常用模板方法 + 继承，这是合法且常见的用法。
-
-
-<h2 id="19.介绍一下Python中的多态（Polymorphism）思想">19.介绍一下Python中的多态（Polymorphism）思想</h2>
-
-多态指同一操作作用于不同对象时产生不同行为。Python 通过动态类型和鸭子类型天然支持多态。
-
-### 鸭子类型
-
-```python
-class OpenAIEngine:
-    def chat(self, messages):
-        return "openai reply"
-
-class LocalEngine:
-    def chat(self, messages):
-        return "local reply"
-
-def ask(engine, messages):
-    return engine.chat(messages)  # 不关心具体类型，有 chat 即可
-
-ask(OpenAIEngine(), [...])
-ask(LocalEngine(), [...])
-```
-
-### 继承 + 方法重写
-
-```python
-from abc import ABC, abstractmethod
-
-class Chunker(ABC):
-    @abstractmethod
-    def split(self, text: str) -> list[str]:
-        ...
-
-class FixedChunker(Chunker):
-    def split(self, text: str) -> list[str]:
-        return [text[i:i+512] for i in range(0, len(text), 512)]
-
-class SentenceChunker(Chunker):
-    def split(self, text: str) -> list[str]:
-        return [s.strip() for s in text.split("。") if s.strip()]
-```
-
-### 结构化类型：Protocol（typing）
-
-```python
-from typing import Protocol
-
-class SupportsChat(Protocol):
-    def chat(self, messages: list[dict]) -> str: ...
-
-def run_pipeline(engine: SupportsChat):
-    return engine.chat([{"role": "user", "content": "hi"}])
-```
-
-类型检查器能做静态校验，运行时仍是鸭子类型。
-
-### 运算符重载
-
-```python
-class TensorLike:
-    def __init__(self, data):
-        self.data = data
-    def __add__(self, other):
-        return TensorLike(self.data + other.data)
-```
-
-### 价值
-
-1. 换模型供应商、换存储后端时，上层业务代码不用改。
-2. 测试时注入 Fake/Mock 对象即可。
-3. 插件系统天然依赖多态。
-
-
-<h2 id="20.介绍一下Python的自省特性">20.介绍一下Python的自省特性</h2>
-
-自省（Introspection）指程序在运行时检查自身对象结构的能力：类型、属性、方法、签名、源码等。
-
-### 常用 API
-
-```python
-x = 10
-print(type(x), isinstance(x, int))  # <class 'int'> True
-
-class Person:
-    def __init__(self, name):
-        self.name = name
-    def greet(self):
-        print(f"Hello, {self.name}")
-
-p = Person("Alice")
-print(hasattr(p, "name"))           # True
-print(getattr(p, "name"))           # Alice
-setattr(p, "age", 25)
-print(p.__dict__)                   # {'name': 'Alice', 'age': 25}
-print(callable(p.greet))            # True
-print(dir(p)[:5])                   # 属性与方法列表
-```
-
-### inspect 模块
-
-```python
-import inspect
-
-def my_function(x: int, y: int = 0) -> int:
-    return x + y
+[4.数组计算、性能与原生边界](#q-904)
+  - [面试问题：NumPy 广播怎样对齐维度？为什么“无需复制输入”仍可能爆内存？](#q-007)
+  - [面试问题：NumPy 布尔索引的形状、复制与赋值语义是什么？](#q-023)
+  - [面试问题：逐元素运算、矩阵乘法与 einsum 怎样选择？如何保证数值稳定？](#q-024)
+  - [面试问题：提升 Python 性能的合理顺序是什么？](#q-012)
+  - [面试问题：Python 与 C++ 的差异，怎样落实到 AI 系统分工？](#q-028)
+  - [面试问题：理解 C 语言的内存模型，对 Python 工程有什么帮助？](#q-029)
+  - [面试问题：Python 扩展涉及哪些静态库、动态库和 ABI 问题？](#q-030)
 
-print(inspect.signature(my_function))  # (x: int, y: int = 0) -> int
-print(inspect.getsource(my_function))
-print(inspect.iscoroutinefunction(asyncio.sleep))  # 可判断是否协程
-```
-
-### 一线应用
-
-**1. 插件/工具自动发现与注册**
-
-```python
-import importlib, pkgutil
-
-def load_tools(package_name: str):
-    pkg = importlib.import_module(package_name)
-    tools = {}
-    for _, mod_name, _ in pkgutil.iter_modules(pkg.__path__):
-        mod = importlib.import_module(f"{package_name}.{mod_name}")
-        if hasattr(mod, "register"):
-            tools.update(mod.register())
-    return tools
-```
-
-**2. 从函数签名生成 JSON Schema（LLM Function Calling）**
-
-```python
-import inspect
-from typing import get_type_hints
-
-def fn_schema(fn) -> dict:
-    sig = inspect.signature(fn)
-    hints = get_type_hints(fn)
-    props = {}
-    required = []
-    for name, param in sig.parameters.items():
-        ann = hints.get(name, str)
-        props[name] = {"type": {int: "integer", float: "number", str: "string"}.get(ann, "string")}
-        if param.default is inspect.Parameter.empty:
-            required.append(name)
-    return {"name": fn.__name__, "parameters": {"type": "object", "properties": props, "required": required}}
-```
-
-**3. 序列化、DI、ORM、ORM 映射、调试器**都依赖自省。
-
-<font color=DeepSkyBlue>自省是 Python 元编程与框架能力的底层原语；写 SDK/Agent 框架时几乎必用。</font>
-
-
-<h2 id="21.介绍一下Python中的sequence和mapping代表的数据结构">21.介绍一下Python中的sequence和mapping代表的数据结构</h2>
-
-`Sequence` 与 `Mapping` 定义在 `collections.abc`，是两类核心容器抽象。
-
-- **Sequence**：按位置有序，支持索引/切片。
-- **Mapping**：键值对，按键快速查找。
+[5.并行、异步与请求上下文](#q-905)
+  - [面试问题：线程池、进程池与解释器池应按什么条件选择？](#q-013)
+  - [面试问题：multiprocessing 怎样组织进程、队列与退出流程？](#q-014)
+  - [面试问题：ProcessPoolExecutor 的 map、submit 与 buffersize 怎样使用？](#q-015)
+  - [面试问题：async def 创建了什么？await 是否一定让出执行权？](#q-022)
+  - [面试问题：如何为 Agent 设计 asyncio 调用链？](#q-034)
+  - [面试问题：TaskGroup 与 gather 的失败传播有什么差别？ExceptionGroup 怎样处理？](#q-040)
+  - [面试问题：取消、超时与总截止时间为什么必须分开设计？](#q-041)
+  - [面试问题：free-threaded Python 中，容器安全与复合操作安全有什么区别？](#q-042)
+  - [面试问题：多解释器与 InterpreterPoolExecutor 提供了怎样的隔离？](#q-043)
+  - [面试问题：contextvars 如何隔离异步请求上下文？有哪些共享陷阱？](#q-044)
 
-### Sequence
+---
 
-常见类型：`list`、`tuple`、`str`、`range`、`deque`。
+<h1 id="q-901">1.迭代、函数与属性协议</h1>
 
-| 操作 | 描述 | 示例 |
-|------|------|------|
-| `obj[i]` | 索引 | `my_list[0]` |
-| `obj[a:b]` | 切片 | `my_list[1:3]` |
-| `len(obj)` | 长度 | `len(my_list)` |
-| `in` | 成员判断 | `3 in my_list` |
-| `for x in obj` | 迭代 | 遍历 |
+<h2 id="q-001">面试问题：可迭代对象与迭代器有什么区别？for 循环如何工作？</h2>
 
-```python
-from collections.abc import Sequence
-
-print(isinstance([1, 2], Sequence))   # True
-print(isinstance((1, 2), Sequence))   # True
-print(isinstance("hi", Sequence))     # True
-print(isinstance({"a": 1}, Sequence)) # False
-```
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-### Mapping
+<a id="1.python中迭代器的概念？"></a>
 
-常见类型：`dict`、`defaultdict`、`OrderedDict`、`Counter`、`ChainMap`。
+可迭代对象能被 `iter(obj)` 转成迭代器；迭代器保存遍历位置，通过 `next()` 逐个返回元素，结束时抛出 `StopIteration`。迭代器的 `__iter__()` 通常返回自身，因此已经读到末尾的迭代器不会因为再次进入 `for` 就重置。
 
-| 操作 | 描述 |
-|------|------|
-| `obj[k]` / `obj[k]=v` | 读写 |
-| `k in obj` | 键存在性 |
-| `keys()/values()/items()` | 视图 |
-| `obj.get(k, default)` | 安全读取 |
+列表可以多次调用 `iter` 得到独立游标；生成器对象自身就是迭代器，通常只能消费一次。Python 还兼容从零开始使用整数 `__getitem__` 的旧序列协议，因此“所有可迭代对象都必须定义 `__iter__`”并不严格。
 
 ```python
-from collections import Counter, defaultdict, ChainMap
-
-tokens = ["a", "b", "a", "c", "a"]
-print(Counter(tokens))  # Counter({'a': 3, 'b': 1, 'c': 1})
-
-cfg = ChainMap({"lr": 1e-4}, {"lr": 1e-3, "epochs": 3})  # 前者优先
-print(cfg["lr"], cfg["epochs"])
+values = [10, 20]
+cursor = iter(values)
+assert next(cursor) == 10
+assert list(cursor) == [20]
+assert list(cursor) == []
+assert list(values) == [10, 20]
 ```
-
-### 对比
-
-| | Sequence | Mapping |
-|--|----------|---------|
-| 组织方式 | 有序位置 | 键值 |
-| 访问 | 索引 | 键 |
-| 典型 | list/tuple/str | dict/Counter |
-
-### 一线注意
-
-1. **list 不适合频繁头部插入**，用 `deque`。
-2. **成员判断 O(1) 用 set/dict**，不要用 list。
-3. **Python 3.7+ dict 保序**；需要 LRU 用 `functools.lru_cache` 或 `OrderedDict`。
-4. **消息结构、tool call payload、配置**本质上都是 Mapping；序列化前先校验 schema（pydantic）。
 
+迭代协议只规定如何取得下一个值，不保证底层数据未物化，也不保证 O(1) 总内存。一个列表迭代器仍引用整个列表，一个数据库游标也可能已经在驱动层缓冲结果。评估流式能力时，要沿数据来源、缓冲和消费端完整检查。
 
-<h2 id="22.Python中使用async-def定义函数有什么作用？">22.Python中使用async def定义函数有什么作用？</h2>
+<h2 id="q-002">面试问题：生成器如何保存执行状态？yield 与 return 有什么区别？</h2>
 
-`async def` 定义协程函数。调用它得到 coroutine 对象，需要 `await` 或事件循环驱动。
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-### 作用
+<a id="2.python中生成器的相关知识"></a>
 
-- **非阻塞并发**：在等待 I/O 时让出控制权，其他任务继续跑。
-- **高吞吐低开销**：单线程可挂起成千上万个等待网络的任务。
-- **结构化并发**：`asyncio.gather` / `TaskGroup` 管理一组任务。
+普通生成器函数包含 `yield`。调用函数得到生成器对象，此时函数体尚未按普通调用方式执行；每次推进迭代时，从上次暂停位置继续运行。生成器保存局部变量与执行位置，因此可以逐步产生结果，无需一次构建全部输出。
 
-```python
-import asyncio
-import httpx
-
-async def fetch(client: httpx.AsyncClient, url: str):
-    r = await client.get(url, timeout=10)
-    return r.status_code, len(r.content)
-
-async def main(urls: list[str]):
-    async with httpx.AsyncClient() as client:
-        results = await asyncio.gather(*(fetch(client, u) for u in urls), return_exceptions=True)
-    return results
-
-asyncio.run(main(["https://example.com", "https://example.org"]))
-```
-
-### 与同步的区别
-
-| | 同步 | 异步 |
-|--|------|------|
-| 等待 I/O | 阻塞整线程 | `await` 让出事件循环 |
-| 并发模型 | 多线程/多进程 | 单线程多协程 |
-| 适合 | 脚本、CPU | API 调用、高并发网关 |
+`yield` 暂停并交出一个值，`return` 结束生成器；`yield from` 委托另一个迭代器，并传播一部分生成器交互协议。生成器函数中的 `return value` 会进入结束异常的值，普通 `for` 不把它当作最后一个元素。
 
-### 一线实践：并发调用 LLM
-
 ```python
-import asyncio
-from openai import AsyncOpenAI
-
-client = AsyncOpenAI()
-
-async def one(prompt: str):
-    resp = await client.chat.completions.create(
-        model="gpt-4o-mini",
-        messages=[{"role": "user", "content": prompt}],
-    )
-    return resp.choices[0].message.content
-
-async def batch(prompts: list[str], concurrency: int = 8):
-    sem = asyncio.Semaphore(concurrency)  # 限流，防止打爆 API
+def squares(limit):
+    for value in range(limit):
+        yield value * value
 
-    async def guarded(p):
-        async with sem:
-            return await one(p)
-
-    return await asyncio.gather(*(guarded(p) for p in prompts), return_exceptions=True)
-
-# results = asyncio.run(batch(["解释一下协程"] * 20))
-```
-
-### 注意点
-
-1. 事件循环里不要跑重 CPU，会卡住所有任务；CPU 丢线程/进程池。
-2. `async` 函数只能被 `await`，直接调用只创建协程对象，不执行。
-3. 超时用 `asyncio.wait_for` / `asyncio.timeout`（3.11+）。
-4. 取消用 `asyncio.CancelledError` 与 `task.cancel()`。
-
-
-<h2 id="23.Python中布尔索引有哪些用法？">23.Python中布尔索引有哪些用法？</h2>
-
-布尔索引用布尔数组/掩码筛选数据，是 NumPy/Pandas/Torch 向量化操作的核心。
-
-### 基本用法
-
-```python
-import numpy as np
-
-x = np.array([1, 5, 3, 8, 2])
-mask = x > 3
-print(mask)        # [False  True False  True False]
-print(x[mask])     # [5 8]
-print(x[x > 3])    # [5 8]
+assert list(squares(4)) == [0, 1, 4, 9]
 ```
 
-### 修改与多条件
+惰性也会推迟错误。读取文件、解析 JSON 的异常可能在调用方迭代时才出现，而非创建生成器时。生成器如果在 `with open(...)` 内暂停，还会持有文件句柄；提前退出应明确关闭，不宜等待不确定的垃圾回收时机。
 
-```python
-x[x < 3] = 0
-# [1 5 3 8 2] -> [0 5 3 8 0]
-
-# 与 / 或 / 非
-print(x[(x > 2) & (x < 7)])   # 5 3
-print(x[(x < 2) | (x > 7)])   # 0 8
-print(x[~(x > 3)])            # 取反
-```
+不要在生成器里手动抛出 `StopIteration` 表示结束，现代 Python 会将意外逃出的该异常转换为 `RuntimeError`。用 `return` 表达完成，资源释放则放在上下文管理或 `finally` 中。
 
-### 二维与 Torch
+<h2 id="q-025">面试问题：流式遍历与先构建列表，真正的差异在哪里？</h2>
 
-```python
-import torch
-
-a = torch.tensor([[1, 2], [3, 4]])
-print(a[a > 2])  # tensor([3, 4])
-
-# 按行筛选
-scores = torch.tensor([0.1, 0.9, 0.4])
-keep = scores > 0.5
-print(scores[keep])  # tensor([0.9000])
-
-# 置零、掩码填充
-logits = torch.randn(4, 10)
-mask = torch.zeros(4, 10, dtype=torch.bool)
-mask[0, 3] = True
-logits = logits.masked_fill(~mask, float("-inf"))
-```
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-### 一线场景
+<a id="25.Python中使用迭代器遍历和非迭代器遍历有什么区别？"></a>
 
-```python
-# 1) 过滤低置信度检测框
-keep = confidences > 0.5
-boxes, scores = boxes[keep], scores[keep]
-
-# 2) 过滤损坏样本
-valid = (losses < threshold) & np.isfinite(losses)
-dataset = dataset[valid]
-
-# 3) 按标签抽取子集
-idx = (labels == target_class)
-samples = images[idx]
-```
+`for` 本身都通过迭代协议工作，因此“迭代器遍历与非迭代器遍历”并不是准确分类。更有用的比较是：数据是否预先物化，能否重复遍历，是否需要随机访问，以及消费速度能否约束生产速度。
 
-<font color=DeepSkyBlue>规则：掩码形状必须与被索引数组的前缀维度兼容；`& | ~` 不能写成 `and or not`（那是 Python 逻辑运算）。</font>
+流式管道可以把工作集限制在读取缓冲、当前批次和队列中，适合单次扫描大数据。列表让数据随时可索引和重复遍历，适合较小且需要反复使用的结果。两者的取舍也涉及失败时机：流式处理可能写入部分结果后才遇到后半段坏数据。
 
+惰性并不自动提供背压。一次给百万个输入创建异步任务，即使它们都等待信号量，也已经产生大量任务对象；将 Future 放入列表等待，也会继续持有结果。完整的有界设计应控制任务数、队列长度和单条数据大小。
 
-<h2 id="24.Python中有哪些高级的逐元素矩阵级计算操作？">24.Python中有哪些高级的逐元素矩阵级计算操作？</h2>
+若业务要求按输入顺序输出，而某个前置任务迟迟未完成，后续已完成结果需要暂存。此时重排缓冲也应有上限，否则排序语义会抵消流式内存优势。配套[流水线](codes/src/interview_python/pipeline.py)选择按完成顺序写入，并携带输入序号，明确把顺序要求交给上层。
 
-在 NumPy/Torch 中，应尽量用向量化逐元素/矩阵级运算代替 Python 循环。
+<h2 id="q-006">面试问题：*args 与 **kwargs 怎样参与收集、解包和接口演进？</h2>
 
-### 常用操作
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-```python
-import numpy as np
-
-a = np.random.randn(4, 8)
-b = np.random.randn(4, 8)
-
-# 逐元素
-a + b
-a * b
-np.maximum(a, 0)          # ReLU
-np.exp(a)
-np.log(np.abs(a) + 1e-8)
-np.clip(a, -1, 1)
-
-# 归约
-a.sum(axis=-1, keepdims=True)
-a.mean(axis=0)
-np.max(a, axis=-1)
-np.linalg.norm(a, axis=-1, keepdims=True)
-
-# 矩阵级
-a @ b.T                   # 矩阵乘
-np.einsum("ij,jk->ik", a, b.T)
-
-# 条件
-np.where(a > 0, a, 0)     # 类似 mask
-```
+<a id="6.python中args和kwargs的区别？"></a>
 
-### Torch 对应
+定义函数时，`*args` 收集额外位置参数为元组，`**kwargs` 收集额外关键字参数为字典；调用函数时，`*items` 展开可迭代对象，`**mapping` 展开关键字映射。星号表达的是打包或解包，名字 `args`、`kwargs` 只是惯例。
 
 ```python
-import torch
-import torch.nn.functional as F
-
-x = torch.randn(2, 8, 16)
-y = torch.randn(2, 8, 16)
-
-F.relu(x)
-F.softmax(x, dim=-1)
-F.mse_loss(x, y)
-torch.einsum("bhd,bmd->bhm", x, y)
-x.masked_fill(y < 0, 0.0)
-```
+def combine(first, *rest, scale=1, **metadata):
+    return (first + sum(rest)) * scale, metadata
 
-### 一线高频：注意力打分
-
-```python
-def attention_scores(q, k, scale=None):
-    # q: (B,H,T,D)  k: (B,H,S,D)
-    if scale is None:
-        scale = q.shape[-1] ** -0.5
-    return torch.matmul(q, k.transpose(-2, -1)) * scale
+assert combine(*[1, 2, 3], **{"scale": 2})[0] == 12
 ```
 
-### 性能建议
+关键字键必须适合函数调用，重复传递同一参数会报错；位置参数已经占用某个形参时，再用同名关键字传入，也不能自动覆盖。
 
-1. 用 `keepdims=True` 方便广播，避免 `reshape` 错误。
-2. `einsum` 可读性与性能的折中，复杂收缩优先考虑。
-3. 能 `matmul`/`conv` 就不要写双层 for。
-4. 注意 dtype/设备一致；混合精度时显式 cast。
+包装器通过这两个参数保持转发能力，但盲目吞下所有关键字会掩盖接口拼写错误。公开 API 应明确常用参数，把扩展参数交给特定配置模型校验；继承中的协作初始化也应逐层消费自己负责的参数，再将剩余部分传给 `super()`。
 
+在高频调用路径里，装箱、字典创建与多层转发确实可能产生开销，但应先测量。为了省极小的传参成本而把输入契约变得模糊，通常得不偿失。
 
-<h2 id="25.Python中使用迭代器遍历和非迭代器遍历有什么区别？">25.Python中使用迭代器遍历和非迭代器遍历有什么区别？</h2>
+<h2 id="q-010">面试问题：lambda 有什么限制？闭包的延迟绑定为何容易踩坑？</h2>
 
-| | 迭代器/生成器 | 非迭代器（list 等） |
-|--|---------------|---------------------|
-| 内存 | 惰性，O(1) 附近 | 全量在内存 |
-| 遍历次数 | 通常一次 | 可多次 |
-| 随机访问 | 不支持 | 支持 |
-| 何时取值 | `next()` 时计算 | 已经算好 |
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-```python
-# 迭代器：耗尽即空
-it = iter([1, 2, 3])
-print(list(it))  # [1, 2, 3]
-print(list(it))  # []
-
-# list 可反复
-xs = [1, 2, 3]
-print(list(xs), list(xs))
-```
+<a id="10.Python中的lambda表达式？"></a>
 
-### 一线选择
+`lambda` 创建匿名函数，函数体只能包含一个表达式，表达式的值作为返回值。它适合 `sorted(key=...)` 等短小、局部的行为；包含多步校验、异常处理或复杂分支时，具名函数更易阅读和调试。
 
-```python
-# 适合迭代器
-def iter_jsonl(path):
-    with open(path, encoding="utf-8") as f:
-        for line in f:
-            if line.strip():
-                yield json.loads(line)
-
-# 需要 shuffle / 多 epoch / 索引 → 先物化或用可重入数据集类
-```
+循环中创建闭包时，函数通常捕获外层变量的绑定，而不是创建时的数值快照。`[lambda: i for i in range(3)]` 中的函数稍后调用时，通常都观察到循环结束后的 `i`。
 
 ```python
-# LLM 流式：必须用迭代器语义
-for chunk in client.chat.completions.create(..., stream=True):
-    print(chunk.choices[0].delta.content or "", end="")
+functions = [lambda i=i: i for i in range(3)]
+assert [function() for function in functions] == [0, 1, 2]
 ```
-
-<font color=DeepSkyBlue>口诀：大数据、单次扫、流式 → 迭代器；小数据、反复用、随机访问 → list。</font>
-
 
-<h2 id="26.介绍一下Python中map与reduce函数的用法">26.介绍一下Python中map与reduce函数的用法</h2>
+这里通过默认参数在定义时求值，保存了各次循环的对象引用。若保存的是可变对象，它仍可能被其他代码修改，默认参数并没有自动深复制。
 
-### map
+性能上，lambda 与对应的普通小函数没有通用的速度优势。可读性、调用次数和是否能将整段运算移到原生数组内核，通常更重要。进程池还需要可导入、可序列化的工作函数，局部 lambda 一般不是合适选择。
 
-把函数映射到可迭代对象每个元素，返回惰性迭代器。
+<h2 id="q-026">面试问题：map 与 reduce 的惰性、边界和替代方案是什么？</h2>
 
-```python
-nums = [1, 2, 3, 4]
-print(list(map(lambda x: x * 2, nums)))  # [2, 4, 6, 8]
-
-# 多序列并行
-print(list(map(lambda a, b: a + b, [1, 2], [10, 20])))  # [11, 22]
-```
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-现代写法通常用列表推导更清晰：
-
-```python
-result = [x * 2 for x in nums]
-```
+<a id="26.介绍一下Python中map与reduce函数的用法"></a>
 
-### reduce
+Python 3 的 `map` 返回迭代器，按需调用函数；传入多个可迭代对象时，默认按最短输入结束。因此两个本应等长的数据源若长度不一致，可能丢掉尾部配对，需要调用方验证长度或使用具有严格长度检查的方案。
 
-把序列归约成一个值。
+`functools.reduce` 把前一步结果和下一个元素合并，最终得到一个值。空输入没有初始值时会报错；有初始值时，它既定义空输入结果，也影响第一次合并的类型与语义。
 
 ```python
 from functools import reduce
-
-print(reduce(lambda a, b: a + b, [1, 2, 3, 4]))  # 10
-
-# 带初始值
-print(reduce(lambda a, b: a + b, [1, 2, 3, 4], 100))  # 110
-```
-
-### 一线实践
-
-```python
-# 合并多个 dict 配置层
-layers = [{"a": 1}, {"b": 2}, {"a": 3}]
-merged = reduce(lambda acc, d: {**acc, **d}, layers, {})
-# {'a': 3, 'b': 2}
-
-# 累积评测指标
 from operator import mul
-print(reduce(mul, [0.9, 0.8, 0.95], 1.0))  # 连乘召回率链
+assert list(map(str, [1, 2])) == ["1", "2"]
+assert reduce(mul, [2, 3, 4], 1) == 24
 ```
 
-### 何时不用 reduce
+求和、求积等已有 `sum`、`math.prod` 时，直接使用通常更清楚；数值数组应考虑框架的归约算子和累加 dtype。浮点加法不满足精确结合律，不同归约次序可能得到略有差异的结果。
 
-- 简单求和/求积：直接 `sum()` / `math.prod()` 更快更清晰。
-- 复杂归约：写具名函数或用 pandas/numpy 聚合，可读性更好。
+`map` 不自动并行，`reduce` 也不自动实现分布式归约。是否并发、怎样分块以及数据传输的代价，应由线程池、进程池或计算框架另行决定。
 
+<h2 id="q-027">面试问题：高阶函数怎样帮助表达策略与复用行为？</h2>
 
-<h2 id="27.介绍一下Python中高阶函数的原理">27.介绍一下Python中高阶函数的原理</h2>
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-高阶函数（Higher-Order Function）指：**接收函数作为参数**，或**返回函数**。
+<a id="27.介绍一下Python中高阶函数的原理"></a>
 
-Python 中函数是一等公民：
+高阶函数接收函数作为参数，或返回函数。Python 的函数是一等对象，可以被保存、传递和组合，因此过滤、排序策略、回调、装饰器和重试包装都能用统一方式组织。
+
+例如 `sorted(records, key=score)` 把“怎样评分”从“怎样排序”中分离；`functools.partial` 固定部分参数，得到新的可调用对象；闭包可以把配置与执行函数绑定在一起。这样的组合往往比为每种配置派生一个类更轻便。
+
+但函数接口仍要表达副作用和生命周期。一个回调可能持有巨大模型、修改共享字典或阻塞事件循环，不能因它以函数形式传递就当作无状态计算。异步函数与同步函数也不能随意混用，调用者必须知道返回的是普通值、协程还是异步流。
+
+组合多个包装器时，应检查错误在哪层处理、资源在哪层释放、计时覆盖哪些步骤。把这些规则明确写进参数和返回契约，才是高阶函数的工程价值；把复杂流程藏在多层 lambda 中，只会增加排查难度。
+
+<h2 id="q-031">面试问题：闭包捕获的是什么？如何避免意外保留大对象？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="31.Python中的闭包是什么在AI工程中有什么用"></a>
+<a id="31.Python中的闭包是什么？在AI工程中有什么用？"></a>
+
+闭包让内层函数在外层调用结束后，仍能访问被捕获的外层绑定。通常捕获的是 cell 中的绑定关系，而不是创建闭包时对对象做一次快照；`nonlocal` 可以改变该绑定。
+
+这适合把轻量配置与策略结合，例如创建一个带固定阈值的过滤函数，或为回调保存请求上下文。若要在循环里保存各次值，应通过默认参数、工厂函数或显式对象来隔离绑定。
 
 ```python
-def add(x, y):
-    return x + y
+def above(threshold):
+    def accept(value):
+        return value > threshold
+    return accept
 
-def logger(fn):
-    def wrapper(*args, **kwargs):
-        print("call", fn.__name__)
-        return fn(*args, **kwargs)
-    return wrapper
-
-print(logger(add)(1, 2))
+assert above(0.5)(0.8)
 ```
 
-### 常见形态
+闭包会延长被引用对象的寿命。把含完整请求、模型或巨大数组的对象捕获到长期回调中，即使主流程已经结束，数据也可能仍被保留。改成只保存必要 ID、小配置或弱引用，有时比主动调用 GC 更有效。
 
-1. **函数作为参数**：`map`、`sorted(key=...)`、`filter`、装饰器。
-2. **函数作为返回值**：闭包、装饰器工厂、策略工厂。
-3. **偏函数**：固定部分参数。
+闭包还不等于线程隔离。同一个闭包返回给多个任务时，它们可能共享同一可变状态；需要同步或改为每次请求创建独立上下文。对于生命周期复杂的状态，具名类往往比隐含捕获更清楚。
+
+<h2 id="q-003">面试问题：装饰器的执行时机、参数转发与异步兼容性怎样理解？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="3.python中装饰器的相关知识"></a>
+
+装饰器接收被装饰对象并返回替代对象。`@decorate` 写在函数定义上方，相当于定义函数后执行 `function = decorate(function)`；装饰器工厂的参数也在定义阶段处理，而不是每次业务调用时处理。
+
+包装函数常使用 `functools.wraps` 保留名称、文档和 `__wrapped__`，便于日志、调试与自省。`ParamSpec` 和 `TypeVar` 则能在类型层面保留参数与返回关系。配套[语言示例](codes/examples/language_semantics.py)提供了完整的参数转发版本。
+
+多个装饰器从下向上应用；运行时调用顺序则由包装层决定。缓存、鉴权、计时的顺序会影响语义，例如把用户相关响应缓存在鉴权外层，可能造成跨用户数据复用。
+
+异步函数的装饰器应在协程真正执行期间计时和捕获异常。一个普通包装器只调用 `async_function()`，拿到的是协程对象；此时记录耗时并不能代表请求耗时。重试装饰器还必须处理取消、幂等和总预算，不能简单 `except Exception` 然后重复所有操作。
+
+装饰器适合独立、可组合的横切行为；当它隐藏了重要控制流，显式调用通常更容易维护。
+
+<h2 id="q-020">面试问题：Python 自省能看到什么？为什么读取属性也可能执行代码？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="20.介绍一下Python的自省特性"></a>
+
+自省是在运行时检查对象、类型、签名和成员。`type`、`isinstance`、`dir`、`getattr`、`vars` 与 `inspect` 能帮助调试、注册插件和生成接口说明。但观察操作不一定完全无副作用。
+
+`getattr(obj, "value")` 可能触发 property、描述符或 `__getattr__`，进而执行任意业务代码；`hasattr` 也会尝试访问属性，并不是单纯查看一个字典。需要尽量静态地检查时，可考虑 `inspect.getattr_static`，同时理解它返回的是描述符等原始对象。
+
+函数签名也不等于运行时校验。装饰器应保留 `__wrapped__` 等信息，否则框架可能只看到包装函数的变长参数，无法还原原始签名；注解可能是前向引用或延迟求值表达式，解析时可能失败或触发代码。不能把不可信模块的导入和注解求值当作安全的元数据读取。
+
+插件系统可在受信任的发现阶段检查签名并建立快照，再在请求路径中使用固定分派表。这样既保留动态扩展能力，也避免每次请求都重新导入、扫描和执行潜在副作用。
+
+<h2 id="q-021">面试问题：Sequence、Mapping 与 Iterable 的接口边界是什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="21.介绍一下Python中的sequence和mapping代表的数据结构"></a>
+
+`Iterable` 表示能够逐项取得元素；`Sequence` 强调按位置组织、可索引的序列语义；`Mapping` 强调从键到值的关联。它们是能力与语义抽象，不保证所有实现都拥有同样的时间复杂度。
+
+函数只需顺序消费输入时，接受 `Iterable[T]` 能兼容列表和生成器；若要反复遍历、查询长度和按位置访问，就应要求更强接口，或明确物化为列表的成本。声明接收 Iterable，却在内部多次消费而没有说明，会让一次性生成器出现隐蔽错误。
+
+映射迭代默认产生键；读取键值对应关系使用 `.items()`。只读 `Mapping` 注解表示调用方不依赖修改接口，并不证明底层对象或其成员不可变。`MappingProxyType` 是对原字典的只读动态视图，原字典变化仍会反映出来。
+
+这些区别能帮助接口准确表达资源要求。把所有输入都标注为 `list` 容易失去流式能力；把所有输入都写成 `Any` 则丢掉有用约束。类型抽象应贴近算法真正需要的最小能力，并在文档中补充复杂度与消费次数。
+
+<h2 id="q-038">面试问题：描述符与 property 如何参与属性查找？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+描述符通过 `__get__`、`__set__` 或 `__delete__` 参与属性访问。定义设置或删除协议的通常是数据描述符，只有读取协议的是非数据描述符；property 是常见的数据描述符，普通方法的函数对象则利用描述符完成绑定。
+
+在常规实例属性查找中，可以把优先级理解为：类及其 MRO 中的数据描述符、实例字典、非数据描述符或其他类属性，最后才是适用的 `__getattr__` 回退。自定义 `__getattribute__` 可以改变行为，因此该顺序需要以默认机制为前提。
+
+这解释了两个现象：property 即使没有 setter，也不等于可以在实例字典里随意覆盖；普通方法则可能被实例同名属性遮蔽。`cached_property` 常通过把结果存入实例字典避免重复计算，它的缓存与并发语义应按目标版本核对。
+
+描述符适合集中实现字段校验、延迟访问和 ORM 映射，但属性读取应尽量符合成本预期。一个看似普通的 `obj.value` 若触发远程模型调用，会让性能和异常边界变得隐蔽。理解机制后，应克制使用，让调用方能判断访问是否昂贵、是否有副作用。
+
+参考：[描述符与数据模型](https://docs.python.org/3/reference/datamodel.html#implementing-descriptors)。
+
+<h1 id="q-902">2.引用、复制与内存生命周期</h1>
+
+<h2 id="q-004">面试问题：赋值、浅复制与深复制如何影响嵌套对象的共享关系？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="4.python的深拷贝与浅拷贝？"></a>
+
+赋值只增加引用；浅复制创建新的外层容器，但成员仍引用原对象；深复制按对象图递归复制可复制部分，并用备忘录处理循环与重复引用。**深复制不是把每次出现的引用都拆成一个全新对象。**
 
 ```python
-from functools import partial, wraps
-
-def chat(model: str, prompt: str, temperature: float = 0.7):
-    ...
-
-mini_chat = partial(chat, "gpt-4o-mini", temperature=0.2)
-mini_chat("你好")
+from copy import deepcopy
+inner = [1]
+a = [inner, inner]
+b = a.copy()
+c = deepcopy(a)
+assert b[0] is a[0]
+assert c[0] is c[1] and c[0] is not inner
 ```
 
-### 一线场景
+例子中 `a` 的两个位置共享同一个内层列表。`deepcopy` 创建新的内层列表，但在 `c` 内仍保留“两个位置指向同一对象”的关系。它还会处理循环引用，避免无限递归。
+
+对象可以通过复制协议定制行为；函数、某些不可变对象或资源对象也不一定被复制成独立实例。数据库连接、锁、GPU 模型不能只靠 `deepcopy` 就获得安全的新运行环境。
+
+选择复制层次应对应修改范围。只更新配置中的一个字段，可构造新的外层记录并复用明确不可变的成员；需要隔离嵌套列表时再复制相应部分。大对象的深复制会增加分配和延迟，最好通过清楚的所有权与不可变数据设计减少不必要复制。
+
+<div align="center">
+
+![赋值、浅复制与深复制的对象引用关系](./imgs/copies.png)
+
+</div>
+
+示意以两个位置共享同一内层列表为例。deepcopy 创建独立内层对象，同时保留副本内部原有的别名关系；不代表所有自定义对象都按此方式复制。
+
+<h2 id="q-005">面试问题：CPython 如何组合引用计数与循环垃圾回收？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="5.python的垃圾回收机制"></a>
+
+CPython 主要使用引用计数跟踪对象持有关系，并用循环垃圾回收器处理单靠计数无法发现的不可达引用环。例如两个列表互相引用，即使业务中已没有路径能访问它们，计数也可能不为零；循环 GC 会分析可回收容器的引用关系。
+
+**引用计数下降、对象销毁和进程 RSS 下降不是同一件事。** 内存分配器可能保留空闲块供后续复用，原生库也可能维护自己的缓存。free-threaded 构建还引入不同的计数与延迟释放策略，不能承诺每个对象在某条 `del` 之后立即释放。
+
+分代策略属于实现细节，连同一版本系列也可能调整。早期 3.14 曾改变第 1 代与增量回收行为，后续 3.14.5 文档又记录了恢复相关行为的调整。因此面试应先解释“短命对象多、减少全量扫描”的动机，再依据目标版本讨论 `gc` 阈值，不能背一组固定参数覆盖所有环境。
+
+带 `__del__` 的环也不是一概无法回收；现代 CPython 已改进终结处理。资源释放仍宜使用 `with`，避免依赖终结器时机。排查泄漏时先证明对象仍被谁持有，再考虑调整 GC。
+
+参考：[gc 文档](https://docs.python.org/3/library/gc.html)、[free-threaded 内存行为](https://docs.python.org/3/howto/free-threading-python.html)。
+
+<h2 id="q-011">面试问题：引用计数是什么？为什么不能“清空一个变量的所有引用”？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="11.介绍一下Python中的引用计数原理，如何消除一个变量上的所有引用计数?"></a>
+
+引用属于对象之间的关系，变量名只是其中一条。执行 `b = a`、把对象放入列表、闭包捕获对象，都可能增加持有路径；`del a` 只删除名字 `a`，不会自动修改列表、其他变量或回调里对该对象的引用。
+
+因此“消除一个变量上的所有引用计数”并不是正确的操作模型。应先识别对象的拥有者：缓存是否仍持有它，异步任务是否尚未结束，异常 traceback 是否保留栈帧，回调是否形成循环。然后在对应生命周期结束时解除这些关系。
+
+`sys.getrefcount(obj)` 自己也会临时持有参数，且现代 CPython 的不朽对象、free-threaded 计数策略会使观察更复杂。它适合受控诊断，不宜作为业务生命周期判断。
+
+弱引用可以让观察者不延长对象寿命，但不能代替正常的资源管理；对象可能在读取弱引用前已消失，必须处理空结果。GPU 张量还有底层存储共享与框架缓存，即使 Python 名字删掉，也要检查视图、梯度图和优化器状态。先画出持有关系，再讨论何时可以回收。
+
+<h2 id="q-016">面试问题：Python 程序内存持续增长，怎样区分泄漏、缓存与碎片？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="16.Python中什么情况下会产生内存泄漏?"></a>
+
+内存增长首先要分层观察：Python 活对象、原生扩展分配、内存分配器保留、文件映射和 GPU 缓存都可能贡献不同指标。RSS 不下降，并不能单独证明仍有同等规模的业务对象存活。
+
+常见持有路径包括无限增长的全局缓存、未消费的 Future 列表、保存全部请求结果的监控结构、闭包与回调、保留异常 traceback，以及训练时存下带计算图的张量。不能无证据地把某一类原因说成“占所有泄漏的多少比例”。
+
+排查时先设计稳定负载：预热后反复处理相同规模数据，观察每轮结束后的对象数量和内存趋势。`tracemalloc` 的前后快照能定位部分 Python 分配，`gc` 与引用图工具帮助检查持有关系；原生数组、GPU 与第三方内存还需要对应工具。
+
+修复通常在生命周期上：给缓存设置容量和 TTL，及时消费结果，关闭客户端和生成器，解除不再需要的回调。频繁 `gc.collect()` 或 `empty_cache()` 可能掩盖现象并增加停顿，却无法释放仍被引用的数据。应先验证根因，再决定是否需要回收参数调优。
+
+<h2 id="q-045">面试问题：buffer protocol 与 memoryview 怎样实现少复制？生命周期由谁负责？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+缓冲区协议允许对象暴露一段内存及其格式信息，供其他对象访问而不必先转换成 Python 元素列表。`memoryview` 可以查看 bytes、bytearray 或支持协议的数组，切片也可能共享原缓冲区。
 
 ```python
-# 1) 统一重试包装
-def with_retry(fn, times=3):
-    @wraps(fn)
-    def wrapper(*a, **k):
-        for i in range(times):
-            try:
-                return fn(*a, **k)
-            except Exception:
-                if i == times - 1:
-                    raise
-    return wrapper
-
-# 2) 排序/分组的 key 函数
-docs.sort(key=lambda d: d["score"], reverse=True)
-
-# 3) 回调与钩子
-def run_training(hooks: dict):
-    hooks.get("on_epoch_end", lambda *_: None)(epoch)
+data = bytearray(b"abcd")
+with memoryview(data) as view:
+    view[1] = ord("Z")
+assert data == b"aZcd"
 ```
 
-<font color=DeepSkyBlue>理解高阶函数，才能真正理解装饰器、闭包、策略模式和大部分 Python 框架的扩展机制。</font>
+这里修改视图会影响底层 bytearray。视图通常会持有导出对象，避免缓冲区过早销毁；某些可调整大小对象在存在导出视图时会拒绝 resize。读写能力、连续性、格式和步长也由导出者决定，不能把所有 memoryview 都当作一维可写连续字节区。
+
+“零拷贝”只是某一边界没有复制，不保证整条链路无复制。数据类型转换、设备迁移、网络发送和不兼容的布局仍可能需要分配。一个很小的视图还可能让很大的底层数组继续存活，少复制与尽早释放有时存在取舍。
+
+跨原生扩展时，应明确缓冲区持有者、访问时长、同步与释放规则。避免复制的价值，要与更复杂的生命周期成本一起评估。
+
+<h1 id="q-903">3.对象协作与资源组织</h1>
+
+<h2 id="q-008">面试问题：staticmethod 与 classmethod 在继承、工厂方法中有哪些陷阱？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="8.python中@staticmethod和@classmethod使用注意事项"></a>
+
+类方法绑定调用时对应的类，因此适合可继承的替代构造器。`Base.from_config(...)` 与 `Derived.from_config(...)` 中的 `cls` 可以不同；实现里应检查子类构造器是否仍遵守需要的参数契约，不能以为换成 `cls` 就自动兼容一切继承。
+
+静态方法不绑定实例或类，更适合与类语义紧密相关、却不依赖对象状态的函数。若函数需要被子类覆盖并参与动态分派，使用类方法或实例方法通常更自然；若它只是通用字符串转换，模块函数更便于复用。
+
+还要注意两种常见误解。第一，静态方法仍能通过显式参数访问并修改对象，它不是纯函数保证。第二，类方法修改的是共享类状态，不能因为它没有 `self` 就认为无并发风险；通过子类赋值还可能创建子类自己的属性，改变原本预期的共享关系。
+
+面试回答应从绑定与查找机制推导用途，再给出工厂方法、配置解析或验证函数的例子。只背“一个用 self、一个用 cls、一个都不用”，还不足以解释真实代码行为。
+
+<h2 id="q-017">面试问题：Python 封装如何维护对象不变量？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="17.介绍一下Python中的封装(Encapsulation)思想"></a>
+
+封装的核心是把合法状态变化收敛到明确入口。一个连接池不应允许外部随意修改“可用连接数”；一个任务对象也不应让任意代码把状态从“失败”直接改成“已完成”，却没有结果或审计记录。
+
+Python 通常通过模块边界、内部命名、属性和方法表达这一约束。`property` 可以在赋值时验证范围，方法可以执行完整状态转移，返回只读视图或不可变记录可以减少调用方误改共享状态。
+
+但下划线不是安全隔离，返回 `self._items` 仍暴露了可变列表；即使属性没有 setter，调用方也可能修改列表内部。需要隔离时可以返回元组、浅副本或语义明确的快照，同时说明嵌套成员是否共享。
+
+封装也不要求所有函数都成为类。无状态计算写成纯函数通常更容易测试，具有资源和状态生命周期的对象才更需要封装。判断标准是：调用方是否能用少量清楚的操作完成任务，非法状态是否难以产生，以及错误是否在边界处被发现。
+
+<h2 id="q-018">面试问题：继承什么时候合适？为什么“能复用代码”还不够？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="18.介绍一下Python中的继承（Inheritance）思想"></a>
+
+继承表达子类型关系：使用父类型契约的调用方，应能够接受子类型而不破坏已有假设。仅仅想复用几个函数，并不足以证明应建立继承关系。
+
+例如父类客户端约定“超时后抛出明确异常”，子类却返回一个错误字符串，调用方就可能把失败当作正常生成内容。方法签名看似相同，行为契约却已经不兼容。输入条件、返回语义、异常和副作用都属于替换关系的一部分。
+
+组合通常更适合可独立变化的能力：模型客户端持有重试策略、缓存和 transport，而不是为每种组合派生一个新子类。继承适合稳定协议下的特化，组合适合运行时替换与多维扩展。
+
+Python 支持多继承，但方法查找遵循 MRO；`super()` 并非简单指向源码中写在前面的父类。若混合类不遵循协作初始化协议，就可能重复初始化或遗漏某一层。具体机制见[MRO 与 super](#q-039)。优先保持类层级浅、责任清楚，往往比增加继承层数更有利于长期维护。
+
+<h2 id="q-019">面试问题：多态、鸭子类型、ABC 与 Protocol 如何配合？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="19.介绍一下Python中的多态（Polymorphism）思想"></a>
+
+多态让同一个调用表达式作用于不同实现，例如 `client.generate(request)` 可以连接本地模型、远程 API 或测试替身。调用方依赖稳定行为，具体实现负责各自细节。
+
+鸭子类型按对象提供的能力使用它，不要求统一继承；ABC 适合明确名义接口与抽象方法；`typing.Protocol` 用于结构化静态类型检查。标记为 `runtime_checkable` 的 Protocol 也只提供有限运行时结构检查，不能证明方法的完整签名和业务语义正确。
+
+选择时可以从依赖最少的方案开始：只有一个动作，用可调用对象；多项相关能力，可用 Protocol；需要共同状态或受控继承机制，再考虑基类。不要为了给系统贴上“面向对象”标签而强迫所有工具继承一个万能父类。
+
+无论哪种形式，错误、取消和资源行为都应一致。例如某个生成接口返回异步流，替身也应遵守关闭协议，否则单元测试可能通过，线上却泄漏连接。多态减少分支的前提，是可替换实现真正遵守同一契约。
+
+<h2 id="q-039">面试问题：MRO 与 super 如何解决多继承中的方法调用顺序？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
 
-<h2 id="28.Python与C++有哪些区别？">28.Python与C++有哪些区别？</h2>
+Python 使用 C3 方法解析顺序组织多继承查找，兼顾局部父类顺序和单调性。`Class.__mro__` 可以看到结果。`super()` 表达的是“沿当前对象的 MRO，从当前类之后继续查找”，并不等同于调用源码里某个固定父类。
 
-| 维度 | Python | C++ |
-|------|--------|-----|
-| 类型 | 动态、运行时 | 静态、编译期 |
-| 执行 | 解释 + 字节码 | 编译为机器码 |
-| 性能 | 纯 Python 慢 | 可极致优化 |
-| 内存 | 自动 GC | 手动/智能指针 |
-| 并发 | 受 GIL，原生并行弱 | 真线程/多核友好 |
-| 生态 | AI/数据/脚本极强 | 游戏/引擎/底层/HPC |
-| 开发速度 | 快 | 慢，但运行时控制强 |
-
-### AI 行业的真实分工
-
-- **Python**：训练脚本、数据处理、服务编排、Agent、实验迭代。
-- **C++**：推理引擎（TensorRT/部分 vLLM 后端）、CUDA 算子、游戏/嵌入式、性能内核。
-
-### 互操作常见方式
+在菱形继承中，若每层都直接调用固定父类，公共祖先可能被初始化两次；协作式 `super()` 可以让各层沿统一顺序参与一次。但前提是参与者遵守兼容签名、消费自己的参数并继续转发，不能在中间某层突然停止或重复调用。
 
 ```python
-# 1) pybind11 / nanobind：把 C++ 模块导出成 Python 包
-# 2) ctypes / cffi：调用动态库
-# 3) Torch 的 C++ 扩展 / Triton 写算子
+class A:
+    def label(self):
+        return ["A"]
+
+class B(A):
+    def label(self):
+        return ["B", *super().label()]
+
+assert B().label() == ["B", "A"]
 ```
 
-面试结论：<font color=DeepSkyBlue>Python 是胶水与上层，C++ 是内核与极致性能；一线 AI 工程师至少要能读懂并调用 C++/CUDA 扩展的接口。</font>
+这个简单例子展示继续查找；在多继承里，B 后面实际可能还有其他 mixin。构造类时若继承顺序本身无法满足一致 MRO，Python 会报错。
 
+Mixin 应保持责任小、状态少，并明确协作协议。多个能力之间没有合理的子类型关系时，组合通常更直观，也避免把资源生命周期隐藏在复杂初始化链中。
 
-<h2 id="29.Python与C语言有哪些区别？">29.Python与C语言有哪些区别？</h2>
+<h2 id="q-032">面试问题：元类如何参与类创建？什么时候用 __init_subclass__ 更合适？</h2>
 
-| 维度 | Python | C |
-|------|--------|---|
-| 抽象层级 | 高级 | 低级 |
-| 指针 | 无直接指针 | 指针核心 |
-| 内存 | 自动 | malloc/free |
-| 编译 | 解释执行 | 编译为机器码 |
-| 典型用途 | 业务/数据/AI 应用 | OS、驱动、嵌入式、内核库 |
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐ (3/5)**
 
-### 关键理解
+<a id="32.Python中的元类metaclass是什么"></a>
+<a id="32.Python中的元类metaclass是什么？"></a>
 
-1. CPython 本身是 C 写的；很多「Python 库」性能来自 C/Fortran/CUDA 内核。
-2. 写热路径时的升级路径通常是：纯 Python → NumPy/Torch 向量化 → Cython/C 扩展 → CUDA。
-3. C 的心智模型（内存布局、指针、缓存）有助于理解张量连续性、零拷贝、共享内存。
+类本身也是对象，默认由元类 `type` 创建。类定义过程涉及确定元类、准备命名空间、执行类体，再创建类对象。元类可以在这一阶段检查字段、修改类命名空间或控制类的构造行为。
+
+这对 ORM、类型校验框架等基础设施很有价值，但普通插件注册或子类约束通常有更简单的选择。`__init_subclass__` 在子类创建时执行，适合轻量注册和检查；类装饰器可以在类创建后修改或包裹类；描述符可以管理字段访问。
+
+使用元类要考虑与其他基类的元类是否兼容，多继承时可能出现元类冲突。类体执行也是真正的代码执行，自动扫描并导入插件会触发这些逻辑，不能对不可信包直接进行“只读取元信息”的假设。
+
+选择机制时问三个问题：是否需要改变类创建本身，是否已有更局部的协议可用，调试者能否轻易看出新增行为。只有确实需要统一建立一整类对象的规则时，元类带来的复杂度才更容易被证明合理。
+
+<h2 id="q-033">面试问题：上下文管理器如何保证资源释放？ExitStack 有什么价值？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="33.Python中的上下文管理器with和__enter__/__exit__有什么价值？"></a>
+<a id="33.Python中的上下文管理器with和__enter____exit__有什么价值"></a>
+
+`with` 把资源获取、使用和退出放在同一个作用域。正常进入后，无论块内正常结束还是抛出异常，都会调用退出协议；`__exit__` 返回真值表示抑制异常，通常只有在明确完成恢复时才应这样做。
+
+如果 `__enter__` 自身失败，当前管理器的 `__exit__` 不会自动被调用，因此进入阶段已经获取的部分资源需要自己清理。多资源组合可以使用嵌套 `with` 或 `contextlib.ExitStack`，后者适合资源数量在运行时才确定的情况，并按逆序退出。
 
 ```python
-# Python 侧感知连续性
-import torch
-x = torch.randn(4, 4)
-print(x.is_contiguous())
-y = x.t()
-print(y.is_contiguous())  # False，转置后步长变了
+from contextlib import ExitStack
+
+def read_headers(paths):
+    with ExitStack() as stack:
+        streams = [stack.enter_context(path.open("rb")) for path in paths]
+        return [stream.read(8) for stream in streams]
 ```
 
+`contextmanager` 包装的生成器应在 `yield` 周围使用 `try/finally`；异步资源则采用 `async with`、`asynccontextmanager` 或 `AsyncExitStack`。这些协议管理的是合作式程序退出，不能保证强制杀进程或断电时执行。
 
-<h2 id="30.在AI行业中，Python编程中的动态库和静态库的含义是什么？两者之间什么差异？">30.在AI行业中，Python编程中的动态库和静态库的含义是什么？两者之间什么差异？</h2>
+模型推理、锁、数据库事务与 HTTP 客户端都可以受益，但上下文退出的实际语义要看对象：退出事务可能提交或回滚，退出连接上下文可能只是归还连接池，并不等于销毁整个池。
 
-在 Python 生态里，底层扩展多以原生库形式存在：
+<h2 id="q-009">面试问题：Python 的设计模式怎样避免过度抽象？</h2>
 
-- **静态库**：编译期把目标代码链接进可执行文件/扩展模块（`.a` / `.lib`）。产物自包含，体积大，更新需重编。
-- **动态库**：运行时加载共享库（`.so` / `.dll` / `.dylib`）。多个程序可共享，可单独升级，但依赖管理更复杂。
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
 
-### 对照
+<a id="9.Python中有哪些常用的设计模式？"></a>
 
-| | 静态库 | 动态库 |
-|--|--------|--------|
-| 链接时机 | 编译期 | 运行期 |
-| 产物 | 并入二进制 | 独立 .so/.dll |
-| 升级 | 整体重编 | 可替换库文件 |
-| 部署 | 简单、偏大 | 需保证依赖路径正确 |
-| AI 场景 | 某些完全静态链接的推理二进制 | CUDA/cuDNN/TensorRT/torch 扩展的常态 |
+设计模式为反复出现的变化关系提供组织方法。Python 中函数可以作为值传递，很多策略模式只需要一个函数参数；上下文管理器天然表达资源生命周期；注册表可以集中管理可选工具，并不总需要复杂的类层级。
 
-### Python 中的实际意义
+例如检索流程中的重排策略可能变化，而输入文档与输出评分的契约较稳定。可以让主流程依赖一个 `rerank(candidates)` 可调用对象，在测试中注入确定性实现。这样变化点可替换，流程也保持直观。
+
+工厂适合把复杂构造与配置解析集中处理；观察者适合发布事件，但需要定义观察者失败是否影响主流程；适配器隔离外部 SDK 差异；代理可以统一权限、计费和超时。每个模式都应回答具体问题，而不是仅增加一层名称。
+
+需要警惕全局单例、隐藏服务定位器和无限责任链：它们可能把依赖藏起来，让测试顺序影响结果。优先让依赖、状态和副作用在接口上可见；只有当变化频率、复用范围和测试收益足以抵消复杂度时，再引入额外抽象。
+
+<h2 id="q-035">面试问题：设计模式在 Agent 系统里应落到哪些具体边界？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="35.Python设计模式在AI Agent系统中如何落地？"></a>
+<a id="35.Python设计模式在AI-Agent系统中如何落地"></a>
+
+Agent 中值得抽象的通常是会变化、会失败、会产生副作用的边界。规划策略决定下一步动作；工具适配器封装外部系统；执行代理负责权限、超时和审计；事件订阅者接收轨迹；状态存储负责恢复。
+
+模式的正确性要落到行为上。例如观察者记录日志失败，是否应终止主任务；工具网关在网络超时后，是否能够查到远端任务 ID；备忘录保存的是可恢复状态，还是包含无法序列化客户端的内存对象。这些问题比类图更接近系统质量。
+
+应把模型提出的动作与执行器接受的动作区分开。执行器检查工具名、参数、权限和预算，再产生带调用 ID 的结果；模型不能通过构造任意函数名绕过分派边界。配套[最小工具循环](codes/examples/agent_tools.py)保留这一结构，用确定性输入验证执行路径。
+
+不要把每个工具都包成层层继承，也不要把“重试、回滚、补偿”视为同一模式。远程副作用可能已经发生，补偿也可能失败。接口中明确动作状态和恢复方式，才有机会把一个演示流程变成可运营系统。
+
+<h2 id="q-036">面试问题：对象池、连接池与模型池分别复用什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="36.Python对象池、连接池和模型池在AI服务中有什么区别？"></a>
+<a id="36.Python对象池连接池和模型池在AI服务中有什么区别"></a>
+
+池化适合复用创建成本高、数量需要受控的资源，但三个名字背后的契约不同。对象池复用解析器或缓冲区，归还时要重置状态；连接池复用网络连接，需要处理失效、事务回滚和连接数上限；模型池管理昂贵模型实例或推理 worker，核心约束通常是显存和调度。
+
+数据库连接归还池并不意味着 TCP 连接关闭，也不表示当前事务可以留下不管。连接池的大小应与服务 worker 数、数据库上限相协调，否则每个进程都建立一大池，合计连接数会远超预期。
+
+模型实例更不适合每个请求加载一份。单卡服务常将请求送入独立推理进程，按显存预算与批处理策略调度。Web worker 增加时，如果也重复加载模型，HTTP 并发还没提高，显存可能已耗尽。
+
+池化还需定义借用超时、关闭、故障资源剔除和任务取消后的归还。某个对象如果创建很便宜，强行池化反而可能引入锁竞争和状态污染。先测创建成本，再判断复用收益，而不是把“有池”当作高性能的标志。
+
+<h2 id="q-037">面试问题：插件化工具注册怎样兼顾扩展与可控分派？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="37.Python中如何设计插件化工具注册机制"></a>
+<a id="37.Python中如何设计插件化工具注册机制？"></a>
+
+注册机制把工具名映射到能力描述、参数解析器和执行函数。启动阶段发现并注册插件，请求阶段只使用稳定分派表，可以把动态扩展与高频执行区分开。
+
+配套[Registry](codes/src/interview_python/registry.py)拒绝空名与重名，注册完成后冻结；调用时先解析参数，再执行工具。注册表本身不接受任意字符串代码，也不根据用户输入直接导入模块。这样未知工具、非法参数和执行错误各有明确边界。
+
+生产中可以使用包的 entry points 发现受信任插件，但导入插件会执行模块顶层代码，不能视为纯数据读取。热更新也不只是调用 `importlib.reload`：旧实例、依赖模块和正在运行的请求可能仍引用旧代码，通常应采用版本化 worker 和受控切换。
+
+类型注解可以帮助生成 schema，却不代表所有类型都能自动转换为准确 JSON Schema，更不能从 schema 推出权限。工具权限、调用预算和副作用等级应由执行层独立维护。长期稳定的设计是协议明确、发现可控、调用可测试，而不是注册方式越魔法越好。
+
+<h1 id="q-904">4.数组计算、性能与原生边界</h1>
+
+<h2 id="q-007">面试问题：NumPy 广播怎样对齐维度？为什么“无需复制输入”仍可能爆内存？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="7.python中numpy的broadcasting机制？"></a>
+
+广播从最右侧维度开始比较：对应轴大小相等，或其中一个为 1，才兼容；缺失的前导维度按 1 处理。输出轴取兼容后的大小。它让某些重复计算无需先显式复制较小输入，但结果与中间量仍可能很大。
+
+例如 `(B, N, D)` 与 `(D,)` 相加，最后一轴匹配，后者作用于每个样本和位置；`(N, 1)` 与 `(1, M)` 相加得到 `(N, M)`。若 N、M 都很大，输入只有 O(N+M) 个数，输出却有 O(NM) 个数。
 
 ```python
-import torch
-print(torch.__version__)
-# torch 依赖 CUDA 动态库：libcudart、libcublas、自定义 .so 算子
+import numpy as np
+x = np.arange(6).reshape(2, 3)
+assert (x + np.array([10, 20, 30])).shape == (2, 3)
+assert (x.mean(axis=1, keepdims=True)).shape == (2, 1)
 ```
 
-常见问题：
+`keepdims=True` 保留被归约轴，方便后续与原数组广播。若误删了轴，形状偶然相等时甚至可能计算成功，却沿错误语义方向运算。
 
-1. **找不到 .so/.dll**：`PATH` / `LD_LIBRARY_PATH` / `CUDA_HOME` 没配好。
-2. **ABI 不匹配**：编译器、CUDA、Python 版本不一致导致 `undefined symbol`。
-3. **Windows/Linux 混用**：不能把 Linux 的 `.so` 丢到 Windows 上。
+`broadcast_to` 往往返回只读视图，多个逻辑位置可能对应同一存储；不能把它当作普通可独立修改的数组。计算成对相似度或距离时，应先估计输出与临时数组，再选择分块计算、矩阵乘法或专门算子。
 
-<font color=DeepSkyBlue>部署 AI 服务时，动态库版本矩阵（Python、CUDA、cuDNN、驱动、torch）是最常见的环境类故障源。</font>
+参考：[NumPy 广播规则](https://numpy.org/doc/stable/user/basics.broadcasting.html)。
 
+<div align="center">
 
-<h2 id="31.Python中的闭包是什么？在AI工程中有什么用？">31.Python中的闭包是什么？在AI工程中有什么用？</h2>
+![NumPy 从尾轴对齐的广播规则与输出形状](./imgs/broadcasting.png)
 
-闭包：内层函数引用了外层函数的变量，且外层函数已返回，内层函数仍「捕获」这些变量。
+</div>
+
+输入无需先显式平铺，不代表输出和中间量没有内存成本。图中的数字是形状示例，不是性能实测。
+
+<h2 id="q-023">面试问题：NumPy 布尔索引的形状、复制与赋值语义是什么？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="23.Python中布尔索引有哪些用法？"></a>
+
+布尔掩码逐位置决定哪些元素被选中，但它不是任意参与普通广播的数组。掩码匹配被索引的相应轴；同形状掩码通常把选中元素按遍历顺序收集为一维结果，低维掩码索引前部轴时，还会保留后续维度。
 
 ```python
-def make_multiplier(n):
-    def multiplier(x):
-        return x * n   # n 来自外层作用域
-    return multiplier
-
-double = make_multiplier(2)
-print(double(5))  # 10
-print(double.__closure__)  # 闭包单元
+import numpy as np
+x = np.arange(6).reshape(2, 3)
+assert x[x % 2 == 0].tolist() == [0, 2, 4]
+assert x[np.array([True, False])].shape == (1, 3)
 ```
 
-### 机制要点
+条件组合使用 `(x > low) & (x < high)`，并显式加括号；`and`、`or` 判断的是单个对象真值，不能代替逐元素逻辑。`~mask` 是逐元素取反。
 
-1. 捕获的是变量本身（cell），不是某一时刻的值拷贝（对可变对象尤其要注意共享）。
-2. `nonlocal` 可在内层修改外层绑定。
-3. 闭包是装饰器的底层结构。
+读取 `x[mask]` 属于高级索引，通常产生复制；但赋值 `x[mask] = value` 会写回被选中的位置。链式 `x[mask][0] = ...` 则可能只改了临时副本。高级索引出现重复索引时，累加也不能想当然，必要时使用 `np.add.at` 等具有明确定义的操作。
 
-### AI 工程用法
+掩码本身与选中结果也占用内存，大规模筛选应考虑分块处理。参考：[NumPy 索引](https://numpy.org/doc/stable/user/basics.indexing.html)。
 
-**1. 装饰器工厂**
+<h2 id="q-024">面试问题：逐元素运算、矩阵乘法与 einsum 怎样选择？如何保证数值稳定？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="24.Python中有哪些高级的逐元素矩阵级计算操作？"></a>
+
+逐元素运算独立处理对应位置，例如加偏置、掩码和激活；矩阵乘法沿约定轴进行求和收缩；`einsum` 用下标描述更一般的轴关系。先写清输入与输出形状，再选择表达方式，通常比先寻找某个“高级函数”更可靠。
+
+注意力中若 Q 的形状为 `(B, H, N, D)`，K 为 `(B, H, M, D)`，则 `Q @ K.swapaxes(-1, -2)` 得到 `(B, H, N, M)`。`*` 仅做逐元素相乘，不会自动完成最后一维的求和。
+
+softmax 应先减去所选轴的最大值，避免直接指数运算溢出：
+
+```math
+p_i = \frac{\exp(x_i-m)}{\sum_j\exp(x_j-m)},\qquad m=\max_j x_j.
+```
+
+这里 i、j 遍历同一归一化轴，减去共同常数不改变精确算术下的比例。配套[数组模块](codes/src/interview_python/arrays.py)对有限输入使用 float64，并保留归约轴，明确拒绝 NaN、无穷和空归约轴；带全屏蔽行的注意力还需单独定义结果，不能依赖 `-inf - (-inf)`。
+
+向量化减少解释器循环，却可能生成巨大临时数组。`einsum` 的收缩路径、内存布局和后端内核也影响性能，不能承诺它比 `matmul` 更快。优化应同时检查输出误差、峰值内存和实际吞吐。
+
+<h2 id="q-012">面试问题：提升 Python 性能的合理顺序是什么？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="12.有哪些提高python运行效率的方法?"></a>
+
+先定义指标与负载，再定位瓶颈。吞吐、单请求延迟、P99、峰值内存和冷启动是不同目标；把其中一个改善，可能让另一个变差。没有负载和硬件条件的“最快实现”无法指导工程选择。
+
+通常先减少工作量：避免重复加载模型、重复序列化、反复排序和无界缓存；再改算法与数据结构；随后优化数据布局、批处理和原生向量化；最后才考虑并行、编译和扩展。这样每一步都有明确机制，而不是依赖语法小技巧。
+
+例如保留少量最高分候选时，堆减少排序工作；若候选很少或 K 接近 N，Python 内建排序可能更快。配套[基准入口](codes/benchmarks/benchmark.py)比较相同契约下的实现，并保留原始轮次，避免只挑最佳一次。
+
+诊断时将 wall time 与 CPU time 分开。等待远程模型响应不适合靠 JIT 解决；数组复制过多不适合靠增加线程解决。采样分析器、`cProfile`、`tracemalloc` 和框架 profiler 分别观察不同层。最终还要重新验证输出误差、失败路径与资源使用，因为一个更快但错误或无界的实现没有交付价值。
+
+<h2 id="q-028">面试问题：Python 与 C++ 的差异，怎样落实到 AI 系统分工？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="28.Python与C++有哪些区别？"></a>
+
+Python 提供动态对象、丰富库和较低的实验组织成本；C++ 提供更直接的内存布局、资源生命周期与编译期控制。AI 系统常用 Python 组织数据和调用，用 C++、CUDA 等实现性能敏感部分，但这种分工来自任务特点，并非语言的绝对能力边界。
+
+例如 Python 调用一次矩阵乘法后，大部分时间可能在原生 BLAS 或 GPU 内核里；把外层 Python 文件翻译成 C++，不一定显著加速。若瓶颈是逐元素 Python 循环、对象分配或频繁跨语言调用，则更可能需要重构热路径。
+
+互操作还带来成本：类型转换、数据复制、GIL 管理、异常翻译、ABI 与打包。应尽量跨边界传递批量连续数据，并明确谁拥有内存、指针能存活多久、扩展是否释放 GIL。
+
+Python 的自动内存管理并不意味着所有资源都自动及时释放，C++ 也不等于到处手写 `malloc/free`，RAII 与标准容器是主要工程工具。比较语言时，应将开发效率、运行效率、故障边界与交付成本放在同一系统中分析。
+
+<h2 id="q-029">面试问题：理解 C 语言的内存模型，对 Python 工程有什么帮助？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="29.Python与C语言有哪些区别？"></a>
+
+Python 隐藏了很多底层细节，但数组、扩展模块和系统接口仍依赖内存布局。理解 C 的连续存储、指针、对齐与生命周期，有助于判断一次 reshape 是否共享数据、一次通道翻转为何产生负 stride，以及跨库调用为何需要复制。
+
+Python 列表通常保存对象引用，并不等价于一个连续的 C 数值数组；NumPy ndarray 则使用数据缓冲区、dtype、shape 和 strides 描述元素位置。相同 shape 的两个数组可能有不同步长，某个原生接口只接受连续布局时，仍需要整理数据。
+
+调用 C 还要处理边界：声明错误的 `ctypes` 参数类型、返回悬空指针或越界写入，都可能让进程崩溃，Python 异常机制无法替代原生内存安全。扩展应明确缓冲区所有权和释放方式，不能只“能导入就算完成”。
+
+性能优化可以逐层推进：先减少 Python 层工作，再使用成熟原生库，确有必要时才写扩展。C 知识的价值在于理解成本和约束，不在于把已经由高效内核完成的计算重新实现一遍。
+
+<h2 id="q-030">面试问题：Python 扩展涉及哪些静态库、动态库和 ABI 问题？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="30.在AI行业中，Python编程中的动态库和静态库的含义是什么？两者之间什么差异？"></a>
+
+静态库通常在链接阶段把需要的目标代码并入最终产物，动态库则在加载或运行阶段提供共享代码。Python 原生扩展本身常以 `.so`、`.pyd` 等模块形式出现，也可能进一步依赖 CUDA、数学库或系统运行库。
+
+“静态”不意味着完全自包含，产物仍可能依赖其他动态库；“动态库可以替换”也以 ABI 兼容为前提。函数签名、结构体布局、编译器运行库、架构和 Python ABI 发生变化，都可能造成导入失败或更隐蔽的运行错误。
+
+出现 `undefined symbol` 时，应确认实际加载了哪个文件，再核对构建与运行环境，不能一律通过追加 `LD_LIBRARY_PATH` 解决。macOS、Linux 和 Windows 的加载器规则不同；某个库文件存在，也不代表其间接依赖和架构都匹配。
+
+free-threaded Python 的扩展支持还需要区分构建 ABI 与线程安全声明。Python 3.15 稳定 ABI 的演进降低部分分发成本，却不会自动让旧扩展内部的共享全局状态安全。交付应验证目标平台 wheel、导入、核心调用和并发行为，不能只看包版本号。
+
+<h1 id="q-905">5.并行、异步与请求上下文</h1>
+
+<h2 id="q-013">面试问题：线程池、进程池与解释器池应按什么条件选择？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="13.线程池与进程池的区别是什么?"></a>
+
+三种池的主要差别在共享状态与并行边界。线程池共享同一进程和解释器中的对象，通信便宜，但同步责任重；进程池具有独立地址空间，适合纯 Python CPU 工作或更强故障隔离，但数据传输与启动成本较高；解释器池在同一进程中运行多个隔离的解释器，不能随意共享可变对象。
+
+常规有 GIL 的 CPython 中，线程池适合阻塞 I/O 和会释放 GIL 的原生计算；进程池适合粒度足够大的 CPU 任务。free-threaded 构建扩展了线程池的并行能力，但不会消除数据竞争和资源争用。
+
+任务粒度决定池是否值得使用：处理一个整数所花的时间可能远小于提交、序列化和调度成本。应尽量按批次提交，并控制在途任务数量。多个原生库自身也开线程时，外层再开大量 worker 还可能导致过度订阅。
+
+此外，`Future.cancel()` 主要取消尚未运行的任务；停止等待结果不等于底层工作已经停止。业务必须定义超时后的资源归属。Python 3.14+ 的 `InterpreterPoolExecutor` 另见[多解释器题](#q-043)，不能把它当作“无代价的进程池”。
+
+<h2 id="q-014">面试问题：multiprocessing 怎样组织进程、队列与退出流程？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="14.multiprocessing模块怎么使用?"></a>
+
+主进程负责创建 context、启动 worker、分发工作、收集结果和等待退出；worker 的入口应是可导入函数。使用 `spawn` 时，需要 `if __name__ == "__main__"` 防止导入入口再次启动进程。
+
+队列传递的通常是序列化后的对象，不是把普通列表变成跨进程共享内存。共享大数组可考虑共享内存或 mmap，但还需同步、生命周期和清理协议。`Manager` 提供代理访问，方便但每次操作可能涉及 IPC；`shared[key] += 1` 这样的复合操作仍不自动原子。
+
+不要用 `Queue.empty()` 作为同步依据：检查完是否为空后，其他进程可能马上改变队列。应使用阻塞 `get`、超时、明确计数或结束消息。普通 `multiprocessing.Queue` 不提供 `task_done()`，需要相应语义时使用 `JoinableQueue`。
+
+结果较大时，先 `join` 生产者再读取队列可能让生产者卡在管道写入，主进程则一直等它退出。应持续消费输出，再等待进程结束，并检查 `exitcode`。这些生命周期问题，比启动几个 `Process` 更值得练习。简化而可运行的进程池版见[processes.py](codes/src/interview_python/processes.py)。
+
+<h2 id="q-015">面试问题：ProcessPoolExecutor 的 map、submit 与 buffersize 怎样使用？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="15.ProcessPoolExecutor怎么使用?"></a>
+
+`submit` 为单次调用返回 `Future`，配合 `as_completed` 可以按完成顺序处理结果；`map` 更像批量映射，结果按输入顺序产出，因此前面的慢任务会阻挡后面已完成结果的交付。
+
+Python 3.14 起，`Executor.map(..., buffersize=n)` 可以限制尚未产出结果的已提交工作，缓冲满时暂停继续消费输入。旧版本以及 `buffersize=None` 的行为不能仅因“返回迭代器”就推断提交也是有界的。
+
+`ProcessPoolExecutor` 的 `chunksize` 把输入分组交给进程，减少序列化和调度次数，但可能加剧负载不均；线程池和解释器池不靠这个参数分块。组合 `chunksize` 与 `buffersize` 时，应估算的是块与数据体积，而不是只数 Python 参数个数。
+
+工作函数与参数必须适合进程序列化，局部 lambda、打开的连接和活 GPU 上下文通常不适合直接传入。使用上下文管理器能在退出时管理池，但运行中的任务可能仍需等待。不要让池中的任务等待同一池里尚未获得 worker 的另一个任务，这可能造成死锁。
+
+参考：[concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html)。
+
+<h2 id="q-022">面试问题：async def 创建了什么？await 是否一定让出执行权？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="22.Python中使用async-def定义函数有什么作用？"></a>
+
+不含 `yield` 的 `async def` 定义协程函数，调用后得到协程对象；只有被 `await`、交给任务或事件循环执行后，函数体才开始运行。含有 `yield` 的 `async def` 则定义异步生成器，需要 `async for` 等方式消费。
+
+`await` 等待可等待对象完成，并可能在其未就绪时让出执行权。如果等待的对象立即完成，就不一定产生实际调度切换。因此在协程里写一个没有真正挂起点的长循环，仍会阻塞事件循环。
+
+`asyncio.create_task` 把协程纳入调度，也引入独立生命周期。创建任务后不保存、不等待、不处理异常，会让后台失败和退出行为难以控制；关联任务优先放入 `TaskGroup`。
+
+异步语法不会自动把同步 SDK、磁盘操作或 GPU 推理变成非阻塞调用。同步 I/O 可在合适条件下交给线程，CPU 工作可使用进程、原生内核或其他并行方式。等待远程结果时还需截止时间与取消协议，不能用一个 `async` 关键字代替整个并发设计。
+
+<h2 id="q-034">面试问题：如何为 Agent 设计 asyncio 调用链？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="34.Python协程asyncio和异步IO在AI-Agent中如何使用"></a>
+<a id="34.Python协程、asyncio和异步IO在AI Agent中如何使用？"></a>
+
+Agent 往往需要同时等待检索、模型 API 和工具结果。asyncio 能让这些等待相互重叠，但每个任务都要有明确的拥有者、截止时间和输出去向。先明确哪些步骤相互独立，再决定并发范围。
+
+例如两个独立检索源可以放在同一 `TaskGroup` 中；必须依赖检索结果的总结步骤应在它们结束后执行。如果一个检索失败仍允许降级，应在该子任务内部把“可接受失败”转换为明确的结果类型，而不是让所有异常都被吞掉。
+
+阻塞 SDK 不能直接放进 `async def` 后就认为非阻塞。可以使用异步 SDK，或在合适条件下通过 `to_thread` 调用同步 I/O；CPU 密集工作要另行规划并行边界。同步函数被取消等待后，线程中的工作可能继续运行。
+
+最后要控制 fan-out。为所有文档立即创建任务，再用 Semaphore 限制请求，只限制了同时调用数，并没有限制任务对象数量。对于长数据流，使用固定 worker 和有界队列更容易控制内存。配套[流水线实现](codes/src/interview_python/pipeline.py)同时限制输入与结果积压，失败时由 TaskGroup 负责取消同组任务。
+
+<h2 id="q-040">面试问题：TaskGroup 与 gather 的失败传播有什么差别？ExceptionGroup 怎样处理？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+`TaskGroup` 为一组相关任务建立共同生命周期：退出上下文前等待子任务结束；某个子任务出现普通未处理异常时，取消同组其他任务，等待其清理，再传播聚合异常。它适合“这些子任务共同组成一个操作”的场景。
+
+`gather` 默认将首个异常传播给等待者，但其他任务不会因此自动全部取消；`return_exceptions=True` 会把异常作为结果收集。选择 gather 时，应自行定义剩余任务的处置方式，不能以为收到一个异常就代表整批工作已经停止。
+
+Python 3.11 的 `ExceptionGroup` 表达多个并发失败，`except*` 可以按异常类型处理其中的子集。它不是普通 `except` 的字符串替代：异常分组保留并行结构，未处理部分会继续传播。TaskGroup 对取消、`KeyboardInterrupt` 和 `SystemExit` 还存在专门规则。
 
 ```python
-def retry(times: int):
-    def deco(fn):
-        def wrapper(*a, **k):
-            for _ in range(times):
-                try:
-                    return fn(*a, **k)
-                except Exception:
-                    last = True
-            raise RuntimeError("failed")
-        return wrapper
-    return deco
+async with asyncio.TaskGroup() as group:
+    left = group.create_task(fetch_left())
+    right = group.create_task(fetch_right())
+# 正常走到这里时，两项都已完成；结果仍需按接口校验。
 ```
 
-**2. 配置偏函数 / 绑定客户端**
+示意中的函数由业务实现，完整可运行版本见[双队列流水线](codes/src/interview_python/pipeline.py)。取消不能撤销已经提交的远程写入；需要部分成功策略时，应将预期失败转为显式结果，而不是不加区分地吞掉异常。
+
+参考：[asyncio TaskGroup](https://docs.python.org/3/library/asyncio-task.html#task-groups)。
+
+<h2 id="q-041">面试问题：取消、超时与总截止时间为什么必须分开设计？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+超时表示等待预算耗尽，取消是向任务发出停止请求，总截止时间则约束整条操作链还能使用多少时间。给每次重试单独设置 10 秒，三次尝试加排队与退避，可能远超用户允许的 10 秒。
+
+应使用单调时钟建立绝对 deadline，把排队、调用、退避和后续步骤放进同一预算。配套[retry_async](codes/src/interview_python/retries.py)使用 `asyncio.timeout_at`，等待信号量也计入预算，退避期间不占用调用许可。
+
+取消是合作式的。任务在合适挂起点接收 `CancelledError`，应清理资源后继续抛出；`finally` 清理可能增加实际退出时间。阻塞事件循环的同步代码不会因为设置了 async 超时就被准时打断。`to_thread` 的等待被取消后，已经运行的线程函数也可能继续执行。
+
+远程操作更有独立生命周期。HTTP 超时不证明服务端没有执行，支付、生成图片或写库等操作需要幂等键、任务 ID 查询或补偿机制。`shield` 可以改变局部取消传播，但不会凭空建立持久后台任务系统。设计时应明确谁负责等待、谁拥有结果、谁承担最终清理。
+
+<h2 id="q-042">面试问题：free-threaded Python 中，容器安全与复合操作安全有什么区别？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+free-threaded CPython 让多个线程有机会并行执行 Python 代码。内建容器的内部同步帮助维持实现层面的内存安全，但不能把多个操作合并成业务事务。“读余额—校验—扣减”“查缓存—构造—写入”仍可能被其他线程插入。
+
+例如两个线程同时发现某键缺失，都创建了昂贵模型，再分别写入缓存。字典没有损坏，业务仍可能重复分配显存。需要同一锁保护整个检查与发布过程，或由单一 worker 负责资源创建；不能只锁最后一次赋值。
+
+还应审查第三方扩展、全局随机状态、迭代器共享与回调。部分扩展未声明支持 free-threading 时可能重新启用 GIL，因此应记录构建标志与当前运行状态。无 GIL 也可能增加单线程成本和内存占用，多核加速需要实际测量。
+
+配套[现代并发示例](codes/examples/modern314/features.py)用锁保护计数，并输出构建和 GIL 状态。这个测试证明受控计数契约成立，没有把某次偶然未出现竞态的运行当作无锁正确性证明。
+
+参考：[Python free-threading HOWTO](https://docs.python.org/3/howto/free-threading-python.html)。
+
+<h2 id="q-043">面试问题：多解释器与 InterpreterPoolExecutor 提供了怎样的隔离？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+Python 3.14 的 `InterpreterPoolExecutor` 在不同线程中使用独立解释器。每个解释器具有自己的运行状态和模块对象，在常规构建下可凭各自的 GIL 获得多核执行机会。它提供了线程池和进程池之外的一种并行组织方式。
+
+隔离意味着同名模块在两个解释器中不自动共享可变全局变量。任务函数、参数和返回值通常需要序列化传递；部分不可变对象和专门机制可以共享，但不能直接把任意模型、连接或列表当作通用共享对象。扩展模块也需要适合多解释器运行。
+
+它仍处于同一进程，因此不具备进程级内存与崩溃隔离，原生扩展错误可能影响整个进程。模块重复初始化和数据复制还会增加开销；细碎任务可能被调度成本淹没。
+
+适用判断应同时看任务粒度、共享需求、扩展支持与故障隔离要求。配套[示例](codes/examples/modern314/features.py)将可导入的纯函数发送到两个解释器中，并验证结果；这不等于证明任意 AI 框架都可以直接迁移到解释器池。
+
+参考：[解释器池](https://docs.python.org/3/library/concurrent.futures.html#interpreterpoolexecutor)、[多解释器接口](https://docs.python.org/3/library/concurrent.interpreters.html)。
+
+<h2 id="q-044">面试问题：contextvars 如何隔离异步请求上下文？有哪些共享陷阱？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+同一线程里的多个异步任务会交错执行，线程局部变量不能自然区分这些请求。`ContextVar` 将值绑定到当前上下文，使请求 ID、追踪信息等能够跨异步调用传递，同时避免不同任务相互覆盖绑定。
+
+设置后应保留 token，并在 `finally` 中重置，避免在复用的执行路径中留下状态。新任务通常复制创建时的上下文；`asyncio.to_thread` 会传播当前上下文，但其他线程池接口的传播行为不能直接类推。
 
 ```python
-def make_client(base_url: str, api_key: str):
-    session = httpx.Client(base_url=base_url, headers={"Authorization": f"Bearer {api_key}"})
-    def chat(messages):
-        return session.post("/chat", json={"messages": messages})
-    return chat
+token = request_id.set("request-42")
+try:
+    await handle_request()
+finally:
+    request_id.reset(token)
 ```
 
-**3. 回调与钩子**
+这里的 `request_id` 与处理函数由应用定义，完整隔离测试见[异步测试](codes/tests/test_async.py)。复制上下文并不是深复制其中的对象：如果值是同一个可变字典，多个上下文仍可能修改同一字典。优先保存不可变 ID 或轻量不可变记录，不要把 ContextVar 当作自动隔离的任意对象仓库。
 
-```python
-def on_epoch(epoch: int):
-    def hook(state):
-        if state["val_loss"] < best[0]:
-            best[0] = state["val_loss"]
-            save(state)
-    return hook
-```
-
-### 坑
-
-```python
-funcs = []
-for i in range(3):
-    funcs.append(lambda: i)  # 全部捕获同一 i
-
-print([f() for f in funcs])  # [3, 3, 3]
-
-# 修复：默认参数绑定
-funcs = [lambda i=i: i for i in range(3)]
-```
-
-<font color=DeepSkyBlue>闭包用好了能写出很干净的可配置组件；用不好会造成意外的大对象捕获和延迟绑定 bug。</font>
-
-
-<h2 id="32.Python中的元类metaclass是什么？">32.Python中的元类metaclass是什么？</h2>
-
-元类是「类的类」。普通对象由类创建，类本身由元类创建。默认元类是 `type`。
-
-```python
-class Foo:
-    pass
-
-print(type(Foo))  # <class 'type'>
-```
-
-`type(name, bases, dict)` 可动态建类：
-
-```python
-def speak(self):
-    return "hi"
-
-Bar = type("Bar", (), {"speak": speak})
-print(Bar().speak())
-```
-
-### 自定义元类
-
-```python
-class RegistryMeta(type):
-    registry: dict = {}
-
-    def __new__(mcs, name, bases, ns):
-        cls = super().__new__(mcs, name, bases, ns)
-        if name != "BaseTool":
-            RegistryMeta.registry[name] = cls
-        return cls
-
-class BaseTool(metaclass=RegistryMeta):
-    pass
-
-class SearchTool(BaseTool):
-    def run(self, q: str):
-        return f"search {q}"
-
-print(RegistryMeta.registry.keys())
-```
-
-### 一线何时用元类？
-
-多数场景用装饰器/`__init_subclass__` 就够了：
-
-```python
-class BaseTool:
-    _registry = {}
-
-    def __init_subclass__(cls, **kwargs):
-        super().__init_subclass__(**kwargs)
-        BaseTool._registry[cls.__name__] = cls
-```
-
-真正用元类的场合：
-
-1. ORM/校验框架在类创建时注入字段（pydantic 内部）。
-2. 强制子类实现接口、自动注册插件。
-3. 拦截类创建过程做审计/约束。
-
-<font color=DeepSkyBlue>原则：能不用元类就不用；它是框架作者工具，不是业务代码首选。</font>
-
-
-<h2 id="33.Python中的上下文管理器with和__enter__/__exit__有什么价值？">33.Python中的上下文管理器with和__enter__/__exit__有什么价值？</h2>
-
-上下文管理器保证「进入时获取资源，退出时必定释放」，即使发生异常。
-
-### 协议
-
-```python
-class Managed:
-    def __enter__(self):
-        print("enter")
-        return self
-
-    def __exit__(self, exc_type, exc, tb):
-        print("exit", exc_type)
-        return False  # 不吞异常
-
-with Managed() as m:
-    print("body")
-```
-
-### contextlib 更简洁
-
-```python
-from contextlib import contextmanager
-
-@contextmanager
-def timer(tag: str):
-    t0 = time.perf_counter()
-    try:
-        yield
-    finally:
-        print(tag, time.perf_counter() - t0)
-
-with timer("infer"):
-    model(x)
-```
-
-### AI 工程中的高价值用法
-
-**1. GPU/设备上下文**
-
-```python
-import torch
-
-with torch.no_grad():
-    out = model(x)
-
-with torch.autocast("cuda", dtype=torch.float16):
-    out = model(x)
-```
-
-**2. 分布式与并行**
-
-```python
-with torch.device("cuda:0"):
-    w = torch.randn(1024, 1024)
-
-# 多卡
-from accelerate import Accelerator
-accelerator = Accelerator()
-model, loader = accelerator.prepare(model, loader)
-```
-
-**3. 连接/会话/锁**
-
-```python
-with engine.begin() as conn:      # SQLAlchemy 事务
-    conn.execute(stmt)
-
-with lock, cache_slot as slot:    # 资源槽
-    ...
-```
-
-**4. 临时配置/环境变量**
-
-```python
-from contextlib import contextmanager
-
-@contextmanager
-def temp_seed(seed: int):
-    state = torch.random.get_rng_state()
-    torch.manual_seed(seed)
-    try:
-        yield
-    finally:
-        torch.random.set_rng_state(state)
-```
-
-### 价值总结
-
-1. 异常安全的资源释放（RAII 风格）。
-2. 代码作用域清晰，减少「忘记 close」类 bug。
-3. 可组合：`with A() as a, B() as b:`。
-
-
-<h2 id="34.Python协程、asyncio和异步IO在AI Agent中如何使用？">34.Python协程、asyncio和异步IO在AI Agent中如何使用？</h2>
-
-AI Agent 的主循环几乎全是 I/O：调 LLM、查工具、读写检索库、等待人工确认。`asyncio` 是一线最主流的并发骨架。
-
-### 为什么 Agent 需要异步
-
-1. 一次用户请求可能触发多次模型调用 + 多个工具调用。
-2. 工具耗时不可控（搜索、代码执行、文件读写）。
-3. 需要超时、取消、重试、并行 fan-out。
-
-### 典型 Agent 异步骨架
-
-```python
-import asyncio
-from dataclasses import dataclass
-
-@dataclass
-class ToolResult:
-    name: str
-    ok: bool
-    data: str
-
-async def call_llm(messages: list[dict]) -> dict:
-    ...
-
-async def run_tool(name: str, args: dict) -> ToolResult:
-    await asyncio.sleep(0.1)  # 模拟 I/O
-    return ToolResult(name, True, "ok")
-
-async def agent_loop(user_input: str, max_steps: int = 8):
-    messages = [{"role": "user", "content": user_input}]
-    for _ in range(max_steps):
-        action = await call_llm(messages)
-        if action.get("type") == "final":
-            return action["content"]
-
-        # 并行执行工具
-        tasks = [
-            asyncio.wait_for(run_tool(t["name"], t["args"]), timeout=30)
-            for t in action.get("tools", [])
-        ]
-        results = await asyncio.gather(*tasks, return_exceptions=True)
-        messages.append({
-            "role": "tool",
-            "content": [
-                r if isinstance(r, ToolResult) else ToolResult("error", False, str(r))
-                for r in results
-            ],
-        })
-    return "max steps exceeded"
-
-# asyncio.run(agent_loop("查一下今天的新闻并总结"))
-```
-
-### 关键原语
-
-| 原语 | 用途 |
-|------|------|
-| `asyncio.gather` | 并行一组协程 |
-| `asyncio.wait_for` | 超时 |
-| `asyncio.Semaphore` | 并发限流 |
-| `asyncio.Queue` | 生产者消费者流水线 |
-| `asyncio.TaskGroup`（3.11+） | 结构化并发 |
-| `loop.run_in_executor` | 把同步/CPU 任务丢线程/进程池 |
-
-### 与同步 SDK 混用
-
-```python
-# 第三方只有同步客户端时
-result = await asyncio.to_thread(sync_client.chat, messages)
-```
-
-### 工程注意
-
-1. 异步函数内部不要再调会阻塞事件循环的同步重接口。
-2. 取消要传播：`except asyncio.CancelledError` 时清理资源后 re-raise。
-3. 生产服务用 FastAPI/Starlette，天然 async；WSGI 同步服务需线程池。
-
-
-<h2 id="35.Python设计模式在AI Agent系统中如何落地？">35.Python设计模式在AI Agent系统中如何落地？</h2>
-
-Agent 系统是设计模式最能体现价值的地方之一。
-
-### 1. 策略：不同的规划/工具选择策略
-
-```python
-class Planner:
-    def plan(self, state) -> list[dict]:
-        raise NotImplementedError
-
-class ReActPlanner(Planner):
-    def plan(self, state):
-        return [{"tool": "search", "args": {"q": state["query"]}}]
-
-class OneShotPlanner(Planner):
-    def plan(self, state):
-        return [{"tool": "final", "args": {"content": state["query"]}}]
-
-class Agent:
-    def __init__(self, planner: Planner):
-        self.planner = planner
-
-    def step(self, state):
-        return self.planner.plan(state)
-```
-
-### 2. 观察者：轨迹与监控
-
-```python
-class Tracer:
-    def __init__(self):
-        self.events = []
-    def on(self, event: str, payload: dict):
-        self.events.append((event, payload))
-
-agent_tracer = Tracer()
-# 每个 step/tool_call/llm_request 都 emit，便于回放与评测
-```
-
-### 3. 责任链：中间件（鉴权、脱敏、限流、审计）
-
-```python
-class Middleware:
-    async def __call__(self, request, call_next):
-        raise NotImplementedError
-
-class RateLimit(Middleware):
-    def __init__(self, rpm: int):
-        self.sem = asyncio.Semaphore(rpm)
-    async def __call__(self, request, call_next):
-        async with self.sem:
-            return await call_next(request)
-```
-
-### 4. 备忘录：会话状态快照
-
-```python
-@dataclass
-class AgentState:
-    messages: list
-    scratchpad: dict
-
-    def snapshot(self):
-        return copy.deepcopy(self)
-
-    def restore(self, snap):
-        self.messages = snap.messages
-        self.scratchpad = snap.scratchpad
-```
-
-### 5. 代理：工具网关
-
-```python
-class ToolGateway:
-    def __init__(self, tools: dict, policy):
-        self.tools = tools
-        self.policy = policy
-
-    async def invoke(self, name, args):
-        if not self.policy.allow(name, args):
-            raise PermissionError(name)
-        return await self.tools[name](**args)
-```
-
-### 6. 工厂：按配置构建 Agent 拓扑
-
-```python
-def build_agent(cfg: dict):
-    planner = ReActPlanner() if cfg["mode"] == "react" else OneShotPlanner()
-    tools = load_tools(cfg["tools"])
-    return Agent(planner=planner, tools=ToolGateway(tools, DefaultPolicy()))
-```
-
-<font color=DeepSkyBlue>落地原则：模式服务于可替换、可观测、可测试；不要为了「用了模式」而过度抽象。</font>
-
-
-<h2 id="36.Python对象池、连接池和模型池在AI服务中有什么区别？">36.Python对象池、连接池和模型池在AI服务中有什么区别？</h2>
-
-三者都是「复用昂贵资源」，但池化的对象不同。
-
-### 对象池（Object Pool）
-
-- **池化对象**：任意创建成本高的对象（解析器、tokenizer、临时大缓冲）。
-- **目标**：降低反复构造/析构开销。
-- **注意**：对象重置逻辑必须正确，否则串状态。
-
-```python
-import queue
-
-class ObjectPool:
-    def __init__(self, factory, size: int):
-        self.q = queue.Queue()
-        for _ in range(size):
-            self.q.put(factory())
-
-    def acquire(self):
-        return self.q.get()
-
-    def release(self, obj):
-        self.q.put(obj)
-```
-
-### 连接池（Connection Pool）
-
-- **池化对象**：数据库/Redis/HTTP 连接。
-- **目标**：复用 TCP/TLS 握手，控并发。
-- **常见实现**：SQLAlchemy engine、`asyncpg` pool、`httpx` 连接池、Redis client。
-
-```python
-# SQLAlchemy
-engine = create_engine(url, pool_size=10, max_overflow=20, pool_pre_ping=True)
-
-# asyncpg
-pool = await asyncpg.create_pool(dsn, min_size=5, max_size=20)
-```
-
-### 模型池（Model Pool）
-
-- **池化对象**：已加载权重的模型实例/推理进程（GPU 上尤其关键）。
-- **目标**：避免每次请求 `load_state_dict`；多实例吃满多卡；隔离显存。
-- **形态**：
-  1. 进程内单例 + 批处理（单卡服务）
-  2. 多进程/多实例（每进程一张卡）
-  3. 外部推理服务（vLLM/Triton/TGI）当远程池
-
-```python
-class ModelPool:
-    def __init__(self, devices: list[str], factory):
-        self.devices = devices
-        self.factory = factory
-        self._models = {}
-        self._lock = asyncio.Lock()
-
-    async def get(self, device: str):
-        async with self._lock:
-            if device not in self._models:
-                self._models[device] = self.factory(device)
-            return self._models[device]
-```
-
-### 对比
-
-| | 对象池 | 连接池 | 模型池 |
-|--|--------|--------|--------|
-| 资源成本 | 中 | 中（网络） | 极高（权重/显存） |
-| 典型问题 | 状态污染 | 连接失效/超时 | 显存碎片、OOM、多卡调度 |
-| 归还语义 | reset | 保活/校验 | 常不归还，而是请求级借用 |
-| 是否跨进程 | 常进程内 | 可 | 常多进程/独立服务 |
-
-<font color=DeepSkyBlue>生产建议：模型推理不要写在请求路径里现载；要么进程内预热单例，要么下沉到 vLLM/Triton 这类专用服务。</font>
-
-
-<h2 id="37.Python中如何设计插件化工具注册机制？">37.Python中如何设计插件化工具注册机制？</h2>
-
-Agent/RAG/评测框架几乎都需要「可插拔工具」。目标：新增工具不改核心调度代码。
-
-### 1. 装饰器注册（最常用）
-
-```python
-# registry.py
-_TOOL_REGISTRY: dict[str, dict] = {}
-
-def register_tool(name: str | None = None, description: str = "", schema: dict | None = None):
-    def deco(fn):
-        key = name or fn.__name__
-        _TOOL_REGISTRY[key] = {
-            "fn": fn,
-            "description": description or (fn.__doc__ or "").strip(),
-            "schema": schema or {},
-        }
-        return fn
-    return deco
-
-def get_tool(name: str):
-    return _TOOL_REGISTRY[name]
-
-def list_tools():
-    return [
-        {"name": k, "description": v["description"], "schema": v["schema"]}
-        for k, v in _TOOL_REGISTRY.items()
-    ]
-```
-
-```python
-# tools/search.py
-from registry import register_tool
-
-@register_tool(
-    name="web_search",
-    description="Search the web",
-    schema={
-        "type": "object",
-        "properties": {"query": {"type": "string"}},
-        "required": ["query"],
-    },
-)
-async def web_search(query: str) -> str:
-    return f"results for {query}"
-```
-
-### 2. 入口点自动发现（pkgutil / importlib）
-
-```python
-import importlib, pkgutil
-
-def autodiscover(package_name: str = "app.tools"):
-    pkg = importlib.import_module(package_name)
-    for _, mod_name, _ in pkgutil.iter_modules(pkg.__path__):
-        importlib.import_module(f"{package_name}.{mod_name}")
-    # import 时装饰器已注册
-```
-
-### 3. 基于 ABC / Protocol 的插件类
-
-```python
-from typing import Protocol
-
-class Tool(Protocol):
-    name: str
-    async def run(self, **kwargs) -> str: ...
-
-class EchoTool:
-    name = "echo"
-    async def run(self, text: str) -> str:
-        return text
-```
-
-### 4. 执行器与安全边界
-
-```python
-import asyncio
-
-async def invoke_tool(call: dict) -> str:
-    tool = get_tool(call["name"])
-    try:
-        result = await asyncio.wait_for(tool["fn"](**call["args"]), timeout=30)
-        return str(result)
-    except asyncio.TimeoutError:
-        return f"tool {call['name']} timeout"
-    except Exception as e:
-        return f"tool {call['name']} failed: {e}"
-```
-
-### 5. 工程增强
-
-1. **JSON Schema 自动生成**：从函数签名 + type hints 推导，供 LLM function calling。
-2. **权限与配额**：注册时声明 `requires=["network"]`，运行时校验。
-3. **版本与冲突**：同名工具注册时报错或覆盖策略可配置。
-4. **热加载**：开发期 `importlib.reload`，生产用独立 worker 进程更新。
-5. **测试**：每个工具提供 `dry_run` 或 Fake，避免单测打真外部服务。
-
-### 一个更完整的最小闭环
-
-```python
-# __init__.py of tools package
-autodiscover("app.tools")
-
-TOOLS = list_tools()  # 交给 LLM 的 tool schema 列表
-
-async def agent_step(user_msg: str, tool_calls: list[dict]):
-    outputs = await asyncio.gather(*(invoke_tool(c) for c in tool_calls))
-    return outputs
-```
-
-<font color=DeepSkyBlue>总结：装饰器注册 + 自动发现 + 统一 invoke 超时/错误处理，是当前一线 Agent 工具系统的标准骨架；Schema 从类型注解推导，可显著减少手写错误。</font>
+它也不替代跨进程传播。任务进入消息队列或外部服务时，应把必要追踪字段显式写入协议，再在接收端建立上下文。

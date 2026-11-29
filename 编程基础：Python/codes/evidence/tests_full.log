@@ -1,0 +1,48 @@
+test_exactly_once_and_concurrency (test_async.PipelineTests.test_exactly_once_and_concurrency) ... ok
+test_failure_cancels_siblings (test_async.PipelineTests.test_failure_cancels_siblings) ... ok
+test_outer_cancellation_cleans_up (test_async.PipelineTests.test_outer_cancellation_cleans_up) ... ok
+test_sink_failure_and_empty_source (test_async.PipelineTests.test_sink_failure_and_empty_source) ... ok
+test_slow_sink_backpressures_source (test_async.PipelineTests.test_slow_sink_backpressures_source) ... ok
+test_registration_validation_and_freeze (test_async.RegistryAndContextTests.test_registration_validation_and_freeze) ... ok
+test_request_context_isolation_and_reset (test_async.RegistryAndContextTests.test_request_context_isolation_and_reset) ... ok
+test_backoff_releases_permit (test_async.RetryTests.test_backoff_releases_permit) ... ok
+test_bad_policy (test_async.RetryTests.test_bad_policy) ... ok
+test_deadline_includes_waiting_for_permit (test_async.RetryTests.test_deadline_includes_waiting_for_permit) ... ok
+test_no_retry_permission (test_async.RetryTests.test_no_retry_permission) ... ok
+test_permanent_failure_is_not_retried (test_async.RetryTests.test_permanent_failure_is_not_retried) ... ok
+test_retry_then_success (test_async.RetryTests.test_retry_then_success) ... ok
+test_replace_failure_removes_temporary (test_core.AtomicFileTests.test_replace_failure_removes_temporary) ... ok
+test_serialization_failure_preserves_old (test_core.AtomicFileTests.test_serialization_failure_preserves_old) ... ok
+test_success_roundtrip (test_core.AtomicFileTests.test_success_roundtrip) ... ok
+test_batches_and_chunks (test_core.RecordTests.test_batches_and_chunks) ... ok
+test_invalid_utf8 (test_core.RecordTests.test_invalid_utf8) ... ok
+test_json_rejections (test_core.RecordTests.test_json_rejections) ... ok
+test_jsonl_byte_limit_and_line_context (test_core.RecordTests.test_jsonl_byte_limit_and_line_context) ... ok
+test_jsonl_unicode_blank_and_final_line (test_core.RecordTests.test_jsonl_unicode_blank_and_final_line) ... ok
+test_all_k_against_sort (test_core.TopKTests.test_all_k_against_sort) ... ok
+test_one_score_per_item (test_core.TopKTests.test_one_score_per_item) ... ok
+test_reject_invalid (test_core.TopKTests.test_reject_invalid) ... ok
+test_ties_unorderable_records (test_core.TopKTests.test_ties_unorderable_records) ... ok
+test_zero_does_not_consume (test_core.TopKTests.test_zero_does_not_consume) ... ok
+test_svg_png_and_mesh_roundtrip (test_optional.AssetTests.test_svg_png_and_mesh_roundtrip) ... ok
+test_synthetic_psd_layer_export (test_optional.AssetTests.test_synthetic_psd_layer_export) ... ok
+test_binding_rollback_and_chunks (test_optional.DatabaseTests.test_binding_rollback_and_chunks) ... ok
+test_blocked_top1_ties_and_boundaries (test_optional.NumericalImageTests.test_blocked_top1_ties_and_boundaries) ... ok
+test_conversion_rejects_invalid_contract (test_optional.NumericalImageTests.test_conversion_rejects_invalid_contract) ... ok
+test_mmap_matches_reference (test_optional.NumericalImageTests.test_mmap_matches_reference) ... ok
+test_palette_alpha_and_grayscale (test_optional.NumericalImageTests.test_palette_alpha_and_grayscale) ... ok
+test_rgba_roundtrip_and_transparency (test_optional.NumericalImageTests.test_rgba_roundtrip_and_transparency) ... ok
+test_softmax_stability_and_axis (test_optional.NumericalImageTests.test_softmax_stability_and_axis) ... ok
+test_flask_request_contract (test_optional.ServiceTests.test_flask_request_contract) ... ok
+test_prediction_validation_and_lifespan (test_optional.ServiceTests.test_prediction_validation_and_lifespan) ... ok
+test_sse_frames_and_escaping (test_optional.ServiceTests.test_sse_frames_and_escaping) ... ok
+test_strict_pydantic (test_optional.ServiceTests.test_strict_pydantic) ... ok
+test_local_interface_and_validation (test_ui.GradioTests.test_local_interface_and_validation) ... Executing <Task finished name='Task-112' coro=<GradioTests.test_local_interface_and_validation() done, defined at /Users/rocky/Desktop/AIGC技术知识/codex_workspace/python_20261128/staged/codes/tests/test_ui.py:11> result=None created at /opt/anaconda3/envs/codex-docx/lib/python3.11/asyncio/runners.py:100> took 4.515 seconds
+ok
+test_form_submission_and_session_state (test_ui.StreamlitTests.test_form_submission_and_session_state) ... 2026-11-28 22:50:44.826 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 13.277s
+
+OK

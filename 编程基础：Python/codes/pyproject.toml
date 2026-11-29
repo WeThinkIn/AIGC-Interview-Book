@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aigc-interview-python"
+version = "0.1.0"
+description = "Runnable, bounded Python examples for the AIGC Interview Book"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["numpy>=1.26", "Pillow>=11"]
+service = ["fastapi>=0.115", "pydantic>=2.10", "httpx>=0.28", "flask>=3.1", "loguru>=0.7"]
+data = ["numpy>=1.26", "pandas>=2.2", "sqlalchemy>=2.0", "pymysql>=1.1", "redis>=5"]
+assets = ["psd-tools>=1.10", "cairosvg>=2.7", "trimesh>=4.5"]
+ui = ["gradio>=5", "streamlit>=1.40"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 96
+extend-exclude = ["examples/modern314", "examples/modern315"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
