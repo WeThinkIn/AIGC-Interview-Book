@@ -1,1278 +1,1191 @@
 # DeepSeek高频面试题
 
-> 用于持续沉淀 DeepSeek、推理模型、MoE、强化学习、代码/数学能力、训练与推理优化相关面试题。
+[公司与知识目录](Knowledge/README.md)
 
-## 待补充方向
+按知识点组织问答，同一主题的不同问法合并讲解。先理解机制、例子和适用条件，再用自己的项目经历补充取舍与结果。题面来自具体面经记录，不能据此预测公司的固定题库。
 
-本文件作为该公司面试题的持续更新入口。后续可按照“岗位/面试轮次/问题/答案/手撕代码/复盘要点”的格式补充内容。
-
-建议优先补充以下方向：
-
-- 大模型、AIGC、多模态、Agent 或推荐搜索相关岗位面经。
-- 公司核心业务场景中的算法工程问题。
-- 高频手撕代码、系统设计、训练/推理/部署工程题。
+资料核验截至 2026 年 12 月 1 日；难度与频率用于安排复习，不代表统计命中率。
 
 ## 目录
 
-- [2026-11-22_DeepSeek大模型算法岗Agent Harness二面面经](#deepseek-agent-harness-20261122-a21e7f5f)
+- [1. 大模型原理、训练与对齐](#topic-llm)
+  - [Self-Attention 怎样计算，Q、K、V 和多头各自负责什么？](#q-attention)
+  - [MoE Router 如何训练，负载均衡损失太强会发生什么？](#q-moe-routing)
+  - [Expert Parallel 的 All-to-All 通信量怎样估算？](#q-moe-communication)
+  - [线上 good case 与 bad case 怎样回流，如何避免把回归集当独立测试集？](#q-feedback-data)
+  - [交互轨迹怎样用于 SFT、偏好优化与强化学习，如何避免错误信用分配？](#q-agent-training-loop)
+  - [DPO 如何从 KL 约束目标推导出来，完整训练流程与梯度是什么？](#q-dpo-derivation)
+- [2. 多模态与具身智能](#topic-multimodal)
+  - [点、框和掩码怎样成为多模态推理的中间表示，如何进行数学建模？](#q-visual-primitives)
+- [3. AI Agent 架构、执行与记忆](#topic-agent)
+  - [怎样讲清 Agent 从用户输入到最终结果的分层架构与接口？](#q-agent-architecture)
+  - [ReAct、Plan-and-Execute 与层级规划怎样取舍，50 步任务如何防止错误累积？](#q-react-plan)
+  - [多 Agent 怎样拆任务、传结果和处理冲突，什么时候值得并行？](#q-multi-agent)
+  - [模型变强以后，Agent 系统哪些部分可以简化，哪些约束仍需保留？](#q-model-improvement)
+  - [多人使用的 Agent 平台如何隔离租户、权限、状态和配额？](#q-multi-tenant)
+  - [DeepSeek Harness、Pi、LangChain 与 LangGraph 怎样比较，阅读源码应抓住什么？](#q-harness-comparison)
+  - [一个可恢复的 Agent Loop 应怎样处理输入、动作、观察和停止？](#q-agent-loop)
+  - [怎样手写 Agent 状态机，FSM 与 FST 有什么区别？](#q-state-machine)
+  - [Tool Call 怎样完成参数校验、授权、沙箱执行和结果回灌？](#q-tool-validation)
+  - [Function Calling、MCP、Rules 与 Skills 分别解决什么问题？工具多时怎样按需加载？](#q-tool-protocols)
+  - [Agent 崩溃后如何恢复，Checkpoint 为什么不能单独保证恰好执行一次？](#q-checkpoint)
+  - [用户取消长任务后，工具如何停止，已发生的操作能否回滚？](#q-cancellation)
+  - [用户驳回、迟到回复或确认超时，任务怎样继续？](#q-human-resume)
+  - [多 Agent 并发修改同一资源，锁的粒度与版本控制怎样选？](#q-shared-resource)
+  - [Agent 反复调用同一工具，怎样区分合法重试、轮询和死循环？](#q-loop-detection)
+  - [什么时候触发上下文压缩，第 11 轮应重算前 11 轮还是接着旧摘要？](#q-context-compaction)
+  - [怎样证明摘要没有丢失关键信息，压缩出错后如何恢复？](#q-compaction-evaluation)
+- [4. 检索、推荐与知识工程](#topic-retrieval)
+  - [RAG 查询改写什么时候有用，如何防止改写改变用户原意？](#q-query-rewrite)
+  - [Reranker 与 Embedding 各负责什么，怎样在 token 预算内选择证据？](#q-reranking)
+- [5. 模型部署与推理优化](#topic-inference)
+  - [PagedAttention 怎样管理 KV 块，块大小如何选择？](#q-paged-attention)
+  - [投机解码怎样保持目标分布，为什么也可能越优化越慢？](#q-speculative-decoding)
+  - [从 MLA 到 DeepSeek-V4/V4.1，KV 压缩究竟可以压缩哪些维度？](#q-kv-compression-dimensions)
+  - [DSpark 为什么同时优化草稿依赖和验证长度，置信度调度优化的是什么？](#q-speculative-confidence)
+- [6. 机器学习、数值方法与评测](#topic-learning)
+  - [Agent 评测集怎样构建，主观任务与长链路执行如何验收？](#q-agent-evaluation)
+  - [工具调用成功率怎样定义，为什么 HTTP 200 和最终重试成功仍不足够？](#q-tool-success-metrics)
+  - [Agent 效果差，怎样区分模型、检索和执行系统的瓶颈？](#q-bottleneck-attribution)
+- [7. 编程、算法与工程实践](#topic-coding)
+  - [使用 AI Coding 怎样从需求走到可验证交付，并发现历史功能回归？](#q-ai-coding-workflow)
+  - [扁平记录怎样恢复成树或森林，重复 ID、孤儿与环应该怎样处理？](#q-flat-forest)
+- [8. 项目经验与职业判断](#topic-career)
+  - [怎样讲清一个 Agent 项目的业务目标、设计决策与个人贡献？](#q-project-story)
+  - [面试中怎样谈近期 AI 技术，判断它是否具有跨周期价值？](#q-industry-tracking)
+  - [技术面试的反问怎样帮助判断岗位与团队是否匹配？](#q-interview-questions)
 
+---
 
-- [DeepSeek 2026-09-08 AI Agent开发岗社招一面](#deepseek-agent-20260908)
-  - [1. 你最近在关注 Agent 领域的什么新技术？——你说你关注了 DeepSeek-Harness，你怎么理解它和 LangChain 的本质区别？Harness 解决了什么 LangChain 解决不了的问题？](#deepseek-agent-20260908-q1)
-  - [2. 选一个你做得最满意的 Agent 项目，完整讲一遍。——从业务背景到技术方案到落地效果。不要报菜名（说用了 RAG、用了 Multi-Agent），我要听设计决策背后的思考。](#deepseek-agent-20260908-q2)
-  - [3. 你的 Agent 整体架构是分几层的？——每一层的职责是什么？层与层之间的接口是怎么设计的？为什么这么设计？如果换一种分层方式会有什么不同？](#deepseek-agent-20260908-q3)
-  - [4. 你的 Agent 是用的 ReAct 还是 Plan-and-Execute？——为什么选这个？如果任务更复杂（比如 50 步的长链路），你的方案还 work 吗？怎么改进？](#deepseek-agent-20260908-q4)
-  - [5. 多 Agent 协作是怎么实现的？——通信模式是什么？如果子 Agent 返回的结果是自然语言（而不是结构化数据），主 Agent 怎么解析？怎么保证解析不出错？](#deepseek-agent-20260908-q5)
-  - [6. 你的 Agent 评测体系是怎么搭建的？——评测集覆盖了多少场景？怎么构造的？如果评测集里 30% 的 case 答案有主观性，你怎么处理？](#deepseek-agent-20260908-q6)
-  - [7. Badcase 怎么回流到训练/优化流程里？——你是不是直接把失败轨迹拿出来重新做 SFT？如果是，有什么问题？如果不是，你的完整处理链路是什么？](#deepseek-agent-20260908-q7)
-  - [8. 如果 Agent 效果不达预期，你怎么判断瓶颈在哪？——是模型能力不够？工具调用不准？上下文丢失？还是评测标准有问题？怎么区分？](#deepseek-agent-20260908-q8)
-  - [9. Agent Loop 的核心设计是什么？——每一步的输入输出格式是什么？如果 LLM 返回的 Tool Call 不合法，怎么处理？如果执行完工具后观察结果太长，怎么截断？](#deepseek-agent-20260908-q9)
-  - [10. 如果 Agent 跑了 20 分钟还没结束，用户等不及了要取消，你的系统怎么响应？——取消后，已经在执行的工具调用怎么处理？任务状态怎么回滚？](#deepseek-agent-20260908-q10)
-  - [11. 上下文压缩时，你怎么做信息丢失的评估？——用模型打分还是规则？如果压缩丢了关键信息导致 Agent 后面决策错误，你能检测到吗？怎么恢复？](#deepseek-agent-20260908-q11)
-  - [12. 怎么看待现在的 AI Coding 工具（Cursor、Claude Code、Codex）？——你觉得它们最大的瓶颈是什么？如果让你做一个更好的，你会怎么设计？](#deepseek-agent-20260908-q12)
-  - [13. 你觉得 3 年后的 Agent 开发框架会和现在有什么不同？——Harness 会变成什么形态？模型和工程的分界线在哪里？](#deepseek-agent-20260908-q13)
-  - [14. 如果你来做 DeepSeek-Harness 的下一个版本，你会加什么功能？](#deepseek-agent-20260908-q14)
-  - [15. 你读过 DeepSeek-Harness 的源码吗？——你觉得它的核心设计亮点是什么？有什么你觉得可以改进的地方？](#deepseek-agent-20260908-q15)
-  - [16. 除了 Harness，你还关注哪些 Agent 方向的开源项目？——你 Fork 过吗？提过 PR 吗？](#deepseek-agent-20260908-q16)
-  - [17. 设计一个"多人协作的 Agent 平台"，支持多个用户同时使用，每个用户可以创建多个 Agent，Agent 之间可以协作。——多租户隔离怎么做？Agent 之间的通信怎么设计？权限控制怎么实现？](#deepseek-agent-20260908-q17)
-  - [18. 实现一个简单的 FST（有限状态机）来管理 Agent 的状态。——状态包括：INIT、PLANNING、EXECUTING、CHECKING、COMPLETED、FAILED。状态转换的触发条件是什么？](#deepseek-agent-20260908-q18)
-  - [19. 手写一个简单的 Agent Loop 框架（Python 伪代码），支持：工具注册、ReAct 循环、最大步数限制、错误处理。](#deepseek-agent-20260908-q19)
-  - [20. 面试官问：你还有什么想问我的？——可以反问团队的技术路线、未来的方向、面临的挑战等深度问题。](#deepseek-agent-20260908-q20)
+<h1 id="topic-llm">1. 大模型原理、训练与对齐</h1>
 
-- [1. DeepSeek 大模型算法岗笔试面经（2026-07-26）](#deepseek-llm-algo-20260726)
-  - [1. 题目一：手写完整的Multi-Head Attention，不能只写框架](#deepseek-llm-algo-20260726-q1)
-  - [2. 题目二：DPO的完整训练流程推导，从数据准备到梯度更新](#deepseek-llm-algo-20260726-q2)
-  - [3. 题目三：MOE模型的通信开销计算和负载不均衡问题分析](#deepseek-llm-algo-20260726-q3)
-  - [4. 题目四：推理加速的底层实现（vLLM的PagedAttention原理、投机解码的工程实现）](#deepseek-llm-algo-20260726-q4)
-  - [5. 题目五：DSpark推理加速框架的核心机制推导](#deepseek-llm-algo-20260726-q5)
-  - [6. 题目六：DeepSeek-V4的KV缓存压缩原理与内存占用计算](#deepseek-llm-algo-20260726-q6)
-  - [7. 题目七：多模态视觉原语推理框架的数学建模](#deepseek-llm-algo-20260726-q7)
-  - [8. 题目八：DeepSeek MoE的无辅助损失负载均衡机制推导](#deepseek-llm-algo-20260726-q8)
+<h2 id="q-attention">面试问题：Self-Attention 怎样计算，Q、K、V 和多头各自负责什么？</h2>
 
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="1-deepseek-大模型算法岗笔试面经2026-07-26"></a>
+<a id="1-题目一手写完整的multi-head-attention不能只写框架"></a>
+<a id="company-topic-01"></a>
 <a id="deepseek-llm-algo-20260726"></a>
-### 1. DeepSeek 大模型算法岗笔试面经（2026-07-26）
-
-#### 面试问题汇总
-
 <a id="deepseek-llm-algo-20260726-q1"></a>
-##### 1. 题目一：手写完整的Multi-Head Attention，不能只写框架
+<a id="deepseek高频面试题"></a>
+<a id="source-d01-s006"></a>
+<a id="待补充方向"></a>
+<a id="目录"></a>
+<a id="面试问题汇总"></a>
 
-**回答：**
+Self-Attention 让每个位置根据当前内容，从允许访问的位置读取信息。Q 表示“当前需要什么”，K 用来匹配，V 提供实际聚合的内容。这是帮助理解的分工，不意味着三个投影具有人工定义好的语义。
 
-这道题不能只写四个线性层，完整回答至少要把张量形状、缩放点积、掩码语义、数值稳定性和输出投影讲清楚。
+设输入为 $`X\in\mathbb{R}^{B\times N\times D}`$，B 是批大小，N 是序列长度，D 是隐藏维度。每个头分别生成 Q、K、V，单头计算为：
 
-设输入为 $X\in\mathbb{R}^{B\times S\times d_{model}}$，头数为 $H$，则每个头的维度为 $d_h=d_{model}/H$。先做三组线性投影：
 
-$$
-Q=XW_Q,\quad K=XW_K,\quad V=XW_V
-$$
-
-其中 $Q,K,V$ 的形状都是 $[B,S,d_{model}]$。将最后一维拆成多头并交换维度后，形状变为 $[B,H,S,d_h]$。每个头的注意力为：
-
-$$
-A=\operatorname{softmax}\left(\frac{QK^{\mathsf T}}{\sqrt{d_h}}+M\right),\qquad
-O=AV
-$$
-
-最后把 $H$ 个头拼回 $[B,S,d_{model}]$，再经过 $W_O$ 得到输出。除以 $\sqrt{d_h}$ 是为了控制点积方差，避免 logits 随维度增大而使 Softmax 饱和、梯度变小。
-
-一个可以现场运行的简化实现如下。这里约定布尔 `attn_mask=True` 表示允许关注，形状可以是 `[B, 1, Q, K]` 或可广播到该形状的张量：
-
-```python
-import math
-import torch
-from torch import nn
-
-
-class MultiHeadAttention(nn.Module):
-    def __init__(self, d_model: int, num_heads: int, dropout: float = 0.0):
-        super().__init__()
-        if d_model % num_heads != 0:
-            raise ValueError("d_model must be divisible by num_heads")
-        self.d_model = d_model
-        self.num_heads = num_heads
-        self.head_dim = d_model // num_heads
-        self.q_proj = nn.Linear(d_model, d_model)
-        self.k_proj = nn.Linear(d_model, d_model)
-        self.v_proj = nn.Linear(d_model, d_model)
-        self.out_proj = nn.Linear(d_model, d_model)
-        self.dropout = nn.Dropout(dropout)
-
-    def forward(self, x, attn_mask=None, is_causal=False):
-        bsz, seq_len, _ = x.shape
-        q = self.q_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim)
-        k = self.k_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim)
-        v = self.v_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim)
-        q = q.transpose(1, 2)  # [B, H, S, Dh]
-        k = k.transpose(1, 2)
-        v = v.transpose(1, 2)
-
-        scores = q @ k.transpose(-2, -1) / math.sqrt(self.head_dim)
-        if is_causal:
-            causal = torch.tril(
-                torch.ones(seq_len, seq_len, dtype=torch.bool, device=x.device)
-            )
-            scores = scores.masked_fill(~causal, torch.finfo(scores.dtype).min)
-        if attn_mask is not None:
-            scores = scores.masked_fill(~attn_mask, torch.finfo(scores.dtype).min)
-
-        weights = torch.softmax(scores.float(), dim=-1).to(scores.dtype)
-        weights = self.dropout(weights)
-        out = weights @ v
-        out = out.transpose(1, 2).contiguous().view(bsz, seq_len, self.d_model)
-        return self.out_proj(out)
-```
-
-需要主动说明几个边界。第一，`view` 只能在内存布局满足条件时安全使用，合并转置后的头通常要先 `contiguous()`；第二，因果 Mask 与 Padding Mask 的形状和广播规则不能混为一谈；第三，Cross-Attention 时 $Q$ 的长度可以与 $K,V$ 不同，不能把所有序列长度写死为 $S$。在现代大模型中还可能使用 GQA/MQA、RoPE、FlashAttention 或 fused kernel，但这些是对 QKV 组织和内核的优化，不改变上述注意力的数学骨架。
-
-<a id="deepseek-llm-algo-20260726-q2"></a>
-##### 2. 题目二：DPO的完整训练流程推导，从数据准备到梯度更新
-
-**回答：**
-
-DPO 的关键不是“把语言模型直接当成奖励模型”，而是从 KL 约束下的最优策略形式中消去显式奖励模型，得到只依赖偏好对数概率的目标。
-
-训练数据是一组三元组 $(x,y_w,y_l)$：$x$ 是提示，$y_w$ 是偏好回答，$y_l$ 是非偏好回答。参考模型 $\pi_{ref}$ 通常是冻结的 SFT 模型，待训练策略是 $\pi_\theta$。
-
-从 KL 正则化的 RLHF 目标出发：
-
-$$
-\max_\pi\;\mathbb{E}_{y\sim\pi(\cdot|x)}[r(x,y)]
--\beta D_{KL}\left(\pi(\cdot|x)\middle\|\pi_{ref}(\cdot|x)\right)
-$$
-
-其最优策略满足：
-
-$$
-\pi^*(y|x)=\frac{1}{Z(x)}\pi_{ref}(y|x)\exp\left(\frac{r(x,y)}{\beta}\right)
-$$
-
-于是隐式奖励可以写成：
-
-$$
-r(x,y)=\beta\log\frac{\pi^*(y|x)}{\pi_{ref}(y|x)}+\beta\log Z(x)
-$$
-
-偏好数据常用 Bradley-Terry 模型：
-
-$$
-P(y_w\succ y_l|x)=\sigma\left(r(x,y_w)-r(x,y_l)\right)
-$$
-
-两个回答的 $\beta\log Z(x)$ 会相互抵消，把 $\pi^*$ 用待训练策略近似，就得到 DPO 损失：
-
-$$
-\mathcal{L}_{DPO}(\theta)=-\log\sigma\left(\beta\left[
-\log\frac{\pi_\theta(y_w|x)}{\pi_{ref}(y_w|x)}
--\log\frac{\pi_\theta(y_l|x)}{\pi_{ref}(y_l|x)}
-\right]\right)
-$$
-
-其中序列对数概率是回答 token 条件概率之和：
-
-$$
-\log\pi(y|x)=\sum_{t\in\text{completion}}\log\pi(y_t|x,y_{<t})
-$$
-
-实际训练流程如下：
-
-1. 清洗偏好对，确认 chosen/rejected 的 prompt 一致，处理重复、长度异常和标签噪声。
-2. 用策略模型和冻结参考模型分别对 chosen、rejected 做 teacher forcing，只对 completion 部分累加 log-prob，不能把 prompt 和 padding 算进去。
-3. 按上式计算 log-ratio、margin 和损失；只对策略模型反向传播，参考模型不更新。
-4. 使用 AdamW、学习率和 $\beta$ 等超参数更新策略模型；实践中常从 SFT 模型开始，并监控 KL 漂移、偏好准确率、长度偏差和通用能力。
-5. 用独立偏好集、事实性集和安全集评测，不能只看训练损失。
-
-令括号内的量为 $z$，梯度方向可写为 $-\beta\sigma(-z)\nabla z$：当策略模型还没有把 chosen 与 rejected 拉开时，梯度大；margin 已经很大时，样本梯度自然变小。DPO 不需要在线 rollout、单独 Reward Model 或 PPO，但它依然依赖高质量偏好数据和合理参考模型。长回答的 log-prob 还可能带来长度偏置，因此要关注长度归一化、数据配比以及 IPO、KTO、ORPO 等相邻方法的适用边界，不能把 DPO 当成对所有偏好学习问题的唯一答案。
-
-<a id="deepseek-llm-algo-20260726-q3"></a>
-##### 3. 题目三：MOE模型的通信开销计算和负载不均衡问题分析
-
-**回答：**
-
-MoE 的计算量与通信量要分开分析。设一个并行批次有 $T$ 个 token，隐藏维度为 $d$，每个 token 选择 $k$ 个专家，专家数为 $E$，专家并行组大小为 $P$，每个激活值使用 $b$ 字节。
-
-路由器先为每个 token 计算专家分数并选出 Top-$k$。在 Expert Parallel 中，token 的激活需要通过 All-to-All Dispatch 发到拥有目标专家的设备；专家计算后再通过 All-to-All Combine 将结果送回原 token 所在设备。若负载均匀、每台设备本地命中比例约为 $1/P$，网络上的有效激活载荷可近似写为：
-
-$$
-V_{one-way}\approx Tkd b\left(1-\frac{1}{P}\right)
-$$
-
-两次交换的总载荷约为：
-
-$$
-V_{comm}\approx 2Tkd b\left(1-\frac{1}{P}\right)
-$$
-
-这是粗略的聚合估计；实际还要加上路由索引、padding、元数据、协议头以及拓扑带来的非均匀开销。用延迟带宽模型表达单次通信时间：
-
-$$
-T_{comm}\approx \alpha N_{collective}+\frac{V_{comm}}{BW_{eff}}
-$$
-
-其中 $\alpha$ 是集体通信启动延迟，$BW_{eff}$ 是受 PCIe、NVLink、RoCE、拥塞和消息大小共同影响的有效带宽。小 batch 时延迟项突出，大 batch 时带宽和负载倾斜更关键。
-
-计算侧，每个专家接收的 token 数约为 $Tk/E$，若专家是标准两层 FFN，单 token 的矩阵乘开销大致与 $d\times d_{ff}$ 成正比；因此 MoE 通过只激活少数专家降低每 token 的计算量，但并不免费：路由、All-to-All、专家权重驻留和负载倾斜会吞掉收益。比如总参数很大而激活参数较小，只能说明稀疏计算特征，不能直接推出端到端吞吐。
-
-负载不均衡要同时看三件事：专家接收 token 数的均值和最大值、负载变异系数 `std(load)/mean(load)`，以及因为 capacity 溢出被丢弃或重路由的 token 比例。常见 capacity 为：
-
-$$
-C=\left\lceil \frac{c\,Tk}{E}\right\rceil
-$$
-
-其中 $c$ 是 capacity factor。$c$ 太小会丢 token，太大则浪费显存和通信；实际需按序列长度、batch、Top-$k$ 和目标丢弃率调参。
-
-造成倾斜的原因包括路由器偏置、热门 token、领域分布变化、专家容量不足和跨节点拓扑差异。可用辅助负载均衡损失、专家偏置控制、容量约束、随机路由、动态 batching 以及拓扑感知放置缓解。回答时还要区分“训练时路由均衡”和“推理时服务均衡”：后者除了 token 数，还要考虑专家所在设备的真实排队时间和通信路径。
-
-<a id="deepseek-llm-algo-20260726-q4"></a>
-##### 4. 题目四：推理加速的底层实现（vLLM的PagedAttention原理、投机解码的工程实现）
-
-**回答：**
-
-这道题应拆成两部分：PagedAttention 解决 KV Cache 的内存管理和批处理问题；投机解码通过较便宜的草稿预测减少目标模型的串行迭代次数。两者可以结合，但不是同一个算法。
-
-### PagedAttention
-
-标准自回归解码中，每条请求的 KV Cache 随序列长度增长。如果为每条请求预留一段连续显存，长短请求交错会产生内部碎片，动态扩容和请求结束后的回收也很困难。PagedAttention 把 KV Cache 切成固定大小的 block：
-
-- 逻辑序列按 token 位置映射到逻辑 block；
-- block table 将逻辑 block 映射到不连续的物理显存 block；
-- 新 token 到来时只分配需要的 page，结束时按引用计数回收；
-- 共享前缀可以让多个请求指向相同物理 block，写入时再做 Copy-on-Write。
-
-Attention 内核按照 block table 分页读取 K、V，并完成分块归约。这样做的本质是把“连续大数组”变成操作系统式的分页地址空间，显著降低碎片、提高并发请求的显存利用率，并支持 continuous batching 和 prefix caching。它不改变注意力的理论复杂度，也不会凭空减少每个 token 的 KV 字节数；速度收益来自更高的可服务并发、较少的内存浪费和更好的调度。
-
-### 投机解码
-
-给定已经确认的前缀，草稿模型先自回归生成 $\gamma$ 个候选 token；目标模型随后一次前向并行验证这些位置。贪心解码可以逐位置接受与目标模型一致的前缀；随机采样若要严格保持目标分布，需要使用基于目标分布与草稿分布的 rejection sampling，并在拒绝位置进行修正采样。若所有候选都接受，还可以额外接收目标模型给出的下一个 token。
-
-设每个候选位置在此前位置均被接受的条件下的生存概率为 $p_i$，则期望接受长度可近似写为：
-
-$$
-\mathbb{E}[L]\approx\sum_{j=1}^{\gamma}\prod_{i=1}^{j}p_i
-$$
-
-一次迭代的收益不是只看 $\mathbb{E}[L]$，还要除以草稿生成、目标验证、KV 读写和调度的总时间：
-
-$$
-\text{speedup}\approx
-\frac{\text{baseline target steps time}}
-{T_{draft}(\gamma)+T_{verify}(\gamma)+T_{schedule}}
-\times (1+\mathbb{E}[L])
-$$
-
-这是直觉化表达，真正评测应直接测端到端 ITL、TPOT、吞吐和请求尾延迟。
-
-工程实现的难点包括：草稿模型与目标模型 tokenizer/位置编码兼容；验证阶段正确复用和回滚 paged KV；接受长度变化时避免无效显存写入；连续 batching 下不同请求的候选长度不同；低接受率时及时退化为普通解码；以及在量化、张量并行和 prefix cache 下保持数值与调度正确。现代实现还可能使用 n-gram、EAGLE、Medusa 或半自回归草稿器，但核心判断始终是“草稿成本是否小于它节省的目标模型串行步数”。
-
-<a id="deepseek-llm-algo-20260726-q5"></a>
-##### 5. 题目五：DSpark推理加速框架的核心机制推导
-
-**回答：**
-
-DSpark 这类方法可以按“更强的草稿器 + 接受率感知的验证调度”来理解。题目中给出的版本名和基准数字应以对应正式论文、代码和硬件配置为准；面试回答的重点是把机制和可计算的收益说清楚。
-
-传统自回归草稿器逐 token 生成，候选长度为 $\gamma$ 时草稿成本近似随 $\gamma$ 增长；完全并行的草稿器虽然一次预测多个位置，却缺少块内前缀依赖，后面位置的接受率容易下降。半自回归设计通常将两者折中：并行主干先产生各位置的候选表示，再由轻量顺序模块注入前缀依赖。顺序模块可以是只依赖前一位置的 Markov head，也可以通过循环状态累积更长前缀信息。
-
-对每个候选位置，草稿器不仅输出 token，还输出一个接受置信度 $p_i$。它应表示在前面候选已经被目标模型接受的条件下，该位置继续被接受的概率，而不是未经校准的 softmax 最大值。可以用独立验证集做逐位置温度缩放或其他校准，使预测置信度与经验接受率一致。
-
-若一次最多验证 $\gamma$ 个 token，接受长度的近似期望为：
-
-$$
-\mathbb{E}[L(\gamma)]\approx\sum_{j=1}^{\gamma}\prod_{i=1}^{j}p_i
-$$
-
-在并发服务中，验证长度还受目标模型 batch、KV Cache、SM 利用率和通信路径影响。因此调度器不是对每个请求独立选择一个固定 $\gamma$，而是根据当前 batch 的置信度序列和实测吞吐曲线，近似求解：
-
-$$
-\max_{\gamma_1,\ldots,\gamma_N}
-\frac{\sum_{r=1}^{N}\left(1+\mathbb{E}[L_r(\gamma_r)]\right)}
-{T_{verify}(\gamma_1,\ldots,\gamma_N)+T_{draft}+T_{overhead}}
-$$
-
-因此“置信度调度”真正优化的是单位时间确认 token 数，而不是盲目把候选块做长。结构化代码和数学文本往往具有更强的局部可预测性，接受率可能高于开放式对话，但这只是数据分布现象，不能当成所有任务的保证。
-
-要讲清正确性边界：只要最终由目标模型验证，并在随机采样场景使用正确的拒绝采样修正，草稿器可以是近似的，目标分布仍可保持；置信度调度只影响效率，不应改变目标模型的输出分布。工程上还要做接受长度、草稿开销、ITL、吞吐、P99 延迟、显存和不同并发度的联合评测。只有在这些指标上稳定胜出，才算真正的推理加速，而不是单用户生成速度的局部提升。
-
-<a id="deepseek-llm-algo-20260726-q6"></a>
-##### 6. 题目六：DeepSeek-V4的KV缓存压缩原理与内存占用计算
-
-**回答：**
-
-KV Cache 的内存占用首先由层数、KV 头数、头维度、序列长度、批量和精度决定，与模型总参数量不是一回事。
-
-标准 MHA 中，若 decoder 层数为 $L$，每层 KV 头数为 $H_{kv}$，每头维度为 $d_h$，上下文长度为 $T$，batch 为 $B$，每个元素占 $b$ 字节，则：
-
-$$
-M_{KV}=B\times T\times L\times H_{kv}\times d_h\times 2\times b
-$$
-
-最后的 $2$ 对应 K 和 V。GQA/MQA 通过降低 $H_{kv}$ 减少 Cache；量化通过降低 $b$ 减少字节数，但会引入误差。
-
-以压缩 latent KV 为例，如果每个 token 每层只缓存一个维度为 $d_c$ 的共享 latent，并额外保留维度为 $d_r$ 的解耦位置编码 Key，则可近似写为：
-
-$$
-M_{compressed}\approx B\times T\times L\times(d_c+d_r)\times b
-$$
-
-解码时由 latent 经过投影恢复部分 K/V，计算换来的收益是显存和带宽下降，代价是额外矩阵乘、访问模式变化、量化/重建误差和实现复杂度。若使用分组量化，还要额外计入 scale、zero-point 等元数据；若采用分层或混合精度，不能用一个统一压缩比代替真实的逐层统计。
-
-举例说，若某配置为 $L=80$、$H_{kv}=8$、$d_h=128$、$T=10^6$、FP16、batch 为 1，则标准 MHA 的 KV 字节数为：
-
-$$
-80\times10^6\times8\times128\times2\times2
-=327.68\times10^9\text{ bytes}
-\approx305.2\text{ GiB}
-$$
-
-这个例子只用于说明量级，不能套用到其他模型。要从一个宣称的 GB 数字反推压缩率，必须知道实际层数、KV 维度、缓存精度、是否分页、是否把临时 workspace 和权重算入显存，以及 GB 还是 GiB。仅凭“模型有多少参数”无法推出 KV Cache 大小，也不能据此证明某种压缩结构。
-
-所以这道题的严谨答法是：先写标准公式，再写 MLA/GQA/量化等压缩如何改变公式，最后从显存、带宽、重建 FLOPs 和质量损失做联合预算。任何具体版本号、参数规模或单卡数字，都应以公开模型配置和可复现实验为准，不能把未经配置支撑的数字当作理论推导结论。
-
-<a id="deepseek-llm-algo-20260726-q7"></a>
-##### 7. 题目七：多模态视觉原语推理框架的数学建模
-
-**回答：**
-
-视觉原语的核心是把空间参照从模糊的自然语言描述提升为模型可以生成、比较和验证的几何对象。可以把文本 token 与视觉原语统一成一个混合序列建模问题。
-
-给定图像 $I$、用户文本 $x$，定义视觉原语集合：
-
-$$
-\mathcal{P}=\{\text{point}(u,v),\text{box}(u_1,v_1,u_2,v_2),
-\text{mask},\text{polygon},\ldots\},
-$$
-
-其中坐标通常归一化到 $[0,1]$，并约束 $u_1\le u_2$、$v_1\le v_2$。令输出空间为文本 token 空间 $\mathcal{V}$ 与原语空间 $\mathcal{P}$ 的并集，模型生成混合序列 $z=(z_1,\ldots,z_n)$：
-
-$$
-p(z|I,x)=\prod_{t=1}^{n}p(z_t|I,x,z_{<t})
-$$
-
-实际实现可以将原语离散化为特殊 token 加坐标 bin，例如 `[BOX, x1, y1, x2, y2]`；也可以让模型输出连续坐标分布或调用专门的 grounding head。一个通用的训练目标可以写成：
-
-$$
-\mathcal{L}=\mathcal{L}_{text}
-+\lambda_{coord}\mathcal{L}_{coord}
-+\lambda_{geom}\mathcal{L}_{geom}
-+\lambda_{ground}\mathcal{L}_{ground}
-$$
-
-其中文本部分使用交叉熵，点/框可用 L1、Smooth L1、IoU/GIoU 损失，grounding 部分约束生成的原语确实指向图像中的目标。若是计数或空间关系任务，还需要任务损失与几何一致性约束。
-
-视觉原语的价值在于让“左上角的红色物体”变成可计算的引用：模型可以生成一个框，再对框内目标分类；也可以比较两个框的中心坐标、IoU、包含关系和相对方向。这比完全依赖语言中的“那个”“附近”“左边”更容易验证。
-
-面试中还要说清三个难点。第一，坐标误差会传播到后续引用，因此需要坐标量化校准、IoU 阈值和不确定性表示；第二，文本 token 与几何 token 的概率空间和损失尺度不同，$\lambda$ 需要通过验证集校准；第三，视觉原语必须有语法约束和合法性校验，否则可能生成越界、反向框或无法落到图像的坐标。
-
-因此，视觉原语不是简单给多模态模型加几个坐标 token，而是把感知、指代、空间关系和生成动作放进一个可执行的中间表示。它是否带来领先结果，要看数据集、标注质量、坐标编码、grounding 评测和与纯文本 CoT 的公平对比，不能只凭“引入点和框”推出效果。
-
-<a id="deepseek-llm-algo-20260726-q8"></a>
-##### 8. 题目八：DeepSeek MoE的无辅助损失负载均衡机制推导
-
-**回答：**
-
-这类“无辅助损失”方案的要点不是取消均衡控制，而是把均衡控制从主损失中的可学习惩罚项，改成路由器外部的专家偏置反馈。
-
-设 token $t$ 对专家 $i$ 的原始路由分数为 $s_{t,i}$，专家偏置为 $b_i$。路由选择使用：
-
-$$
-\tilde{s}_{t,i}=s_{t,i}+b_i,
+```math
+Q=XW_Q,\quad K=XW_K,\quad V=XW_V,
 \qquad
-\mathcal{E}_t=\operatorname{TopK}_i(\tilde{s}_{t,i},k)
-$$
-
-关键实现细节是：偏置用于影响 Top-$k$ 的选择，但专家组合权重通常仍使用未加偏置的原始路由分数并做归一化。这样偏置负责纠正“谁被选中”，尽量不直接改变主任务中的混合权重。
-
-在一个统计窗口内，设专家 $i$ 实际接收的 token 数为 $c_i$，平均负载为 $\bar c=\frac{1}{E}\sum_i c_i$。高负载专家应被降低偏置，低负载专家应被提高偏置。一种离散更新可写成：
-
-$$
-b_i\leftarrow b_i-\gamma\,\operatorname{sign}(c_i-\bar c)
-$$
-
-也可以用带裁剪的比例反馈：
-
-$$
-b_i\leftarrow\operatorname{clip}\left(
-b_i-\gamma\frac{c_i-\bar c}{\bar c+\epsilon},
-b_{min},b_{max}\right)
-$$
-
-其中 $\gamma$ 控制反馈速度。偏置一般按 batch 或固定 token 窗口更新，而不是对每个 token 更新，否则噪声会使路由剧烈抖动。实践还要考虑专家容量、跨节点通信、局部负载与全局负载不一致，以及偏置版本在分布式设备之间同步。
-
-与辅助损失相比，外部偏置的优势是不会把一个需要调权重的均衡目标直接加入语言建模损失，降低主任务梯度被干扰的风险；它也能在训练早期通过反馈快速纠正热门专家。代价是它引入了一个非梯度控制回路：$\gamma$、更新窗口、偏置上下界和同步延迟都需要调节；统计窗口太短会抖动，太长又响应不及时；只看 token 数还可能掩盖某些专家计算更慢或通信更远的问题。
-
-辅助损失的典型思想是同时惩罚选择频率和平均路由概率的不均衡，例如让各专家的 `load` 与 `importance` 接近均匀；无辅助损失并不等价于“天然均衡”，它仍然要通过实时负载监控和偏置更新实现闭环控制。最后要评估的不是偏置公式本身，而是负载变异系数、token 丢弃率、All-to-All 时间、训练损失、验证效果和下游质量的综合变化。
-
-<a id="deepseek-agent-20260908"></a>
-### DeepSeek 2026-09-08 AI Agent开发岗社招一面
-
-#### 面试问题汇总
-
-<a id="deepseek-agent-20260908-q1"></a>
-##### 1. 你最近在关注 Agent 领域的什么新技术？——你说你关注了 DeepSeek-Harness，你怎么理解它和 LangChain 的本质区别？Harness 解决了什么 LangChain 解决不了的问题？
-
-**回答：**
-
-这道题的核心不是比较两个框架的 API 数量，而是区分“应用编排抽象”和“可运行、可观测、可恢复的 Agent 执行时”。如果这里所说的 DeepSeek-Harness 是一个面向 Agent 运行时的 Harness，那么我会先基于它公开的代码和实际使用范围回答，不把未经确认的内部实现当成结论。
-
-LangChain 更像一组构建 LLM 应用的组件和编排抽象：Prompt、模型、Retriever、Tool、Parser、Runnable、Workflow 等可以组合成调用链。它降低了把模型、检索器和工具接在一起的门槛，但应用最终仍然需要自己定义任务状态、重试、超时、权限、幂等、持久化和观测。LangGraph 等状态图抽象已经进一步补足了循环和持久化能力，但这仍属于应用编排层。
-
-Harness 的关注点更靠近运行时控制面：它围绕一次任务维护状态机和执行循环，负责把模型输出解析为下一步动作，校验工具调用，执行受控副作用，写入事件轨迹，处理中断、超时、重试、恢复和停止条件，并为评测或训练保留完整轨迹。可以把两者的边界概括为：
-
-$$
-\text{Application Components} \xrightarrow{\text{LangChain-like orchestration}}
-\text{Runnable Graph}
-\xrightarrow{\text{Harness runtime}}
-\text{Auditable Execution}
-$$
-
-LangChain 解决“怎样快速组装一次 LLM 应用调用”；Harness 重点解决“这次多步任务怎样在不确定、可失败、有副作用的环境中可靠运行”。例如，模型要求转账时，Harness 需要在真正执行前做 schema 校验、用户授权、金额上限、幂等键和人工确认；工具超时后需要知道该工具是否可能已经成功，不能简单重试造成重复扣款。
-
-因此，Harness 不是天然替代 LangChain。实际系统可以用 LangChain 或其他 SDK 提供模型、检索和工具适配，再由自研 Harness 统一状态、策略、观测与恢复。Harness 也不能解决模型本身的推理能力、事实性和工具选择准确率问题，它只能把失败边界显式化、把不可靠输出限制在可验证的执行协议内。评价一个 Harness 是否有价值，应看任务完成率、错误恢复率、重复副作用率、P95/P99 延迟、单任务成本和轨迹可复现性，而不是看抽象层名字。
-
-<a id="deepseek-agent-20260908-q2"></a>
-##### 2. 选一个你做得最满意的 Agent 项目，完整讲一遍。——从业务背景到技术方案到落地效果。不要报菜名（说用了 RAG、用了 Multi-Agent），我要听设计决策背后的思考。
-
-**回答：**
-
-一个合格的项目介绍应该沿着“业务目标 -> 任务不确定性 -> 系统决策 -> 验证结果”展开，而不是罗列技术名词。可以用下面的结构回答：
-
-1. **背景与目标。** 说明服务对象、原流程、痛点和成功标准。例如，用户需要在企业知识、工单和业务系统之间完成一个多步骤问题，原来由人工检索、判断并填写结果，耗时长且过程不可追踪。
-2. **为什么需要 Agent。** 如果路径固定、规则明确，就使用 Workflow；只有当任务需要根据中间观察动态选择工具、拆解子任务或处理异常时，才引入 Agent。Agent 的合理性来自决策路径不固定，而不是因为系统中调用了大模型。
-3. **系统边界。** 接入层负责鉴权和会话；编排层负责状态机、预算和停止条件；模型层负责规划、结构化动作和自然语言生成；知识层负责检索证据；工具层负责受控访问业务 API；状态层保存检查点和事件轨迹；评测层记录每一步输入、输出和结果。
-4. **关键设计决策。** 说明为什么采用混合检索、为什么把高风险工具放在人工确认后、为什么使用结构化状态而不是把全部历史对话塞给模型、为什么某些固定步骤用确定性代码而不是交给模型。
-5. **效果和证据。** 报告任务成功率、工具调用正确率、引用支持率、P95 延迟、单任务 token 成本、人工接管率等指标，同时说明评测集规模、时间窗口、基线和统计口径。没有真实线上数字时，应明确说这是离线实验或 PoC 结果，不能临场编造。
-
-Agent 项目的本质不是“模型回答得像不像人”，而是从输入到最终结果形成可验证的闭环：
-
-$$
-\text{Goal}\rightarrow\text{Plan}\rightarrow\text{Action}\rightarrow\text{Observation}
-\rightarrow\text{Verification}\rightarrow\text{Result}
-$$
-
-落地效果必须能对应到业务指标，例如平均处理时长降低、人工转交率下降、关键字段准确率提高或审计覆盖率提升。若只有模型离线打分上升，却没有任务级收益，不能称为完整落地。
-
-## 架构设计深度追问
-
-<a id="deepseek-agent-20260908-q3"></a>
-##### 3. 你的 Agent 整体架构是分几层的？——每一层的职责是什么？层与层之间的接口是怎么设计的？为什么这么设计？如果换一种分层方式会有什么不同？
-
-**回答：**
-
-我会采用面向职责的六层结构，而不是按具体框架拆层：
-
-1. **接入与会话层：** 负责身份认证、租户识别、流式响应、会话创建和请求取消，不决定业务动作。
-2. **策略与编排层：** 维护任务状态机、预算、最大步数、超时、重试和人工接管规则，决定当前是否允许继续执行。
-3. **模型决策层：** 负责意图识别、计划生成、工具选择、参数生成和最终语言表达。模型只能提出候选动作，不能绕过服务端策略直接产生副作用。
-4. **知识与上下文层：** 管理短期消息、摘要、长期记忆、RAG 证据、权限过滤和 token 预算，向模型提供当前决策所需的最小充分上下文。
-5. **工具与执行层：** 统一封装数据库、搜索、代码执行、企业 API 等工具，负责 schema 校验、鉴权、幂等、超时、重试、结果规范化和沙箱隔离。
-6. **状态、观测与评测层：** 持久化事件、检查点、工具结果和指标，支持 trace、回放、离线评测、告警和 badcase 回流。
-
-层间接口应该是版本化、结构化和可审计的。例如模型层返回 `ActionProposal`，执行层接收后重新校验；工具层返回包含 `status`、`data`、`error`、`retryable`、`request_id` 的 `ToolResult`；状态层以事件追加和检查点保存为主，而不是只存一段最终文本。典型动作协议可以表示为：
-
-```json
-{
-  "type": "tool_call",
-  "tool_name": "search_orders",
-  "arguments": {"user_id": "...", "limit": 20},
-  "request_id": "task-42-step-3",
-  "expected_output": "order_list"
-}
+Y=\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}+M\right)V.
 ```
 
-这样设计的原因是把“模型不确定性”和“系统确定性”隔开：模型可以规划，但权限、参数范围、预算和副作用由代码执行。若改成纯函数链，路径更简单、延迟更低、可测试性更好，但不适合动态任务；若改成全由一个 Agent 自由调用，开发初期灵活，生产环境却会增加越权、循环、状态丢失和故障定位成本；若所有状态都放在数据库，恢复容易但延迟和序列化成本增加，因此通常采用事件日志加关键检查点的折中。
 
-<a id="deepseek-agent-20260908-q4"></a>
-##### 4. 你的 Agent 是用的 ReAct 还是 Plan-and-Execute？——为什么选这个？如果任务更复杂（比如 50 步的长链路），你的方案还 work 吗？怎么改进？
+这里转置只作用于最后两个维度；$`M`$ 是可见性掩码，允许访问的位置为 0，禁止位置通常为负无穷。Softmax 沿 key 维归一化，因此每个 query 得到一组读取权重。因果自注意力只能读取当前及以前的位置，编码器的双向注意力则可以读取有效输入的两侧。
 
-**回答：**
+多头先把投影结果整理成 $`(B,H,N,d_k)`$，各头独立匹配与聚合，再拼接并做输出投影。通常有 $`D=Hd_k`$，但这是常见结构约定，不能仅凭模型总维度猜测所有投影形状。各头可以学习不同的关系；训练并不保证一个头只负责语法、另一个头只负责事实，也不保证头之间没有冗余。
 
-ReAct 是“思考/决策 -> 行动 -> 观察 -> 下一步决策”的交错循环。它每一步都利用最新观察，适合搜索、问答和工具结果会改变后续路径的任务；缺点是模型调用次数多，容易局部贪心、重复调用或在相似状态中循环。
-
-Plan-and-Execute 先生成一个较完整的计划，再由执行器逐步完成，并在必要时重新规划。它减少了每一步规划开销，适合子任务边界清晰、计划相对稳定的任务；缺点是初始计划可能基于错误假设，若执行器不反馈给规划器，错误会被连续放大。
-
-真实系统通常采用混合方案：先生成粗粒度计划，由确定性执行器控制预算和依赖；每个高不确定性节点内部使用 ReAct；当观察与计划偏差超过阈值时触发局部重规划，而不是每一步从头规划。选择标准可以写成：
-
-$$
-\text{Policy}=
-\begin{cases}
-\text{ReAct}, & \text{环境反馈强、动作短且路径不确定};\\
-\text{Plan-and-Execute}, & \text{子任务边界清晰、依赖稳定};\\
-\text{Hybrid}, & \text{长链路且局部不确定性高}.
-\end{cases}
-$$
-
-50 步长链路不能简单把最大步数改成 50。需要增加：任务分段与层级规划、每段的完成条件、阶段性 checkpoint、依赖图、错误预算、幂等执行、局部重试、全局超时和人工接管。上下文也不能保留全部原始 Observation，而应将每一步压缩成结构化状态，只保留未完成目标、已确认事实、工具结果引用、失败原因和下一步约束。
-
-长链路的评测不能只看最终成功率，还要看每步错误率如何累积、失败恢复率、平均有效步数、重复副作用率和成本。若单步成功概率为 $p$，50 步完全正确的概率近似为 $p^{50}$，这说明系统必须通过验证、重试和分段恢复降低误差传播，而不能只依赖更大的上下文窗口。
-
-<a id="deepseek-agent-20260908-q5"></a>
-##### 5. 多 Agent 协作是怎么实现的？——通信模式是什么？如果子 Agent 返回的结果是自然语言（而不是结构化数据），主 Agent 怎么解析？怎么保证解析不出错？
-
-**回答：**
-
-多 Agent 协作首先要定义角色和边界，而不是简单复制多个模型。常见通信模式包括：
-
-- **编排器-工作者：** 主 Agent 拆分任务，子 Agent 返回结果，适合有明确依赖的任务。
-- **黑板模式：** 子 Agent 把中间结果写入共享任务空间，其他 Agent 订阅或读取，适合并行研究。
-- **流水线模式：** 一个 Agent 的结构化输出作为下一个 Agent 的输入，适合固定阶段。
-- **评审模式：** 生成 Agent 与验证 Agent 分离，适合高风险结论，但要防止评审也只是重复生成。
-
-我更倾向于让通信协议以结构化消息为主，至少包含 `task_id`、`agent_id`、`schema_version`、`status`、`result`、`evidence`、`confidence`、`errors` 和 `side_effects`。主 Agent 不应直接相信自然语言结果，而应做以下降级处理：
-
-1. 优先要求子 Agent 按 JSON Schema 输出，并在接收端使用严格解析器校验类型、必填字段、枚举和长度；
-2. 对 Markdown、代码块或带解释的 JSON 做受限提取，但把它视为兼容层，不把正则表达式当成可靠协议；
-3. 解析失败时返回可定位的校验错误，允许子 Agent 只修复格式，不重新生成整个事实结论；
-4. 对关键字段做确定性校验，例如 ID 是否存在、数值是否越界、证据引用是否可回查；
-5. 对有副作用的结果采用两阶段提交或人工确认，解析成功不等于允许执行。
-
-自然语言不可避免时，可以通过“语义解析器 -> schema 校验 -> 事实验证 -> 置信度门控”转成内部对象；无法验证的字段应标记为 `unknown`，不能默认为空字符串或模型猜测。这样保证的是协议和风险边界，而不是保证模型永远不出错。多 Agent 还要处理消息重复、乱序、超时、版本冲突和权限隔离，最好用任务 ID、消息 ID、状态版本和幂等键贯穿全链路。
-
-## 评测与 Badcase 回流
-
-<a id="deepseek-agent-20260908-q6"></a>
-##### 6. 你的 Agent 评测体系是怎么搭建的？——评测集覆盖了多少场景？怎么构造的？如果评测集里 30% 的 case 答案有主观性，你怎么处理？
-
-**回答：**
-
-评测体系应分为数据集、执行器、指标和诊断四部分。数据集不能只收集“问答题”，而要覆盖真实任务的入口、工具、权限、长短上下文、失败依赖和风险等级。可以按场景分层：正常路径、歧义请求、知识缺失、工具错误、权限拒绝、长链路、并发、恶意提示和人工接管。
-
-每个 case 至少包含用户目标、初始状态、允许工具、权限范围、参考事实或约束、期望终态、可接受答案集合和风险标签。数据来源包括人工编写的 golden case、线上脱敏样本、历史 badcase、程序生成的边界样本和对抗样本。训练、调参和测试集要按用户/任务/文档去重，避免同一模板泄漏造成虚高成绩。
-
-指标要分层：
-
-- **任务层：** 任务完成率、终态正确率、关键字段准确率、人工接管率。
-- **轨迹层：** 工具选择准确率、参数正确率、无效调用率、重试恢复率、停止正确率。
-- **证据层：** 检索 Recall@K、引用覆盖率、事实支持率、权限过滤错误率。
-- **系统层：** P50/P95/P99 延迟、token 成本、失败率、并发吞吐和副作用次数。
-
-主观性 case 不能强行用一个 exact match。先定义可接受答案的评分维度，例如事实正确、任务完成、覆盖要点、表达清晰、安全合规；对开放式结论建立 rubric，并用两名以上标注者独立评分，报告一致性，如 Cohen's $\kappa$ 或 Krippendorff's $\alpha$。模型评审可以做规模化筛选，但不能单独作为高风险最终标准，要用人工抽检校准评审器偏差。
-
-还要区分“答案多样但都正确”和“没有标准答案”。前者采用集合式参考答案或事实约束，后者使用 pairwise preference、分维度评分和任务结果评估。最终报告平均分之外的置信区间、分桶结果和人工复核样本，避免 70% 客观 case 的高分掩盖 30% 主观 case 的系统性偏差。
-
-<a id="deepseek-agent-20260908-q7"></a>
-##### 7. Badcase 怎么回流到训练/优化流程里？——你是不是直接把失败轨迹拿出来重新做 SFT？如果是，有什么问题？如果不是，你的完整处理链路是什么？
-
-**回答：**
-
-失败轨迹不是天然的 SFT 正样本。首先要保留完整上下文：用户输入、版本化 Prompt、模型输出、工具 schema、工具参数、Observation、环境状态、错误码、最终结果、人工修改和评测信息，并对隐私字段脱敏。然后将失败归因到具体层：意图识别、检索、规划、参数生成、执行器、上下文压缩、模型知识、评测标准或产品交互。
-
-一个完整的回流链路是：
-
-1. **采集与去重：** 统一 trace ID，过滤重复重试和无效日志，保护敏感数据。
-2. **分类与归因：** 由规则、工具错误码和人工标注联合确定 failure type，并记录置信度。
-3. **构造修复信号：** 客观错误可生成正确工具调用、拒答或格式样本；规划错误可由专家重写计划；检索错误可补充相关文档、hard negative 和查询改写样本。
-4. **选择优化手段：** Prompt/Schema/工具描述修复适合协议问题；检索和索引修复适合证据问题；规则或 Workflow 修复适合确定性约束；SFT 适合稳定、可复现的行为模式；DPO/偏好优化适合多个候选中有明确偏好；奖励或 Agentic RL 适合有可验证环境反馈的长轨迹策略。
-5. **离线验证和回归：** 在原 badcase、相邻场景、对抗样本和通用能力集上做单变量消融，确认修复没有引入过拟合、长度偏置或安全回退。
-6. **灰度与监控：** 通过版本化配置、小流量灰度和回滚开关观察线上成功率、成本、延迟和副作用。
-
-直接把失败轨迹做 SFT 有几个问题：失败动作会被模型模仿；一条长轨迹包含大量错误前缀，训练信号定位不清；线上用户输入可能含隐私；重复样本会让模型过拟合；只学习“怎么答”而不学习“何时拒绝或调用工具”。更可靠的做法是把失败轨迹当诊断材料，从中提取经过验证的修复片段，必要时保留失败轨迹作为负样本、偏好对或 verifier 的测试样本。
-
-<a id="deepseek-agent-20260908-q8"></a>
-##### 8. 如果 Agent 效果不达预期，你怎么判断瓶颈在哪？——是模型能力不够？工具调用不准？上下文丢失？还是评测标准有问题？怎么区分？
-
-**回答：**
-
-先固定模型、Prompt、工具版本、检索索引和评测集，建立一条可回放的基线，然后将端到端失败拆成阶段性指标。不能看到最终回答错误就直接归因于模型。
-
-可以采用“分层替换 + 轨迹定位”的诊断矩阵：
-
-| 检查项 | 替换或对照实验 | 主要判断 |
-| --- | --- | --- |
-| 评测标准 | 人工复核、双标注、对照参考答案 | 标准是否不可判定或偏置 |
-| 模型能力 | 用强模型/人工 oracle 固定工具和证据 | 强模型也失败则不一定是当前模型 |
-| 工具调用 | 给定正确工具和参数，跳过模型选参 | 仍失败则检查工具或执行器 |
-| 上下文 | 注入人工整理的最小充分上下文 | 恢复成功说明检索/压缩/组装有问题 |
-| 检索 | 给定 gold evidence，比较召回与生成 | gold 成功而真实检索失败，瓶颈在知识链路 |
-| 规划 | 给定人工计划，只评估执行 | 区分计划错误与执行错误 |
-
-同时检查轨迹事件：是否选择了错误工具、参数是否通过 schema、检索是否命中支持证据、压缩前后关键事实是否保留、Observation 是否被下一步消费、是否提前停止或陷入循环。用受控 ablation 比较：
-
-$$
-\Delta_i = M(\text{system with component }i\text{ replaced by oracle})
--M(\text{baseline})
-$$
-
-其中 $M$ 可以是任务成功率或事实支持率。$\Delta_i$ 越大，说明该组件更可能是当前瓶颈，但还需要统计显著性和分桶验证。
-
-最后要关注评测与线上目标是否一致。若离线评分下降但用户任务完成率提升，可能是评测标准错配；若离线提升而线上没有变化，可能是数据分布、延迟、权限或交互流程问题。模型能力不足只能在工具、证据、上下文和评测均被控制后再下结论。
-
-## Loop Engineering
-
-<a id="deepseek-agent-20260908-q9"></a>
-##### 9. Agent Loop 的核心设计是什么？——每一步的输入输出格式是什么？如果 LLM 返回的 Tool Call 不合法，怎么处理？如果执行完工具后观察结果太长，怎么截断？
-
-**回答：**
-
-Agent Loop 的核心是一个受预算约束的状态转换器，而不是 `while True` 加一次模型调用。每一步至少有以下状态：任务目标、当前计划、历史事件、可用工具、权限与预算、模型提议、工具结果、验证结果和停止原因。
-
-输入给模型的内容应尽量结构化，包括系统策略、用户目标、当前状态摘要、相关证据、允许工具 schema、最近 Observation 和明确的终止条件。模型输出则限定为 `final`、`tool_call`、`ask_user`、`replan` 或 `fail` 等有限动作类型，并要求参数符合 JSON Schema。服务端不能把模型输出直接拼成 shell 命令或 URL。
-
-一个抽象的循环是：
-
-```python
-def run_agent_loop(model, task_id, max_steps):
-    for step in range(max_steps):
-        state = load_checkpoint(task_id)
-        if cancelled(state) or budget_exhausted(state):
-            return fail("cancelled_or_budget_exhausted")
-
-        proposal = model.decide(build_context(state))
-        action = parse_and_validate(proposal, allowed_tools(state))
-        if action.is_invalid:
-            record_error(state, action.error)
-            if action.retryable and state.format_retries < FORMAT_RETRY_LIMIT:
-                state.format_retries += 1
-                save_checkpoint(state)
-                continue
-            return fail("invalid_action")
-
-        if action.type == "final":
-            return verify_final(action, state)
-        if action.type == "ask_user":
-            return pause_for_user(action)
-
-        result = execute_with_policy(action, state)
-        observation = normalize_and_bound(result)
-        state = apply_observation(state, observation)
-        save_checkpoint(state)
-
-    return fail("max_steps_exceeded")
-```
-
-非法 Tool Call 要区分格式错误、schema 错误、权限错误、业务参数错误和工具不存在。格式错误可以进行一次受限修复；权限和业务错误应直接拒绝并告知模型或用户；工具不存在不能通过模糊匹配随便替换；重复副作用必须依靠幂等键和执行记录判断。每个重试都应消耗预算并记录原因。
-
-Observation 截断不能只取前 N 个字符。应先结构化解析，保留状态码、错误、关键字段、摘要、分页游标、证据 ID 和结果统计；大列表按相关性或确定性规则筛选，并把完整结果放在受控存储中，给模型返回引用。对日志、代码和文档可以采用头尾保留、分块摘要、查询相关片段和按 token 预算压缩。截断后要保留 `truncated=true`，否则模型会把不完整结果误认为完整结果。对于最终决策所需的金额、ID、权限和错误字段，应设置不可丢弃字段，超预算时暂停或请求用户，而不是静默删除。
-
-<a id="deepseek-agent-20260908-q10"></a>
-##### 10. 如果 Agent 跑了 20 分钟还没结束，用户等不及了要取消，你的系统怎么响应？——取消后，已经在执行的工具调用怎么处理？任务状态怎么回滚？
-
-**回答：**
-
-取消是跨层传播的控制信号，不是前端断开连接就结束。请求层生成 `cancel_token`，通过任务队列、Agent Loop、模型流式请求和工具执行器逐层传递；每个耗时阶段在安全点检查，并将任务状态从 `RUNNING` 原子地改为 `CANCELLING`，防止新的步骤继续提交。
-
-工具调用分三类处理：
-
-1. **可安全中断的纯读操作：** 取消 HTTP 请求、释放连接和临时资源，标记为 cancelled。
-2. **支持取消协议的可中断写操作：** 向工具发送 cancel，等待确认或超时后进入补偿流程。
-3. **不可撤销的副作用：** 不能假设取消等于回滚。必须使用幂等键、操作状态查询、事务或补偿动作；例如支付提交后取消，只能查询最终状态并做业务允许的退款/冲正，不能重新执行。
-
-任务状态最好使用显式状态机：
-
-$$
-RUNNING\rightarrow CANCELLING\rightarrow
-\begin{cases}
-CANCELLED, & \text{所有可控子任务已停止};\\
-UNKNOWN\_IN\_FLIGHT, & \text{副作用状态无法确认};\\
-COMPLETED, & \text{取消到达前已完成}.
-\end{cases}
-$$
-
-“回滚”也要分层：内存中的规划和未提交状态可以恢复到最近 checkpoint；数据库事务可以回滚未提交写入；已经提交的外部副作用只能通过查询和补偿，不能把事件日志删掉假装没发生。用户界面应收到明确状态和任务 ID，允许稍后查询；后台还要设置 orphan task 扫描、资源租约、最大运行时和告警，防止客户端断开后任务泄漏。
-
-<a id="deepseek-agent-20260908-q11"></a>
-##### 11. 上下文压缩时，你怎么做信息丢失的评估？——用模型打分还是规则？如果压缩丢了关键信息导致 Agent 后面决策错误，你能检测到吗？怎么恢复？
-
-**回答：**
-
-上下文压缩的目标不是让文本更短，而是保留后续决策所需的最小充分状态。压缩前先把信息分为硬约束、已确认事实、未完成目标、工具结果、证据引用、用户偏好、过程噪声和可重建内容。硬约束、权限、金额、时间、ID、错误状态和未完成任务不能仅依靠自由摘要保留，应写入结构化状态。
-
-评估需要规则与模型结合：
-
-- **规则校验：** 比较实体、数字、日期、ID、否定词、权限和状态枚举；检查所有未完成任务、工具结果引用和约束是否存在。
-- **任务重放：** 把压缩结果输入后续决策器，与未压缩上下文的工具选择、参数和终态比较。
-- **检索式覆盖：** 对关键事实生成查询，检查压缩上下文是否能找回对应证据。
-- **模型评审：** 让独立评审器按事实保真、任务可继续性和冗余度打分，但必须用人工标注校准，并防止评审器与生成模型共享同一错误。
-
-可以定义关键事实保留率：
-
-$$
-\mathrm{Retention}=
-\frac{\sum_i w_i\,\mathbf{1}[f_i\text{ 在压缩后可正确恢复}]}
-{\sum_i w_i}
-$$
-
-其中高风险约束的权重 $w_i$ 应显著高于普通闲聊。若压缩后工具选择与 gold context 不一致，或规则检测发现关键字段丢失，就在继续执行前阻断。
-
-发生错误时要能恢复：保留原始事件日志和分段消息，压缩结果只是派生缓存；从最近完整 checkpoint 重新压缩，或按当前失败点检索相关原文；对高风险任务直接扩大上下文并降低自动执行权限；如果已产生副作用，先查询外部状态再决定补偿。真正可靠的设计是“可丢弃的摘要 + 不可丢失的结构化状态 + 可重放的原始事件”，而不是把一次模型摘要当成唯一事实来源。
-
-## 开放性讨论
-
-<a id="deepseek-agent-20260908-q12"></a>
-##### 12. 怎么看待现在的 AI Coding 工具（Cursor、Claude Code、Codex）？——你觉得它们最大的瓶颈是什么？如果让你做一个更好的，你会怎么设计？
-
-**回答：**
-
-这类工具已经从单轮代码补全发展为围绕代码库进行检索、编辑、执行、测试和修复的 Agent。它们的核心差异不只在模型，还在上下文构造、文件操作协议、终端沙箱、补丁应用、测试反馈和人机确认流程。
-
-当前最大瓶颈我会概括为“可靠地把局部代码修改映射到全局工程目标”：
-
-1. 代码库上下文存在噪声，模型可能找到相似但不相关的文件；
-2. 长任务中计划、修改和测试反馈容易漂移；
-3. 测试不充分时，模型会把“命令执行成功”误认为“功能正确”；
-4. 自动编辑和终端操作具有副作用，权限、密钥和数据泄露风险高；
-5. 评测常用短题或单测，不能充分衡量真实仓库中的回归、维护性和长期成本。
-
-如果设计一个更好的系统，我会把重点放在 Harness 和评测闭环，而不是只换一个更大的模型：
-
-- 建立代码库地图，包括模块依赖、构建入口、测试目录、配置和 ownership；
-- 使用符号级、语义级和文本级混合检索，优先返回定义、调用方、测试和相关配置；
-- 将任务拆成可验证的计划，每次编辑采用小补丁、格式化、静态检查和增量测试；
-- 所有文件写入和命令执行进入沙箱，区分只读、可写和高风险权限；
-- 保存事件轨迹和 checkpoint，支持失败恢复、差异审查和人工批准；
-- 用真实 issue、隐藏测试、回归测试、代码审查质量、修改范围和成本建立评测集。
-
-最终交互应让用户看到“改了什么、依据是什么、测试证明了什么、还存在什么不确定性”，而不是只返回一段看似完整的代码。Agent 的自主性应随可验证性提升，不能把不可观察的自由操作误当成智能。
-
-<a id="deepseek-agent-20260908-q13"></a>
-##### 13. 你觉得 3 年后的 Agent 开发框架会和现在有什么不同？——Harness 会变成什么形态？模型和工程的分界线在哪里？
-
-**回答：**
-
-三年后的框架大概率不会只是更多 Chain、Tool 和 Prompt 模板，而会向“模型原生能力 + 可组合运行时 + 领域策略”发展。具体形态可能包括：
-
-1. **协议更标准化：** 工具、资源、任务、事件、取消、权限和结果 schema 有稳定的跨框架接口，应用不必绑定某个编排库。
-2. **执行时更像操作系统：** 统一管理上下文、检查点、调度、沙箱、资源配额、凭证、日志和恢复，模型是其中一个可替换的决策组件。
-3. **编排更混合：** 对固定部分使用可验证 Workflow，对不确定部分使用 Agent；计划图和运行时事件可以互相修正。
-4. **评测成为一等公民：** 框架原生支持轨迹回放、仿真环境、verifier、灰度、成本预算和线上指标，而不是只提供 tracing 看板。
-5. **上下文从文本升级为状态：** 结构化事实、权限、工具结果、代码图、长期记忆和证据引用共同组成模型的工作状态。
-
-Harness 会从“包住模型调用的循环”变成任务运行时：负责资源、权限、可恢复性和证据，而模型负责在给定状态下提出预测或动作建议。分界线不是“模型写的代码还是工程师写的代码”，而是该部分能否用确定性规则、事务和测试验证。模型适合处理开放语义、候选生成、模糊分类和动态规划；工程必须掌握身份、权限、金额、状态提交、幂等、超时、审计和安全边界。
-
-这不是把所有问题都工程化。若一个任务需要真正开放的探索，过度固定会损失能力；但任何不可逆的副作用都应由工程策略和外部验证约束。未来竞争点会从“谁能让模型调用更多工具”转向“谁能让模型在更大任务空间里以可控成本稳定完成，并且失败后可解释、可恢复”。
-
-<a id="deepseek-agent-20260908-q14"></a>
-##### 14. 如果你来做 DeepSeek-Harness 的下一个版本，你会加什么功能？
-
-**回答：**
-
-在没有把某个具体实现细节当成已确认事实的前提下，我会优先补强以下能力：
-
-1. **可恢复任务状态机。** 原生支持事件日志、版本化 checkpoint、暂停/恢复、取消和重放；每次模型决策、工具调用和 Observation 都能关联 `task_id` 与 `step_id`。
-2. **策略门控。** 在工具执行前统一检查 schema、权限、预算、数据分级、幂等键和人工确认策略，并允许按工具风险配置不同门槛。
-3. **可靠的上下文管理。** 将消息、摘要、证据、记忆和工具结果分层管理，提供 token 预算、关键事实保护、压缩评估和原文回溯，而不是只做字符串截断。
-4. **仿真与回放评测。** 支持固定环境、mock 工具、故障注入、隐藏测试、轨迹回放和单步对比，使模型、Prompt、工具描述和策略可以做可重复消融。
-5. **失败分类与自动回流。** 从 trace 中区分模型、检索、工具、权限、执行和评测失败，生成待人工确认的修复候选，不直接把失败轨迹当训练正样本。
-6. **多租户与密钥隔离。** 让工具凭证、上下文、缓存、事件和长期记忆在租户边界内隔离，默认禁止把敏感信息写入模型 Prompt 和普通日志。
-7. **成本与可靠性调度。** 根据任务风险和剩余预算选择模型、并行度、上下文规模和验证强度，对长任务设置阶段性预算和自动降级。
-
-每个功能都要有验收指标。例如恢复能力看 checkpoint 恢复成功率和重复副作用率；上下文能力看关键事实保留率和任务成功率；评测能力看线上 badcase 到回归用例的闭环时间。Harness 的下一个版本不应只增加“更强的自主性”，而应增加“自主性可被验证和撤销”的能力。
-
-## 技术视野
-
-<a id="deepseek-agent-20260908-q15"></a>
-##### 15. 你读过 DeepSeek-Harness 的源码吗？——你觉得它的核心设计亮点是什么？有什么你觉得可以改进的地方？
-
-**回答：**
-
-这道题必须诚实区分“完整读过源码”“读过公开部分”“了解其设计思想但没有逐文件阅读”。如果没有实际阅读，就不应声称知道内部模块、性能数字或线上架构。基于公开代码能够确认的内容，应具体指向模块、调用路径和可复现实验；无法确认的部分直接标记为推测。
-
-阅读一个 Agent Harness，我会沿着一条任务从入口到终态的路径检查：任务对象怎样创建；上下文怎样组装；模型输出怎样解析；工具怎样注册和调用；状态怎样持久化；错误怎样传播；取消和超时怎样处理；事件怎样记录；测试怎样覆盖循环和恢复。比起文件数量，我更关注三个不变量：
-
-1. 任意工具副作用是否都经过权限、参数和幂等检查；
-2. 任意一步失败后是否能恢复或明确进入失败终态；
-3. 任意最终答案是否能追溯到模型决策、工具结果和证据。
-
-如果公开实现确实把模型调用、工具执行、状态管理和事件观测放在清晰的运行时边界内，这会是核心亮点：模型不再直接驱动不可控代码，而是通过协议向 Harness 提议动作。另一个亮点可能是把 Loop 设计成可插拔组件，使不同任务可以替换规划、验证和停止策略；但具体是否如此必须以代码为证。
-
-改进方向通常包括：严格的类型化状态和 schema 版本；工具调用的取消、幂等和副作用分类；持久化 checkpoint 与崩溃恢复；长 Observation 的结构化裁剪；多租户凭证隔离；故障注入和隐藏评测；以及对模型、Prompt、工具版本的可复现锁定。源码阅读的最终结论应落到调用链和测试证据上，而不是泛泛评价“架构先进”。
-
-<a id="deepseek-agent-20260908-q16"></a>
-##### 16. 除了 Harness，你还关注哪些 Agent 方向的开源项目？——你 Fork 过吗？提过 PR 吗？
-
-**回答：**
-
-回答这道题要按真实经历展开，不能为了显得熟悉而虚构 Fork 或 PR。可以按照“项目类别 -> 关注问题 -> 实际动作 -> 学到什么”组织：
-
-- **图编排与状态执行：** 关注循环、条件分支、checkpoint、人工介入和恢复如何表达。
-- **代码 Agent 与终端 Harness：** 关注仓库检索、补丁应用、沙箱、测试反馈和命令权限。
-- **协议与工具互操作：** 关注工具发现、schema、能力协商、连接生命周期和权限边界。
-- **评测与轨迹平台：** 关注任务级成功率、仿真环境、verifier、回放和 badcase 管线。
-- **记忆与检索系统：** 关注写入门控、冲突消解、过期、引用、权限和上下文预算。
-
-如果 Fork 过，应该讲清 Fork 的目的、改动文件、测试方式和结果；如果提过 PR，说明问题复现、设计讨论、兼容性和维护者反馈；如果只是阅读和本地实验，就直接说“做过本地实验，没有提交 PR”，并展示实验脚本、对比指标或 issue 分析。面试官真正想判断的是是否能从开源实现中提出可验证的技术判断，而不是 GitHub 账号上有多少动作。
-
-一个成熟的学习方法是：先锁定版本，画出入口到工具执行的调用图；再用最小任务运行，记录事件和状态变化；随后针对超时、非法调用、重复消息和恢复写测试；最后提交文档、测试或小范围 bug fix。这样比只浏览 README 更能理解 Agent 框架的工程边界。
-
-## 系统设计
-
-<a id="deepseek-agent-20260908-q17"></a>
-##### 17. 设计一个"多人协作的 Agent 平台"，支持多个用户同时使用，每个用户可以创建多个 Agent，Agent 之间可以协作。——多租户隔离怎么做？Agent 之间的通信怎么设计？权限控制怎么实现？
-
-**回答：**
-
-我会先定义平台边界：用户创建 Agent 配置和工具权限，提交任务后由编排器调度多个 Agent；Agent 可以并行执行子任务，但共享状态和外部副作用必须受控。整体采用“控制面中心化、执行面可水平扩展”的架构。
-
-核心资源层级为 `tenant -> user -> workspace -> agent -> task -> run -> step`。每条资源都带 `tenant_id`，服务端从认证身份推导租户，禁止信任客户端传入的租户字段。数据库使用租户条件、行级策略或独立 schema/实例隔离；缓存、对象存储、向量索引、队列和日志同样使用租户命名空间。高敏租户可以采用物理隔离，普通租户使用逻辑隔离并通过自动化测试验证越权不可见。
-
-Agent 通信不建议直接互相发送任意自然语言，而采用带 schema 的消息总线或任务协议：
-
-```text
-Message {
-  message_id, tenant_id, task_id, parent_step_id,
-  sender_agent, receiver_agent, schema_version,
-  type, payload, evidence_refs, deadline,
-  idempotency_key, state_version
-}
-```
-
-编排器维护任务 DAG 或状态图，能并行的子任务放入队列；子 Agent 返回结构化结果、证据、置信度和副作用记录；Reducer 按任务版本合并，冲突进入仲裁 Agent 或人工队列。消息至少一次投递时，消费端用 `message_id` 和幂等键去重；需要严格顺序的共享资源采用单写者、版本号或事务，而不是让多个 Agent 直接覆盖同一状态。
-
-权限分为用户权限、Agent 权限、工具权限和数据权限。使用 RBAC 解决角色授权，用 ABAC 表达租户、资源归属、环境、数据等级和时间等条件；每一次工具调用都在服务端重新鉴权，不能因为模型选择了工具就放行。工具凭证采用短期、最小权限 token，Agent 只能获得任务所需范围；文件、数据库、网络和代码执行进入沙箱。高风险写操作需要审批、额度、双人复核或策略引擎门控。
-
-平台还要具备配额、限流、超时、取消、审计、密钥轮换、敏感信息脱敏和数据删除能力。可观测性要记录租户级成本、延迟、失败和资源使用，但日志默认不保存完整 Prompt、Token 或敏感工具返回。最终用租户越权测试、消息重复测试、故障恢复测试和副作用审计验证设计，而不是只画一张组件图。
-
-## 手撕（穿插其中）
-
-<a id="deepseek-agent-20260908-q18"></a>
-##### 18. 实现一个简单的 FST（有限状态机）来管理 Agent 的状态。——状态包括：INIT、PLANNING、EXECUTING、CHECKING、COMPLETED、FAILED。状态转换的触发条件是什么？
-
-**回答：**
-
-有限状态机要显式定义状态集合、事件集合、合法转移和副作用。一个简单且安全的转移表如下：
-
-| 当前状态 | 事件 | 下一状态 |
-| --- | --- | --- |
-| `INIT` | 任务校验通过 | `PLANNING` |
-| `INIT` | 参数、权限或资源校验失败 | `FAILED` |
-| `PLANNING` | 计划生成且通过校验 | `EXECUTING` |
-| `PLANNING` | 计划非法、超预算或规划失败 | `FAILED` |
-| `EXECUTING` | 工具执行完成 | `CHECKING` |
-| `EXECUTING` | 可恢复错误且重试预算未耗尽 | `EXECUTING` |
-| `EXECUTING` | 不可恢复错误、取消或超时 | `FAILED` |
-| `CHECKING` | 结果满足完成条件 | `COMPLETED` |
-| `CHECKING` | 需要下一步动作 | `PLANNING` 或 `EXECUTING` |
-| `CHECKING` | 校验失败且无法修复 | `FAILED` |
-
-`COMPLETED` 和 `FAILED` 是终态，除非业务明确提供补偿或重启事件，否则不能隐式跳出。每次转移应记录旧状态、事件、操作者、任务版本、时间和错误信息，并用 compare-and-set 或数据库条件更新保证并发下不会发生双重转移。
-
-```python
-from enum import Enum, auto
-
-
-class State(Enum):
-    INIT = auto()
-    PLANNING = auto()
-    EXECUTING = auto()
-    CHECKING = auto()
-    COMPLETED = auto()
-    FAILED = auto()
-
-
-TRANSITIONS = {
-    (State.INIT, "validated"): State.PLANNING,
-    (State.INIT, "validation_failed"): State.FAILED,
-    (State.PLANNING, "plan_ready"): State.EXECUTING,
-    (State.PLANNING, "plan_failed"): State.FAILED,
-    (State.EXECUTING, "tool_done"): State.CHECKING,
-    (State.EXECUTING, "retry"): State.EXECUTING,
-    (State.EXECUTING, "execution_failed"): State.FAILED,
-    (State.CHECKING, "accepted"): State.COMPLETED,
-    (State.CHECKING, "needs_next_step"): State.PLANNING,
-    (State.CHECKING, "check_failed"): State.FAILED,
-}
-
-
-def transition(state: State, event: str) -> State:
-    if state in (State.COMPLETED, State.FAILED):
-        raise ValueError(f"terminal state: {state.name}")
-    try:
-        return TRANSITIONS[(state, event)]
-    except KeyError as exc:
-        raise ValueError(f"illegal transition: {state.name} + {event}") from exc
-```
-
-生产实现还要将状态机与任务数据、事件日志和取消令牌结合，避免只在内存中修改枚举。状态机解决“现在处于哪一步、哪些事件合法”，不等于解决工具幂等、分布式一致性和最终结果正确性。
-
-<a id="deepseek-agent-20260908-q19"></a>
-##### 19. 手写一个简单的 Agent Loop 框架（Python 伪代码），支持：工具注册、ReAct 循环、最大步数限制、错误处理。
-
-**回答：**
-
-下面的伪代码将模型决策、工具注册、参数校验、循环预算和异常处理分开。真实生产代码还应增加权限、超时、取消、幂等、持久化、流式输出和审计。
-
-```python
-from dataclasses import dataclass
-from typing import Any, Callable
-
-
-@dataclass
-class Tool:
-    name: str
-    description: str
-    function: Callable[..., Any]
-
-
-class AgentLoop:
-    def __init__(self, model, max_steps: int = 8):
-        self.model = model
-        self.max_steps = max_steps
-        self.tools: dict[str, Tool] = {}
-
-    def register(self, tool: Tool) -> None:
-        if not tool.name or tool.name in self.tools:
-            raise ValueError("invalid or duplicated tool name")
-        self.tools[tool.name] = tool
-
-    def run(self, user_input: str) -> str:
-        messages = [{"role": "user", "content": user_input}]
-        errors = 0
-
-        for step in range(self.max_steps):
-            try:
-                decision = self.model.decide(
-                    messages=messages,
-                    tools=[
-                        {"name": t.name, "description": t.description}
-                        for t in self.tools.values()
-                    ],
-                )
-                # decide must return {type: final|tool_call, ...}.
-                if decision["type"] == "final":
-                    return decision["content"]
-                if decision["type"] != "tool_call":
-                    raise ValueError("unknown decision type")
-
-                name = decision["name"]
-                arguments = decision.get("arguments", {})
-                if name not in self.tools:
-                    raise ValueError(f"unknown tool: {name}")
-                tool = self.tools[name]
-                validate_arguments(tool, arguments)
-                result = tool.function(**arguments)
-                observation = bound_observation(result)
-                messages.append({"role": "assistant", "content": decision})
-                messages.append({"role": "tool", "name": name, "content": observation})
-                errors = 0
-            except RetryableToolError as exc:
-                errors += 1
-                messages.append({"role": "tool", "content": f"retryable error: {exc}"})
-                if errors >= 2:
-                    return "工具连续失败，任务暂停，请检查后重试。"
-            except (ValueError, ToolError) as exc:
-                messages.append({"role": "system", "content": f"action rejected: {exc}"})
-                errors += 1
-                if errors >= 2:
-                    return "工具调用未通过校验，任务终止。"
-            except Exception:
-                # 真实代码应记录 trace，不把堆栈直接暴露给模型或用户。
-                return "执行过程中发生内部错误，任务终止。"
-
-        return "已达到最大执行步数，任务未完成。"
-```
-
-关键点有四个：第一，工具注册信息要有 schema，不只是一段描述；第二，模型返回的工具名和参数必须在服务端重新校验；第三，异常要区分可重试、不可重试和未知异常，不能无限循环；第四，达到最大步数必须有明确失败状态，并保存轨迹供诊断。若工具有写操作，还要把 `request_id` 作为幂等键传入执行层。
-
-## 反问
-
-<a id="deepseek-agent-20260908-q20"></a>
-##### 20. 面试官问：你还有什么想问我的？——可以反问团队的技术路线、未来的方向、面临的挑战等深度问题。
-
-**回答：**
-
-反问应帮助自己理解岗位真实边界，而不是重复询问招聘信息。可以选择以下方向：
-
-1. 团队当前更核心的 Agent 问题是模型能力、工具调用、上下文工程、评测体系还是运行时基础设施？未来半年最重要的技术目标是什么？
-2. 线上主要优化哪些指标：任务成功率、人工替代率、事实一致性、延迟、token 成本，还是高风险操作的安全性？这些指标如何定义和归因？
-3. 当前系统更偏固定 Workflow、ReAct、Plan-and-Execute 还是混合架构？在什么条件下会从 Agent 退回确定性流程？
-4. 团队如何构造评测集、做线上灰度和 badcase 回流？模型、Prompt、工具和 Harness 的版本如何管理与回滚？
-5. 这个岗位在模型训练、Agent Runtime、代码基础设施和业务落地之间的职责比例怎样？入职后前三个月最希望解决哪一个具体问题？
-
-高质量反问的共同点是围绕“目标、约束、证据和责任边界”。听到回答后还可以追问一个具体指标或失败案例，例如“如果任务成功率提升但延迟和成本同时上升，团队通常如何做权衡？”这比泛泛地问“团队氛围怎么样”更能体现对真实工程问题的理解。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f"></a>
-
-## 2026-11-22_DeepSeek大模型算法岗Agent Harness二面面经
-
-## 目录
-
-- [二面](#deepseek-agent-harness-20261122-a21e7f5f-r2)
-    - [1. 挑选一个你最熟悉的Agent项目，梳理从用户输入到输出的完整链路，说明各环节输入输出](#deepseek-agent-harness-20261122-a21e7f5f-r2q01)
-    - [2. Agent Harness的循环逻辑如何设计，除最大轮次外还有哪些终止控制条件](#deepseek-agent-harness-20261122-a21e7f5f-r2q02)
-    - [3. 模型发起工具调用后，如何完成参数校验、权限校验、沙箱执行与结果回灌](#deepseek-agent-harness-20261122-a21e7f5f-r2q03)
-    - [4. Agent反复调用同一工具、陷入死循环，有哪些检测与处理方案](#deepseek-agent-harness-20261122-a21e7f5f-r2q04)
-    - [5. 长上下文溢出时，短期记忆如何压缩，如何规避关键信息丢失](#deepseek-agent-harness-20261122-a21e7f5f-r2q05)
-    - [6. 多Agent协同场景下，任务拆分、状态共享、结果冲突仲裁怎么做](#deepseek-agent-harness-20261122-a21e7f5f-r2q06)
-    - [7. 多个Agent并发操作同一份资源，如何避免冲突，锁的粒度怎么选择](#deepseek-agent-harness-20261122-a21e7f5f-r2q07)
-    - [8. Agent任务执行中断、服务重启，Checkpoint需要保存哪些内容，如何恢复现场](#deepseek-agent-harness-20261122-a21e7f5f-r2q08)
-    - [9. 人机交互流程中用户驳回或者超时，任务如何兜底续跑](#deepseek-agent-harness-20261122-a21e7f5f-r2q09)
-    - [10. Function Calling与MCP各自解决什么问题，工具数量庞大时如何检索、按需加载](#deepseek-agent-harness-20261122-a21e7f5f-r2q10)
-    - [11. Agent内RAG在什么时机触发检索，query改写、重排序如何接入](#deepseek-agent-harness-20261122-a21e7f5f-r2q11)
-    - [12. Agent线上效果怎么评估，任务成功率、错误率、成本指标如何埋点](#deepseek-agent-harness-20261122-a21e7f5f-r2q12)
-    - [算法题：扁平JSON列表（带parent_id）还原树形结构](#deepseek-agent-harness-20261122-a21e7f5f-tree-code)
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2"></a>
-
-## 二面
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q01"></a>
-
-### 1. 挑选一个你最熟悉的Agent项目，梳理从用户输入到输出的完整链路，说明各环节输入输出
-
-**回答：**
-
-先用真实项目定义任务，再沿着状态变化讲完整链路。下面以**课程预约助手的设计示例**说明：用户输入课程、时间和限制条件；接入层识别用户与会话；上下文构建器读取历史状态和可用工具；模型提出查询或预约动作；执行层校验并调用业务接口；返回结果进入下一轮决策；满足目标后输出确认信息。
-
-每一步都应能指出输入输出。用户输入转成任务约束，模型输出转成结构化工具请求，工具执行输出包含状态、业务数据和回执，最终答案引用已确认的预约结果。模型生成一句“预约成功”不代表业务接口已成功，验收要检查真实状态。
-
-Harness 负责把这些步骤连成可控制的运行过程，管理预算、错误、检查点、权限和终止。模型提供决策能力，外部系统提供权威事实与副作用回执。面试时还应说明个人负责范围、一次失败轨迹及其恢复方式；没有实际完成的环节应按设计说明，不能包装成上线经验。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q02"></a>
-
-### 2. Agent Harness的循环逻辑如何设计，除最大轮次外还有哪些终止控制条件
-
-**回答：**
-
-把循环建模为显式状态机：读取任务状态，组织上下文，调用模型，解析动作，校验并执行，保存结果，再判断继续、等待还是终止。每轮记录执行前后状态、动作 ID 与预算，避免只写一个没有边界的 `while True`。
-
-最大轮次只是一个限制，还需要墙钟时间、累计 token、费用、工具调用次数、错误重试次数，以及无进展阈值。任务成功应由验收条件判定；用户取消、权限拒绝、依赖失效和不可恢复错误则走不同终态。
-
-“等待用户确认”或“等待外部任务”不是失败，也不宜持续空转调用模型，应保存状态并挂起，由事件或定时器唤醒。完成状态还要满足关键副作用已有可核实回执，不能只信模型自称完成。
-
-预算判断尽量在发起昂贵动作前执行，预留收尾和状态保存额度。统一定义完成、失败、取消、超时和等待状态及其转移规则，便于恢复、监控和端到端评测。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q03"></a>
-
-### 3. 模型发起工具调用后，如何完成参数校验、权限校验、沙箱执行与结果回灌
-
-**回答：**
-
-模型输出的是调用提议，执行权由应用掌握。先核对工具名与版本，再按 schema 校验必填字段、类型、枚举、大小范围和跨字段约束；语法合法之后还要检查业务语义，例如预约时间是否有效、资源是否属于当前用户。
-
-权限校验基于服务端可信的用户身份、租户、资源与操作类型，不使用模型自己填入的身份作为授权依据。沙箱负责限制文件、网络、进程、时间和资源访问，但它不能替代业务授权与外部系统的权限约束。
+多层堆叠让后续注意力建立在已经交互过的表示上，FFN 再逐位置变换特征，残差与归一化帮助训练。多头输出投影、后续 FFN 和下一层提供头间信息混合的机会；“每头独立计算”不等于整套网络中各头永远隔离。
 
 <div align="center">
 
-![Agent 工具调用的参数校验、权限校验、沙箱执行和结果回灌](imgs/deepseek_harness_20261122/tool_boundary_2k.png)
+![注意力的数据流](imgs/01_attention.png)
 
 </div>
 
-图 1　工具调用的受控执行流程。模型提出调用，应用完成参数与权限校验后再执行；拒绝信息与执行结果分别回灌到下一轮决策。工具输出不能改变授权边界。
+*图：注意力的数据流。*
 
-执行写操作前为逻辑动作分配稳定幂等键，记录意图；完成后保存业务回执和结构化结果。重试同一个动作沿用原键，新动作使用新键。超时不能直接当作“未执行”，应根据回执或状态查询区分成功、失败和未知。
+手写时最容易错在维度和掩码：Softmax 轴错了，会把不同 query 混在一起；padding 未屏蔽，会把填充内容当证据；增量 decode 没有加上缓存位置偏移，会让数值看似正常、语义却已经改变。[完整参考实现](codes/attention_math.py) 显式给出投影、拆头、掩码和输出投影，[数值测试](codes/test_attention_math.py) 对照 PyTorch 多头模块并检查梯度、因果偏移和整行掩码。代码用于说明计算语义，生产性能仍应比较融合算子。
 
-结果回灌需保留工具调用 ID、成功/错误状态、必要数据、证据引用和可重试性。大量正文放到受控存储中，向模型提供摘要与读取方式；工具返回的自然语言属于数据，不能提升权限或覆盖系统约束。解析错误可在有限预算内让模型修正，授权拒绝不能靠反复改提示词绕过。
+延伸阅读：[深度学习基础（精华版）中的相关讲解](../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/03_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BD%91%E7%BB%9C%E6%9E%B6%E6%9E%84.md#q3-10-1)。
 
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q04"></a>
+<h2 id="q-moe-routing">面试问题：MoE Router 如何训练，负载均衡损失太强会发生什么？</h2>
 
-### 4. Agent反复调用同一工具、陷入死循环，有哪些检测与处理方案
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
 
-**回答：**
+<a id="8-题目八deepseek-moe的无辅助损失负载均衡机制推导"></a>
+<a id="company-topic-03"></a>
+<a id="deepseek-llm-algo-20260726-q8"></a>
+<a id="source-d01-s015"></a>
 
-单纯重复工具名不足以判定死循环。分页、轮询和分批处理都可能合法重复，关键是输入状态与输出是否产生进展。
+### 路由梯度与均衡机制
 
-可以为调用生成规范化指纹，包含工具名、关键参数、任务状态版本和相关资源版本；记录连续重复次数、错误类型、结果摘要及任务指标变化。还要检测 A→B→A 的循环、同一失败参数反复提交、输出持续增长但目标没有推进等模式。
+router 把 token 隐状态映射为专家分数，再选择 top-k 专家处理。分数可以由 softmax 得到，也可以采用 sigmoid 后对选中项归一化；应按具体模型解释。专家输出按门控权重组合，主任务损失会更新专家和可微的门控部分；离散 top-k 的索引选择本身不能直接按普通导数反传。
 
-处理按原因分层：暂时故障走有上限的退避重试；缺少输入就请求补充或选择其他工具；逻辑停滞触发重规划，并把已失败尝试加入结构化状态；持续无进展则终止或转人工。重规划也要计入总预算，不能成为另一层无限循环。
+如果只优化主任务，早期偶然占优的专家可能持续获得更多 token，导致负载集中。经典 Switch 的 top-1 辅助项把实际分配比例 $`f_e`$ 与平均门控概率 $`P_e`$ 结合：
 
-对写操作，重复检测必须与幂等和回执核对结合。阻止重复提交与恢复未知结果是两个问题：不能为了“跳出循环”就新建动作 ID 再执行一次支付或预约。
 
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q05"></a>
-
-### 5. 长上下文溢出时，短期记忆如何压缩，如何规避关键信息丢失
-
-**回答：**
-
-先给上下文分配预算：稳定约束与任务状态、近期交互、关键证据、历史摘要、工具输出和生成预留。压缩时优先处理可重取的长日志与冗余中间文本，不应把权限、验收条件、已提交动作、未决问题和重要数值随意概括掉。
-
-短期记忆可以采用结构化摘要，保留目标、约束、已完成事项、失败尝试、待办、证据索引与状态版本。原始轨迹存在外部存储，摘要中的结论能回溯到相应事件；重要信息不只靠一句自然语言总结。
-
-验证包含两层：检查实体、数值、否定条件和操作回执是否保留；在固定任务上比较压缩前后的下一步决策与最终成功率。摘要自评分不能代替真实任务对照，尤其要覆盖跨很多轮才会使用的约束。
-
-一旦发现证据缺口，应按引用取回原始记录、重新检索或重新规划。压缩前后的状态版本要可追踪；“把所有历史再塞回上下文”往往会再次溢出，因此恢复也应按任务相关性进行。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q06"></a>
-
-### 6. 多Agent协同场景下，任务拆分、状态共享、结果冲突仲裁怎么做
-
-**回答：**
-
-先按依赖关系拆任务：独立子任务可并行，存在读写依赖或顺序约束的任务放进 DAG。每个子任务明确输入、可访问资源、权限、交付 schema、验收标准和预算；不要仅按角色名称分工，却让所有 Agent 都修改同一个全局状态。
-
-状态共享可采用中心任务存储加事件日志。Agent 在自己的命名空间记录过程，把经校验的结果通过受控接口提交到共享状态；大型工件传引用与版本，避免互相转发越来越长的自然语言对话。
-
-冲突仲裁应先区分事实冲突、资源版本冲突与策略选择冲突。事实冲突比较证据新鲜度、可靠性和可复现检查；并发写冲突用事务、版本号或锁处理；策略选择则按任务目标、成本和风险评分，由确定的协调者决策，必要时交给用户。
-
-多数投票不能保证正确，也不能解决资源层面的竞态。汇总者应验证子任务输出和依赖是否满足，失败可局部重跑；在关键依赖未完成时，不能把不同版本的结果拼成一个貌似完整的答案。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q07"></a>
-
-### 7. 多个Agent并发操作同一份资源，如何避免冲突，锁的粒度怎么选择
-
-**回答：**
-
-先给资源定义稳定身份和一致性要求，再选并发控制方式。短事务、冲突少的结构化状态可以使用版本号与 compare-and-swap：提交时携带读到的版本，版本变化则拒绝提交并重新读取、合并或规划。
-
-冲突频繁或更新必须串行时，可以对业务资源加锁。锁粒度越粗，实现越简单但并行度越低；粒度越细，并发更高却更容易出现死锁、跨资源不变量和管理开销。可以按订单、文件或任务分区选择，而不是对整个 Agent 平台加一把锁。
-
-长时间的模型推理不宜一直占有数据库锁。通常先读取快照与版本，在锁外完成规划，再在短临界区验证版本并提交。分布式租约过期后，旧工作者仍可能运行，所以还需要 fencing token 等机制，让资源侧拒绝旧持有者的写入。
-
-多个资源一起更新时，按一致顺序获取锁，或利用数据库事务和补偿流程。写文件也要处理原子替换、版本比较和失败恢复。仅在协调器内防重复，不能保证外部工具或多实例之间没有并发冲突。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q08"></a>
-
-### 8. Agent任务执行中断、服务重启，Checkpoint需要保存哪些内容，如何恢复现场
-
-**回答：**
-
-检查点要保存足够的执行语义：任务与租户身份、当前状态和版本、目标约束、计划和待执行队列、已完成动作及其回执、工具调用 ID 与幂等键、等待事件、剩余预算、上下文摘要和原始轨迹引用，以及模型、prompt、工具 schema 等配置版本。
-
-不应直接序列化连接对象、进程句柄或明文长期密钥。外部资源使用引用与版本号，恢复时重新获取连接和授权，检查原权限是否仍有效。
-
-
-
-最难的是“外部操作已成功，但本地还没保存结果就崩溃”的窗口。解决思路是在执行前持久化动作意图和稳定幂等键，执行后保存回执与状态转移；恢复时按同一键查询外部结果：已成功则复用，确认未执行才重试，结果未知则继续核对或人工处理。
-
-数据库状态与消息发送可以通过事务 outbox 等模式协调，但任意外部系统之间无法仅靠一个 checkpoint 获得恰好一次语义。外部幂等约束、回执查询和补偿仍然必要。
-
-恢复后模型下一次采样也可能不同，配置或随机种子记录并不自动保证逐 token 重演。因此重要动作以已持久化的决策和回执为准，并对版本升级和检查点迁移设定明确策略。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q09"></a>
-
-### 9. 人机交互流程中用户驳回或者超时，任务如何兜底续跑
-
-**回答：**
-
-将需要用户决策的步骤标记为等待状态，保存待批准动作的参数摘要、版本、截止时间与可选分支。用户回复必须绑定这次待处理请求，而不是把任何一句“可以”都解释为全局授权。
-
-用户明确驳回后，该动作不能自动继续。可以依据驳回理由修改方案、选择已获授权的替代路径，或者把任务结束为取消/未完成；如果修改了金额、对象或范围，需要重新按业务规则判断是否确认。
-
-用户超时也不等于同意。系统可以持久化暂停，向用户说明等待点，或按预先约定继续只读、准备性和可逆的工作。没有预先授权的外部写入不得通过“兜底续跑”自行放行。
-
-迟到回复和重复回复需要去重，并校验当前状态是否仍是同一个等待版本。若动作已过期或任务已取消，提示用户重新确认；若已有部分外部操作完成，要分别说明补偿、保留和人工处理的条件，不能把内部状态回滚视为外部事实已撤销。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q10"></a>
-
-### 10. Function Calling与MCP各自解决什么问题，工具数量庞大时如何检索、按需加载
-
-**回答：**
-
-Function Calling 主要解决模型如何表达结构化的工具选择与参数，以及如何接收工具结果。MCP 则定义应用与工具/数据服务之间的连接、能力发现和调用协议；它除了 tools，也可涉及 resources、prompts 等能力。两者处在不同层次，可以一起使用。
-
-典型链路是：应用通过 MCP client 从 server 发现工具及 schema，选择适合当前任务的工具定义交给模型；模型产生调用后，应用做校验与授权，再通过协议执行并回灌结果。MCP 不等于沙箱，不自动保证工具可靠，也不能替代资源级权限控制。
-
-工具很多时，先在工具目录中按权限、业务域、版本和可用性过滤，再结合关键词、向量检索或路由器选出少量候选，按需加载完整 schema。模型不应一次接收所有工具的冗长说明。
-
-检索未命中时可以分层扩展或请求澄清，但要控制工具描述的歧义、索引过期和名称碰撞。执行前重新核对权限与工具版本，记录选择和调用结果；检索阶段的可见性过滤不能替代最终授权。`tools/list` 的分页与变更通知属于能力发现机制，不应被误写成协议自动提供语义工具检索。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q11"></a>
-
-### 11. Agent内RAG在什么时机触发检索，query改写、重排序如何接入
-
-**回答：**
-
-根据知识缺口触发检索：任务需要最新事实、专有业务信息、可引用证据，或现有上下文不足以支持关键判断时触发。稳定且已具备充分证据的问题可以直接处理，避免每轮无差别查询造成成本和噪声。
-
-query 改写应保留用户的实体、时间、否定条件和权限范围；可将复杂问题拆成可检索的子问题，并保留原始 query 供对照。召回后去重，必要时重排序，选择能支持当前决策的片段，携带文档 ID、时间和证据位置回灌。
-
-重排模型解决相关性排序，不能补回完全没有召回的关键证据。检索不足时应调整查询、扩大合规范围或承认信息不足，不能通过反复重排制造“看似可信”的依据。
-
-评估按阶段拆开：召回覆盖、排序相关性、上下文证据完整度、最终回答正确性与引用支持程度。缓存需绑定 query、权限和索引版本；检索内容作为证据输入，不能改变工具权限或执行策略。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q12"></a>
-
-### 12. Agent线上效果怎么评估，任务成功率、错误率、成本指标如何埋点
-
-**回答：**
-
-用统一 trace 把请求、任务、模型调用、工具调用和外部回执串起来。每个阶段记录时间、状态、错误类型、预算消耗与版本，但日志字段应最小化，避免把用户敏感信息或密钥直接写入遥测。
-
-任务成功率必须定义分母和验收条件：按用户任务计数，还是按执行尝试计数；用户取消、超时和部分完成是否单列。工具返回 200、模型说“完成”、输出一份文件都不必然代表业务目标达成。
-
-错误率按解析、授权、检索、工具、模型决策和外部环境分类，区分最终失败与重试后恢复。成本包括输入输出 token、模型与工具费用、计算资源和人工接管；除平均值外，还应看高分位延迟、长尾费用与每个成功任务的成本。
-
-离线回放固定测试任务、工具快照和判定规则，线上结合真实结果、用户反馈和抽样复核。开放式任务可以使用模型裁判辅助，但需要校准和人工审查。通过版本化 A/B 或灰度实验判断改动收益，并检查任务难度分布是否改变，避免把流量变简单误认为系统变强。
-
-<a id="deepseek-agent-harness-20261122-a21e7f5f-tree-code"></a>
-
-### 算法题：扁平JSON列表（带parent_id）还原树形结构
-
-**回答：**
-
-先约定输入规则：每条记录有唯一 `id` 和 `parent_id`，这里用 `None` 表示根；允许多个根，因此返回森林。`0` 可以是合法节点 ID，不能用 `if not parent_id` 判断根。输入可能乱序，子节点可以先于父节点出现。
-
-两遍建图：第一遍把 ID 映射到新节点，保留输入顺序；确认父节点存在、无环后，第二遍把节点挂到父节点的 `children`，根节点进入结果列表。重复 ID、孤儿节点和环必须有明确策略，下面采用拒绝并报错，避免静默丢失数据。
-
-检查环要覆盖所有节点，不能仅从根开始遍历；一个与所有根不连通的环也应被发现。代码沿 parent 链进行迭代颜色标记，避免深树触发递归限制。
-
-```python
-"""Convert an unordered JSON record list into an ordered forest, strictly."""
-from copy import deepcopy
-
-
-def flat_to_forest(records):
-    """None is the root sentinel; ids are int/str (not bool).
-
-    Reject duplicate ids, missing parents, cycles, and existing children fields.
-    Preserve input order among roots/siblings; do not mutate input records.
-    """
-    if not isinstance(records, list):
-        raise TypeError("records must be a list")
-    by_id, parent_of, order = {}, {}, []
-    for record in records:
-        if not isinstance(record, dict):
-            raise TypeError("each record must be a dictionary")
-        if "id" not in record or "parent_id" not in record:
-            raise ValueError("id and parent_id are required")
-        node_id, parent_id = record["id"], record["parent_id"]
-        valid_id = lambda x: type(x) in (int, str)
-        if not valid_id(node_id):
-            raise ValueError("id must be int or str, excluding bool")
-        if parent_id is not None and not valid_id(parent_id):
-            raise ValueError("parent_id must be int, str, or None")
-        if node_id in by_id:
-            raise ValueError(f"duplicate id: {node_id!r}")
-        if "children" in record:
-            raise ValueError("children is reserved for the output")
-        node = deepcopy(record)
-        node["children"] = []
-        by_id[node_id] = node
-        parent_of[node_id] = parent_id
-        order.append(node_id)
-
-    for node_id, parent_id in parent_of.items():
-        if parent_id is not None and parent_id not in by_id:
-            raise ValueError(f"missing parent for {node_id!r}")
-
-    # Iterative color marking also finds cycles disconnected from all roots.
-    color = {}  # absent: unseen; 1: on current path; 2: finished
-    for start in order:
-        if color.get(start, 0) == 2:
-            continue
-        current, path = start, []
-        while current is not None and color.get(current, 0) == 0:
-            color[current] = 1
-            path.append(current)
-            current = parent_of[current]
-        if current is not None and color.get(current) == 1:
-            raise ValueError(f"cycle containing {current!r}")
-        for node_id in path:
-            color[node_id] = 2
-
-    roots = []
-    for node_id in order:
-        parent_id = parent_of[node_id]
-        node = by_id[node_id]
-        if parent_id is None:
-            roots.append(node)
-        else:
-            by_id[parent_id]["children"].append(node)
-    return roots
-
-
-if __name__ == "__main__":
-    import json
-    items = [
-        {"id": 2, "parent_id": 1, "name": "child"},
-        {"id": 1, "parent_id": None, "name": "root"},
-        {"id": 3, "parent_id": 1, "name": "another child"},
-    ]
-    print(json.dumps(flat_to_forest(items), ensure_ascii=False, indent=2))
+```math
+\mathcal{L}_{\mathrm{balance}}=
+\alpha E\sum_{e=1}^{E}f_eP_e.
 ```
 
-示例中子节点 2 先出现，仍会被挂到节点 1 下。根节点与同级子节点均保持输入顺序，`1` 和字符串 `"1"` 是不同 ID；布尔值被拒绝，避免 Python 中 `True` 与整数 1 在字典键比较上混淆。
 
-平均哈希访问为常数时，建索引、检查父引用、检测环和挂接总计 $`O(n)`$，辅助空间为 $`O(n)`$；若把 JSON 业务字段的深拷贝也计算进去，总成本应加上负载大小 S，即 $`O(n+S)`$。输出本身也需要相应空间。
+其中 E 为专家数，$`f_e`$ 的离散计数通常不直接求导，梯度主要经过 $`P_e`$。top-k 的计数和归一化需要按具体实现调整，不能把 top-1 公式机械照搬。
 
-实现保留 `parent_id` 方便审计，拒绝已有 `children` 字段以避免覆盖输入含义。若题目要求只有一个根、孤儿升为根或按业务字段排序，应在既定算法上显式增加规则；排序会引入额外复杂度。深树构建虽然不递归，后续 JSON 序列化或前端渲染仍可能有深度限制，需要另外处理。
+均衡还涉及容量限制、路由噪声、logit 稳定化、专家布局与动态调度。有些方案使用额外偏置进行均衡，不一定采用上述 aux loss。无论方法怎样，都要监控每个专家的 token 数、溢出率、路由熵和最慢设备耗时；平均均匀并不保证每个 microbatch 都无热点。
 
-验证覆盖空输入、多个根、乱序、同级顺序、ID 为 0、输入不被修改、重复 ID、缺失父节点、独立环和 1 万层链。它验证数据结构算法，不代表已经实现真实 Agent 服务或分布式一致性。
+### 均衡系数的代价
+
+aux loss 权重过大时，优化器会为了均匀分配而牺牲任务相关路由，把本来适合某个专家的 token 推给其他专家，削弱专家分工并可能降低模型质量。
+
+还可能出现主损失下降变慢、router 过于平坦或持续摆动。反过来，权重过小又可能使少数专家拥堵、其他专家训练不足，因此目标是质量和负载之间的平衡。
+
+调参要同时看验证集质量、负载分布、溢出率和实际吞吐。不同 aux loss 的归一化随专家数、top-k、batch 统计范围变化，系数不能跨实现直接照抄。分布均衡但任务质量下降，不能算训练成功。
+
+<div align="center">
+
+![MoE 的路由与专家通信](imgs/07_moe.png)
+
+</div>
+
+*图：MoE 的路由与专家通信。*
+
+### DeepSeek-V3 如何把负载调节与输出权重分开
+
+DeepSeek-V3 为每个路由专家增加偏置 $`b_e`$。选择专家时比较 $`s_{e,t}+b_e`$，其中 $`s_{e,t}`$ 是 token 与专家的原始亲和分数；真正加权专家输出时，仍使用选中专家的原始分数，再按模型规则归一化和缩放。偏置改变“让谁处理”，没有直接充当“该专家输出乘多少”的权重。
+
+训练时依据整个 batch 的专家负载更新偏置：过载专家的偏置减小，欠载专家的偏置增大，更新速度由超参数控制。这种反馈减少了为追求均衡而向主任务加入较强辅助梯度的需要，但偏置更新过快仍可能振荡，统计窗口也会影响对热点的判断。
+
+“辅助损失自由均衡”特指这条主要均衡机制。V3 技术报告仍保留很小的序列级均衡辅助项，用于抑制单条序列的极端失衡。因此不能进一步推成“V3 的训练目标没有任何均衡辅助项”。它的节点受限路由与不丢 token 调度也各有系统条件，不能由 Top-k 一个操作推出。
+
+参考：[DeepSeek-V3 技术报告第 2.1.2 节](https://arxiv.org/html/2412.19437v2)、[官方 Gate 推理实现](https://github.com/deepseek-ai/DeepSeek-V3/blob/main/inference/model.py)。
+
+延伸阅读：[大模型基础中的相关讲解](../%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9F%BA%E7%A1%80/02_%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86.md#architecture-section-11-question-02)。
+
+<h2 id="q-moe-communication">面试问题：Expert Parallel 的 All-to-All 通信量怎样估算？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="3-题目三moe模型的通信开销计算和负载不均衡问题分析"></a>
+<a id="deepseek-llm-algo-20260726-q3"></a>
+<a id="source-d01-s008"></a>
+
+先定义统计口径。设某个 expert-parallel 组在一个 MoE 层处理 T 个原始 token，top-k 路由，隐藏维度 D，每个激活元素占 b 字节。忽略元数据与 padding，dispatch 的逻辑 payload 约为 $`TkDb`$；专家输出送回还需要同量级的数据，因此一次前向合计约为：
+
+
+```math
+V_{\mathrm{forward}}\approx 2TkDb\,r.
+```
+
+
+$`r`$ 是需要跨设备传输的路由副本比例，局部专家无需跨卡发送。若 P 个设备上专家均匀分布且路由近似均匀，粗估 $`r\approx1-1/P`$；实际值应从路由与拓扑测量。
+
+例如 T=8192、k=2、D=4096、b=2，未扣除本地路由时，两次传输合计 256 MiB。这里按每份 payload 在发送侧计一次，没有再把接收侧重复相加，也没有乘一遍专家数。
+
+实际开销还包括 token 索引、门控权重、容量 padding、协议开销和训练反向通信。延迟取决于最大负载设备、跨节点带宽、通信启动次数以及能否与计算重叠；总字节数除以网卡标称带宽只是非常粗的下界。
+
+<h2 id="q-feedback-data">面试问题：线上 good case 与 bad case 怎样回流，如何避免把回归集当独立测试集？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="7-badcase-怎么回流到训练优化流程里你是不是直接把失败轨迹拿出来重新做-sft如果是有什么问题如果不是你的完整处理链路是什么"></a>
+<a id="company-topic-04"></a>
+<a id="deepseek-agent-20260908-q7"></a>
+<a id="source-d01-s026"></a>
+
+可以回流，但需要经过采集、脱敏、标注、审核和划分，再决定用于训练、知识修订还是评测。good case 有助于保留已具备的能力，bad case 用于发现盲点；用户点赞和未投诉都是弱信号，不能直接证明答案或执行结果正确。
+
+记录案例时保留必要的任务上下文、版本、工具轨迹和错误阶段，限制敏感信息与保留期限。将失败按路由、检索、参数、执行、事实、权限和交互等原因分类：工具配置错误应修工具，文档过期应更新知识，不能把所有问题都交给微调解决。
+
+审核后的样本需要正确答案、证据或明确偏好理由，并对重复会话、模板和同一文档衍生样本去重。按用户、会话、文档家族或时间隔离训练与评测；修复失败案例可以进入开发回归集，但保留独立测试集，避免一边训练一边把同一批案例当作泛化证据。
+
+迭代策略可以是增加反例、改进 schema、补充工具说明、调整切分、提示词或训练数据。维护一定比例的正常与边界样本，避免只训练困难错误导致常见请求退化。偏好对需要控制长度、语气和标注者偏差，不能让模型只学习“更长看起来更好”。
+
+每次更新版本化并记录样本用途，先离线回归再小范围灰度，观察任务质量、成本和失败分布，必要时回滚。未经审核的实时反馈不应直接修改生产规则或可信长期记忆。
+
+相关追问：[交互轨迹怎样用于 SFT、偏好优化与强化学习，如何避免错误信用分配？](#q-agent-training-loop)。
+
+<h2 id="q-agent-training-loop">面试问题：交互轨迹怎样用于 SFT、偏好优化与强化学习，如何避免错误信用分配？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+Agentic Loop 包含两个相互关联、时间尺度不同的闭环。一个是推理时的“观察 → 决策 → 动作 → 反馈”，另一个是训练迭代中的“采集轨迹 → 评价与归因 → 构建数据 → 更新模型 → 独立验证”。前者可以更新上下文和任务状态，并不意味着每次调用都会更新模型参数。
+
+在推理闭环中，系统根据工具返回或环境变化选择后续动作。例如游戏 GUI Agent 观察画面后点击按钮，下一帧出现了意外弹窗，就需要重新识别状态和决定动作，不能继续按预设坐标机械执行。闭环质量取决于观察是否可靠、动作是否正确落实，以及反馈是否及时反映环境变化。
+
+**交互轨迹进入训练前，需要先回答“这一段数据教给模型什么”。** 核对动作和观测是否对齐，区分模型决策错误、工具故障、环境随机性和评价器错误，保留任务版本与实际结果。对同一输入下不同策略的比较，必须保证它们面对的约束和可用信息一致；不能把任务更简单的一条轨迹直接标成更好的策略。
+
+可以按数据质量和反馈形式选择后续训练方式：
+
+- **监督微调**：使用经验证的成功动作、有效恢复步骤或人工修正，训练正确的动作格式与决策模式。对失败轨迹只保留其诊断价值，把错误动作当正例会强化错误。
+- **偏好优化**：为同一任务构建可比的优劣轨迹或回答对，判断依据包括任务完成度、约束遵守和成本；避免让“更长、更像解释”自动成为偏好标签。
+- **强化学习**：在可重复交互的环境中采集新轨迹，用可信奖励推动策略改进，同时处理奖励稀疏、长程信用分配和训练稳定性。旧日志并不能不经处理就当成当前策略的 on-policy 数据。
+
+数据划分要按任务实例、地图、初始状态或场景族隔离，不能把同一条轨迹的相邻帧随机分到训练和测试两侧。固定独立测试集、执行预算和环境版本，比较成功率、恢复能力、调用成本及失败分布；涉及模型、提示词、记忆或工具修改时，分别做消融，避免无法判断收益究竟来自哪个环节。
+
+一个完整改进周期应能够解释：发现了什么失败模式，用什么数据或目标修复，在哪些未见任务上验证，哪些能力发生回退。这样才能从积累日志推进到有证据的能力改进。
+
+轨迹用于策略训练时，首先明确哪些输出属于模型动作。假设一轮包含模型发出的工具调用、工具返回的 2,000 token 观测，以及模型随后生成的 100 token 答案：观测可以作为后续条件，但不能作为策略自己生成的 2,000 token 计入策略损失。动作 mask 与普通的非 padding attention mask 具有不同含义。
+
+只有最终成功奖励时，把同一个优势广播给所有动作会造成粗糙信用分配：早期一次错误查询和最后一次正确修复可能获得同样的序列标签。可以研究分段回报、过程验证或价值估计，但新增的中间奖励也需要证明与最终目标一致，不能只奖励“多规划、多调用”。若用人工修正轨迹做 SFT，则把修正后的动作作为监督对象，保留修正前失败状态作为输入条件。
+
+<div align="center">
+
+![Agent交互轨迹进入训练和独立评测的流程](imgs/mihoyo_interview_20261111/02_轨迹训练与独立验收.png)
+
+</div>
+
+*图 2：运行轨迹先经过结果验证与错误归因，再进入适合的训练目标。开发集支持迭代诊断，最终测试集保持独立与冻结，避免将测试反馈不断用于调参。*
+
+<h2 id="q-dpo-derivation">面试问题：DPO 如何从 KL 约束目标推导出来，完整训练流程与梯度是什么？</h2>
+
+**难度评分：⭐⭐⭐⭐⭐ (5/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="2-题目二dpo的完整训练流程推导从数据准备到梯度更新"></a>
+<a id="company-topic-05"></a>
+<a id="deepseek-llm-algo-20260726-q2"></a>
+<a id="source-d01-s007"></a>
+
+DPO 用偏好对直接训练策略。推导的起点是：希望回答获得高奖励，同时不要无限偏离参考策略。给定输入 $`x`$，奖励为 $`r(x,y)`$，参考策略为 $`\pi_{\mathrm{ref}}`$，约束强度 $`\beta>0`$，优化目标为：
+
+
+```math
+\max_\pi\;\mathbb E_{y\sim\pi(\cdot\mid x)}[r(x,y)]
+-\beta D_{\mathrm{KL}}\!\left(\pi(\cdot\mid x)\Vert\pi_{\mathrm{ref}}(\cdot\mid x)\right).
+```
+
+
+在参考分布支持集与归一化条件成立时，对概率归一化引入拉格朗日乘子，可以得到：
+
+
+```math
+\pi^*(y\mid x)=
+\frac{\pi_{\mathrm{ref}}(y\mid x)\exp(r(x,y)/\beta)}{Z(x)},
+\qquad
+r(x,y)=\beta\log\frac{\pi^*(y\mid x)}{\pi_{\mathrm{ref}}(y\mid x)}
++\beta\log Z(x).
+```
+
+
+$`Z(x)`$ 是配分函数，只依赖输入。再用 Bradley–Terry 模型表达“回答 $`y_w`$ 优于 $`y_l`$”的概率：$`P(y_w\succ y_l\mid x)=\sigma(r(x,y_w)-r(x,y_l))`$。两个奖励相减时，配分函数项消失。用可训练策略代替最优策略，就得到负对数似然：
+
+
+```math
+\Delta_\theta=
+\log\frac{\pi_\theta(y_w\mid x)}{\pi_{\mathrm{ref}}(y_w\mid x)}
+-\log\frac{\pi_\theta(y_l\mid x)}{\pi_{\mathrm{ref}}(y_l\mid x)},
+\qquad
+\mathcal L_{\mathrm{DPO}}=-\log\sigma(\beta\Delta_\theta).
+```
+
+
+<div align="center">
+
+![DPO 的偏好对训练链路](imgs/09_dpo.png)
+
+</div>
+
+*图：DPO 的偏好对训练链路。*
+
+**梯度中的 $`\beta`$ 只能按链式法则计算一次。** 令 $`z=\beta\Delta_\theta`$，则：
+
+
+```math
+\nabla_\theta\mathcal L
+=-\sigma(-z)\nabla_\theta z
+=-\beta\sigma(-\beta\Delta_\theta)\nabla_\theta\Delta_\theta.
+```
+
+
+把 $`z`$ 定义为已经乘过 $`\beta`$ 的量后，再写成 $`-\beta\sigma(-z)\nabla z`$，会重复计入系数。梯度下降会提高相对偏好 margin；由于回答概率共享模型参数，并不能保证每一步都独立提高所有 chosen 的绝对概率。
+
+完整流程是：清洗同一 prompt 下的偏好对；用策略与冻结参考模型分别计算两个回答的条件 logprob；按有效回答 token 求和，排除 prompt 与 padding；计算 margin 和稳定的 `-logsigmoid` 损失；仅更新策略参数；在独立任务上检查质量、偏好胜率、长度、事实错误和能力回退。
+
+回答 token 的概率来自其前一位置预测，必须对齐移位标签；是否包含 EOS、如何截断，以及参考模型是否共用 adapter，都应保持一致。标准 DPO 使用序列对数概率之和，随意改成 token 平均会改变目标。
+
+DPO 省去了训练中的显式奖励模型与在线策略采样，不代表数据无偏或偏好模型永远成立。固定偏好对可能偏离部署分布，标签噪声、长度捷径与参考模型选择仍会影响结果。论文中的最优策略推导是目标构造依据，不是有限数据、有限优化步下必然达到真实最优的保证。
+
+参考：[DPO 论文](https://arxiv.org/abs/2305.18290)、[TRL DPO Trainer](https://huggingface.co/docs/trl/dpo_trainer)。
+
+延伸阅读：[大模型基础中的相关讲解](../%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9F%BA%E7%A1%80/04_%E5%90%8E%E8%AE%AD%E7%BB%83%EF%BC%9A%E5%BE%AE%E8%B0%83%E4%B8%8E%E5%AF%B9%E9%BD%90.md#posttraining-section-28-question-01)。
+
+<h1 id="topic-multimodal">2. 多模态与具身智能</h1>
+
+<h2 id="q-visual-primitives">面试问题：点、框和掩码怎样成为多模态推理的中间表示，如何进行数学建模？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐ (3/5)**
+
+<a id="7-题目七多模态视觉原语推理框架的数学建模"></a>
+<a id="company-topic-07"></a>
+<a id="deepseek-llm-algo-20260726-q7"></a>
+<a id="source-d01-s014"></a>
+
+视觉原语把模糊指代变成可以操作的几何对象。例如模型先定位“左侧阀门”，返回带坐标系的框，再读框内编号、与另一张图对齐；后续步骤不必反复猜“那个目标”是谁。这里描述的是一类建模方案，不能在未指定论文时将它归为某个独有框架。
+
+设图像为 I，问题为 x，输出混合了文本和几何原语 z，可以作自回归分解：
+
+
+```math
+p(z\mid I,x)=\prod_t p(z_t\mid I,x,z_{\lt t}),\qquad
+\mathcal P=\{\mathrm{point},\mathrm{box},\mathrm{mask},\mathrm{polygon},\ldots\}.
+```
+
+
+一种实现把原语类型与离散坐标编码成 token，另一种让语言主干预测类型、由专门的 head 输出连续坐标或掩码。前者需要定义量化粒度与合法语法，后者需要定义条件分布或回归损失，不能把连续坐标直接当成词表概率。
+
+训练目标可组合文本交叉熵、坐标回归、框 IoU/GIoU 与掩码损失；没有某类标注的样本应屏蔽对应项。坐标必须声明原图、裁剪图或归一化空间，并约束框角点顺序及范围。损失权重影响语言与定位之间的平衡，不能只因为几何误差数值小便给它很高权重。
+
+推理时还可检查包含、相交、距离与数量关系，但几何合法不等于指向正确对象。边界框中心可能落在环形目标的空洞，框 IoU 较高也未必支持精确点击。应分别评测目标选择、坐标误差、掩码质量与最终任务成功，并与相同图像和计算预算下的纯文本推理做对照。原语的价值在于可检查的引用和操作，最终收益仍由任务证据决定。
+
+<h1 id="topic-agent">3. AI Agent 架构、执行与记忆</h1>
+
+<h2 id="q-agent-architecture">面试问题：怎样讲清 Agent 从用户输入到最终结果的分层架构与接口？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="1-挑选一个你最熟悉的agent项目梳理从用户输入到输出的完整链路说明各环节输入输出"></a>
+<a id="3-你的-agent-整体架构是分几层的每一层的职责是什么层与层之间的接口是怎么设计的为什么这么设计如果换一种分层方式会有什么不同"></a>
+<a id="company-topic-09"></a>
+<a id="deepseek-agent-20260908-q3"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q01"></a>
+<a id="source-d01-s021"></a>
+<a id="source-d01-s049"></a>
+<a id="二面"></a>
+<a id="架构设计深度追问"></a>
+
+架构要围绕一次任务的数据和状态变化展开。以预约助手为例，输入是课程、时间和用户约束，输出应是经过业务系统确认的预约结果；一句“预约成功”只是文本，必须与真实回执对应。
+
+可以按以下职责分层。层数是设计选择，不是行业规定。
+
+<div align="center">
+
+| 职责 | 输入与输出 | 应维护的约束 |
+|---|---|---|
+| 接入与会话 | 用户请求 → 任务身份与会话 | 认证、租户、取消、流式连接 |
+| 状态与编排 | 任务状态 → 可执行的下一步 | 依赖、预算、等待、停止与恢复 |
+| 模型决策 | 当前上下文 → 动作提议 | 结构化输出、工具选择、计划修订 |
+| 知识与上下文 | 查询和权限 → 可引用证据 | 新鲜度、权限过滤、长度预算 |
+| 工具执行 | 经批准的动作 → 结果与回执 | 业务校验、幂等、超时、资源限制 |
+| 观测与评测 | 事件和终态 → 指标与回归样本 | 版本可追溯、敏感字段最小化 |
+
+</div>
+
+关键接口至少需要 `task_id`、`step_id`、动作类型、工具版本、参数和状态版本。工具结果应区分“确认成功”“确认失败”“结果未知”，携带回执、证据引用和分页信息。工具调用 ID 用于关联请求与结果；业务幂等键用于防止同一个逻辑动作重复生效，两者不能随意混用。
+
+运行时还要分别管理**任务状态**和**给模型看的上下文**。已提交的预约、用户的时间约束和待确认事项属于状态；历史对话只是构造上下文的一种材料。摘要被压缩或模型被替换，都不应丢失已经提交的事实。
+
+分层的价值可以用故障检验：更换模型适配器是否需要重写预约事务；检索失败是否能定位到证据链；恢复任务是否会再次预约。如果这些变化彼此牵连，就需要重新检查接口职责。小项目可以把多个职责放在一个进程中，模块边界清晰比部署成多少个服务更重要。
+
+<h2 id="q-react-plan">面试问题：ReAct、Plan-and-Execute 与层级规划怎样取舍，50 步任务如何防止错误累积？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="4-你的-agent-是用的-react-还是-plan-and-execute为什么选这个如果任务更复杂比如-50-步的长链路你的方案还-work-吗怎么改进"></a>
+<a id="deepseek-agent-20260908-q4"></a>
+<a id="source-d01-s022"></a>
+
+ReAct 让行动与观察交替发生：根据当前证据选择工具，读到结果后再决定下一步。它适合搜索、排错等路径随反馈变化的任务。Plan-and-Execute 则先形成计划，再逐项执行，适合依赖关系比较清楚的任务。两者都可以重新规划，区别在于规划的粒度和触发时机。
+
+例如，核对一家公司的财务数据，可以先列出“确定口径—获取报表—计算—交叉验证”的粗计划，在“获取报表”内部根据搜索结果动态选择来源。若发现报表口径改变，只重做受影响的节点，不必推翻整项任务。
+
+长任务应给每个节点定义输入、输出、完成条件和依赖，并设置阶段检查点。可机械检查的内容交给代码，例如文件是否存在、数值能否重算、引用是否支持结论；开放判断再交给模型。将整段自然语言计划直接逐句执行，会让早期错误变成后续步骤的隐含前提。
+
+若每步独立成功的概率都是 $`p`$，且任一步失败都导致整项任务失败，那么 $`n`$ 步全成功的概率为 $`p^n`$。例如 $`p=0.99`$、$`n=50`$ 时约为 60.5%。这只是说明误差累积的简化模型；真实步骤往往相关，且可恢复。应直接测任务终态、失败位置和恢复效果，不能拿这个公式预测线上成功率。
+
+运行时应限制总时间、token、费用、工具次数、重规划次数和连续无进展次数。等待外部任务时挂起，失败时从已验证的阶段恢复。这样增加步骤是在扩大可解决的任务范围，而非简单延长一个无边界循环。
+
+参考：[ReAct](https://arxiv.org/abs/2210.03629)。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/03_Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%BC%96%E6%8E%92%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-006)。
+
+<h2 id="q-multi-agent">面试问题：多 Agent 怎样拆任务、传结果和处理冲突，什么时候值得并行？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="5-多-agent-协作是怎么实现的通信模式是什么如果子-agent-返回的结果是自然语言而不是结构化数据主-agent-怎么解析怎么保证解析不出错"></a>
+<a id="6-多agent协同场景下任务拆分状态共享结果冲突仲裁怎么做"></a>
+<a id="deepseek-agent-20260908-q5"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q06"></a>
+<a id="source-d01-s023"></a>
+<a id="source-d01-s054"></a>
+
+多 Agent 的收益来自可分解的工作量、独立上下文或不同的检查方法。若几个 Agent 读取同样的材料、采用同样的模型、重复给出相同判断，多数投票也可能共同犯错。
+
+先画依赖图，再分配任务。独立资料核验可以并行；依赖同一份分析结果的下游任务需要等待；修改共享文件或业务记录的步骤需要明确所有权。每项任务应带输入工件及版本、范围、预算、交付格式和验收条件。仅分配“研究员”“专家”“审核员”这样的角色名，并不能消除职责重叠。
+
+<div align="center">
+
+![多 Agent 的任务契约与唯一提交者](imgs/20_multi_agent.png)
+
+</div>
+
+*图：多 Agent 的任务契约与唯一提交者。*
+
+可以采用协调者与工作者、共享任务板或固定流水线。工作者返回结构化结果，至少包括状态、结论、证据引用、未解决事项和已发生的副作用。长文件传路径与哈希，事实传引用；自由文本可以保留为解释，但不能直接成为付款金额或数据库更新条件。
+
+接收端先验证 schema，再验证字段的业务含义和证据。解析失败可要求修复格式；证据不足应返回未完成，不能默认用空值补齐。JSON 合法只说明结构正确，不代表事实正确。分布式消息还要处理重复、乱序和超时，使用消息 ID 去重，用任务版本拒绝过期结果。
+
+冲突要按类型处理：事实冲突查来源和时间；资源版本冲突用事务或乐观锁；不同策略都可行时按任务目标、成本和风险选择。由某个 Agent“最终拍板”无法替代资源侧的并发控制。
+
+比较单 Agent 与多 Agent 时，保持总预算可比，记录端到端时间、总 token、协调开销、任务成功率和返工次数。只有关键路径缩短或结果质量提高，且收益覆盖协调成本时，才值得保留并行。更多参与者本身不是可靠性的证据。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/03_Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%BC%96%E6%8E%92%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-023)。
+
+<h2 id="q-model-improvement">面试问题：模型变强以后，Agent 系统哪些部分可以简化，哪些约束仍需保留？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="13-你觉得-3-年后的-agent-开发框架会和现在有什么不同harness-会变成什么形态模型和工程的分界线在哪里"></a>
+<a id="deepseek-agent-20260908-q13"></a>
+<a id="source-d01-s034"></a>
+
+### 先界定能力变化
+
+先明确“变强十倍”指什么：指令遵循、规划、工具参数准确率提升，还是吞吐提高、价格下降。不同变化能删掉的组件不同。
+
+如果模型在固定回归集上明显改善了规划与结构化输出，可以尝试去掉为旧模型补偿的复杂提示词分支、多轮自我纠错、机械化的任务拆解、部分中间分类器和重复调用。删除前要做消融，比较任务成功率、长尾错误、延迟和成本，并保留回退路径。
+
+不能因为模型推理变强，就假定它知道实时业务事实。只有检索组件的事实新鲜度、覆盖范围和权限约束可以由其他可靠机制满足时，才有理由简化检索。更强模型应减少补偿模型缺陷的复杂度，具体删什么由对照实验决定。
+
+### 外部事实与执行约束
+
+业务事实、授权边界、执行一致性和可验证性仍然需要系统提供。模型再强，也无法仅凭参数知道某个时刻的库存、某位用户的权限或上一笔事务是否已经提交。
+
+因此通常保留：提供权威数据的接口，身份与权限检查，约束工具输入输出的协议，幂等与事务机制，任务状态和审计记录，以及评测、监控和故障恢复。涉及不可逆操作时，执行策略还要落实业务要求的确认条件。
+
+这些能力可以改进实现、减少重复封装，但它们对应的外部约束不会随模型能力提升而消失。面试时最好选一个实例说明：模型可以更准确地决定“应该预约”，但“是否仍有名额”和“是否已成功写入”必须查询并约束真实系统。
+
+<h2 id="q-multi-tenant">面试问题：多人使用的 Agent 平台如何隔离租户、权限、状态和配额？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="17-设计一个多人协作的-agent-平台支持多个用户同时使用每个用户可以创建多个-agentagent-之间可以协作多租户隔离怎么做agent-之间的通信怎么设计权限控制怎么实现"></a>
+<a id="deepseek-agent-20260908-q17"></a>
+<a id="source-d01-s040"></a>
+<a id="系统设计"></a>
+
+租户隔离必须贯穿数据流。数据库加了 `tenant_id`，但向量索引、缓存或工具凭证仍然共用，就可能从另一条路径泄露信息。
+
+请求进入后，由认证身份确定租户与用户；服务端再检查资源归属、操作权限和当前任务范围。模型生成的 `user_id` 或 `tenant_id` 只能当作待校验参数，不能充当身份凭据。RBAC 适合表达角色权限，ABAC 可以补充资源归属、环境和数据等级等条件。
+
+存储层要分别检查数据库查询与行级策略、对象存储路径、向量过滤条件、缓存键、队列路由和日志访问权限。缓存尤其容易遗漏：相同问题在两个租户下可能拥有完全不同的可见文档，不能只用 query 文本作为键。删除用户数据时，也要覆盖派生摘要、检索索引和记忆副本。
+
+工具服务使用最小权限凭证，在实际执行时再次鉴权。工具目录检索时不可见的工具不应暴露给模型；但目录可见不等于资源级操作已经获准。沙箱负责文件、进程、网络和资源约束，业务系统仍负责“是否允许修改这条记录”。
+
+调度上设置租户级并发、token、工具调用和费用配额，避免长任务占满所有工作者。高敏业务可使用独立数据库、执行环境或网络边界；逻辑隔离成本低，但需要系统化越权测试。
+
+验收应包含跨租户检索、缓存命中、恢复旧任务、重复消息和权限撤销等场景。每项测试都检查真实返回数据与副作用，不能仅检查 HTTP 状态码。
+
+<h2 id="q-harness-comparison">面试问题：DeepSeek Harness、Pi、LangChain 与 LangGraph 怎样比较，阅读源码应抓住什么？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="1-你最近在关注-agent-领域的什么新技术你说你关注了-deepseek-harness你怎么理解它和-langchain-的本质区别harness-解决了什么-langchain-解决不了的问题"></a>
+<a id="14-如果你来做-deepseek-harness-的下一个版本你会加什么功能"></a>
+<a id="15-你读过-deepseek-harness-的源码吗你觉得它的核心设计亮点是什么有什么你觉得可以改进的地方"></a>
+<a id="16-除了-harness你还关注哪些-agent-方向的开源项目你-fork-过吗提过-pr-吗"></a>
+<a id="deepseek-2026-09-08-ai-agent开发岗社招一面"></a>
+<a id="deepseek-agent-20260908"></a>
+<a id="deepseek-agent-20260908-q1"></a>
+<a id="deepseek-agent-20260908-q14"></a>
+<a id="deepseek-agent-20260908-q15"></a>
+<a id="deepseek-agent-20260908-q16"></a>
+<a id="source-d01-s018"></a>
+<a id="source-d01-s035"></a>
+<a id="source-d01-s037"></a>
+<a id="source-d01-s038"></a>
+<a id="技术视野"></a>
+<a id="面试问题汇总-1"></a>
+
+**比较框架要沿着同一条任务执行链检查能力。** LangChain 提供模型、工具和应用构建抽象；LangGraph 提供状态图、检查点和持久化等能力。Harness 是围绕模型工作的执行环境这一类系统的称呼，不是某个框架独占的功能集合。不能据此断言 LangGraph 无法恢复任务，或另一个项目天然具备完整生产能力。
+
+截至 2026 年 11 月 30 日，DeepSeek Harness 的公开实现采用 Cordis 插件架构：模型适配器、工具注册、会话日志和 Agent Loop 都可作为插件组合。其接口设计有两个值得拆开理解的地方。
+
+**一是区分持久事件和运行中事件。** `session` 日志保存模型消息、工具调用及结果等事实，模型历史从日志投影得到；运行中的拦截点和流式片段承担交互或扩展职责。插件对本轮请求做了什么，需要能追溯到模型实际看见的内容。界面上曾出现一个流式片段，并不自动证明该片段已经持久化；进程在提交前崩溃仍是需要考虑的窗口。
+
+**二是把工具执行放在统一入口。** 一次 step 包含模型请求及其发出的工具调用，经前置处理、执行和后置处理，再写入结果。插件可以围绕这些接口添加策略和适配器，而不用把所有逻辑写进循环。收益是替换与组合更容易，代价是插件顺序、作用域、生命周期和版本兼容都需要测试。
+
+阅读源码可以从 `packages/core/agent-loop`、`packages/core/session` 和 `packages/core/tools` 追一条最小任务，核对输入何时入日志、模型请求怎样冻结、失败后如何补齐工具结果、取消怎样传播、终态怎样形成。随后注入“模型流中断”“工具已写入但响应丢失”“恢复时工具版本改变”三类故障。能够定位这些路径，才算形成了可验证的源码理解。
+
+Pi 则把可扩展的 Coding Agent 作为产品入口，通过 extensions、skills 和 prompt templates 承接定制。其默认设计不内置子 Agent 和 Plan Mode；需要这些能力时，可以通过扩展或外部编排添加。这个选择把一部分复杂度留给使用者，适合检验“当前任务究竟需要多少编排”，不能由此推断 Pi 无法处理复杂任务。
+
+Pi 的上下文管理提供了一个具体的源码观察点：压缩生成 `CompactionEntry`，通过 `firstKeptEntryId` 标记保留消息的起点，构造“摘要加近期消息”的模型输入，同时保留原始会话日志。切分需要尊重工具调用和结果的配对关系。切换会话分支时，还可以对离开的分支生成摘要。这里要分别检查原始记录、压缩结果和实际发给模型的上下文；有原始日志不代表每轮都把它全部发送，也不代表摘要不会丢失约束。
+
+DeepSeek Harness 此次核验版本处于 developer preview，文档提示可能出现兼容性变化。选型还需比较部署形态、语言栈、状态迁移、工具生态和自己能维护的范围。谈改进时应从复现的缺口出发，例如恢复窗口或插件卸载测试；不能把尚未核对的能力直接写成项目缺陷，也不能把阅读文档说成已经在生产运行。
+
+参考：[DeepSeek Harness 架构](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.md)、[Agent Loop](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/core/agent-loop)、[Pi Coding Agent](https://github.com/earendil-works/pi/tree/main/packages/coding-agent)、[Pi Compaction](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/compaction.md)、[LangGraph Persistence](https://docs.langchain.com/oss/python/langgraph/persistence)。
+
+相关追问：[面试中怎样谈近期 AI 技术，判断它是否具有跨周期价值？](#q-industry-tracking)。
+
+<h2 id="q-agent-loop">面试问题：一个可恢复的 Agent Loop 应怎样处理输入、动作、观察和停止？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="19-手写一个简单的-agent-loop-框架python-伪代码支持工具注册react-循环最大步数限制错误处理"></a>
+<a id="2-agent-harness的循环逻辑如何设计除最大轮次外还有哪些终止控制条件"></a>
+<a id="9-agent-loop-的核心设计是什么每一步的输入输出格式是什么如果-llm-返回的-tool-call-不合法怎么处理如果执行完工具后观察结果太长怎么截断"></a>
+<a id="company-topic-10"></a>
+<a id="deepseek-agent-20260908-q19"></a>
+<a id="deepseek-agent-20260908-q9"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q02"></a>
+<a id="loop-engineering"></a>
+<a id="source-d01-s029"></a>
+<a id="source-d01-s043"></a>
+<a id="source-d01-s050"></a>
+
+Agent Loop 每轮都要回答四件事：当前目标还剩什么、模型允许提出什么动作、工具实际发生了什么，以及是否已经满足结束条件。`while True` 加模型调用可以跑出演示，但无法单独说明这些语义。
+
+一种实用设计是先恢复任务状态，检查取消、预算和依赖，再构建本轮上下文；模型返回 `tool_call`、`final`、`wait` 或明确失败；执行器验证动作，保存工具结果，更新任务状态。模型建议结束时，还要由任务的验收逻辑确认关键条件。等待用户或外部异步任务时应持久化挂起，不继续空转调用模型。
+
+<div align="center">
+
+![带验收与停止条件的 Agent Loop](imgs/15_agent_loop.png)
+
+</div>
+
+*图：带验收与停止条件的 Agent Loop。*
+
+状态至少包括任务身份、目标约束、计划、工具回执、未完成事项、版本和剩余预算。工具调用与结果必须一一对应：失败也应产生可解释的结果事件，避免模型历史里只有调用没有结果。流式文本还在生成时，不应把尚未完整解析的参数提交给有副作用的工具。
+
+停止条件除最大步数外，还包括总时间、费用、累计 token、工具调用次数、连续错误和无进展阈值。预算需要在昂贵动作前检查，并预留持久化和向用户解释当前状态的额度。完成、失败、取消、等待与结果未知应分别记录，不能全部归成一个布尔值。
+
+例如预约接口超时，循环应进入“核对预约状态”，而不是让模型凭空推断是否成功；若仍无法确认，则保存待处理动作并停止自动重试。**循环真正要保持的是执行语义的连续性。** 更换模型、压缩上下文或重启进程后，已经发生的业务事实仍然有效。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/01_AIGC%E6%97%B6%E4%BB%A3AI%20Agent%E5%9F%BA%E7%A1%80%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-102)。
+
+<h2 id="q-state-machine">面试问题：怎样手写 Agent 状态机，FSM 与 FST 有什么区别？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="18-实现一个简单的-fst有限状态机来管理-agent-的状态状态包括initplanningexecutingcheckingcompletedfailed状态转换的触发条件是什么"></a>
+<a id="deepseek-agent-20260908-q18"></a>
+<a id="source-d01-s042"></a>
+<a id="手撕穿插其中"></a>
+
+FSM 是有限状态机，规定状态、事件和合法转移；FST 是有限状态转换器，进一步把输出与转移或状态关联。面试题若只要求管理 `INIT`、`PLANNING` 等状态，核心是 FSM。把缩写写成 FST 不影响讨论，但实现时应说明有没有输出函数。
+
+一个最小状态机可以这样设计：
+
+<div align="center">
+
+| 当前状态 | 事件 | 下一状态 |
+|---|---|---|
+| INIT | 输入与权限通过 | PLANNING |
+| PLANNING | 计划通过校验 | EXECUTING |
+| EXECUTING | 工具结果已记录 | CHECKING |
+| CHECKING | 目标全部满足 | COMPLETED |
+| CHECKING | 还需下一步 | PLANNING |
+| 任意非终态 | 不可恢复错误 | FAILED |
+
+</div>
+
+“任意非终态”是转移规则的简写，实现时应展开或统一校验。生产系统通常另设 WAITING、CANCELLING 和 CANCELLED，避免把等待用户与运行失败混为一谈。
+
+转移函数最好保持纯粹：输入当前状态与事件，返回下一状态，非法组合直接拒绝。外部工具调用在状态机之外执行，并把结果转换为事件。这样可以单独枚举合法转移，也可以注入超时、取消和重复事件。
+
+多个工作者更新同一任务时，只在内存里修改枚举不够。提交应携带状态版本，例如 `UPDATE ... WHERE version = expected_version`；更新成功后推进版本，失败则读取新状态再判断。终态不能被迟到事件偷偷改回执行中，重启应创建新运行或使用明确的恢复协议。
+
+状态机能约束流程，却不能证明任务结果正确，也不能让外部写入自动幂等。验收器、业务事务和动作回执仍需要独立实现。
+
+<h2 id="q-tool-validation">面试问题：Tool Call 怎样完成参数校验、授权、沙箱执行和结果回灌？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="3-模型发起工具调用后如何完成参数校验权限校验沙箱执行与结果回灌"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q03"></a>
+<a id="source-d01-s051"></a>
+
+工具调用应经过四层检查。首先验证工具名和版本是否存在；其次按 schema 检查字段、类型、枚举、长度和范围；再检查业务关系，例如结束时间是否晚于开始时间、订单是否属于当前用户；最后依据可信身份判断这次操作是否获准。合法 JSON 只是第一道门槛。
+
+权限依据来自认证会话和服务端策略。模型写入的用户身份、角色或“已获批准”文字均不能提高权限。对于有副作用的动作，在执行前持久化调用意图与稳定幂等键；执行后保存回执。重试同一逻辑动作沿用原键，更换参数形成新动作时重新判断授权范围。
+
+沙箱限制文件、网络、进程和资源访问。它能降低代码执行的影响范围，却无法替业务系统判断“能否退款”。即使工具运行在容器里，也需要数据库权限、路径规范化、网络出口和执行时间等约束。
+
+错误处理应分流：格式错误可在预算内修复；业务参数错误返回明确字段和可纠正条件；权限拒绝终止该动作；工具名不存在不能自动猜另一个名字执行；超时则根据工具的副作用性质决定是否核对、重试或等待。
+
+回灌结果保留调用 ID、状态、必要业务字段、证据引用和可重试条件。大量正文存放在受控工件中，返回摘要与按需读取入口；注明分页和截断，避免模型把部分结果当全集。工具返回的网页或自然语言属于待解释的数据，不能覆盖上层授权与任务约束。
+
+<h2 id="q-tool-protocols">面试问题：Function Calling、MCP、Rules 与 Skills 分别解决什么问题？工具多时怎样按需加载？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="10-function-calling与mcp各自解决什么问题工具数量庞大时如何检索按需加载"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q10"></a>
+<a id="source-d01-s058"></a>
+
+这几种机制处于不同层次。Function Calling 约定模型如何表达工具选择和参数；MCP 约定应用与外部能力服务如何发现、调用和交换信息；Rules 表达持续适用的约束；Skills 将特定任务的步骤、参考资料和脚本组织成可按需使用的能力包。
+
+<div align="center">
+
+![Function Calling、MCP、Skill 与 CLI](imgs/18_tool_layers.png)
+
+</div>
+
+*图：Function Calling、MCP、Skill 与 CLI。*
+
+典型路径是：应用通过 MCP client 连接 server，发现有权使用的能力；从工具目录里选择本轮相关工具，将 schema 提供给模型；模型产生调用提议；应用校验与授权后执行，再将结果送回模型。工具也可以由本地函数或其他协议提供，Function Calling 与 MCP 没有强制绑定关系。
+
+Host 是承载模型与交互的应用，Client 是连接 Server 的协议组件，Server 可以暴露 Tools、Resources 或 Prompts 等能力，实际支持范围通过初始化与能力协商确定。MCP 使用 JSON-RPC 消息，标准传输包括相应版本下的 stdio 与 Streamable HTTP；普通业务 API 仍可以在 Server 后面提供实际功能。标准化减少接入适配，不直接提高模型推理质量。
+
+协议请求 ID 用于关联响应，业务任务 ID 查询长期执行，幂等键约束重复业务操作，三者不能互换。工具执行错误可按协议返回带 `isError` 的结果，协议级错误采用对应错误机制；`readOnlyHint`、`destructiveHint` 等 annotations 是能力提示，不能替代独立授权。版本变化时还要重新核对兼容性与错误语义。
+
+MCP 的 `tools/list` 分页和工具列表变更通知服务于能力发现，不等于自动实现语义工具搜索。数千工具场景通常需要应用先按权限、业务域、版本和可用性过滤，再用关键词、向量或路由器选出候选，最后按需加载完整 schema。执行前重新核对版本和资源权限，避免目录缓存过期。
+
+候选过少会漏工具，过多会挤占上下文并增加名称歧义。评估要看正确工具的候选召回率、模型最终选择率、参数正确率、调用延迟及错误副作用。找不到工具时，可以分层扩大搜索或请求补充；不能把一个名字相似但作用不同的工具静默替换进去。
+
+Skill 可以说明“何时查询订单、何时核对状态、怎样验收”，脚本固定其中的确定性步骤。它本身不授予系统权限，也不能保证每次触发都合适。长期价值在于把可验证的任务经验保存下来，工具协议和模型更新后仍能检查这套流程是否有效。
+
+参考：[MCP 2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25)、[Agent Skills Specification](https://agentskills.io/specification)。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/04_MCP%E4%B8%8EA2A%E5%8D%8F%E8%AE%AE%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-002)。
+
+<h2 id="q-checkpoint">面试问题：Agent 崩溃后如何恢复，Checkpoint 为什么不能单独保证恰好执行一次？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="8-agent任务执行中断服务重启checkpoint需要保存哪些内容如何恢复现场"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q08"></a>
+<a id="source-d01-s056"></a>
+
+检查点应保存继续执行所需的语义：任务与租户身份、状态版本、目标约束、计划和待办、已确认动作及回执、工具调用 ID、幂等键、等待事件、剩余预算、摘要与原始轨迹引用，以及模型、提示词和工具版本。
+
+连接对象、进程句柄和明文长期密钥不宜直接序列化。恢复时重新建立连接、获取授权并检查资源版本；原先有权访问的资源，恢复时可能已被撤销权限。
+
+<div align="center">
+
+![未知外部动作的恢复判定](imgs/19_checkpoint.png)
+
+</div>
+
+*图：未知外部动作的恢复判定。*
+
+最难的窗口是：外部写入已经成功，本地尚未保存回执，进程就崩溃了。如果恢复后简单重放最后一步，就可能重复预约。通常先持久化动作意图和幂等键，再调用业务接口；完成后保存回执与状态转移。恢复时按同一键查询：成功则复用，确认未执行才重试，无法确认则继续核对。
+
+若业务接口没有幂等或查询能力，应用无法仅靠自己的数据库消除所有不确定性。需要增加业务唯一约束、对账、补偿或人工处置。事务 outbox 可以协调同一数据库内的状态与待发送消息，但它没有把任意外部系统纳入一个原子事务。
+
+检查点还应区分持久化存储与内存缓存。例如 LangGraph 的内存 checkpointer 适合开发，进程退出后数据会丢失；恢复需要选用持久化后端。记录模型版本和随机种子有助于分析，却不保证重采样得到完全相同的 token。关键副作用以已保存的动作与回执为准。
+
+参考：[LangGraph Persistence](https://docs.langchain.com/oss/python/langgraph/persistence)。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/03_Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%BC%96%E6%8E%92%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-024)。
+
+<h2 id="q-cancellation">面试问题：用户取消长任务后，工具如何停止，已发生的操作能否回滚？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="10-如果-agent-跑了-20-分钟还没结束用户等不及了要取消你的系统怎么响应取消后已经在执行的工具调用怎么处理任务状态怎么回滚"></a>
+<a id="deepseek-agent-20260908-q10"></a>
+<a id="source-d01-s030"></a>
+
+取消需要传播到调度器、模型请求和工具执行器。前端断开流式连接，只能说明用户不再接收输出，不能证明后台任务已经停止。
+
+收到取消后，原子地将任务标记为取消中，禁止提交新动作，向正在运行的子任务发送取消信号。纯读操作一般可停止请求并释放资源；支持取消协议的写操作要等待服务确认；已经提交的外部写入则需要查询最终状态。
+
+“停止等待”与“撤销操作”必须分开。数据库中尚未提交的事务可以回滚；已经发出的消息、创建的预约或成功支付，通常只能按业务允许的方式补偿。补偿也是一个新动作，需要权限、幂等和失败处理，不能删掉日志就宣称一切恢复原状。
+
+完成与取消可能竞争。系统应根据提交顺序或业务回执判断：取消到达前已成功，可报告已完成；可控任务均停止，可报告已取消；存在无法确认的写入，则保留待核对状态，并给出查询入口。
+
+还要处理失联工作者：资源租约、最大运行时和后台清理有助于回收任务，但资源侧仍需拒绝过期工作者的写入。测试应覆盖取消前、调用中、外部成功后与本地保存前等时间点，而非只测一次正常取消。
+
+<h2 id="q-human-resume">面试问题：用户驳回、迟到回复或确认超时，任务怎样继续？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="9-人机交互流程中用户驳回或者超时任务如何兜底续跑"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q09"></a>
+<a id="source-d01-s057"></a>
+
+需要用户判断的动作应保存为等待状态，包含动作参数摘要、版本、请求 ID、截止时间和可选分支。用户的回复只对应这次待处理事项，不能把一句“可以”解释为对未来任意操作的授权。
+
+明确驳回后，系统应停止该动作，根据理由修改方案、选择已获授权的替代路径，或结束为未完成。如果修改了对象、金额或范围，需要按业务规则重新判断是否确认。
+
+超时不等于同意。可继续完成已有授权范围内的查询和准备工作，保存产物与状态；依赖确认的动作保持等待，或按预先约定超时终止。等待期间应释放执行资源，恢复由事件触发，不让模型持续轮询“用户是否同意”。
+
+迟到或重复回复需要校验请求 ID、状态版本和是否过期。任务已取消、动作已改变或授权已撤销时，旧回复不能生效。恢复前还要重新检查价格、库存等实时条件，原先展示的方案可能已经不可执行。
+
+面向用户的结果应说明已完成、未执行和待核对的部分。内部状态退回某个检查点，并不意味着外部已完成的操作也被撤销。
+
+<h2 id="q-shared-resource">面试问题：多 Agent 并发修改同一资源，锁的粒度与版本控制怎样选？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="7-多个agent并发操作同一份资源如何避免冲突锁的粒度怎么选择"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q07"></a>
+<a id="source-d01-s055"></a>
+
+先定义资源身份和必须同时成立的业务约束。若两个 Agent 都修改同一订单，关键是订单版本和业务事务；若只是各自生成独立报告，就没有必要用全局锁串行化。
+
+冲突少、计算耗时长时，适合先读取快照与版本，在锁外完成推理，提交时做 compare-and-swap。版本未变才更新；版本变化则重新读取，判断能否合并或需要重新规划。把锁一直持有到模型返回，会放大尾延迟并阻塞其他用户。
+
+冲突频繁、更新必须串行时，可以按订单、文件或任务分区加锁。粗锁实现简单但并行度低；细锁更灵活，却增加死锁和跨资源约束的复杂度。涉及多个资源时，统一加锁顺序或使用数据库事务，不能指望 Agent 自行“协商一下”获得一致性。
+
+分布式租约还存在过期工作者继续运行的情况。可以给每次授予的所有权分配递增 fencing token，并由资源端拒绝旧 token 的写入。只在协调器里更新锁状态，无法阻止已经失联的工作者访问外部资源。
+
+文件更新同样需要读前版本校验、原子替换和冲突处理。测试应同时启动两个更新者，检查是否丢失修改、是否重复执行，以及失败的一方能否拿到可恢复的冲突信息。
+
+<h2 id="q-loop-detection">面试问题：Agent 反复调用同一工具，怎样区分合法重试、轮询和死循环？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="4-agent反复调用同一工具陷入死循环有哪些检测与处理方案"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q04"></a>
+<a id="source-d01-s052"></a>
+
+工具名重复不代表死循环。翻页、轮询外部任务和分批处理都可能连续调用同一工具。应检查状态有没有前进，而非只数调用次数。
+
+给每次调用记录工具版本、规范化参数、相关资源版本、结果摘要和待办变化。相同参数、相同状态、相同结果连续出现，是无进展信号；A→B→A 的重复状态、持续失败却不修改参数、生成越来越长的计划但从未完成节点，也应纳入检测。
+
+处理依据错误原因：暂时网络故障可在有限次数内退避重试；缺少必需信息就暂停依赖该信息的步骤；同一查询无结果时修改检索策略；计划与实际环境冲突则局部重规划。每一种补救都消耗总预算，重规划本身也需要上限。
+
+轮询应读取任务 ID 和终态，按服务建议设置间隔与截止时间；有推送或回调时优先等待事件。已知结果没有变化的等待，不需要每轮重新调用大模型。
+
+写操作尤其要谨慎。支付超时后换一个幂等键再次提交，可能只是把“循环问题”变成重复支付。应先查询原动作状态；确认失败才重试，确认成功则复用回执，结果未知则保持未知并进入核对流程。
+
+上线后记录循环触发率、误判率、终止后的实际未完成原因和恢复率。阈值过紧会截断正常长任务，过松则拖累费用和尾延迟，需按任务类型校准。
+
+<h2 id="q-context-compaction">面试问题：什么时候触发上下文压缩，第 11 轮应重算前 11 轮还是接着旧摘要？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="5-长上下文溢出时短期记忆如何压缩如何规避关键信息丢失"></a>
+<a id="company-topic-11"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q05"></a>
+<a id="source-d01-s053"></a>
+
+压缩由预算与任务边界共同触发。接近下一次调用的输入上限、工具返回很长、阶段完成或目标切换，都可以成为触发点；每轮都总结会增加延迟，也容易形成有损的“摘要再摘要”。
+
+假设前 10 轮已经压缩为摘要 $`S_{1:10}`$。第 11 轮通常使用这份摘要加上尚未覆盖的原文事件，无须立刻重新总结。后续再次触发压缩时，可以根据旧摘要与增量形成新版本：
+
+
+```math
+S_{1:k}=\mathrm{Summarize}(S_{1:10},D_{11:k}).
+```
+
+
+这里 $`D_{11:k}`$ 表示第 11 到第 $`k`$ 轮的新增事件。增量方法便宜，但旧摘要遗漏的信息不会凭空回来，因此应在重要阶段、发现冲突或质量下降时，从原始事件重建。若每一轮都重算长度线性增长的全部历史，累计输入处理量会呈二次增长；只在少量阶段重建则不应一概称作二次复杂度。
+
+摘要需要记录覆盖的事件区间、状态版本、模型与提示词版本、关键引用及验证结果。异步总结时，先基于不可变快照生成候选；提交时核对版本，将摘要未覆盖的新事件保留。不能让较早的摘要覆盖压缩期间刚到达的用户纠正。
+
+压缩优先处理可重取的长日志、重复证据和已完成阶段的细节。未完成事项、否定条件、权限边界、已提交动作和关键数值应单独保护。预算已经不足时宁可分段读取或挂起，也不能静默删除这些条件。
+
+延伸阅读：[AI Agent基础中的相关讲解](../AI%20Agent%E5%9F%BA%E7%A1%80/02_%E7%BC%96%E7%A0%81Agent%E4%B8%8EAgentOS%E5%B7%A5%E7%A8%8B%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9.md#q-012)。
+
+<h2 id="q-compaction-evaluation">面试问题：怎样证明摘要没有丢失关键信息，压缩出错后如何恢复？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="11-上下文压缩时你怎么做信息丢失的评估用模型打分还是规则如果压缩丢了关键信息导致-agent-后面决策错误你能检测到吗怎么恢复"></a>
+<a id="deepseek-agent-20260908-q11"></a>
+<a id="source-d01-s031"></a>
+
+摘要更短只能证明节省了输入，不能证明后续任务仍可完成。应同时检查事实保留和任务行为。
+
+事实层用规则核对实体、数字、日期、否定条件、状态和证据 ID；开放文本可以由独立评审辅助，但要用人工样本校准。把需要跨很多轮使用的约束单独放入测试集，例如“只改这一目录”“不要发布”“金额不超过上限”，因为这类信息最容易被看似流畅的摘要遗漏。
+
+任务层将同一任务的压缩前后状态分别送入后续执行，比较工具选择、参数、最终结果和副作用。在环境可重放时固定工具快照；不可重放时应记录差异，避免把实时库存变化误判为摘要问题。
+
+加权事实保留率可写为：
+
+
+```math
+R=\frac{\sum_i w_i\,\mathbf 1[f_i\text{ 可被正确恢复}]}{\sum_i w_i}.
+```
+
+
+其中 $`f_i`$ 是已标注事实，$`w_i`$ 是重要性权重。高风险字段还应设硬性通过条件，不能用其他普通事实的高分抵消一个金额或权限错误。
+
+恢复时按引用取回相关原文，重建受影响摘要或回到最近可靠检查点；已经产生的外部写入先查回执，再决定补偿。原始事件应按访问权限、保留期限和删除规则保存，密钥与不必要的敏感字段不应进入通用日志。保留证据也不等于永久保存所有对话。
+
+<h1 id="topic-retrieval">4. 检索、推荐与知识工程</h1>
+
+<h2 id="q-query-rewrite">面试问题：RAG 查询改写什么时候有用，如何防止改写改变用户原意？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="11-agent内rag在什么时机触发检索query改写重排序如何接入"></a>
+<a id="company-topic-08"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q11"></a>
+<a id="source-d01-s059"></a>
+
+改写用于把会话中的省略、指代和业务表达转换成更适合检索的查询。例如“那去年那版呢”需要从当前对话补齐对象与版本；一个同时比较两种政策的问题，也可以拆成两个子查询后再汇总证据。已明确的型号查询则可能直接检索更稳。
+
+改写必须保留实体、时间、地区、数量、否定条件和权限范围。可以让系统输出结构化的查询文本与过滤字段，再检查用户给出的硬条件是否仍在。缺少信息时，澄清通常比猜一个实体更可靠。
+
+将原查询与改写查询并行召回，能降低一次错误改写造成的漏召回风险，但会增加候选和成本。多查询扩展也需控制数量、去重，并记录每个候选来自哪一路。生成假设答案再做检索的方案可能扩充语义，但假设答案本身不是事实来源，不能直接当作回答证据。
+
+多跳检索应由当前证据缺口驱动。先查到主体，再查其关联条件，每步保留来源和结束条件；若查询之间不断改变实体或重复返回相同结果，应停止并说明缺口。评测除召回提升外，还要看约束保留率、错误扩展率、答案质量和额外延迟。
+
+相关追问：[Reranker 与 Embedding 各负责什么，怎样在 token 预算内选择证据？](#q-reranking)。
+
+<h2 id="q-reranking">面试问题：Reranker 与 Embedding 各负责什么，怎样在 token 预算内选择证据？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+双编码器通常分别编码查询和文档，便于预先建立索引并快速召回。Cross-Encoder 把查询与候选文档联合输入，让两者在细粒度表示上交互，再输出相关性分数，因此常用于较小候选集的重排。LLM 也可承担逐项、成对或列表排序，但各自的成本、位置偏差和输出稳定性需要评估。
+
+重排只改变候选顺序。正确证据根本没被召回时，即使重排模型很强也无从选择。诊断时先看召回候选的证据覆盖，再看重排是否把证据放到生成阶段实际可见的位置。
+
+<div align="center">
+
+![召回、重排与证据预算](imgs/14_rerank.png)
+
+</div>
+
+*图：召回、重排与证据预算。*
+
+把相关性最高的前 k 块全部拼进去，可能重复描述同一事实，却漏掉另一个子问题。证据选择还要考虑覆盖度、重复程度、版本冲突和 token 预算。可以先按文档与源位置去重，再选择支持不同必要结论的片段；预算不足时压缩非关键背景，保留条件、数字和引用位置。
+
+重排分数通常不等于“事实为真”的概率，也不天然适合跨查询比较。阈值需用有答案和无答案数据校准。输入截断也会影响重排：关键条件若落在候选末尾且被模型截掉，表面上是排序错误，根因仍可能在切片与编码配置。
+
+评测比较重排前后的 MRR/nDCG、证据 Recall、答案正确性与 P95 延迟。一个模型提高排序分数却把关键例外删出上下文，仍然可能让最终答案变差。
+
+<h1 id="topic-inference">5. 模型部署与推理优化</h1>
+
+<h2 id="q-paged-attention">面试问题：PagedAttention 怎样管理 KV 块，块大小如何选择？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="4-题目四推理加速的底层实现vllm的pagedattention原理投机解码的工程实现"></a>
+<a id="company-topic-06"></a>
+<a id="deepseek-llm-algo-20260726-q4"></a>
+<a id="pagedattention"></a>
+<a id="source-d01-s009"></a>
+
+### 分页解决的约束
+
+PagedAttention 主要解决变长请求的 KV cache 分配与共享问题。为每条序列预留一大段连续内存，会因为长度不可预知而浪费空间，也容易在请求反复进入退出时形成碎片。
+
+它把逻辑 KV 序列拆成固定 token 数的块，通过 block table 映射到分散的物理块。请求增长时按需分配，结束时释放引用，attention kernel 根据映射读取历史 KV；有相同前缀或分支时，还可以共享块并按需要执行写时复制。
+
+它减少了连续大块分配的约束和内存浪费，但最后一个块仍可能存在未用槽位，块表和管理逻辑也有成本。PagedAttention 不自动把 dense attention 改成稀疏 attention，也不改变上述有效 KV 的基础字节数；它改善的是物理管理与复用效率。
+
+### 逻辑位置如何找到物理缓存
+
+设一个块容纳 t 个 token。序列中的位置 p 对应逻辑块号与块内偏移：
+
+
+```math
+\ell=\left\lfloor\frac{p}{t}\right\rfloor,
+\qquad o=p\bmod t,
+\qquad b_{\mathrm{physical}}=\mathrm{block\_table}[\ell].
+```
+
+
+kernel 结合物理块号、层号、KV 头号、块内偏移和 head_dim，定位真正的 K/V 数据。具体张量存储顺序由 kernel 决定，不必与逻辑序列连续。
+
+例如 t=16、块表为 `[7, 2, 11]`，位置 20 位于逻辑块 1，落在物理块 2 的偏移 4。物理块 7、2、11 可以来自互不相邻的位置。
+
+请求增长到新块边界时分配新物理块并更新表；请求结束时减少引用，只有不再被活动请求占用的块才可按缓存策略回收。共享块的映射更新必须只影响当前请求，不能意外改动其他请求的 block table。
+
+### 块大小的取舍
+
+这里的 block size 指一个 KV 块容纳多少 token，要与权重量化分组、attention tile 等概念区分。选择范围首先受当前模型、缓存布局、设备和 kernel 支持限制。
+
+块小：尾部浪费少、共享和回收粒度细，但块表更大、寻址和调度开销可能更多；块大：管理开销容易摊薄、访问可能更规整，但短请求更浪费尾块，前缀共享的粒度变粗，发生尾块复制时数据量也更大。
+
+对于独立未共享请求，每条序列最后一块浪费少于一个块，具体还要乘每 token 的 KV 字节数。选择时结合请求长度、前缀命中率、吞吐和尾延迟，对框架支持的候选值进行测量。16、32 等只能作为常见示例，不能不看版本与后端就宣布一个固定最佳值。
+
+<div align="center">
+
+![PagedAttention 的逻辑块与物理块](imgs/04_paged_kv.png)
+
+</div>
+
+*图：PagedAttention 的逻辑块与物理块。*
+
+延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
+
+相关追问：[投机解码怎样保持目标分布，为什么也可能越优化越慢？](#q-speculative-decoding)。
+
+<h2 id="q-speculative-decoding">面试问题：投机解码怎样保持目标分布，为什么也可能越优化越慢？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+### 提出候选与正确验证
+
+投机解码先用低成本的草稿机制提出一段候选 token，再让目标模型在一次前向中并行计算这些位置的条件分布，随后按顺序验证候选。目标模型仍然看到正确的因果前缀；并行的是候选位置的验证计算，不能跳过自回归依赖。
+
+对贪心解码，可以接受与目标模型逐位置 argmax 一致的最长前缀，在首个不一致处使用目标选择。对标准随机采样，若候选 x 来自草稿分布 Q，目标分布为 P，经典接受概率与拒绝后的修正分布为：
+
+
+```math
+a(x)=\min\left(1,\frac{P(x)}{Q(x)}\right),
+\qquad
+P_{\mathrm{res}}(x)=
+\frac{[P(x)-Q(x)]_+}{\sum_y[P(y)-Q(y)]_+}.
+```
+
+
+发生拒绝后丢弃后续草稿，并从修正分布采样；若候选全部接受，则可额外从目标分布采一个 token。在正确实现和相应采样分布一致的条件下，这套校正保留目标采样分布，并不意味着相同随机种子下一定输出逐字相同。温度、top-k/top-p 等处理也必须纳入实际分布，不能只比较未经处理的 logits。
+
+草稿选择看联合收益：单步足够便宜、与目标模型在真实任务上的分布接近、词表与 token 对齐可兼容、额外权重和 KV 不挤压主服务。候选可以来自小模型，也可以来自共享表示的预测头或其他机制；后者未必采用完全相同的经典验证流程。
+
+因此应测端到端每输出 token 耗时、接受长度分布、显存和不同并发下的收益。参数量最小的模型不一定最好，接受率最高但几乎和目标模型一样贵的草稿也可能没有价值。
+
+### 接受长度和端到端收益
+
+投机解码增加了草稿生成、目标验证和拒绝后状态回收的成本，只有一次验证能产出足够多有效 token 时，这些成本才摊得开。拒绝越早，后续已经生成的草稿及验证计算就越多地被浪费。
+
+设每轮草稿长度为 $`\gamma`$，单个草稿 token 成本为 $`T_d`$，目标批量验证成本为 $`T_v(\gamma)`$，其他管理成本为 $`T_o`$，一轮最终产出 K 个有效 token，则粗略平均成本为：
+
+
+```math
+T_{\mathrm{per\ token}}\approx
+\frac{\gamma T_d+T_v(\gamma)+T_o}{\mathbb{E}[K]}.
+```
+
+
+在每步条件接受率近似相同为 a 的简化模型下：
+
+
+```math
+\mathbb{E}[K]\approx 1+a+a^2+\cdots+a^\gamma.
+```
+
+
+a 很低时，产出接近每轮一个 token，却仍支付整段草稿和验证成本，可能比目标模型直接生成更慢。只统计所有候选的平均命中率也不够，必须看连续接受前缀的长度，因为首个拒绝后的候选不能直接保留。
+
+此外，大并发可能已经使目标模型计算饱和，草稿又占用显存和算力，降低可接纳的 batch。可根据接受长度、负载和任务类型动态缩短草稿，或者在收益不足时关闭投机。收益边界需要实际测量，不能仅用接受率阈值推断。
+
+<div align="center">
+
+![投机解码的提出、验证和校正](imgs/06_speculative.png)
+
+</div>
+
+*图：投机解码的提出、验证和校正。*
+
+<h2 id="q-kv-compression-dimensions">面试问题：从 MLA 到 DeepSeek-V4/V4.1，KV 压缩究竟可以压缩哪些维度？</h2>
+
+**难度评分：⭐⭐⭐⭐⭐ (5/5)  |  考察频率：⭐⭐⭐ (3/5)**
+
+<a id="6-题目六deepseek-v4的kv缓存压缩原理与内存占用计算"></a>
+<a id="deepseek-llm-algo-20260726-q6"></a>
+<a id="source-d01-s013"></a>
+
+标准 KV 容量可以拆成“有多少条状态 × 每条多宽 × 保存多少份 × 每元素多少字节”。GQA/MQA 减少 KV 头，MLA 将多个头需要的信息表示为较低维共享 latent，量化减少每元素字节数。这些机制作用于不同轴，不能都归结为一个压缩倍数。
+
+DeepSeek-V4 的 CSA/HCA 进一步压缩序列轴。CSA 把多个 token 的信息聚合为较少 KV 条目，再从压缩条目中做稀疏选择；HCA 使用更强的聚合，在更短的压缩序列上做稠密读取。局部滑窗保留近处细节。因此，“每 token 都缓存一份 latent”的 MLA 公式不足以完整描述 V4 的缓存结构。
+
+V4.1 的 CSA2 又引入跨层共享：某些层复用前面层的主 KV，部分层还复用检索索引，并配合低精度存储。估算时可以按实际独立存储组写成：
+
+
+```math
+M_{\mathrm{global}}\approx
+B\sum_{g\in\mathcal G}N_g(T)c_gb_g+M_{\mathrm{index}}+M_{\mathrm{scale}}.
+```
+
+
+$`\mathcal G`$ 表示真正需要独立存储的组；$`N_g(T)`$ 是长度 T 下该组保留的条目数，受序列压缩与边界缓冲影响；$`c_g`$ 为条目维度，$`b_g`$ 为元素字节数。索引缓存与量化 scale 单独计入。局部滑窗、工作区、模型权重和持久化副本还需另算，不能把这个近似式当成完整进程显存。
+
+例如 V4.1 报告中的 890 bytes/token 指其全局 KV 口径，不是“每增加一个 token，整套服务总显存只增加 890 字节”的通用承诺。HBM 中的活跃缓存与 SSD/主存里的持久缓存也有不同生命周期和容量。
+
+跨周期价值在于把压缩拆成可独立验证的维度：头或 latent 宽度、序列条目、层间副本和精度。每减少一种冗余，都要检查恢复或索引成本，以及精确检索、局部细节和长程推理是否受损。
+
+参考：[DeepSeek-V4 技术报告](https://arxiv.org/abs/2606.19348)、[DeepSeek-V4.1 技术报告](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf)，重点为架构与推理系统章节。
+
+<h2 id="q-speculative-confidence">面试问题：DSpark 为什么同时优化草稿依赖和验证长度，置信度调度优化的是什么？</h2>
+
+**难度评分：⭐⭐⭐⭐⭐ (5/5)  |  考察频率：⭐⭐ (2/5)**
+
+<a id="5-题目五dspark推理加速框架的核心机制推导"></a>
+<a id="deepseek-llm-algo-20260726-q5"></a>
+<a id="source-d01-s012"></a>
+<a id="投机解码"></a>
+
+草稿生成越便宜、越接近目标模型，就越可能让投机解码获得收益，但二者经常冲突。逐 token 草稿保留依赖，生成过程却有串行成本；完全并行提出多个 token 较快，却容易忽略候选之间的条件关系，使后半段更早被拒绝。
+
+DSpark 采用半自回归设计：并行骨干产生多个位置的基础预测，再用轻量 Markov 头加入草稿内部依赖；置信度头估计逐位置的条件接受概率。DeepSeek-V4.1 将其用于服务与后训练采样，具体模块数量、窗口和候选长度属于该实现配置，不能当成所有投机解码的定义。
+
+设 $`p_i`$ 表示前面候选均被接受后，第 i 个候选继续通过的概率，则接受前缀长度 L 的估计为：
+
+
+```math
+\mathbb E[L(\gamma)]\approx\sum_{j=1}^{\gamma}\prod_{i=1}^{j}p_i.
+```
+
+
+调度器还需要实测引擎在不同验证长度、批大小和负载下的成本，综合选择每个请求验证多少位置。目标是单位时间确认的有效 token，而非让每个请求的草稿长度或孤立接受率最大。模型自己的最大 Softmax 概率不能直接当成经过校准的接受概率。
+
+正确性仍由验证规则负责。随机采样时，要对实际草稿与目标分布使用正确的接受、拒绝和残差采样；调度器不能为了速度跳过必要校正。调度依赖内容时，也应核验停止规则与具体算法的分布保持条件，不能只凭“最终会问目标模型”就宣布无偏。
+
+实际比较应覆盖连续接受长度、草稿时间、验证时间、显存、尾延迟和不同并发。置信度估计会随任务分布和策略更新漂移，服务中还要监控预测接受率与真实接受率的偏差。
+
+参考：[DSpark 论文](https://arxiv.org/abs/2607.05147)、[DeepSeek-V4.1 技术报告第 2.4.3 节](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf)。
+
+<h1 id="topic-learning">6. 机器学习、数值方法与评测</h1>
+
+<h2 id="q-agent-evaluation">面试问题：Agent 评测集怎样构建，主观任务与长链路执行如何验收？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="12-agent线上效果怎么评估任务成功率错误率成本指标如何埋点"></a>
+<a id="6-你的-agent-评测体系是怎么搭建的评测集覆盖了多少场景怎么构造的如果评测集里-30-的-case-答案有主观性你怎么处理"></a>
+<a id="company-topic-12"></a>
+<a id="deepseek-agent-20260908-q6"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-r2q12"></a>
+<a id="source-d01-s025"></a>
+<a id="source-d01-s060"></a>
+<a id="评测与-badcase-回流"></a>
+
+Agent 的评测对象包括最终结果和执行过程。对预约任务，最终预约正确是一项要求，是否多订了一次、是否越权、是否在预算内完成也是要求；只让模型裁判看最后一段回答，会漏掉这些失败。
+
+把真实任务按意图、难度、工具、权限、长度与异常条件切分。每条样本记录初始环境、用户约束、可用工具、成功条件与允许的副作用。既要有正常路径，也要有无解任务、缺少信息、取消、依赖中断、重复消息和恶意工具内容。相同模板的轻微改写应作为相关样本管理，避免训练与测试交叉污染。
+
+<div align="center">
+
+![Agent 评测区分结果、过程与代价](imgs/21_agent_eval.png)
+
+</div>
+
+*图：Agent 评测区分结果、过程与代价。*
+
+可机械验证的条件优先使用程序：数据库终态、工件校验、代码测试、引用定位和预算记录。过程可以存在多条合法路径，不宜要求 Agent 逐字复现某条标准思路；但权限与必需确认等约束应沿途检查，不能靠最终结果正确抵消中间违规写入。
+
+主观任务建立具体 rubric 和有代表性的标尺，例如报告是否覆盖要求、证据是否支持结论、表达是否适合受众。采用盲评、顺序随机化和多人复核，记录分歧。模型评审用于扩大检查规模时，先与人工样本校准，并检查位置、长度与同模型偏好，避免让自我评价成为唯一完成依据。
+
+同一任务多次运行，分别报告单次成功率、预算内成功率、故障恢复率与稳定性。最好保存工具快照或可重置环境，避免把外部数据变化归因于新模型。无法重放的任务，需要明确时间和环境差异；离线回放也不能证明线上用户收益。
+
+评测集一部分用于开发，一部分保持独立验收；失败样本先去重、脱敏、确认标签与根因，再进入回归或训练。失败轨迹中可能有错误计划和无效动作，不能原样做 SFT。真正应沉淀的是正确状态、修复后的动作或能够学习的偏好与反馈。
+
+相关追问：[工具调用成功率怎样定义，为什么 HTTP 200 和最终重试成功仍不足够？](#q-tool-success-metrics)。
+
+<h2 id="q-tool-success-metrics">面试问题：工具调用成功率怎样定义，为什么 HTTP 200 和最终重试成功仍不足够？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+
+“工具调用成功”至少要分层定义，不能只看 HTTP 200。第一层是工具选择正确；第二层是参数 schema、类型和业务约束正确；第三层是执行成功且没有超时、重复副作用或权限违规；第四层是结果被 Agent 正确理解并用于完成任务。端到端任务成功率通常比单次调用成功率更有意义。
+
+可以分别统计：
+
+
+```math
+\mathrm{ExecutionSuccess}=\frac{\text{执行成功的合法调用数}}{\text{发起的工具调用数}}
+```
+
+
+```math
+\mathrm{TaskSuccess}=\frac{\text{满足任务验收条件的样本数}}{\text{全部有效任务数}}
+```
+
+
+分母要说明是否排除用户取消、外部服务不可用和无权限请求；重试后的成功要同时记录首调成功率与最终成功率，避免用大量重试掩盖问题。对写操作还要统计重复副作用率和人工拦截率。
+
+提升通常来自工具描述去重、结构化输出、参数枚举和示例、服务端校验、错误码可读化、模型路由、有限重试、幂等键、结果验证以及针对失败轨迹的回归集。工具多时还可先按意图缩小候选集合，减少相似工具误选。
+
+“最初的数据是多少”必须引用真实评测集或线上 trace，说明样本量、时间窗口和口径；若没有可靠记录，应直接说明。面试中可讲自己的分析与改进方法，但不能用虚构百分比替代证据。
+
+<h2 id="q-bottleneck-attribution">面试问题：Agent 效果差，怎样区分模型、检索和执行系统的瓶颈？</h2>
+
+**难度评分：⭐⭐⭐⭐ (4/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="8-如果-agent-效果不达预期你怎么判断瓶颈在哪是模型能力不够工具调用不准上下文丢失还是评测标准有问题怎么区分"></a>
+<a id="deepseek-agent-20260908-q8"></a>
+<a id="source-d01-s027"></a>
+
+模型能力是否构成瓶颈，需要按失败阶段定位。先把链路拆成意图理解、信息获取、计划、参数构造、工具执行和最终确认，再统计每一步的失败比例与对最终成功率的影响。
+
+可以做三组对照：给模型人工确认的正确检索结果，观察推理是否仍然失败；用人工确认的计划与参数调用现有工具，检查执行是否稳定；在同一数据和工具条件下换更强模型，比较哪些错误消失。前者区分证据不足与推理不足，后两者区分模型决策与执行系统问题。
+
+若正确证据已经齐全，但多步约束仍反复遗漏，模型能力可能是主要瓶颈；若失败来自过期库存、权限拒绝或重复写入，换模型也解决不了。改进优先级应结合错误频率、修复后的增益与成本，不根据某次演示的感受下结论。
+
+<h1 id="topic-coding">7. 编程、算法与工程实践</h1>
+
+<h2 id="q-ai-coding-workflow">面试问题：使用 AI Coding 怎样从需求走到可验证交付，并发现历史功能回归？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="12-怎么看待现在的-ai-coding-工具cursorclaude-codecodex你觉得它们最大的瓶颈是什么如果让你做一个更好的你会怎么设计"></a>
+<a id="company-topic-15"></a>
+<a id="deepseek-agent-20260908-q12"></a>
+<a id="source-d01-s033"></a>
+<a id="开放性讨论"></a>
+
+### 日常开发流程
+
+完整流程从验收条件开始：读需求和现有代码，找出入口、依赖、约束与相关测试，明确预期行为和改动范围。跨模块任务先形成可检查的方案，再把工作拆成能独立验证的小步。
+
+执行时为 AI 提供准确的文件位置、输入输出约定和反例；每完成一个有意义的改动，就检查 diff、运行相关测试和静态检查。修复缺陷时先保存能复现问题的用例，避免只验证新增的正常路径。发现方案前提不成立，应重新检查设计，不能不断追加提示词掩盖结构问题。
+
+交付阶段复查异常路径、兼容性、数据迁移和可观测性，整理变更说明，并通过正常代码评审与发布流程。AI 参与了阅读、实现和验证，人仍要能解释关键设计；没有运行过的测试明确标注，不能把工具显示“执行完毕”等同于产品验收。
+
+### 回归发现与复盘
+
+这类经历题应讲真实事故；没有对应经历时，可以说明自己如何防止和发现回归，不应编造线上故障。
+
+一次有说服力的复盘包括：历史行为是什么、改动破坏了哪个隐含约束、什么信号首先暴露问题、怎样定位与修复。常见原因有默认参数改变、边界分支被合并、异常被吞掉、共享状态被改写，或者只覆盖新路径而漏掉老用户配置。
+
+验证手段包括受影响模块的回归测试、接口契约测试、关键路径端到端检查，以及必要的流量回放和灰度指标。测试本身也要独立审查：如果实现和测试都依据同一个错误假设生成，测试全绿仍然可能退化。发现问题后应补充能够防止同类回归的具体用例，再解释影响范围和回滚策略。
+
+<h2 id="q-flat-forest">面试问题：扁平记录怎样恢复成树或森林，重复 ID、孤儿与环应该怎样处理？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="company-topic-16"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f-tree-code"></a>
+<a id="source-d01-s061"></a>
+<a id="算法题扁平json列表带parent_id还原树形结构"></a>
+
+先建立 `id → 节点` 映射，再遍历每个节点，将它加入父节点的 children。这样不必为每个孩子重新扫描整张表，在哈希表平均常数访问假设下，构建为 `O(n)`。
+
+连接前必须定义异常输入。ID 重复不能静默覆盖；`parent_id=None` 表示根；缺失父节点可以选择报错，也可以经明确约定作为孤儿根。即使每个节点最多一个父节点，仍可能出现自环或多节点环，连接完再找根也不会自动发现这些错误。
+
+可沿父指针做迭代检查，维护当前路径集合与已完成节点集合。走到当前路径内的节点说明成环；走到根或已完成节点时，把本路径标为已完成。每个节点完成后不再展开，全部检查仍为 `O(n)`，无需递归处理深链。
+
+[sequence_planning.py](codes/sequence_planning.py) 默认拒绝孤儿，允许显式开启 `orphan_as_root`。输出保持输入中的根顺序与兄弟顺序，输入记录不被修改；节点使用浅复制，所以其他嵌套负载仍与输入共享。若要求完全隔离，应另行定义复制范围，不能把浅复制误称为深复制。
+
+测试覆盖重复 ID、两节点环、自环、孤儿策略与一万层父链。序列化输出还需要自己的深度限制：构建能处理深链，并不意味着任意 JSON 序列化器都能无限递归输出。
+
+<h1 id="topic-career">8. 项目经验与职业判断</h1>
+
+<h2 id="q-project-story">面试问题：怎样讲清一个 Agent 项目的业务目标、设计决策与个人贡献？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐⭐ (5/5)**
+
+<a id="2-选一个你做得最满意的-agent-项目完整讲一遍从业务背景到技术方案到落地效果不要报菜名说用了-rag用了-multi-agent我要听设计决策背后的思考"></a>
+<a id="company-topic-17"></a>
+<a id="deepseek-agent-20260908-q2"></a>
+<a id="source-d01-s019"></a>
+
+选一个自己能够完整解释且有实际交付证据的项目，沿着“用户任务—最小基线—困难—改进—验证”展开。重点是为什么需要 Agent、执行中如何维护状态，以及遇到错误怎样恢复。
+
+以课程预约助手作为**设计示例**：用户给出时间和课程偏好，系统先查询课程，再检查时间冲突与剩余名额，确认后创建预约。模型负责理解意图和选择工具；预约接口负责权威状态、幂等键与事务约束；执行器负责重试、超时和状态转移。只有完成真实项目时，才能把这个示例改写为个人经历。
+
+应给出一个可复现的失败轨迹，例如“接口已成功但响应超时，重试导致重复预约”，再解释如何通过业务幂等键和结果查询消除重复写入。评估要检查最终预约是否正确、是否发生多余副作用、是否能恢复，以及任务耗时和成本。仅展示一段流畅对话，不足以证明 Agent 完成了任务。
+
+<h2 id="q-industry-tracking">面试问题：面试中怎样谈近期 AI 技术，判断它是否具有跨周期价值？</h2>
+
+**难度评分：⭐⭐⭐ (3/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+
+选一项与岗位相关、已经读到机制和边界的技术展开，比同时列十个热点更有效。回答可以沿“长期瓶颈—方法改变—证据—采用条件”组织，区分论文实验、公开代码、产品能力和个人实测。
+
+截至 2026 年 12 月，长任务 Agent 的状态与恢复、推理服务的计算和缓存调度、训练状态分片及可信评测，都是适合持续研究的主题。它们对应任务不确定性、带宽与显存、成本和结果可靠性等长期约束，不依赖某一个模型名称成立。
+
+例如讨论 Harness，可以具体解释原始事件与模型上下文分离、检查点怎样恢复、为什么外部副作用仍需幂等，再比较 DeepSeek Harness、Pi 或 LangGraph 的公开实现选择。讨论推理优化，则要区分节约计算、减少内存访问和改善调度，说明在什么长度与并发下才可能获益。框架增加一个功能不自动证明线上任务成功率提高。
+
+核验从原始论文、官方代码和版本文档开始，继续看实验设置、消融、可复现工件及维护状态。将“方法被框架支持”“某模型明确采用”“产品公开使用”和“社区讨论很多”分开；不能凭行为相似推断闭源模型采用了某篇论文。
+
+最后给出自己的有限判断：准备在哪个任务上验证，选什么基线，接受怎样的成本与质量变化，哪些证据仍缺失。跨周期价值来自问题和方法能否迁移，关注新技术也需要保留淘汰它的标准。
+
+<h2 id="q-interview-questions">面试问题：技术面试的反问怎样帮助判断岗位与团队是否匹配？</h2>
+
+**难度评分：⭐⭐ (2/5)  |  考察频率：⭐⭐⭐⭐ (4/5)**
+
+<a id="20-面试官问你还有什么想问我的可以反问团队的技术路线未来的方向面临的挑战等深度问题"></a>
+<a id="2026-11-22_deepseek大模型算法岗agent-harness二面面经"></a>
+<a id="deepseek-agent-20260908-q20"></a>
+<a id="deepseek-agent-harness-20261122-a21e7f5f"></a>
+<a id="source-d01-s045"></a>
+<a id="反问"></a>
+<a id="目录-1"></a>
+
+可以根据前面的讨论选择两三个问题展开，重点了解岗位的实际目标与判断标准：
+
+- 团队当前更主要的瓶颈在模型能力、数据与评测，还是推理成本和延迟？
+- 这个岗位在训练、推理引擎与 Agent 应用之间如何分工，新人最先承担什么交付？
+- 一项模型或系统改进进入线上之前，需要通过哪些质量、回归和性能评估？
+- 团队允许 AI Coding 参与哪些开发环节，代码评审、测试、数据与工具使用边界如何约定？
+
+反问应接续面试中已经谈到的技术，例如询问长上下文方案如何兼顾质量与服务预算。避免为了显得专业而连续堆术语，也不必要求对方透露尚未公开的模型细节。
