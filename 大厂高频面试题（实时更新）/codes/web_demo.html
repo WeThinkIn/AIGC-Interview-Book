@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习任务清单</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px 16px; background: #f4f6f8; color: #183047;
+    font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 680px; margin: auto; padding: 28px; border-radius: 16px; background: white; }
+  h1 { margin: 0 0 12px; font-size: 28px; }
+  label { display: block; margin-top: 16px; }
+  input[type=text], input[type=search] { width: 100%; padding: 12px; font: inherit;
+    border: 1px solid #748597; border-radius: 6px; }
+  button { margin-top: 12px; padding: 10px 22px; border: 0; border-radius: 6px;
+    background: #145d99; color: white; font: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid #c68000; outline-offset: 3px; }
+  ul { list-style: none; padding: 0; }
+  li { border-bottom: 1px solid #dce3e8; padding: 10px 0; overflow-wrap: anywhere; }
+  li label { display: flex; gap: 12px; align-items: baseline; margin: 0; cursor: pointer; }
+  .done { text-decoration: line-through; color: #607080; }
+  #status { min-height: 1.6em; }
+  small { color: #506378; }
+</style>
+<main>
+  <h1>学习任务清单</h1>
+  <p>把今天要复习的知识点记下来，完成一项就勾选一项。</p>
+  <form id="add-form">
+    <label for="new-task">添加任务</label>
+    <input id="new-task" type="text" maxlength="200" required autocomplete="off"
+      placeholder="例如：推导 DPO 的训练目标">
+    <button type="submit">添加</button>
+  </form>
+  <label for="search">搜索任务</label>
+  <input id="search" type="search" placeholder="输入关键词">
+  <p id="status" role="status" aria-live="polite"></p>
+  <ul id="tasks" aria-label="学习任务"></ul>
+  <small>内容保留在当前页面中，刷新后清空。</small>
+</main>
+<script>
+  "use strict";
+  const items = [];
+  const form = document.querySelector("#add-form");
+  const input = document.querySelector("#new-task");
+  const search = document.querySelector("#search");
+  const list = document.querySelector("#tasks");
+  const status = document.querySelector("#status");
+  function render() {
+    const query = search.value.trim().toLocaleLowerCase();
+    const matches = items.filter(item => item.text.toLocaleLowerCase().includes(query));
+    list.replaceChildren();
+    for (const item of matches) {
+      const li = document.createElement("li");
+      const label = document.createElement("label");
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.checked = item.done;
+      const text = document.createElement("span");
+      text.textContent = item.text;
+      text.classList.toggle("done", item.done);
+      checkbox.addEventListener("change", () => {
+        item.done = checkbox.checked;
+        text.classList.toggle("done", item.done);
+        status.textContent = item.done ? "已完成一项任务" : "任务已标记为未完成";
+      });
+      label.append(checkbox, text);
+      li.append(label);
+      list.append(li);
+    }
+    status.textContent = items.length === 0 ? "还没有任务，先添加一个知识点。"
+      : matches.length === 0 ? "没有匹配的任务。"
+      : "显示 " + matches.length + " 项，共 " + items.length + " 项。";
+  }
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const text = input.value.trim();
+    if (!text) {
+      status.textContent = "请输入任务内容。";
+      input.focus();
+      return;
+    }
+    items.push({ text, done: false });
+    input.value = "";
+    render();
+    input.focus();
+  });
+  search.addEventListener("input", render);
+  render();
+</script>
+</html>

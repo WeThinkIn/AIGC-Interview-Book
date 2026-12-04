@@ -1,0 +1,293 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "ruff_check",
+      "returncode": 0
+    },
+    {
+      "name": "ruff_format",
+      "returncode": 0
+    },
+    {
+      "name": "modern_lint",
+      "returncode": 0
+    },
+    {
+      "name": "modern_format",
+      "returncode": 0
+    },
+    {
+      "name": "tests_full",
+      "returncode": 0
+    },
+    {
+      "name": "tests_314_test_core",
+      "returncode": 0
+    },
+    {
+      "name": "tests_314_test_async",
+      "returncode": 0
+    },
+    {
+      "name": "features_314_314",
+      "returncode": 0
+    },
+    {
+      "name": "tests_315_test_core",
+      "returncode": 0
+    },
+    {
+      "name": "tests_315_test_async",
+      "returncode": 0
+    },
+    {
+      "name": "features_315_314",
+      "returncode": 0
+    },
+    {
+      "name": "features_315_315",
+      "returncode": 0
+    },
+    {
+      "name": "tests_315t_test_core",
+      "returncode": 0
+    },
+    {
+      "name": "tests_315t_test_async",
+      "returncode": 0
+    },
+    {
+      "name": "features_315t_314",
+      "returncode": 0
+    },
+    {
+      "name": "features_315t_315",
+      "returncode": 0
+    },
+    {
+      "name": "torch_compatible",
+      "returncode": 0
+    },
+    {
+      "name": "example_language_semantics",
+      "returncode": 0
+    },
+    {
+      "name": "example_agent_tools",
+      "returncode": 0
+    },
+    {
+      "name": "process_spawn",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-003",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-019",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-011",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-012",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-030",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-004",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-014",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-016",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-026",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-009",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-027",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-034",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-024",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-040",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-032",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-018",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-045",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-029",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-015",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-008",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_basic_q-043",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-001",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-002",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-006",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-010",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-026",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-031",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-004",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-045",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-039",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-033",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-007",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_advanced_q-023",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_practice_q-007",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_practice_q-009",
+      "returncode": 0
+    },
+    {
+      "name": "snippet_practice_q-015",
+      "returncode": 0
+    },
+    {
+      "name": "loguru_local",
+      "returncode": 0
+    },
+    {
+      "name": "build",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_venv",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_install",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_import",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_core",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_async",
+      "returncode": 0
+    },
+    {
+      "name": "wheel_spawn",
+      "returncode": 0
+    },
+    {
+      "name": "benchmark",
+      "returncode": 0
+    },
+    {
+      "name": "opencv_colors",
+      "returncode": 0
+    },
+    {
+      "name": "formal_modern_ruff",
+      "returncode": 0
+    },
+    {
+      "name": "formal_modern_format",
+      "returncode": 0
+    },
+    {
+      "name": "format_correction_python315",
+      "returncode": 0
+    },
+    {
+      "name": "format_correction_python315t",
+      "returncode": 0
+    }
+  ],
+  "limitations": [
+    "CUDA unavailable; CPU torch + NumPy interoperability checked in isolated compatible environment",
+    "MySQL/Redis adapters not connected to external servers; SQL transaction tests used SQLite",
+    "SSE in-process protocol checked; real transport timing/disconnect not benchmarked",
+    "Gradio config/function smoke and Streamlit AppTest checked; no public deployment"
+  ],
+  "opencv_environment": "OpenCV 4.10.0 + NumPy 2.4.6 in codex-docx; synthetic color/alpha tests",
+  "post_install_format_correction": "modern315 print wrapping normalized to project line-length 96; rerun on Python 3.15.2 and 3.15.2t"
+}
