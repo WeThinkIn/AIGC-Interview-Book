@@ -39,6 +39,23 @@
 
 </div>
 
+## 🔎 DeepSeek 联网搜索
+
+项目首页已接入 DeepSeek 的服务端联网搜索能力，入口位于 [docs/index.html](docs/index.html) 的 **AI 联网搜索** 区块：
+
+- 使用 `deepseek-flash` 模型，关闭思考模式，并在请求的 `tools` 中声明 `deepseek_web_search`。
+- 是否搜索由模型判断，搜索与网页抓取均在 DeepSeek 服务端完成。
+- 回答中的引用会以内联角标展示，并在下方列出可核对的原始来源。
+- API Key 只保存在当前页面内存中；勾选“仅在本标签页记住”后才会写入浏览器 `sessionStorage`，不会写入本站或代码仓库。
+
+本地预览可以直接启动静态服务器：
+
+```bash
+python -m http.server 8000 --directory docs
+```
+
+然后访问 `http://localhost:8000/`，填入自己的 [DeepSeek API Key](https://platform.deepseek.com/api_keys) 即可使用。
+
 # 
 
 🏆**AIGC算法岗方向：** 涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、自动驾驶、计算机视觉、自然语言处理、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等。
