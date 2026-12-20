@@ -1,0 +1,62 @@
+{
+  "number": 573,
+  "title": "松鼠模拟",
+  "slug": "squirrel-simulation",
+  "url": "https://leetcode.cn/problems/squirrel-simulation/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "573",
+      "internal_id": "573",
+      "slug": "squirrel-simulation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/squirrel-simulation/",
+      "file": "solution.py",
+      "source_sha256": "ab026482be191d31331e61199e640ff07dc2c5ecd74940f39b127564cc205b4c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "573",
+      "internal_id": "573",
+      "slug": "squirrel-simulation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/squirrel-simulation/",
+      "file": "solution.cpp",
+      "source_sha256": "169e160afc22388b1cb6a413d6483a77ecc4f7acff5e407979ac5a65403af2f3",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "19f796b9694cd08dc064e1c38fa0d05c442fc2887bb86457754c72a1a8bcf854"
+    },
+    {
+      "question_id": "573",
+      "internal_id": "573",
+      "slug": "squirrel-simulation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/squirrel-simulation/",
+      "file": "Solution.java",
+      "source_sha256": "12f978cff9feb8256413bcfb47696b69a0126f94141ad47d56d57eeb415aafe8",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "19f796b9694cd08dc064e1c38fa0d05c442fc2887bb86457754c72a1a8bcf854"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0573.Squirrel%20Simulation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

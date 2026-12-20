@@ -1,0 +1,21 @@
+{
+  "question_id": "1526",
+  "internal_id": "1633",
+  "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/",
+  "language": "python3",
+  "source_sha256": "9538fd80dfd72573123f58c3584706288140d4469a6f8250f176c419dff10bfa",
+  "snapshot_sha256": "bcdbe3e0ba127f578e2e7079104da01a8458e04957c2f9647de01e4bc5eee520",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f9950632adc9950e0190a09eb7e21eba9f03649c2e43678a2729f7aeb3005345"
+  }
+}

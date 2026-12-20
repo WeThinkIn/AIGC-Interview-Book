@@ -1,0 +1,21 @@
+{
+  "question_id": "1974",
+  "internal_id": "2088",
+  "slug": "minimum-time-to-type-word-using-special-typewriter",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-type-word-using-special-typewriter/",
+  "language": "python3",
+  "source_sha256": "d15751ea8d417b377bd3ce8eecd22ce47a7d61f2c5397cadcc19b804522de0dd",
+  "snapshot_sha256": "99a7c6969f33f7105ebfff75d3dcf0e34b140d9b001bf11166c789de2d8da90b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1e96260d1eeb23136cd8d0e62ab2c1cd87b7d22a7edd66c0054a53152a663437"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1750",
+  "internal_id": "1850",
+  "slug": "minimum-length-of-string-after-deleting-similar-ends",
+  "source_url": "https://leetcode.cn/problems/minimum-length-of-string-after-deleting-similar-ends/",
+  "language": "python3",
+  "source_sha256": "1fdc7362047406be4b96ae5de2a1e20a1e94e6408d904dd73e04d166eb917702",
+  "snapshot_sha256": "6283dbf527895a8d39c1af5086354855405bb5a546b465008c811dfff0543db9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ce48ca76abe2fa938e03dd5c1dea650b70b4ade910a837698af2b88077b6c862"
+  }
+}

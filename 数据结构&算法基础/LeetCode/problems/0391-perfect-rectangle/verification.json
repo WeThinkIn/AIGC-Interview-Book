@@ -1,0 +1,50 @@
+{
+  "question_id": "391",
+  "internal_id": "391",
+  "slug": "perfect-rectangle",
+  "source_url": "https://leetcode.cn/problems/perfect-rectangle/",
+  "language": "python3",
+  "source_sha256": "f437618e43105247e1b1f2568f861a24db0ebcf4df84ce94e5a4da324309ad94",
+  "snapshot_sha256": "5469a48cbb17a42649934be6e8ddd6b7f922e2bb7b7ec6551aedd44803f95f66",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047269,
+  "runtimePercentile": 76.66680000000002,
+  "memoryPercentile": 58.88930000000015,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:35:37.399639+00:00",
+  "submission_url": "https://leetcode.cn/problems/perfect-rectangle/submissions/764047269/",
+  "runtimeDisplay": "29 ms",
+  "memoryDisplay": "24.7 MB",
+  "passedTestCaseCnt": 52,
+  "totalTestCaseCnt": 52,
+  "timestamp": 1797410135,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "0a6673d36389489299e71fcf747378160c4a6926335849b62d591565ced5a6ae"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f437618e43105247e1b1f2568f861a24db0ebcf4df84ce94e5a4da324309ad94",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047269"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/perfect-rectangle/submissions/764047269/",
+    "testCases": 52,
+    "runtime": 76.66680000000002,
+    "memory": 58.88930000000015,
+    "runtimeDisplay": "29 ms",
+    "memoryDisplay": "24.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:35:37.399639+00:00"
+  }
+}

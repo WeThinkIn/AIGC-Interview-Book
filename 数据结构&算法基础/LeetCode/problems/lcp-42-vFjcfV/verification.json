@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 42",
+  "internal_id": "1000371",
+  "slug": "vFjcfV",
+  "source_url": "https://leetcode.cn/problems/vFjcfV/",
+  "language": "python3",
+  "source_sha256": "77a910a5349ac0454cd5408822e9ff86401d71b054810def7100dea542cf0c42",
+  "snapshot_sha256": "693b49124f32d3bf48e6038217e3f1a5780fde622d7ff1925993436eb9b5db64",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "6a3ea73efb666c32694e38316d6fbdcaf77a1663832af6bcafd4f81f4ac593a4"
+  }
+}

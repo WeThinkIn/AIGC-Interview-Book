@@ -1,0 +1,21 @@
+{
+  "question_id": "850",
+  "internal_id": "880",
+  "slug": "rectangle-area-ii",
+  "source_url": "https://leetcode.cn/problems/rectangle-area-ii/",
+  "language": "python3",
+  "source_sha256": "e04b84e9b8d0f888cf2436655eb36c84a7381fe40cd834e2e724d4921e00cb37",
+  "snapshot_sha256": "7efbb9f8847f2f43c34b4bddcd43cefc26f97a39056bd900ca44ef72f71fbee0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "699774832e6e457d4ec153fb72ab8e1fb2f9edf5cc21bcafd538cd20ee2f72e6"
+  }
+}

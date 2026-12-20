@@ -1,0 +1,21 @@
+{
+  "question_id": "1486",
+  "internal_id": "1610",
+  "slug": "xor-operation-in-an-array",
+  "source_url": "https://leetcode.cn/problems/xor-operation-in-an-array/",
+  "language": "python3",
+  "source_sha256": "81ccdc366431861a554bef9fdbe16c4a764269f6631cd39dc2082b6b7e1069df",
+  "snapshot_sha256": "2c7a8e22cc34704363b61210f9f086bf608af1651352fba19efc1bf08e2d113f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "b7024319b19650bf0d1726a6d260c97101b4e8b9aeea8092060e0bf1661bdf16"
+  }
+}

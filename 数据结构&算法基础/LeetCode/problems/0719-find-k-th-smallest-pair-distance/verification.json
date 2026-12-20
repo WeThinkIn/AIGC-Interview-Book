@@ -1,0 +1,50 @@
+{
+  "question_id": "719",
+  "internal_id": "719",
+  "slug": "find-k-th-smallest-pair-distance",
+  "source_url": "https://leetcode.cn/problems/find-k-th-smallest-pair-distance/",
+  "language": "python3",
+  "source_sha256": "d59e4454ba1573a54c4f3ddcbd3152d04384946a04ce741e8fa264bad8941f66",
+  "snapshot_sha256": "0c2d350973f298333dd98adef457d398663f07c12912bac33142f3f381fb8068",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154963,
+  "runtimePercentile": 66.1654,
+  "memoryPercentile": 33.08169999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:07:13.835039+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-k-th-smallest-pair-distance/submissions/764154963/",
+  "runtimeDisplay": "29 ms",
+  "memoryDisplay": "19.8 MB",
+  "passedTestCaseCnt": 21,
+  "totalTestCaseCnt": 21,
+  "timestamp": 1797494830,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "a15ea496c4db652c4552f1a9c3845b4a525c7594be19603f0af536785f819269"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d59e4454ba1573a54c4f3ddcbd3152d04384946a04ce741e8fa264bad8941f66",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154963"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-k-th-smallest-pair-distance/submissions/764154963/",
+    "testCases": 21,
+    "runtime": 66.1654,
+    "memory": 33.08169999999999,
+    "runtimeDisplay": "29 ms",
+    "memoryDisplay": "19.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:07:13.835039+00:00"
+  }
+}

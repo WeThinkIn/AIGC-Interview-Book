@@ -1,0 +1,21 @@
+{
+  "question_id": "762",
+  "internal_id": "767",
+  "slug": "prime-number-of-set-bits-in-binary-representation",
+  "source_url": "https://leetcode.cn/problems/prime-number-of-set-bits-in-binary-representation/",
+  "language": "python3",
+  "source_sha256": "90ca444e4f453edf32e77a8e9891595c26e59d9d3a7d8db812c533ee253f446a",
+  "snapshot_sha256": "6d3ee0afa03d526b6f8805c410b2fff984a817ededd12b3d373af398aa7fd22b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "ac8114e315f4730250c0f7098ce662752469eac32b17caf86d72b27c5b1580ce"
+  }
+}

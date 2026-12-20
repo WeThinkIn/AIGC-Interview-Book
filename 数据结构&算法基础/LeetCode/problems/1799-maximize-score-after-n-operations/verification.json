@@ -1,0 +1,21 @@
+{
+  "question_id": "1799",
+  "internal_id": "1906",
+  "slug": "maximize-score-after-n-operations",
+  "source_url": "https://leetcode.cn/problems/maximize-score-after-n-operations/",
+  "language": "python3",
+  "source_sha256": "b6e19713c64220bd0cb8b4a96917a23b36ea79149f40836ed7b902c7f71034e4",
+  "snapshot_sha256": "0e4e30cdcda739322df51ce367ef6b03bd10cef819da4209036fa6b5a87dd76e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4d5edbece3b4399d464a4bc478e3f1a701d486850eca71c6ef2abfa04ffe3d81"
+  }
+}

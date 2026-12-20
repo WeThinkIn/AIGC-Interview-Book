@@ -1,0 +1,21 @@
+{
+  "question_id": "790",
+  "internal_id": "806",
+  "slug": "domino-and-tromino-tiling",
+  "source_url": "https://leetcode.cn/problems/domino-and-tromino-tiling/",
+  "language": "python3",
+  "source_sha256": "d96b38a0c5733e472d5062ae48095581d6f51e58c9263603b7079f1c6bd311ca",
+  "snapshot_sha256": "50c521018643933e21a77b0bb7fdb82050a18846c56e14394a61a04050b5ae74",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 12,
+    "examples_sha256": "3f36cfe55deb65fac870cb2de7c27ee23089d1aa12a73bdae5d1a9b1789b09f0"
+  }
+}

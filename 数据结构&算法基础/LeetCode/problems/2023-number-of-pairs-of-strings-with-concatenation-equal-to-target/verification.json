@@ -1,0 +1,21 @@
+{
+  "question_id": "2023",
+  "internal_id": "2133",
+  "slug": "number-of-pairs-of-strings-with-concatenation-equal-to-target",
+  "source_url": "https://leetcode.cn/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/",
+  "language": "python3",
+  "source_sha256": "5498efa43e67183133e2116ee84c88b0c893dc1d0e9c328cb2ceff2d90285201",
+  "snapshot_sha256": "51ae6b37c888a9413fa2249c215950eb4b122ad514e6f72925d126660abe9645",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ded841e78ddd2fe1be2ba30e1310daf8fef4044cc45e46271d34e0948f452829"
+  }
+}

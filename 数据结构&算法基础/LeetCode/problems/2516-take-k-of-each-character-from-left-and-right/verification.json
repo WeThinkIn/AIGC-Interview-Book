@@ -1,0 +1,21 @@
+{
+  "question_id": "2516",
+  "internal_id": "2599",
+  "slug": "take-k-of-each-character-from-left-and-right",
+  "source_url": "https://leetcode.cn/problems/take-k-of-each-character-from-left-and-right/",
+  "language": "python3",
+  "source_sha256": "3ca569d46e410c4ae9b753a4dd1a1b114b783e808eb388185aea7c097311d448",
+  "snapshot_sha256": "8af2220776b843d3fd71e2cbb9cf8d22e4907976eba136b2cce2a7eb55c19989",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c44c43ce1287cb9f3d7664190b52bce450ea16db5c52ceb57b8211f2864cd7a2"
+  }
+}

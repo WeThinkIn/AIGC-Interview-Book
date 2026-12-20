@@ -1,0 +1,21 @@
+{
+  "question_id": "846",
+  "internal_id": "876",
+  "slug": "hand-of-straights",
+  "source_url": "https://leetcode.cn/problems/hand-of-straights/",
+  "language": "python3",
+  "source_sha256": "757c8f9acffcd90378b3f6c2dbf6d69da9f8b8dba44c0dd097787f940741475c",
+  "snapshot_sha256": "aa07c63b57e712475460cf3528012dcdca8475c6d8ed3a57528df79ba39482a1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3784f3dae6361c9840eba1bbfd4b5b1ea013fae9c1080eb3ecfcabc6e6f81897"
+  }
+}

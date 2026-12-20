@@ -1,0 +1,50 @@
+{
+  "question_id": "115",
+  "internal_id": "115",
+  "slug": "distinct-subsequences",
+  "source_url": "https://leetcode.cn/problems/distinct-subsequences/",
+  "language": "python3",
+  "source_sha256": "6fcbd11c2b9d200bcd3c022e3f69dd7365344d634901fd0d1a657df2b8420055",
+  "snapshot_sha256": "964e864e14c882c2564f292e70ec57138a980dc908c539f97a218b2c32fbf49f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764037040,
+  "runtimePercentile": 81.4137999999999,
+  "memoryPercentile": 92.01279999999993,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:34:53.301579+00:00",
+  "submission_url": "https://leetcode.cn/problems/distinct-subsequences/submissions/764037040/",
+  "runtimeDisplay": "150 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 66,
+  "totalTestCaseCnt": 66,
+  "timestamp": 1797406494,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "8ee3d1e3f42d49e39ac0aa924a8a8d11193cb750407ac296c58dc0b6b1d7aed5"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6fcbd11c2b9d200bcd3c022e3f69dd7365344d634901fd0d1a657df2b8420055",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764037040"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/distinct-subsequences/submissions/764037040/",
+    "testCases": 66,
+    "runtime": 81.4137999999999,
+    "memory": 92.01279999999993,
+    "runtimeDisplay": "150 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:34:53.301579+00:00"
+  }
+}

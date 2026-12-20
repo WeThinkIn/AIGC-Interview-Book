@@ -1,0 +1,21 @@
+{
+  "question_id": "2389",
+  "internal_id": "2469",
+  "slug": "longest-subsequence-with-limited-sum",
+  "source_url": "https://leetcode.cn/problems/longest-subsequence-with-limited-sum/",
+  "language": "python3",
+  "source_sha256": "88d015a9d4764bbd6370a05c1d8e6ca4df306084430590dc26cc4a3cbab181b2",
+  "snapshot_sha256": "4b0d6d78075e963022f73243f5efb14a7dfd60cfd6443509b2e23c59e762e5b8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fc55a3b56fc129c1adc508e821fc9cf456a79bc9e5d56188560587b953922bbc"
+  }
+}

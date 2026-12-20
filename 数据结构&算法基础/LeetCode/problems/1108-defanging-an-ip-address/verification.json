@@ -1,0 +1,21 @@
+{
+  "question_id": "1108",
+  "internal_id": "1205",
+  "slug": "defanging-an-ip-address",
+  "source_url": "https://leetcode.cn/problems/defanging-an-ip-address/",
+  "language": "python3",
+  "source_sha256": "dda8e6eef313fcd538792647679cc443de05aaf71c6e44509b4c1f528349f4f3",
+  "snapshot_sha256": "1e5473d940f83465a32492d635a043902ed5b177f14dbc211a807f88ad6ddcc1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "8bce0194330e73fc5fae75182a2fb2b4248aba8cf8164b2d032c2141087a1c3f"
+  }
+}

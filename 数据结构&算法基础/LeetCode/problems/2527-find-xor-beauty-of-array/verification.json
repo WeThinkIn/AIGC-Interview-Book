@@ -1,0 +1,21 @@
+{
+  "question_id": "2527",
+  "internal_id": "2621",
+  "slug": "find-xor-beauty-of-array",
+  "source_url": "https://leetcode.cn/problems/find-xor-beauty-of-array/",
+  "language": "python3",
+  "source_sha256": "e12eb8a404910045c0248ab10117c143808500d490602155d739bcdd782b4531",
+  "snapshot_sha256": "0d43766e0be71d83a6828f2a3b7d74dec1489609cf8b0a2d0c62fe14d54f95fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0d0dc9046e7b910e1c6908960c7655b1329c1d3ac2967243266a033149323b1d"
+  }
+}

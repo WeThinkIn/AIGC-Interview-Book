@@ -1,0 +1,11 @@
+{
+  "number": 38,
+  "title": "外观数列",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "a4b48c4c9fff6cce2c21a0389b71d78db27ee08f48e9369e30023222ef8ac7f3",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 30,
+  "official_status": "not_submitted"
+}

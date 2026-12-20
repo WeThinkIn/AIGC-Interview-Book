@@ -1,0 +1,21 @@
+{
+  "question_id": "1382",
+  "internal_id": "1285",
+  "slug": "balance-a-binary-search-tree",
+  "source_url": "https://leetcode.cn/problems/balance-a-binary-search-tree/",
+  "language": "python3",
+  "source_sha256": "5ce2b1dff2043fb21b53746ffbce540f50071d7b7c46d133baf759f7609b5e26",
+  "snapshot_sha256": "94ab14f657672ac9942a258ea31d641c5f8939bcbbefab5b8f687b2139ee2733",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "8f7980b954bc5db1f0021daa30b5891121c483f9dbcec7c91196c7c4a1fab6f2"
+  }
+}

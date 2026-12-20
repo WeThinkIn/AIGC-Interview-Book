@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 013",
+  "internal_id": "1000249",
+  "slug": "O4NDxx",
+  "source_url": "https://leetcode.cn/problems/O4NDxx/",
+  "language": "python3",
+  "source_sha256": "462a07ebc86b7c2e013ae5a08b59e5e7606ed1d405e1a51e9bf7acada6bfb222",
+  "snapshot_sha256": "d20c39e3d742b9d41885526fa8926e783d4b2b009e41853b679d701491daa96a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "d35c8dfdba36f0c01a37067482a8c8f6911f0691228ddb35a8b91b4084ed4064"
+  }
+}

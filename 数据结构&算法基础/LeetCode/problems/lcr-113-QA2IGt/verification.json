@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 113",
+  "internal_id": "1000310",
+  "slug": "QA2IGt",
+  "source_url": "https://leetcode.cn/problems/QA2IGt/",
+  "language": "python3",
+  "source_sha256": "2245203b7d994ca68ac5a5afd13563174699ac78be5f41989cf00e60dcbfe10b",
+  "snapshot_sha256": "9614cf62fc114856b5f5d018ef04ca6f6fa7d1e14a859141cb6a2426c0d3f523",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "77e0f22f093c15d5177103504ace1734fe75d17f968dd1bc71b776d579dabc2a"
+  }
+}

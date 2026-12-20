@@ -1,0 +1,21 @@
+{
+  "question_id": "1975",
+  "internal_id": "2089",
+  "slug": "maximum-matrix-sum",
+  "source_url": "https://leetcode.cn/problems/maximum-matrix-sum/",
+  "language": "python3",
+  "source_sha256": "e90e70d9d475ef52c25485b593e8b9de279b9c2f17e6f482f2cf807b6c60d741",
+  "snapshot_sha256": "2998995d96d2adc450f77262e503dec05ec031677b584f2239e5fe5dd94ae9a6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b5bf7370a50c0549be80616255a25ca547807a6f5da2a844a31235e8241a94ce"
+  }
+}

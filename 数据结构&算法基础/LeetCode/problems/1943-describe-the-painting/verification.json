@@ -1,0 +1,21 @@
+{
+  "question_id": "1943",
+  "internal_id": "2055",
+  "slug": "describe-the-painting",
+  "source_url": "https://leetcode.cn/problems/describe-the-painting/",
+  "language": "python3",
+  "source_sha256": "0ec6da03d2c56ece9288d9ef898f5d5e505a2bfea13b3ce8e7b6b5413d380da3",
+  "snapshot_sha256": "d640e8530e6ba5e7e2e86ede1a17cb7fe055cac4d3bc95925fdc86d62d14c0d5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6b4b04f381d66067699329df6521061cf5df50f19b4cbac3eb6f1ade61fbaa6f"
+  }
+}

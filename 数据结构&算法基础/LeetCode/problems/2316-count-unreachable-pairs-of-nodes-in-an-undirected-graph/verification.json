@@ -1,0 +1,21 @@
+{
+  "question_id": "2316",
+  "internal_id": "2403",
+  "slug": "count-unreachable-pairs-of-nodes-in-an-undirected-graph",
+  "source_url": "https://leetcode.cn/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/",
+  "language": "python3",
+  "source_sha256": "69a5c9beec3a114e830d07042a446c944a134b221be77f3709c52170db0ca535",
+  "snapshot_sha256": "865dbf084605ea6e1df34f3993a05c3d965735c9b890862f5ae5e1e5a1d6cfac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3a5dce67e9778a5f54ae2a925099847ea7cb560b9e8446eb562a67104720e2f7"
+  }
+}

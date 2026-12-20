@@ -1,0 +1,21 @@
+{
+  "question_id": "1935",
+  "internal_id": "1264",
+  "slug": "maximum-number-of-words-you-can-type",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-words-you-can-type/",
+  "language": "python3",
+  "source_sha256": "a24a028a04e44d598a02e71e56268bbec9466b9ea15fbd4c037f8a37cd4d607b",
+  "snapshot_sha256": "7ce7aee121ed0cdb27d84b4910e48d9fc8494c09d9cac6fa179a8a876be93fdd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "36f42c1841cd323bf57b13bf03247e0c017bc613c3a090bfd715e1495fa70d68"
+  }
+}

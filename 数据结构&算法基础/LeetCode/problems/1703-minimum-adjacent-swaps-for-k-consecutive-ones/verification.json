@@ -1,0 +1,21 @@
+{
+  "question_id": "1703",
+  "internal_id": "1805",
+  "slug": "minimum-adjacent-swaps-for-k-consecutive-ones",
+  "source_url": "https://leetcode.cn/problems/minimum-adjacent-swaps-for-k-consecutive-ones/",
+  "language": "python3",
+  "source_sha256": "46c47edaaeec6a73c22c71273ad82ac5998a63bb698b53acf694030c5baf03ff",
+  "snapshot_sha256": "2226693d047d5f03a5ed61020bde3137df64e5fa39e5b8cb188601e561f9a80f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4512fb46a8e25fe09c55f0efe0dafea682378833c1d86e5c7cd4094b07e53d78"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "605",
+  "internal_id": "605",
+  "slug": "can-place-flowers",
+  "source_url": "https://leetcode.cn/problems/can-place-flowers/",
+  "language": "python3",
+  "source_sha256": "107c9d7a41e085478c5faf2dbddfc4890a802b60d2f5c458535370a64f5fe4f5",
+  "snapshot_sha256": "b7bfa0fcfa799806df0b95826d3cc776fd53ffe96968736460c36336f019cea2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149292,
+  "runtimePercentile": 96.4656,
+  "memoryPercentile": 32.06959999999991,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:33:40.853705+00:00",
+  "submission_url": "https://leetcode.cn/problems/can-place-flowers/submissions/764149292/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 130,
+  "totalTestCaseCnt": 130,
+  "timestamp": 1797492816,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "dafd40305a3ee90902232b92335a1c4acd096db43e4e723218f9c81e9e74ebaf"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "107c9d7a41e085478c5faf2dbddfc4890a802b60d2f5c458535370a64f5fe4f5",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149292"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/can-place-flowers/submissions/764149292/",
+    "testCases": 130,
+    "runtime": 96.4656,
+    "memory": 32.06959999999991,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:33:40.853705+00:00"
+  }
+}

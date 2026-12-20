@@ -1,0 +1,50 @@
+{
+  "question_id": "482",
+  "internal_id": "482",
+  "slug": "license-key-formatting",
+  "source_url": "https://leetcode.cn/problems/license-key-formatting/",
+  "language": "python3",
+  "source_sha256": "ee37891b11aa51f036fd71ca61189debce8cc5fa95973a8dfe9f276cf740ee56",
+  "snapshot_sha256": "695475cbaa7f962a4eda20ef8268406226db7b808c8e62f5a0ac9243e41da141",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051837,
+  "runtimePercentile": 92.3077,
+  "memoryPercentile": 89.9674,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:01:47.554371+00:00",
+  "submission_url": "https://leetcode.cn/problems/license-key-formatting/submissions/764051837/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 40,
+  "totalTestCaseCnt": 40,
+  "timestamp": 1797411705,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "8f5e5a3f5ce4c50965a4a9a95b4484bbae087f9743fdc8ec8ef1ac5e15fe253f"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ee37891b11aa51f036fd71ca61189debce8cc5fa95973a8dfe9f276cf740ee56",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051837"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/license-key-formatting/submissions/764051837/",
+    "testCases": 40,
+    "runtime": 92.3077,
+    "memory": 89.9674,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:01:47.554371+00:00"
+  }
+}

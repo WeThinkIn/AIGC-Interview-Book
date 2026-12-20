@@ -1,0 +1,21 @@
+{
+  "question_id": "1996",
+  "internal_id": "2123",
+  "slug": "the-number-of-weak-characters-in-the-game",
+  "source_url": "https://leetcode.cn/problems/the-number-of-weak-characters-in-the-game/",
+  "language": "python3",
+  "source_sha256": "a663b16c71336092a822b232fa4bc5fc1ccc50ac8d8f62b8a82e4e0651427860",
+  "snapshot_sha256": "3f63a0bc36d06df516967973bb13a8a5bc5c5decc014e002d8c095379aacb6e9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "fe797390bb5482eebe1a74793e59f116ea0f83fba7c1d678289d4e99a25b810a"
+  }
+}

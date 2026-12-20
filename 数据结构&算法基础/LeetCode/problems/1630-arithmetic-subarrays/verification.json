@@ -1,0 +1,21 @@
+{
+  "question_id": "1630",
+  "internal_id": "1752",
+  "slug": "arithmetic-subarrays",
+  "source_url": "https://leetcode.cn/problems/arithmetic-subarrays/",
+  "language": "python3",
+  "source_sha256": "454aa68e6e6ec7b10656127d967fb02427929cc8afcae3778799badfecb87794",
+  "snapshot_sha256": "df80533fbd7154d723796b874282ecc039167fad3a69378fffced1236f881f4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "71f0c61701b4eb4ec3c625f838c1a1ec18f57ca0fd497e70a55879709d36a16e"
+  }
+}

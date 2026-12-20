@@ -1,0 +1,21 @@
+{
+  "question_id": "2019",
+  "internal_id": "2147",
+  "slug": "the-score-of-students-solving-math-expression",
+  "source_url": "https://leetcode.cn/problems/the-score-of-students-solving-math-expression/",
+  "language": "python3",
+  "source_sha256": "af5584fb115b241088372069cd4de84c582aab393c69e22d38c6d13b09b5f853",
+  "snapshot_sha256": "f7381474c6ca344c5aaceb8329a2fc51d262ae4648c386b09d467fb0b58aa3ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a51991c2130810be33c4c2df10b90039046491dd7b063556ee2af0d2d2d7b46c"
+  }
+}

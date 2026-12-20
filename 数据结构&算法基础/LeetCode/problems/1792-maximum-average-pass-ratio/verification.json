@@ -1,0 +1,21 @@
+{
+  "question_id": "1792",
+  "internal_id": "1917",
+  "slug": "maximum-average-pass-ratio",
+  "source_url": "https://leetcode.cn/problems/maximum-average-pass-ratio/",
+  "language": "python3",
+  "source_sha256": "59ef546938b6626615e950d9451cf40e8653c81a68985b7b03533061a528b391",
+  "snapshot_sha256": "ed44eb24bbc81fc52a447a5ffde2251eb1b17627c2a1a7b533ee82e6f6612d1f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5ba2ed50954c896e02033c85494a148dd9ec08fe5a9d7c7788ecee9a4c2564c5"
+  }
+}

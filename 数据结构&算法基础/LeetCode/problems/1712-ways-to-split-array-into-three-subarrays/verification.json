@@ -1,0 +1,21 @@
+{
+  "question_id": "1712",
+  "internal_id": "1831",
+  "slug": "ways-to-split-array-into-three-subarrays",
+  "source_url": "https://leetcode.cn/problems/ways-to-split-array-into-three-subarrays/",
+  "language": "python3",
+  "source_sha256": "1c7a15ccbc45b2d77bcf2a2ba1fbd55f78a4af80b592e12510e4aa55a86c1a42",
+  "snapshot_sha256": "a2337f136c687b3be9547931d423d8721f3c808c330c2ee02bb0bc4d6357866c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "06e436cf854c1f36e20add500585a0de19ffb8901e4db6c33c5e41d708b867e8"
+  }
+}

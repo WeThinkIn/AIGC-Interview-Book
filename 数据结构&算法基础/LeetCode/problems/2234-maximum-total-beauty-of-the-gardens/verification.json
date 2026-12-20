@@ -1,0 +1,21 @@
+{
+  "question_id": "2234",
+  "internal_id": "2330",
+  "slug": "maximum-total-beauty-of-the-gardens",
+  "source_url": "https://leetcode.cn/problems/maximum-total-beauty-of-the-gardens/",
+  "language": "python3",
+  "source_sha256": "4761a0ae360480464ad1ad2ed2daf832c0db6488e9056f7e0a16fe563bf85bd9",
+  "snapshot_sha256": "cb5b7bebcace00600d756d7a10d4c35807f5d53cc6144055f094bd4571508ba8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cb271931094499dea5ee8a436b0d74c7edacb86c325ef25709779a9c71b6971e"
+  }
+}

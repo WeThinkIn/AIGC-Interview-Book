@@ -1,0 +1,21 @@
+{
+  "question_id": "938",
+  "internal_id": "975",
+  "slug": "range-sum-of-bst",
+  "source_url": "https://leetcode.cn/problems/range-sum-of-bst/",
+  "language": "python3",
+  "source_sha256": "1d55d26ffd49e90fe5e91b147f71e9045a86fffd5917c6539cfe9f5b29fe832d",
+  "snapshot_sha256": "75898808305ae4178cf26e92f1bf7d28c7f0288d1d46b6b66ba2373530fd668b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "1cea0400f8eea117644214a94393fee160abee12b9bb973b8799275575f28613"
+  }
+}

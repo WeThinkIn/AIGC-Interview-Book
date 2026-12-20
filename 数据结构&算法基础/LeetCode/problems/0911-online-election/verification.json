@@ -1,0 +1,21 @@
+{
+  "question_id": "911",
+  "internal_id": "947",
+  "slug": "online-election",
+  "source_url": "https://leetcode.cn/problems/online-election/",
+  "language": "python3",
+  "source_sha256": "7474cb929a38e5701aca5277a5e409ed094d794d783eac3c1302c21264df2b27",
+  "snapshot_sha256": "ff7afd5de3f7911db8519d74e9325708240ec496f9ecba4f78c39501fe856799",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "58faf00ec7dc39e30d4dab8b933468d25d13b66d203f39c3bcdf08d4ab741d48"
+  }
+}

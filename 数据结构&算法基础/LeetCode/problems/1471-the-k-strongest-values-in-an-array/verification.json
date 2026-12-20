@@ -1,0 +1,21 @@
+{
+  "question_id": "1471",
+  "internal_id": "1581",
+  "slug": "the-k-strongest-values-in-an-array",
+  "source_url": "https://leetcode.cn/problems/the-k-strongest-values-in-an-array/",
+  "language": "python3",
+  "source_sha256": "b95ca33b2c1136d95b3178efda06c7e0deb26d43d048e5a8b0a6b4607b53a5e8",
+  "snapshot_sha256": "0b2b3d9ed0b6dad5c7b662f86a83ab0b4866eef334709422d648ede5aa6fd975",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "33a1e9bf3250569f34f260b253409d841c96f722af18b7e88e7c16a1ae155ab0"
+  }
+}

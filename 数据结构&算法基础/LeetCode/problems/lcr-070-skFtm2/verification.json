@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 070",
+  "internal_id": "1000334",
+  "slug": "skFtm2",
+  "source_url": "https://leetcode.cn/problems/skFtm2/",
+  "language": "python3",
+  "source_sha256": "e339f2a7b51707d76e9744a8a5d19fccd914f0d6168b3ea463f4d8880bb78525",
+  "snapshot_sha256": "bdf0c2c6029aee0e0fe7842fad204612c154c4cbdbb7d1875dab7ded80a5e2be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "60f98ca515f3ed0d4294782b397e060461ea98930a498661a95e0323f1772703"
+  }
+}

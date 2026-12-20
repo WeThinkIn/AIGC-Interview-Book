@@ -1,0 +1,21 @@
+{
+  "question_id": "1304",
+  "internal_id": "1426",
+  "slug": "find-n-unique-integers-sum-up-to-zero",
+  "source_url": "https://leetcode.cn/problems/find-n-unique-integers-sum-up-to-zero/",
+  "language": "python3",
+  "source_sha256": "dd2d325d5c7b95fb9f4f5ee87388d29bbdb2dec547ad0c46cd2c2904d8c38efd",
+  "snapshot_sha256": "16c39af9f0c6cd3996d129b1e82b02ccdbdc12d72e1d42011c8076a956ccbc2f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "06ffb53214db6a785577ead23e62d9736a90efa51854c46ed7a7a0257a0c5717"
+  }
+}

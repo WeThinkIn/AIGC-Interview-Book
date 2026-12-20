@@ -1,0 +1,21 @@
+{
+  "question_id": "1380",
+  "internal_id": "1496",
+  "slug": "lucky-numbers-in-a-matrix",
+  "source_url": "https://leetcode.cn/problems/lucky-numbers-in-a-matrix/",
+  "language": "python3",
+  "source_sha256": "ce9b61c78b16bae643a5c31998855ed8c811f6abd1b2902a503323c0924f48f6",
+  "snapshot_sha256": "9cc14a67ffb8d6522e91d76d0a84dd64333dd5642b72222ae8c6657cc606a1fb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "82b8a7f9981db89dc33997eea9cbb4b76da967a806bfd9eb74b22c0af9fa702a"
+  }
+}

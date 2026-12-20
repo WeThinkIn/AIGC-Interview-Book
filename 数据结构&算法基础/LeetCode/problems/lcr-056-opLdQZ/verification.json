@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 056",
+  "internal_id": "1000319",
+  "slug": "opLdQZ",
+  "source_url": "https://leetcode.cn/problems/opLdQZ/",
+  "language": "python3",
+  "source_sha256": "6aaaa9df7697891491c172670cd9cd7c5f77ab5fed60e94cbb180f03c0b920e2",
+  "snapshot_sha256": "644fb70a6886646bd046a1fdc540f6691522ef281b9bd57e2673711ba5f1d2ef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "e4cfe3c94c8da5eff6b0ae8a84bdc6e9878181268b1bce75a5d7f9f49f4132b7"
+  }
+}

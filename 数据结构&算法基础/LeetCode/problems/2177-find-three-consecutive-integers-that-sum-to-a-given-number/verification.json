@@ -1,0 +1,21 @@
+{
+  "question_id": "2177",
+  "internal_id": "2278",
+  "slug": "find-three-consecutive-integers-that-sum-to-a-given-number",
+  "source_url": "https://leetcode.cn/problems/find-three-consecutive-integers-that-sum-to-a-given-number/",
+  "language": "python3",
+  "source_sha256": "11a9a1bbee676613f88c101f02408b1fc5cfbee28d99208f0b5d355d42a0548b",
+  "snapshot_sha256": "ca826f60fe186a91c39c33275482da2b1897e0854212152755f314656f73c8b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fac8252513d9a9613094f0d1a4dd8a68bea0573a3075ac0b17e01cb42da7989b"
+  }
+}

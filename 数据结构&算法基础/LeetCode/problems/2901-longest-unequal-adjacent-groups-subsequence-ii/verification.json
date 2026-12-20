@@ -1,0 +1,21 @@
+{
+  "question_id": "2901",
+  "internal_id": "3142",
+  "slug": "longest-unequal-adjacent-groups-subsequence-ii",
+  "source_url": "https://leetcode.cn/problems/longest-unequal-adjacent-groups-subsequence-ii/",
+  "language": "python3",
+  "source_sha256": "d6db1d0c50e7448bf5ee25df079fa6210c749f0c8dc635e2eb96cf17c284223c",
+  "snapshot_sha256": "3f13a4d5eb258988023b6c16e9dbf5d859d0c811909472b0b84ae622e732d722",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "756eee73b80d855801c65bd0b631aae88f3eaa7d873533cfb4da8396e88a553a"
+  }
+}

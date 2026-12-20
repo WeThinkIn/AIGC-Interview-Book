@@ -1,0 +1,21 @@
+{
+  "question_id": "1568",
+  "internal_id": "1691",
+  "slug": "minimum-number-of-days-to-disconnect-island",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-days-to-disconnect-island/",
+  "language": "python3",
+  "source_sha256": "f1b8fffdcb9973823e21ef77bcd2a940995c160ac36e897019209d6fa99e3bde",
+  "snapshot_sha256": "300234bd59d1b4eca4a55cef4d1c094ce1529bd19093611cdc4e033d5847ceed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5cea8590c89670e64a221c92941964547c8d1daa82426547d1e2cd5685a628a6"
+  }
+}

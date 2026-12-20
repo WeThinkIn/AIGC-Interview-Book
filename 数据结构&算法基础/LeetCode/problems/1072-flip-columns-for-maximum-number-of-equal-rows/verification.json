@@ -1,0 +1,21 @@
+{
+  "question_id": "1072",
+  "internal_id": "1147",
+  "slug": "flip-columns-for-maximum-number-of-equal-rows",
+  "source_url": "https://leetcode.cn/problems/flip-columns-for-maximum-number-of-equal-rows/",
+  "language": "python3",
+  "source_sha256": "829f4f31e951b3b2f55c56b6d0a1f8945ff1763844edbbad929542a333f3a7b2",
+  "snapshot_sha256": "ccf52c99c44379321adde2567e39798ad206171a3b0085c55705dd0761df3f89",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "a5c3e1333ae139a1a0359c1d42d8960180960e7136ee46dd414dd0385a5c2a27"
+  }
+}

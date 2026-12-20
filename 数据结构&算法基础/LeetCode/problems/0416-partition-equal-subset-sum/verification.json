@@ -1,0 +1,49 @@
+{
+  "question_id": "416",
+  "internal_id": "416",
+  "slug": "partition-equal-subset-sum",
+  "source_url": "https://leetcode.cn/problems/partition-equal-subset-sum/",
+  "language": "python3",
+  "source_sha256": "35656827fed3cd2db8bb84ec8d4ce2651363ae702d5be7f59c5209b14a7e0154",
+  "snapshot_sha256": "4d429f893b89aab390793504547a118ef26fb5c15b27674a7b926fba1d5e0bce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030786,
+  "runtimePercentile": 99.4083,
+  "memoryPercentile": 93.57109999999986,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:55:51.046559+00:00",
+  "submission_url": "https://leetcode.cn/problems/partition-equal-subset-sum/submissions/764030786/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 150,
+  "totalTestCaseCnt": 150,
+  "timestamp": 1797404149,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "35656827fed3cd2db8bb84ec8d4ce2651363ae702d5be7f59c5209b14a7e0154",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030786"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/partition-equal-subset-sum/submissions/764030786/",
+    "testCases": 150,
+    "runtime": 99.4083,
+    "memory": 93.57109999999986,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:55:51.046559+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "757",
+  "internal_id": "759",
+  "slug": "set-intersection-size-at-least-two",
+  "source_url": "https://leetcode.cn/problems/set-intersection-size-at-least-two/",
+  "language": "python3",
+  "source_sha256": "e394e0fd29bae35f8aca279975752e62bcae8eeaeeff53e954e377c6104cd04d",
+  "snapshot_sha256": "f9532cc32ca8d070b86e97ab0d5900071c31cc6ada0b4f4c8278a5b5e4350f63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "06a07393e092dd7c5bd4901de0b99cee0cdb4b9d2b13cb814b5b0d7788a1a92f"
+  }
+}

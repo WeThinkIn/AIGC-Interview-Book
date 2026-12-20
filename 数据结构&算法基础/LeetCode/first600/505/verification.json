@@ -1,0 +1,62 @@
+{
+  "number": 505,
+  "title": "迷宫 II",
+  "slug": "the-maze-ii",
+  "url": "https://leetcode.cn/problems/the-maze-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "505",
+      "internal_id": "505",
+      "slug": "the-maze-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-ii/",
+      "file": "solution.py",
+      "source_sha256": "a51f0aedba1d61313d2507927ed81e13f56d042a527a819902252decc4ce667c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 130,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "505",
+      "internal_id": "505",
+      "slug": "the-maze-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "01b91ad4dfd7532903370e0b880d20118a8708e4cbc801e7447fdb96eb163cb2",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e1b4581f96c769bd6af3b265ae33f34225fab3d5ca5271be172a7760021268a7"
+    },
+    {
+      "question_id": "505",
+      "internal_id": "505",
+      "slug": "the-maze-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-ii/",
+      "file": "Solution.java",
+      "source_sha256": "49bc829de0e15c583cda5d52ef6000a644ea8cd50487ff86140ff9395bab5b0f",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e1b4581f96c769bd6af3b265ae33f34225fab3d5ca5271be172a7760021268a7"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0505.The%20Maze%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

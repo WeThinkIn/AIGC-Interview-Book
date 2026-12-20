@@ -1,0 +1,21 @@
+{
+  "question_id": "2910",
+  "internal_id": "3166",
+  "slug": "minimum-number-of-groups-to-create-a-valid-assignment",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-groups-to-create-a-valid-assignment/",
+  "language": "python3",
+  "source_sha256": "684c26da750c66fb63db46830ccdcb20ec5bd16f590c636d2dfc53ee4cd3da4b",
+  "snapshot_sha256": "01b93489fc74ecf9d14b78ea7e20e2ee15d236fad8faedbbb1e0d398af6813cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 85,
+    "examples_sha256": "6078a3544fda17f0306bd2c69eef0e4c84808112aa73aba29734c597327dd0bb"
+  }
+}

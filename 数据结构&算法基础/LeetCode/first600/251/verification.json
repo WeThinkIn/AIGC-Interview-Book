@@ -1,0 +1,62 @@
+{
+  "number": 251,
+  "title": "展开二维向量",
+  "slug": "flatten-2d-vector",
+  "url": "https://leetcode.cn/problems/flatten-2d-vector/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "251",
+      "internal_id": "251",
+      "slug": "flatten-2d-vector",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flatten-2d-vector/",
+      "file": "solution.py",
+      "source_sha256": "f4d4b89cc2ccb257edf07e283fdfa4ec671f49efdcc92d5f833d8ceb1286e52d",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1053,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "251",
+      "internal_id": "251",
+      "slug": "flatten-2d-vector",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flatten-2d-vector/",
+      "file": "solution.cpp",
+      "source_sha256": "69ef439f9ae1981d3f78e0bca48e12e3bc481ff2da9072a0c553d07db3b77ba0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d33598b641d298e89c52ea066dbb68fc748aaf9dbe315e889e555479c48243d3"
+    },
+    {
+      "question_id": "251",
+      "internal_id": "251",
+      "slug": "flatten-2d-vector",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flatten-2d-vector/",
+      "file": "Solution.java",
+      "source_sha256": "820db541e45d219082f418270d81c4ffb961fe7583b25ef8c89092078f788570",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d33598b641d298e89c52ea066dbb68fc748aaf9dbe315e889e555479c48243d3"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0251.Flatten%202D%20Vector/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

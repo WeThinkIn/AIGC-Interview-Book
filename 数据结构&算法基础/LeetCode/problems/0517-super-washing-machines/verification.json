@@ -1,0 +1,50 @@
+{
+  "question_id": "517",
+  "internal_id": "517",
+  "slug": "super-washing-machines",
+  "source_url": "https://leetcode.cn/problems/super-washing-machines/",
+  "language": "python3",
+  "source_sha256": "e0893cca3bd2399bedd18909974068590c55866aea02551eed251a19059d3b84",
+  "snapshot_sha256": "4c891a9ee787f6a5b1b1eccee1ade3aee94efbadf7de22c818a082790f71d6c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053347,
+  "runtimePercentile": 82.3529,
+  "memoryPercentile": 61.76439999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:10:48.617061+00:00",
+  "submission_url": "https://leetcode.cn/problems/super-washing-machines/submissions/764053347/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 120,
+  "totalTestCaseCnt": 120,
+  "timestamp": 1797412246,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 22,
+    "examples_sha256": "7812a36e9c3ada28f92d3426c205aee62a649fbbdcceee34c6083346dc73cffc"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e0893cca3bd2399bedd18909974068590c55866aea02551eed251a19059d3b84",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053347"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/super-washing-machines/submissions/764053347/",
+    "testCases": 120,
+    "runtime": 82.3529,
+    "memory": 61.76439999999995,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:10:48.617061+00:00"
+  }
+}

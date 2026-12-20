@@ -1,0 +1,62 @@
+{
+  "number": 308,
+  "title": "二维区域和检索 - 矩阵可修改",
+  "slug": "range-sum-query-2d-mutable",
+  "url": "https://leetcode.cn/problems/range-sum-query-2d-mutable/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "308",
+      "internal_id": "308",
+      "slug": "range-sum-query-2d-mutable",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-sum-query-2d-mutable/",
+      "file": "solution.py",
+      "source_sha256": "04edc782df40fed1d57e2d3c646c5d2edb51e38ac6275176b917cee3ef77ad28",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2400,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "308",
+      "internal_id": "308",
+      "slug": "range-sum-query-2d-mutable",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-sum-query-2d-mutable/",
+      "file": "solution.cpp",
+      "source_sha256": "184f974ef40f794355fccfbc3a004cd0cf45c645a60014cedaaf5c7f11ee2dc6",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3c296b9a4f41fb3fcf9bfafe002fbce4e7cabaa7e1fef6bd5b3627e09aab06d0"
+    },
+    {
+      "question_id": "308",
+      "internal_id": "308",
+      "slug": "range-sum-query-2d-mutable",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-sum-query-2d-mutable/",
+      "file": "Solution.java",
+      "source_sha256": "b7d1f519f5765a94888cc8c36035451aaae3e5e499dcbae3c345c2ded7fe0614",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3c296b9a4f41fb3fcf9bfafe002fbce4e7cabaa7e1fef6bd5b3627e09aab06d0"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0308.Range%20Sum%20Query%202D%20-%20Mutable/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

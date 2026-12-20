@@ -1,0 +1,21 @@
+{
+  "question_id": "1442",
+  "internal_id": "1553",
+  "slug": "count-triplets-that-can-form-two-arrays-of-equal-xor",
+  "source_url": "https://leetcode.cn/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/",
+  "language": "python3",
+  "source_sha256": "f6ffe9c543c522fc8110b2f02e14af196d878cbcb784cbd44b0b07bda116c1f7",
+  "snapshot_sha256": "331113ff8b7c0d7318fa69edbfe5c8175540e78fb2859af5877bc6dc26e17daa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "32653541dea25cd076309eb70201a4027afe485b7034ffa16abebc7f0ef2121b"
+  }
+}

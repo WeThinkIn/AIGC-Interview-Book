@@ -1,0 +1,11 @@
+{
+  "number": 488,
+  "title": "祖玛游戏",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "075d09d4241ba4766905dce8bcc5b638889829a4f90b23a006b51f7dab5f75c6",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 68,
+  "official_status": "not_submitted"
+}

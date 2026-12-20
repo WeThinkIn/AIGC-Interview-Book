@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 103",
+  "internal_id": "1000289",
+  "slug": "gaM7Ch",
+  "source_url": "https://leetcode.cn/problems/gaM7Ch/",
+  "language": "python3",
+  "source_sha256": "bfcd9904b54cef3682275dda82f433a82c04bd2862fbf61469310c3be7ea1759",
+  "snapshot_sha256": "0f4918272a735b620ee31aa5339d9fe553800ab970c1647e464f9ae9c755ef03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 90,
+    "examples_sha256": "9ee97d679ee985b28a1b0f8fc1e0ceca839c1855095e4e219d1349d29290d4f3"
+  }
+}

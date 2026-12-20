@@ -1,0 +1,21 @@
+{
+  "question_id": "1850",
+  "internal_id": "1978",
+  "slug": "minimum-adjacent-swaps-to-reach-the-kth-smallest-number",
+  "source_url": "https://leetcode.cn/problems/minimum-adjacent-swaps-to-reach-the-kth-smallest-number/",
+  "language": "python3",
+  "source_sha256": "ab0f259cfdf09c463f69496ff36eb3200f25b3da2a7fbe8f45d8fa1c4018069f",
+  "snapshot_sha256": "f6881cb47647fb40eedee950a7a3878989282f816f2af74326d0d76d0e0cd544",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b28b8f511c3518af96e1528887526ceb1be4e4b01c251a2fb8ae47bf899ec7e3"
+  }
+}

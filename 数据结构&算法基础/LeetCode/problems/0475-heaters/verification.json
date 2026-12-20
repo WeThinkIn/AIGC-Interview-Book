@@ -1,0 +1,50 @@
+{
+  "question_id": "475",
+  "internal_id": "475",
+  "slug": "heaters",
+  "source_url": "https://leetcode.cn/problems/heaters/",
+  "language": "python3",
+  "source_sha256": "273a3ddf41b5ed83e820f081583e6630109877d16ba1251c516c419f7292778b",
+  "snapshot_sha256": "820dc6940a645d9f07cc124d6e4714d313cc357dbe2508338a84a14f865ab5ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051413,
+  "runtimePercentile": 76.72729999999999,
+  "memoryPercentile": 75.6368999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:59:20.538268+00:00",
+  "submission_url": "https://leetcode.cn/problems/heaters/submissions/764051413/",
+  "runtimeDisplay": "28 ms",
+  "memoryDisplay": "22.1 MB",
+  "passedTestCaseCnt": 30,
+  "totalTestCaseCnt": 30,
+  "timestamp": 1797411557,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "b9aab087566841149390202df669aa6938a1ec62d6d29bf310e590aea8fa1832"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "273a3ddf41b5ed83e820f081583e6630109877d16ba1251c516c419f7292778b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051413"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/heaters/submissions/764051413/",
+    "testCases": 30,
+    "runtime": 76.72729999999999,
+    "memory": 75.6368999999999,
+    "runtimeDisplay": "28 ms",
+    "memoryDisplay": "22.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:59:20.538268+00:00"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "number": 194,
+  "title": "转置文件",
+  "slug": "transpose-file",
+  "url": "https://leetcode.cn/problems/transpose-file/",
+  "category": "Shell",
+  "level": "中等",
+  "paid": false,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "194",
+      "internal_id": "194",
+      "slug": "transpose-file",
+      "paid": false,
+      "source_url": "https://leetcode.cn/problems/transpose-file/",
+      "file": "solution.sh",
+      "source_sha256": "b9c6069bdb5015e3ff4db0ad2999445df43bf8ca4ecdf37e3e4e289e41a32bb2",
+      "language": "bash",
+      "primary": true,
+      "local_status": "passed",
+      "public": 1,
+      "extra": 3,
+      "snapshot_sha256": "4b444330a06994509b578404afb89b3c3ec6ba3cd495f4beeba0e4b6b3403053",
+      "official_verdict": "Accepted",
+      "check_status": "10",
+      "submission_id": 764163474,
+      "readback_at": "2026-12-17T08:57:04.515255+00:00",
+      "submission_url": "https://leetcode.cn/problems/transpose-file/submissions/764163474/",
+      "runtimeDisplay": "53 ms",
+      "memoryDisplay": "4 MB",
+      "runtimePercentile": 79.25560000000002,
+      "memoryPercentile": 57.447200000000045,
+      "passedTestCaseCnt": 18,
+      "totalTestCaseCnt": 18,
+      "timestamp": 1797497820,
+      "source_verified": true,
+      "official_status": "accepted_with_percentiles"
+    }
+  ]
+}

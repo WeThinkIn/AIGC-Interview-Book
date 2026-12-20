@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 016",
+  "internal_id": "1000252",
+  "slug": "wtcaE1",
+  "source_url": "https://leetcode.cn/problems/wtcaE1/",
+  "language": "python3",
+  "source_sha256": "7da0a180336838441d0ecbf59dad0c484805f10f23e35baa40eb9f87d4c95450",
+  "snapshot_sha256": "5bfd6bda9a5a9ec509a3e552f27e8d64c24f51003571c9d65a485ca00fb2f894",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 45,
+    "examples_sha256": "e8176b18cdc5d5a028dacb3773bb071ae9aa63cf9f800566325bc601769cd6a1"
+  }
+}

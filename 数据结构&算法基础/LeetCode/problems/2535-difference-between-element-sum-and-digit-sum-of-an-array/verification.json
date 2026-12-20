@@ -1,0 +1,21 @@
+{
+  "question_id": "2535",
+  "internal_id": "2624",
+  "slug": "difference-between-element-sum-and-digit-sum-of-an-array",
+  "source_url": "https://leetcode.cn/problems/difference-between-element-sum-and-digit-sum-of-an-array/",
+  "language": "python3",
+  "source_sha256": "1b2dfa3d7a91b88327a219251a30648ceca1c9fc7fa82c3b5f811ebcc15deee3",
+  "snapshot_sha256": "1d8debfad0297cc3515c8a26a83a5dbb06690257885d006356c5b68c6581171e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2d578fa9e50c241010a83775c3c6e28191150b479e9ce345bab0a9a3613338f9"
+  }
+}

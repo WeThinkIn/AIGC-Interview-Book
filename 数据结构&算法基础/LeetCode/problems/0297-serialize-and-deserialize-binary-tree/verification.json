@@ -1,0 +1,50 @@
+{
+  "question_id": "297",
+  "internal_id": "297",
+  "slug": "serialize-and-deserialize-binary-tree",
+  "source_url": "https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/",
+  "language": "python3",
+  "source_sha256": "cdf66cd4f68a256d4cc191d8506de7bc008f40a41d8b7f49c98ae2f78c7a1c30",
+  "snapshot_sha256": "ff03d035034613c2b15ea86b721be9f53cf386e25b2701fdb0496ae272277c12",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764040450,
+  "runtimePercentile": 78.2104,
+  "memoryPercentile": 86.84140000000009,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:54:53.045225+00:00",
+  "submission_url": "https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/submissions/764040450/",
+  "runtimeDisplay": "92 ms",
+  "memoryDisplay": "22 MB",
+  "passedTestCaseCnt": 53,
+  "totalTestCaseCnt": 53,
+  "timestamp": 1797407693,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "6755b23a9bea96aab6829ccaa555d344c33e9d3c851b3e94d201fc99c4b95894"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "cdf66cd4f68a256d4cc191d8506de7bc008f40a41d8b7f49c98ae2f78c7a1c30",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764040450"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/submissions/764040450/",
+    "testCases": 53,
+    "runtime": 78.2104,
+    "memory": 86.84140000000009,
+    "runtimeDisplay": "92 ms",
+    "memoryDisplay": "22 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:54:53.045225+00:00"
+  }
+}

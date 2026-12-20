@@ -1,0 +1,21 @@
+{
+  "question_id": "1417",
+  "internal_id": "1532",
+  "slug": "reformat-the-string",
+  "source_url": "https://leetcode.cn/problems/reformat-the-string/",
+  "language": "python3",
+  "source_sha256": "3dc59a833e13fd82d9fb4d09f3bd1234fa4530a094b1f61f3f3ef572d89b75d8",
+  "snapshot_sha256": "5b9288eba12b474f6bd2e3eb1ee739221eb31321dbb94bbce038f4ea662f8362",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "a67ce4948c8c082bea24ce1dd00e6602203e05b226ccc408f12ae61e326feedb"
+  }
+}

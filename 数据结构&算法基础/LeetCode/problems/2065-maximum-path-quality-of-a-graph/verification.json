@@ -1,0 +1,21 @@
+{
+  "question_id": "2065",
+  "internal_id": "2189",
+  "slug": "maximum-path-quality-of-a-graph",
+  "source_url": "https://leetcode.cn/problems/maximum-path-quality-of-a-graph/",
+  "language": "python3",
+  "source_sha256": "b1d669dc444b7d42e1d85330d25709387d0c2ac3c47d08619f7733247290ddc8",
+  "snapshot_sha256": "24d232eeff5f10e4c7d4dbd8ba79a0d362e46a3a75c641ba30f19b7c0acf0d67",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4f447b17454909620d59b11e557399c5231ac17da5cdd3a817b453b49c165880"
+  }
+}

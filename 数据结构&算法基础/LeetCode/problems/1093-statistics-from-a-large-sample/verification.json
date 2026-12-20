@@ -1,0 +1,21 @@
+{
+  "question_id": "1093",
+  "internal_id": "1183",
+  "slug": "statistics-from-a-large-sample",
+  "source_url": "https://leetcode.cn/problems/statistics-from-a-large-sample/",
+  "language": "python3",
+  "source_sha256": "cc547d6fd47ebc98768cb1acdbf07dc56f4bd6800fb924e87cfb7e6781d47b77",
+  "snapshot_sha256": "c24cf15082fa63a2c6f567ffcf19855bad07ae611f3b64ee4b84ae30bd0927ae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "016cf3c75766e1f734999040858d53a926cf4b006394067ecdc161312872e492"
+  }
+}

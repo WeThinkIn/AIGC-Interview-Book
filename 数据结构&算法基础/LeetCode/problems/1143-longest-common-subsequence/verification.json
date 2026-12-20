@@ -1,0 +1,49 @@
+{
+  "question_id": "1143",
+  "internal_id": "1250",
+  "slug": "longest-common-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-common-subsequence/",
+  "language": "python3",
+  "source_sha256": "d1ccee94fcb4966cc7f9d6f6c3d4a638369e68741674003c204d187de05b800c",
+  "snapshot_sha256": "8604e42b7e7a3f40be68e02e979ee1042ac8da9f806adb1be67bffc04281ff1e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764031004,
+  "runtimePercentile": 99.9793,
+  "memoryPercentile": 98.69279999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:57:32.942151+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-common-subsequence/submissions/764031004/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 51,
+  "totalTestCaseCnt": 51,
+  "timestamp": 1797404251,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d1ccee94fcb4966cc7f9d6f6c3d4a638369e68741674003c204d187de05b800c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764031004"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-common-subsequence/submissions/764031004/",
+    "testCases": 51,
+    "runtime": 99.9793,
+    "memory": 98.69279999999998,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:57:32.942151+00:00"
+  }
+}

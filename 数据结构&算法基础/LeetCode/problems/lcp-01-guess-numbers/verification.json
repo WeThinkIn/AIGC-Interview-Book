@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 01",
+  "internal_id": "100107",
+  "slug": "guess-numbers",
+  "source_url": "https://leetcode.cn/problems/guess-numbers/",
+  "language": "python3",
+  "source_sha256": "051fdb127da16e1b07d7b9799d3e1fe2ee73d20eb392be500a4b20f4ea48a3f0",
+  "snapshot_sha256": "5a28306329de5ee3d5c561fbdc4a7a8e9756e390980fa01d77fc7fb78bee2295",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "bc51fa191819d56ea4a5b9c9eab50b53f18d57b7ba8ed38fd038bd460df9557b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2354",
+  "internal_id": "2430",
+  "slug": "number-of-excellent-pairs",
+  "source_url": "https://leetcode.cn/problems/number-of-excellent-pairs/",
+  "language": "python3",
+  "source_sha256": "c0f3022cfbcf18f50ff599f1e461ae84995b00c66bc7e12340a4911ac0e1dde8",
+  "snapshot_sha256": "8e9e2f8c6cb644c7fcdb324139364d908f54d775467528fbb8532cb0986bfc31",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "33c937155a0da28f5d9ef6815e89091c0e31ed73c45d3566f078ed5e936caedb"
+  }
+}

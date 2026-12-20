@@ -1,0 +1,21 @@
+{
+  "question_id": "1786",
+  "internal_id": "1912",
+  "slug": "number-of-restricted-paths-from-first-to-last-node",
+  "source_url": "https://leetcode.cn/problems/number-of-restricted-paths-from-first-to-last-node/",
+  "language": "python3",
+  "source_sha256": "99a9e9083a892a0bc1c9b06bf97f2e422235e015a95c656106e084a61c5fc1fb",
+  "snapshot_sha256": "9a40bdb8b6c99fd8e88f607e0d80ff4f00ecaa20def72be8262c4d1de0711ab2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ac482262ad98a0170ff222e1fd8c35e877719dd33082e9d34bca107871a957b0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1865",
+  "internal_id": "1995",
+  "slug": "finding-pairs-with-a-certain-sum",
+  "source_url": "https://leetcode.cn/problems/finding-pairs-with-a-certain-sum/",
+  "language": "python3",
+  "source_sha256": "8dd6f64eb59df2ee5a8ed4fac4efc32d724a06645647ce6df71d4c7e4cb3f26d",
+  "snapshot_sha256": "19d2c4a40c311862227d2a55874bf3022e79a7dc4679be6c80477aa4144e4294",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "2bf9047506a1011961dc892cb7ff6e4d6c8212914261bdca05791983bef64199"
+  }
+}

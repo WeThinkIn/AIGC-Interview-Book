@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 085",
+  "internal_id": "1000238",
+  "slug": "IDBivT",
+  "source_url": "https://leetcode.cn/problems/IDBivT/",
+  "language": "python3",
+  "source_sha256": "625aaf580fcda61ddcc2a6ad7f27fb7b75e7c6b20e4d7675d8b348cdc508a7ff",
+  "snapshot_sha256": "65d502eaa4d44d8ffa504b289d113a877a039831c0948da1bedca88e066987e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 8,
+    "examples_sha256": "83055e81af20f0cc4e2db22727b5007e73ff40768bd8b025b6bf810d2b25761e"
+  }
+}

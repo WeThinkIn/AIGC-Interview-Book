@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 124",
+  "internal_id": "100283",
+  "slug": "zhong-jian-er-cha-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/zhong-jian-er-cha-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "b36cc02a5cdfd997d184737ec9a1c45b39f4d64efb28c823dddb610a34219c56",
+  "snapshot_sha256": "e07f30fd53d0f7c80935270ca0a62d9444b22465d756ba879c13c30d3e715972",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "b89c1ded81fb946511cdba108ddb121c857799e15b12a68b414bd564657fb176"
+  }
+}

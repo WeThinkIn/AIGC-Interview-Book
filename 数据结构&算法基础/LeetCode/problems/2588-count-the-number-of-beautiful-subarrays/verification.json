@@ -1,0 +1,21 @@
+{
+  "question_id": "2588",
+  "internal_id": "2656",
+  "slug": "count-the-number-of-beautiful-subarrays",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-beautiful-subarrays/",
+  "language": "python3",
+  "source_sha256": "bcca679c2d92b0a02fa79b6fb24471188b3179cc837ef253b757344f3d84559f",
+  "snapshot_sha256": "12e5bab6d2600fb9437c9db530076494331bd67e9db2067db6deaa5d820e7853",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5b47766236a4d74dafcc649424487597c08bae40f66bfe86d15ccf362ea2f4f3"
+  }
+}

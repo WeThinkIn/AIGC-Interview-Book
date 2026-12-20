@@ -1,0 +1,21 @@
+{
+  "question_id": "1622",
+  "internal_id": "1728",
+  "slug": "fancy-sequence",
+  "source_url": "https://leetcode.cn/problems/fancy-sequence/",
+  "language": "python3",
+  "source_sha256": "0abfbd5285a481af94cae22c5c535e51e7c627673a86b37535f6496aa3a24b9c",
+  "snapshot_sha256": "78979cbc14385c92eee112562a1ad00f0272247729d5c4ff484ef3d53bb29c85",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 66,
+    "examples_sha256": "f1b55f9163bb847ff8941450889d2fe83d1bebd01c8d22ac7d33fad85feede9f"
+  }
+}

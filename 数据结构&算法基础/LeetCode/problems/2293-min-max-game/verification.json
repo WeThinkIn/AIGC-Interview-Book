@@ -1,0 +1,21 @@
+{
+  "question_id": "2293",
+  "internal_id": "2386",
+  "slug": "min-max-game",
+  "source_url": "https://leetcode.cn/problems/min-max-game/",
+  "language": "python3",
+  "source_sha256": "c28dd466a4a5313ac4632793c9c0531ab1a284c199c3ddb139757931a1066f25",
+  "snapshot_sha256": "38bd6d804d4fcd0484d32ae75634f8a641597ecf6cb810b27f75c2801b9a7b8e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0ae8516d1a743a7e486a0c8131917d1648024f96a1f9e881e946b0203d17e7a0"
+  }
+}

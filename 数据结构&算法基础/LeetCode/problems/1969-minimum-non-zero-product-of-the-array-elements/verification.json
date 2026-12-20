@@ -1,0 +1,21 @@
+{
+  "question_id": "1969",
+  "internal_id": "2100",
+  "slug": "minimum-non-zero-product-of-the-array-elements",
+  "source_url": "https://leetcode.cn/problems/minimum-non-zero-product-of-the-array-elements/",
+  "language": "python3",
+  "source_sha256": "7c2edb47ad6505d063b1dce726431ddbb5cca391eb06275688bc37464382b43f",
+  "snapshot_sha256": "5e7e90195295b42ac440fe6e001acdce2c223056c7eb95a780cba4e06cc53292",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3da5f2c748fe9f799e042523e6e9044c210138842ef01dd4fd09666c31048a09"
+  }
+}

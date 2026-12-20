@@ -1,0 +1,21 @@
+{
+  "question_id": "2194",
+  "internal_id": "2304",
+  "slug": "cells-in-a-range-on-an-excel-sheet",
+  "source_url": "https://leetcode.cn/problems/cells-in-a-range-on-an-excel-sheet/",
+  "language": "python3",
+  "source_sha256": "998f7ea889ff621c3f7d8da47b1783895dd62cfb11808cf36aff15223d1a55bd",
+  "snapshot_sha256": "b281a867fcceb9045296629f4f034d0cd41288674bf9d99b75072d4788ee4f62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0d79da37ae2dc5e9daaffff22b43d8e43915d89e45c5d949ef37bd9842629710"
+  }
+}

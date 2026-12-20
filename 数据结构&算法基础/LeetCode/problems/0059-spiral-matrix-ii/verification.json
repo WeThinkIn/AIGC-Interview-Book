@@ -1,0 +1,50 @@
+{
+  "question_id": "59",
+  "internal_id": "59",
+  "slug": "spiral-matrix-ii",
+  "source_url": "https://leetcode.cn/problems/spiral-matrix-ii/",
+  "language": "python3",
+  "source_sha256": "3706b74a9922afd3fd1b596c9c65625e02db039c235c3e1681c679a27585eef6",
+  "snapshot_sha256": "0ab2d00a2f01332ad22d17f24d6548a71be2f9104d8ef470bcaae07b7a1ee932",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764034860,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 9.969800000000054,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:22:05.027506+00:00",
+  "submission_url": "https://leetcode.cn/problems/spiral-matrix-ii/submissions/764034860/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 20,
+  "totalTestCaseCnt": 20,
+  "timestamp": 1797405725,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 20,
+    "examples_sha256": "8e848bf3ba87208c8fee5049813a9aa18f1b99d9801992b54aa739f162534569"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3706b74a9922afd3fd1b596c9c65625e02db039c235c3e1681c679a27585eef6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764034860"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/spiral-matrix-ii/submissions/764034860/",
+    "testCases": 20,
+    "runtime": 100.0,
+    "memory": 9.969800000000054,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:22:05.027506+00:00"
+  }
+}

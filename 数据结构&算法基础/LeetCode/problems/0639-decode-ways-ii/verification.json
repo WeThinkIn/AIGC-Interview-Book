@@ -1,0 +1,50 @@
+{
+  "question_id": "639",
+  "internal_id": "639",
+  "slug": "decode-ways-ii",
+  "source_url": "https://leetcode.cn/problems/decode-ways-ii/",
+  "language": "python3",
+  "source_sha256": "b08b140f3a159b8c5f50858d2d8e7b692a9437b704eefcc344c36f9736873874",
+  "snapshot_sha256": "4c2f5b4923061e6262019637df0077743435c8f533208224f4894e30c2f8ec5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150524,
+  "runtimePercentile": 97.2602,
+  "memoryPercentile": 98.6301,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:40:27.656109+00:00",
+  "submission_url": "https://leetcode.cn/problems/decode-ways-ii/submissions/764150524/",
+  "runtimeDisplay": "145 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 218,
+  "totalTestCaseCnt": 218,
+  "timestamp": 1797493223,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "59d8e0f2819cda9c6da570e7298f96d7f28d217cf29a087f6818336a41dffd24"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b08b140f3a159b8c5f50858d2d8e7b692a9437b704eefcc344c36f9736873874",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150524"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/decode-ways-ii/submissions/764150524/",
+    "testCases": 218,
+    "runtime": 97.2602,
+    "memory": 98.6301,
+    "runtimeDisplay": "145 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:40:27.656109+00:00"
+  }
+}

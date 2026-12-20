@@ -1,0 +1,21 @@
+{
+  "question_id": "1779",
+  "internal_id": "1888",
+  "slug": "find-nearest-point-that-has-the-same-x-or-y-coordinate",
+  "source_url": "https://leetcode.cn/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/",
+  "language": "python3",
+  "source_sha256": "7d6aea848a324ae46cd8e8bd3a397dc3465b646e825884903eb5000172d6989a",
+  "snapshot_sha256": "7c8e92ee8271b3cff85b3f45719f2bb329e5d56197a25be5c7f0f3dd7dc9c06f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "aa1f4a24076c7a7df45c33aff758d87b32983825f87c85249b28e60b42c37b26"
+  }
+}

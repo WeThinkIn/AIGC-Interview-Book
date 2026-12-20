@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 170",
+  "internal_id": "100318",
+  "slug": "shu-zu-zhong-de-ni-xu-dui-lcof",
+  "source_url": "https://leetcode.cn/problems/shu-zu-zhong-de-ni-xu-dui-lcof/",
+  "language": "python3",
+  "source_sha256": "725791f142c0cbafe40e9aed5f94ae184ae6874b3e5009b162648eb58fa37dc6",
+  "snapshot_sha256": "f177c814ce95a86b4deb0069dab7dc1b4f8c89e3d86f6b1cf63527b8bc122486",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "0596975f0abb4965c5a13fc95aee0783b4f4045e32357cfd78da531600ef571d"
+  }
+}

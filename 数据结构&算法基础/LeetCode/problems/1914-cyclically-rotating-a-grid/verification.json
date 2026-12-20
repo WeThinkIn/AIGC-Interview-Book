@@ -1,0 +1,21 @@
+{
+  "question_id": "1914",
+  "internal_id": "2043",
+  "slug": "cyclically-rotating-a-grid",
+  "source_url": "https://leetcode.cn/problems/cyclically-rotating-a-grid/",
+  "language": "python3",
+  "source_sha256": "1bb3eee028dadc5cdf5f483b9e33c1c4cc805b164d5489395ad6979ab6a0bf6b",
+  "snapshot_sha256": "98b370cd2bc5693b03c5bb4017ddfe1e7e6b8e8e497112f063dd38fe9f8f8c61",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a453d046c4a835266c338947268af9e31165c5b3fe3b5c7cd488fe40df13552c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2017",
+  "internal_id": "2145",
+  "slug": "grid-game",
+  "source_url": "https://leetcode.cn/problems/grid-game/",
+  "language": "python3",
+  "source_sha256": "5445d407fac00311341a75b6e5eb497ee6bd87b4ccb9530bf2c2640bce9dc8c6",
+  "snapshot_sha256": "e702642630c157c6755bba66de0016326d5cbe9c0ce90c76c70f3ab4ae9c25d7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1027b7d88c2449b91ab37c8ad97751b705a9a9911bc39d51c2d53e7209277192"
+  }
+}

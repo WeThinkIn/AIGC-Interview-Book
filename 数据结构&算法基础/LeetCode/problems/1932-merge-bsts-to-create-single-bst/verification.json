@@ -1,0 +1,21 @@
+{
+  "question_id": "1932",
+  "internal_id": "2060",
+  "slug": "merge-bsts-to-create-single-bst",
+  "source_url": "https://leetcode.cn/problems/merge-bsts-to-create-single-bst/",
+  "language": "python3",
+  "source_sha256": "0f2acef0dd131df54bf787a24b8083a7dfbb8b2b2532523d410e6398f89c1239",
+  "snapshot_sha256": "731dbccc05d02296d94b9ab660cdccf6951eba1189ed0e108767e909d4932038",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "69b077774359c8ae593430433fee9775db537d41df6c995cf7c0d0b0f607683c"
+  }
+}

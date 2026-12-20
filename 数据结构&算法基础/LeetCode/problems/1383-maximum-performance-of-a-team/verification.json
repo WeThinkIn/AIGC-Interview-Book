@@ -1,0 +1,21 @@
+{
+  "question_id": "1383",
+  "internal_id": "1499",
+  "slug": "maximum-performance-of-a-team",
+  "source_url": "https://leetcode.cn/problems/maximum-performance-of-a-team/",
+  "language": "python3",
+  "source_sha256": "65a0ed11fb6168940c690edaaafc6f22a995c63ace705b73547a4d1dacddd48f",
+  "snapshot_sha256": "02873ae2de65f2d4290b9df718d056b8cdc364ba27dce079d64f5eaf9517b9a4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "16dcdd6952b91e68c00b64f8165862c1326caab83a947d9da8f8d40ceca57910"
+  }
+}

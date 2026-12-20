@@ -1,0 +1,50 @@
+{
+  "question_id": "655",
+  "internal_id": "655",
+  "slug": "print-binary-tree",
+  "source_url": "https://leetcode.cn/problems/print-binary-tree/",
+  "language": "python3",
+  "source_sha256": "ca61af0e4a15d8437e4086390cb8e242b032a31d3c56140f6d3e8a702585a4f0",
+  "snapshot_sha256": "5b52320e49f7a09924b444fc1986cb1740c88e074449d3ba09ffc9df90779796",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151418,
+  "runtimePercentile": 11.475399999999993,
+  "memoryPercentile": 95.08209999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:45:36.084393+00:00",
+  "submission_url": "https://leetcode.cn/problems/print-binary-tree/submissions/764151418/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 73,
+  "totalTestCaseCnt": 73,
+  "timestamp": 1797493531,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "89d5bef827ed58ee8c1ca392c3edec1e9ef4255e6c26bc381b3224b4a06cd2cc"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ca61af0e4a15d8437e4086390cb8e242b032a31d3c56140f6d3e8a702585a4f0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151418"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/print-binary-tree/submissions/764151418/",
+    "testCases": 73,
+    "runtime": 11.475399999999993,
+    "memory": 95.08209999999998,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:45:36.084393+00:00"
+  }
+}

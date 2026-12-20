@@ -1,0 +1,50 @@
+{
+  "question_id": "652",
+  "internal_id": "652",
+  "slug": "find-duplicate-subtrees",
+  "source_url": "https://leetcode.cn/problems/find-duplicate-subtrees/",
+  "language": "python3",
+  "source_sha256": "2cff5c5b8720f71d5d4476ec90e79668947f74af264398ce68056cb0ef57d796",
+  "snapshot_sha256": "d2283e6c42cf45f02498c579240efd9760c284a8c4782afccb8d0a2ef220a0a2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151182,
+  "runtimePercentile": 84.507,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:44:24.380181+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-duplicate-subtrees/submissions/764151182/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 175,
+  "totalTestCaseCnt": 175,
+  "timestamp": 1797493460,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 46,
+    "examples_sha256": "288e7ef9ce5c509ebbb779c499ba6d696ff0f5a259d21ede08ef49b0bbb48eec"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2cff5c5b8720f71d5d4476ec90e79668947f74af264398ce68056cb0ef57d796",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151182"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-duplicate-subtrees/submissions/764151182/",
+    "testCases": 175,
+    "runtime": 84.507,
+    "memory": 100.0,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:44:24.380181+00:00"
+  }
+}

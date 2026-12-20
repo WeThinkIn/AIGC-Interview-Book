@@ -1,0 +1,21 @@
+{
+  "question_id": "1893",
+  "internal_id": "2005",
+  "slug": "check-if-all-the-integers-in-a-range-are-covered",
+  "source_url": "https://leetcode.cn/problems/check-if-all-the-integers-in-a-range-are-covered/",
+  "language": "python3",
+  "source_sha256": "2d28c404b5924182a7166791514351b6124efbd8d24651be707f97a469818a27",
+  "snapshot_sha256": "751ca1e1eee6e140a1063adfab31da8aa544c46873175685a599814283ed7421",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "462da5fb88970b2d6e2307720a3f3ef12fc72582e3b23ac2225113761c6f1617"
+  }
+}

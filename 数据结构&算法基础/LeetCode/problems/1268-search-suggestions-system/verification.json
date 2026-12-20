@@ -1,0 +1,21 @@
+{
+  "question_id": "1268",
+  "internal_id": "1397",
+  "slug": "search-suggestions-system",
+  "source_url": "https://leetcode.cn/problems/search-suggestions-system/",
+  "language": "python3",
+  "source_sha256": "319a78a723c3b3dedb0c742719482819889337ea8fd87e5f2bf4bda9cbeeba75",
+  "snapshot_sha256": "06c2bb19ae5a7dc4195a5885c375e3c6df116e3dbdb83828a0aa3814c2e81246",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "afcec3461586a7088a05c8b611ab1d16bd4ac373ccb1b61bb1ecdbcda4141eaa"
+  }
+}

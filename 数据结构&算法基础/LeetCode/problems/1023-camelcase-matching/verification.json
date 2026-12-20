@@ -1,0 +1,21 @@
+{
+  "question_id": "1023",
+  "internal_id": "1080",
+  "slug": "camelcase-matching",
+  "source_url": "https://leetcode.cn/problems/camelcase-matching/",
+  "language": "python3",
+  "source_sha256": "40cd05614f59ed57cdd8d978840047367cdd75682efbd5f14c1d7f30b6075bf8",
+  "snapshot_sha256": "d78b2719b4d482dc0f24b1a3d637b1fcb426bb0ac2217f4aa5a82d904010ebb3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "26c2743edb0a347a37d75a3547efedb08db3fb9e29ba5647d56d7f7d95269a31"
+  }
+}

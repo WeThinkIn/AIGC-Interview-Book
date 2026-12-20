@@ -1,0 +1,11 @@
+{
+  "number": 337,
+  "title": "打家劫舍 III",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "9ef0d5b2f6166388e5de9dfd8b1a3cd1f540bba01f7d3e432fa5550db4f59544",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 75,
+  "official_status": "not_submitted"
+}

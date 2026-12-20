@@ -1,0 +1,21 @@
+{
+  "question_id": "2116",
+  "internal_id": "2221",
+  "slug": "check-if-a-parentheses-string-can-be-valid",
+  "source_url": "https://leetcode.cn/problems/check-if-a-parentheses-string-can-be-valid/",
+  "language": "python3",
+  "source_sha256": "60c1b8d0d6f7f1ff8de3d2da20835cda31d7b941110679feced14fb6cc8b5322",
+  "snapshot_sha256": "8098ec6cb260958cef03e5c2847deb9231fc382a4c98281853fa6cd72e895ddf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 80,
+    "examples_sha256": "4e6d82349e864d4296c6517ef0802c3ea56d458f153001fb1306bb8a774d9741"
+  }
+}

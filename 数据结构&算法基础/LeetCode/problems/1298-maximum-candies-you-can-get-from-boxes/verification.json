@@ -1,0 +1,21 @@
+{
+  "question_id": "1298",
+  "internal_id": "1424",
+  "slug": "maximum-candies-you-can-get-from-boxes",
+  "source_url": "https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/",
+  "language": "python3",
+  "source_sha256": "8e8bf3a7df4b33f40a5aa934576d646a00a2e2b70ca0b2067f5b643259475086",
+  "snapshot_sha256": "675515e4d0e7f1c4bd3800ced2e3dc4b7276770a68c27987ce773ced7386f011",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 69,
+    "examples_sha256": "823c38bef35b3f8e56af03e89aa5e6c3d7a2e30e8f2f8d605016d1403fd81248"
+  }
+}

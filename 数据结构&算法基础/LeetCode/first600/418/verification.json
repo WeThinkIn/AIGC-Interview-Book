@@ -1,0 +1,62 @@
+{
+  "number": 418,
+  "title": "屏幕可显示句子的数量",
+  "slug": "sentence-screen-fitting",
+  "url": "https://leetcode.cn/problems/sentence-screen-fitting/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "418",
+      "internal_id": "418",
+      "slug": "sentence-screen-fitting",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sentence-screen-fitting/",
+      "file": "solution.py",
+      "source_sha256": "cd8022e21a510ea1bf275f6688b67f4d488232cba44e94a33fa80fd098e9df0b",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 300,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "418",
+      "internal_id": "418",
+      "slug": "sentence-screen-fitting",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sentence-screen-fitting/",
+      "file": "solution.cpp",
+      "source_sha256": "e7eb3ddd8eabdea87cd37a1011565bdd2d6345af1dcbdd85e24f59cdd5e4e266",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e4ba02d94dee072998cb08e02b92d53c47cde9115ebbc0f4d85f681c535191a8"
+    },
+    {
+      "question_id": "418",
+      "internal_id": "418",
+      "slug": "sentence-screen-fitting",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sentence-screen-fitting/",
+      "file": "Solution.java",
+      "source_sha256": "b3bebf1009141f3f09b88329ccdd4869a0d3ba09293179d55fdb868bfc22806a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e4ba02d94dee072998cb08e02b92d53c47cde9115ebbc0f4d85f681c535191a8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0418.Sentence%20Screen%20Fitting/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

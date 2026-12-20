@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 02",
+  "internal_id": "100092",
+  "slug": "deep-dark-fraction",
+  "source_url": "https://leetcode.cn/problems/deep-dark-fraction/",
+  "language": "python3",
+  "source_sha256": "4095166d413ff4d4f06e0f09906929622eb53a6650666292855c49fa2061d243",
+  "snapshot_sha256": "015a82532942af94b53e0b9a8d83acfe2e974d827a22477b7eaaca7740e54177",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "3ab66d0f5cf308328d7486f2788387d83421bae0d2871074078efe0155a62d42"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "617",
+  "internal_id": "617",
+  "slug": "merge-two-binary-trees",
+  "source_url": "https://leetcode.cn/problems/merge-two-binary-trees/",
+  "language": "python3",
+  "source_sha256": "cd8be7f4fc8ebd1e0e8ed6c225cf6c65ad29aa0969ad1f974431f7b296895737",
+  "snapshot_sha256": "e478be68f5a0b62c043c92b9de2a9d0f119734a2b9c58372d0359f46f4456dc7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149580,
+  "runtimePercentile": 10.504000000000003,
+  "memoryPercentile": 46.099100000000064,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:35:17.015298+00:00",
+  "submission_url": "https://leetcode.cn/problems/merge-two-binary-trees/submissions/764149580/",
+  "runtimeDisplay": "6 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 182,
+  "totalTestCaseCnt": 182,
+  "timestamp": 1797492913,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "67c3182e5f5caea8baf43404b09587dc746bd40fe80f5b1c3f86902ad09053cd"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "cd8be7f4fc8ebd1e0e8ed6c225cf6c65ad29aa0969ad1f974431f7b296895737",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149580"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/merge-two-binary-trees/submissions/764149580/",
+    "testCases": 182,
+    "runtime": 10.504000000000003,
+    "memory": 46.099100000000064,
+    "runtimeDisplay": "6 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:35:17.015298+00:00"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "23",
+  "internal_id": "23",
+  "slug": "merge-k-sorted-lists",
+  "source_url": "https://leetcode.cn/problems/merge-k-sorted-lists/",
+  "language": "python3",
+  "source_sha256": "79b405a751979a53cb9bab64d47c9ab4575b4efbc0dfbce487e428b611b64c94",
+  "snapshot_sha256": "d06ca21e32072ae61b3df34da77fbcc4f9b0899b482ffa4bb01914f45f600c68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028292,
+  "runtimePercentile": 72.32219999999998,
+  "memoryPercentile": 25.56809999999978,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:39:19.233857+00:00",
+  "submission_url": "https://leetcode.cn/problems/merge-k-sorted-lists/submissions/764028292/",
+  "runtimeDisplay": "10 ms",
+  "memoryDisplay": "22.7 MB",
+  "passedTestCaseCnt": 135,
+  "totalTestCaseCnt": 135,
+  "timestamp": 1797403157,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "79b405a751979a53cb9bab64d47c9ab4575b4efbc0dfbce487e428b611b64c94",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028292"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/merge-k-sorted-lists/submissions/764028292/",
+    "testCases": 135,
+    "runtime": 72.32219999999998,
+    "memory": 25.56809999999978,
+    "runtimeDisplay": "10 ms",
+    "memoryDisplay": "22.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:39:19.233857+00:00"
+  }
+}

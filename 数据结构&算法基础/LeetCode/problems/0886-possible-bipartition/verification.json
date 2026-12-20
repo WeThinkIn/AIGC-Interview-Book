@@ -1,0 +1,21 @@
+{
+  "question_id": "886",
+  "internal_id": "922",
+  "slug": "possible-bipartition",
+  "source_url": "https://leetcode.cn/problems/possible-bipartition/",
+  "language": "python3",
+  "source_sha256": "daffa8fa366d181255dc4f7cf9be565524b67e8365d75ef712819f8f8ab5c5ef",
+  "snapshot_sha256": "425db8328c177b60de22daed7dd4593dda65fe6606ff286ff06e1003288ccf63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "313af54ef31e9719a43cb2b56b9d88354157b279adab36ce7a89565f0cdfd267"
+  }
+}

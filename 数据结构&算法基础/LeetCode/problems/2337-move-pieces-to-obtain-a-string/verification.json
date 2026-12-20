@@ -1,0 +1,21 @@
+{
+  "question_id": "2337",
+  "internal_id": "2414",
+  "slug": "move-pieces-to-obtain-a-string",
+  "source_url": "https://leetcode.cn/problems/move-pieces-to-obtain-a-string/",
+  "language": "python3",
+  "source_sha256": "d01722cab42c51a4ef7c6ac1509bdfa1ac9337fcf3190929de4998d2e79d9b10",
+  "snapshot_sha256": "53cea5d748c6c88bd20dcbbbc0d5bb338521271cef0dfbe5f3dc4924f7623dae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2388d76b443bc130725941f7d1ee89d26a1a087ec4eed3f3fdcee63b49280c1f"
+  }
+}

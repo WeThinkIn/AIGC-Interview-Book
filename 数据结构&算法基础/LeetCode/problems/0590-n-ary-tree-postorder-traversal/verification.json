@@ -1,0 +1,50 @@
+{
+  "question_id": "590",
+  "internal_id": "776",
+  "slug": "n-ary-tree-postorder-traversal",
+  "source_url": "https://leetcode.cn/problems/n-ary-tree-postorder-traversal/",
+  "language": "python3",
+  "source_sha256": "529f44a0e8fcf2db794819397966f77bada377daecbe0f03d9d160df87a21331",
+  "snapshot_sha256": "c7b5bd3b965fbaca45d3005f20bde63c2a21e17be9bb4f68dbecc533b41bc015",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148760,
+  "runtimePercentile": 73.05190000000002,
+  "memoryPercentile": 99.02590000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:30:29.396770+00:00",
+  "submission_url": "https://leetcode.cn/problems/n-ary-tree-postorder-traversal/submissions/764148760/",
+  "runtimeDisplay": "58 ms",
+  "memoryDisplay": "20.5 MB",
+  "passedTestCaseCnt": 38,
+  "totalTestCaseCnt": 38,
+  "timestamp": 1797492625,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 47,
+    "examples_sha256": "68023bd59b5dee64541f8bc803780718422a5943850796804b84e372c9849089"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "529f44a0e8fcf2db794819397966f77bada377daecbe0f03d9d160df87a21331",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148760"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/n-ary-tree-postorder-traversal/submissions/764148760/",
+    "testCases": 38,
+    "runtime": 73.05190000000002,
+    "memory": 99.02590000000001,
+    "runtimeDisplay": "58 ms",
+    "memoryDisplay": "20.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:30:29.396770+00:00"
+  }
+}

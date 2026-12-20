@@ -1,0 +1,21 @@
+{
+  "question_id": "1753",
+  "internal_id": "1879",
+  "slug": "maximum-score-from-removing-stones",
+  "source_url": "https://leetcode.cn/problems/maximum-score-from-removing-stones/",
+  "language": "python3",
+  "source_sha256": "5f158fc157446c2e691fa7a185670f6ad3c91ef528f93320b6281a39b16cc14c",
+  "snapshot_sha256": "919f0bcf17b2d88a7aba545f16624f86de24b293ff610ac4925a2268ff994ff0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e0f6f1efd5c252e5ed00e3ac5f3cb725a752879759f8cfeb24f7c0006af9b0eb"
+  }
+}

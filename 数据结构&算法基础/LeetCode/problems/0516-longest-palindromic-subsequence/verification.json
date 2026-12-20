@@ -1,0 +1,50 @@
+{
+  "question_id": "516",
+  "internal_id": "516",
+  "slug": "longest-palindromic-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-palindromic-subsequence/",
+  "language": "python3",
+  "source_sha256": "f03dcd930c89026571d338b8b94868257ecf69a9b70a8bd573c623ebb267daa7",
+  "snapshot_sha256": "c4f62999cae388f73195c1db8499458a87a8c08ee8d3e0fae44db3234986d18e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053287,
+  "runtimePercentile": 99.9549,
+  "memoryPercentile": 95.3056999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:10:27.617603+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-palindromic-subsequence/submissions/764053287/",
+  "runtimeDisplay": "5 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 86,
+  "totalTestCaseCnt": 86,
+  "timestamp": 1797412225,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "b49b2b714466bb4706be44dd3027f67a3be368f2d29b0935cd4a41ddbf6478b9"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f03dcd930c89026571d338b8b94868257ecf69a9b70a8bd573c623ebb267daa7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053287"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-palindromic-subsequence/submissions/764053287/",
+    "testCases": 86,
+    "runtime": 99.9549,
+    "memory": 95.3056999999999,
+    "runtimeDisplay": "5 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:10:27.617603+00:00"
+  }
+}

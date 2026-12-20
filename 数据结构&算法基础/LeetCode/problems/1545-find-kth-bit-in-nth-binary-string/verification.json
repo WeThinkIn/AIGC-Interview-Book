@@ -1,0 +1,21 @@
+{
+  "question_id": "1545",
+  "internal_id": "1667",
+  "slug": "find-kth-bit-in-nth-binary-string",
+  "source_url": "https://leetcode.cn/problems/find-kth-bit-in-nth-binary-string/",
+  "language": "python3",
+  "source_sha256": "85a08ce9c069c4e8ab20ee9880c63ff6a718f2750e9440527a4f949ccad77f83",
+  "snapshot_sha256": "7ab4fc694c629c759ae812165d57cce316cd9a1e9df203f308d6383dbf3a3e47",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "43e590e48c52d4f85af386dab2b93938e37fdf5d9ec62b31758a5cac13a7e2c9"
+  }
+}

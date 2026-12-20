@@ -1,0 +1,50 @@
+{
+  "question_id": "451",
+  "internal_id": "451",
+  "slug": "sort-characters-by-frequency",
+  "source_url": "https://leetcode.cn/problems/sort-characters-by-frequency/",
+  "language": "python3",
+  "source_sha256": "abca886879310c9ac04df267ab326acb504a98fb0e4755788ec7b2a6fc162b3a",
+  "snapshot_sha256": "15f6bdecd8974d11ef6966269da32cd7d40e3e4d66abe80c5fb62f7e0c09237c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050091,
+  "runtimePercentile": 90.9308,
+  "memoryPercentile": 43.91400000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:51:50.354851+00:00",
+  "submission_url": "https://leetcode.cn/problems/sort-characters-by-frequency/submissions/764050091/",
+  "runtimeDisplay": "5 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 33,
+  "totalTestCaseCnt": 33,
+  "timestamp": 1797411108,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 46,
+    "examples_sha256": "0d45c79888cd089daf6b65bfa1af5f8f1015aad2534a8bbb8a73fe3d94fcb19c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "abca886879310c9ac04df267ab326acb504a98fb0e4755788ec7b2a6fc162b3a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050091"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sort-characters-by-frequency/submissions/764050091/",
+    "testCases": 33,
+    "runtime": 90.9308,
+    "memory": 43.91400000000014,
+    "runtimeDisplay": "5 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:51:50.354851+00:00"
+  }
+}

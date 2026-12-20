@@ -1,0 +1,21 @@
+{
+  "question_id": "2391",
+  "internal_id": "2471",
+  "slug": "minimum-amount-of-time-to-collect-garbage",
+  "source_url": "https://leetcode.cn/problems/minimum-amount-of-time-to-collect-garbage/",
+  "language": "python3",
+  "source_sha256": "34d49bfa1cb86c99d0c802012d99a06af45aaac8dfc07d7c43d043224ea63f22",
+  "snapshot_sha256": "38145476f80310e5e6802fdf28d3c854f03377076f1ecedf3cd6c89d70033759",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "15037230092f2aa6f2071283c3269b0c3003ac70af3d0279079aa55b063d4a46"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2434",
+  "internal_id": "2520",
+  "slug": "using-a-robot-to-print-the-lexicographically-smallest-string",
+  "source_url": "https://leetcode.cn/problems/using-a-robot-to-print-the-lexicographically-smallest-string/",
+  "language": "python3",
+  "source_sha256": "63ed6df968d3867d2bcea818de66cc406e6a934c1a7418090723310d7e6bf0b4",
+  "snapshot_sha256": "24e8d5b6cd2568a4ec13ec5298816f4887a1e43958ef6d77d937f114d15b2803",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1c0d8ecef278577df688d4ca2f124c77ccbcd2f30963e866c0ac910fee7adab7"
+  }
+}

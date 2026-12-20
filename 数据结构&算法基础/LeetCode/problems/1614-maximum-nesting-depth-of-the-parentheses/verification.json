@@ -1,0 +1,21 @@
+{
+  "question_id": "1614",
+  "internal_id": "1737",
+  "slug": "maximum-nesting-depth-of-the-parentheses",
+  "source_url": "https://leetcode.cn/problems/maximum-nesting-depth-of-the-parentheses/",
+  "language": "python3",
+  "source_sha256": "12d3fe86e573c8830e601e9b5f68ebe4ebb5f3174b1966b23984f5b2091b7cd5",
+  "snapshot_sha256": "094efb4224a4a82b99bd42c385b71576c81479b90db495d7021835772625e8fb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "a1d76a76cf5bbd4bd6c77f1c4d931949ccccf84c1a6e828651828f7c7c3cc0bb"
+  }
+}

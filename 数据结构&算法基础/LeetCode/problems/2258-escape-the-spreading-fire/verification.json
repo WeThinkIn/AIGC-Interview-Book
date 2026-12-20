@@ -1,0 +1,21 @@
+{
+  "question_id": "2258",
+  "internal_id": "2344",
+  "slug": "escape-the-spreading-fire",
+  "source_url": "https://leetcode.cn/problems/escape-the-spreading-fire/",
+  "language": "python3",
+  "source_sha256": "16174cd97b2eafbc5e20c44696397bc653c9a83e38f925d8a665aa7134cbabcc",
+  "snapshot_sha256": "29d4037ed9a4ce187bee3dfc8348810fe088bd3bb680cfe6ca68e6f30039d6dc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "23af5a5d985390dc268216b2c04ad75de787b66f349076cf41f48adec2e4ef19"
+  }
+}

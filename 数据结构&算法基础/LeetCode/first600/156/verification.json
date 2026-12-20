@@ -1,0 +1,62 @@
+{
+  "number": 156,
+  "title": "上下翻转二叉树",
+  "slug": "binary-tree-upside-down",
+  "url": "https://leetcode.cn/problems/binary-tree-upside-down/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "156",
+      "internal_id": "156",
+      "slug": "binary-tree-upside-down",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-upside-down/",
+      "file": "solution.py",
+      "source_sha256": "f4c5a6330f29cbb2242042a7ba4eefffbd28f006742aa67bcea536764b93800a",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "156",
+      "internal_id": "156",
+      "slug": "binary-tree-upside-down",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-upside-down/",
+      "file": "solution.cpp",
+      "source_sha256": "0eccdd01a3d30b8e28967a2516f226e30a838372dccd504157d99b4ad4b75d40",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "405bf98329ef8be8f84c730bab68c65c57d928c1a1d81a826da323e0ab43c7d8"
+    },
+    {
+      "question_id": "156",
+      "internal_id": "156",
+      "slug": "binary-tree-upside-down",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-upside-down/",
+      "file": "Solution.java",
+      "source_sha256": "8169d1ffcc4653d35179266614f12f8b6b131447db876ffef49e5b5fdfea3487",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "405bf98329ef8be8f84c730bab68c65c57d928c1a1d81a826da323e0ab43c7d8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0156.Binary%20Tree%20Upside%20Down/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

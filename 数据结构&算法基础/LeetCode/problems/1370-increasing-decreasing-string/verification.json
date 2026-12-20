@@ -1,0 +1,21 @@
+{
+  "question_id": "1370",
+  "internal_id": "1472",
+  "slug": "increasing-decreasing-string",
+  "source_url": "https://leetcode.cn/problems/increasing-decreasing-string/",
+  "language": "python3",
+  "source_sha256": "3808b3627c615c4f3e3a5b5106d45cab8ca874c12262b046104a3c4df653c5d2",
+  "snapshot_sha256": "9fbacda743215a488f0eaefe5b7907433ea3e058f2e7d294139e5f0cc6897364",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "51b861f7fe047a18eb0836aa5cf37b090d83ba14d8848a3050c82b9837b7374f"
+  }
+}

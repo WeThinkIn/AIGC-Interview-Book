@@ -1,0 +1,45 @@
+{
+  "number": 580,
+  "title": "统计各专业学生人数",
+  "slug": "count-student-number-in-departments",
+  "url": "https://leetcode.cn/problems/count-student-number-in-departments/",
+  "category": "数据库",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "580",
+      "internal_id": "580",
+      "slug": "count-student-number-in-departments",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/count-student-number-in-departments/",
+      "file": "solution.sql",
+      "source_sha256": "e924d88a6c0bdabf3b9c7652567d4460dfefa2fc546268cf31fa699490ce7fd0",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "580",
+      "internal_id": "580",
+      "slug": "count-student-number-in-departments",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/count-student-number-in-departments/",
+      "file": "pandas_answer.py",
+      "source_sha256": "dd102f953685820457005843f34fd0ff5f88e59d858042ce1426aada6a8ac9f6",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0580.Count%20Student%20Number%20in%20Departments/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

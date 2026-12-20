@@ -1,0 +1,21 @@
+{
+  "question_id": "1968",
+  "internal_id": "2085",
+  "slug": "array-with-elements-not-equal-to-average-of-neighbors",
+  "source_url": "https://leetcode.cn/problems/array-with-elements-not-equal-to-average-of-neighbors/",
+  "language": "python3",
+  "source_sha256": "cd25ce92d6d2ecec5899fc5ada6fd68e2d80246410f2def85fe86773bd8dbe3a",
+  "snapshot_sha256": "034121c87b54bd1e235bbca5802e635a0a208cf3bd1f9ace9b4a8a672d7d52d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "1bbadf6a693042ae8c4b2873c2dbb352d83c1a4e389a15efbf57f57b26c0c894"
+  }
+}

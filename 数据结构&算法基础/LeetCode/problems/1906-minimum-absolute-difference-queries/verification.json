@@ -1,0 +1,21 @@
+{
+  "question_id": "1906",
+  "internal_id": "2034",
+  "slug": "minimum-absolute-difference-queries",
+  "source_url": "https://leetcode.cn/problems/minimum-absolute-difference-queries/",
+  "language": "python3",
+  "source_sha256": "0b1634fe59c6946c05ab522b814e8ab5aab7d56005975cfde647d7edf88883ce",
+  "snapshot_sha256": "c2490fb3899ecdb3ea93970e397deb13e328e97372ebecd6fee3b0e3e6769ad1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d5d57f4af14b05390839da883c8157b2b006751d616e91ae1a2b00f6a31c088f"
+  }
+}

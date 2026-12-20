@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 017",
+  "internal_id": "1000253",
+  "slug": "M1oyTv",
+  "source_url": "https://leetcode.cn/problems/M1oyTv/",
+  "language": "python3",
+  "source_sha256": "aecef05d5219bf84b050c7619f68eabfc0c7b3f63501cb84a50b09a7d1fea7d7",
+  "snapshot_sha256": "1bc0ccc150c50abc3240e7a0ea2f5c5bedbaee4910bdca750b829c83abfcd153",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "45826e5c24af98377e077f33e0660b7c7771325924e94ea9c2993e4e185ff0e9"
+  }
+}

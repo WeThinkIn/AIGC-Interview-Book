@@ -1,0 +1,21 @@
+{
+  "question_id": "1560",
+  "internal_id": "1682",
+  "slug": "most-visited-sector-in-a-circular-track",
+  "source_url": "https://leetcode.cn/problems/most-visited-sector-in-a-circular-track/",
+  "language": "python3",
+  "source_sha256": "2225d399a32d4251bd6cf22691a12173e8501c4d1492996d9b37a4e410fbb12c",
+  "snapshot_sha256": "be79b0d7330b15382aa457bf50531804e69b1de10901d21754ea114bb352fc32",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b6e19116101bea0830e1bf594c5ffda22d23916d7568abf02449a2cd10d55f17"
+  }
+}

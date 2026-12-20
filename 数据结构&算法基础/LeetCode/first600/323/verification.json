@@ -1,0 +1,62 @@
+{
+  "number": 323,
+  "title": "无向图中连通分量的数目",
+  "slug": "number-of-connected-components-in-an-undirected-graph",
+  "url": "https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "323",
+      "internal_id": "323",
+      "slug": "number-of-connected-components-in-an-undirected-graph",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/",
+      "file": "solution.py",
+      "source_sha256": "00faf2ca0cbd13227ca549d9321a0f3a7e8b3d94580a5ea22fb514ed9f209578",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1099,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "323",
+      "internal_id": "323",
+      "slug": "number-of-connected-components-in-an-undirected-graph",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/",
+      "file": "solution.cpp",
+      "source_sha256": "ae4aced57bbabd85651ff2a886eed8f1122b889b7d083a62d8907e5b3f09a0f5",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c7e0c54c9fa69750730b3cf7314b1f4d1191511a09450618044252b357541d7c"
+    },
+    {
+      "question_id": "323",
+      "internal_id": "323",
+      "slug": "number-of-connected-components-in-an-undirected-graph",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/",
+      "file": "Solution.java",
+      "source_sha256": "4a9f0b194416cbf8c888a67808551943541bd335687b50e49ec10abe788458c2",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c7e0c54c9fa69750730b3cf7314b1f4d1191511a09450618044252b357541d7c"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0323.Number%20of%20Connected%20Components%20in%20an%20Undirected%20Graph/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

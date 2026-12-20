@@ -1,0 +1,50 @@
+{
+  "question_id": "685",
+  "internal_id": "685",
+  "slug": "redundant-connection-ii",
+  "source_url": "https://leetcode.cn/problems/redundant-connection-ii/",
+  "language": "python3",
+  "source_sha256": "ca0ff16e39862df9fc916e599b5f568e94504310bef7943780182eed40c424ff",
+  "snapshot_sha256": "582c8ca6ebac8cdff3858217e57afa1b1f070cef00156e6e3eaed918bbe27aa1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153107,
+  "runtimePercentile": 60.2564,
+  "memoryPercentile": 48.716600000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:55:30.690212+00:00",
+  "submission_url": "https://leetcode.cn/problems/redundant-connection-ii/submissions/764153107/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797494126,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "91d5505137e15d90f863f5f5c1901c10b2b59575807aa7d31ad33993d6adf715"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ca0ff16e39862df9fc916e599b5f568e94504310bef7943780182eed40c424ff",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153107"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/redundant-connection-ii/submissions/764153107/",
+    "testCases": 59,
+    "runtime": 60.2564,
+    "memory": 48.716600000000014,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:55:30.690212+00:00"
+  }
+}

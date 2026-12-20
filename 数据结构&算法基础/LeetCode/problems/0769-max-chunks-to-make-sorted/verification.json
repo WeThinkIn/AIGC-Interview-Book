@@ -1,0 +1,21 @@
+{
+  "question_id": "769",
+  "internal_id": "780",
+  "slug": "max-chunks-to-make-sorted",
+  "source_url": "https://leetcode.cn/problems/max-chunks-to-make-sorted/",
+  "language": "python3",
+  "source_sha256": "e9b225072a3853adbc387f62379febce109e385b1570d4c874ab631bbfb05d81",
+  "snapshot_sha256": "2398edc6c1f763938e9fd77a599df0494ee0472770228c9d2bf8b6ee7155f30c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "f0b0737b1a11fcc9c7cdb1c54d091c3dddc40626e06b319ee504ccf1957d7722"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2266",
+  "internal_id": "2348",
+  "slug": "count-number-of-texts",
+  "source_url": "https://leetcode.cn/problems/count-number-of-texts/",
+  "language": "python3",
+  "source_sha256": "9773c562e53a4313ff213f1add84cf6fca6d3f2c6a975f834d30aa6abab8ddbb",
+  "snapshot_sha256": "1b24708c145203a1e10e6c139aa57ddb70e4056e01cb180c9290d04f1b823663",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fb5007fbc63fd0319664f4117c1cc7b7dddcae2aad7365755553c68fcdaf8828"
+  }
+}

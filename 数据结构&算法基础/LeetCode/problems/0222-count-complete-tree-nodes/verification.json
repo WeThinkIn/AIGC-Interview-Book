@@ -1,0 +1,50 @@
+{
+  "question_id": "222",
+  "internal_id": "222",
+  "slug": "count-complete-tree-nodes",
+  "source_url": "https://leetcode.cn/problems/count-complete-tree-nodes/",
+  "language": "python3",
+  "source_sha256": "726a81ee50c2afaa46a45375d7c6a98aa7bf671ed7a21af8ad27ea63fb50dc7b",
+  "snapshot_sha256": "d4d7cd20ceeacab11f636609d0f5468e6ccc22e4634fc0f6bc2d42dfab8c2297",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764042683,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 63.39999999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:08:26.025895+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-complete-tree-nodes/submissions/764042683/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "23.4 MB",
+  "passedTestCaseCnt": 18,
+  "totalTestCaseCnt": 18,
+  "timestamp": 1797408504,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "a3bd940c6c6ed48ca73d2ddcb31f47b529574915e89d086131045cc344774915"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "726a81ee50c2afaa46a45375d7c6a98aa7bf671ed7a21af8ad27ea63fb50dc7b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764042683"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-complete-tree-nodes/submissions/764042683/",
+    "testCases": 18,
+    "runtime": 100.0,
+    "memory": 63.39999999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "23.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:08:26.025895+00:00"
+  }
+}

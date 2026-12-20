@@ -1,0 +1,21 @@
+{
+  "question_id": "1381",
+  "internal_id": "1497",
+  "slug": "design-a-stack-with-increment-operation",
+  "source_url": "https://leetcode.cn/problems/design-a-stack-with-increment-operation/",
+  "language": "python3",
+  "source_sha256": "9c02acc26ae656c2e22c1a8f55df22d4d862ebd879f13093118e61e3b13f8d08",
+  "snapshot_sha256": "81e3c36d24cbc38176412c0202cec15dca185a517f063a21484981f0c9bbdf90",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 84,
+    "examples_sha256": "3c78fd3e9ba5648ef865af6f5fec244dc340133a0fd2597532bd78127dae9931"
+  }
+}

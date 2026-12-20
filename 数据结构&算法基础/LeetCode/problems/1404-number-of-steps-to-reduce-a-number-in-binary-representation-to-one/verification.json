@@ -1,0 +1,21 @@
+{
+  "question_id": "1404",
+  "internal_id": "1520",
+  "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+  "source_url": "https://leetcode.cn/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/",
+  "language": "python3",
+  "source_sha256": "0f061a12dbc31d7eafa50c9c7da22753806c9a90db247c40be3ecf69becea202",
+  "snapshot_sha256": "8cd7f2e6f829e3a417888ba160d738be8382027ddf2a345970b967e362d6769d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "11f2efeb1aba4e0bfe0b05b00e039b7b4b151f81dc05bbb54b8e12dc967a4e9e"
+  }
+}

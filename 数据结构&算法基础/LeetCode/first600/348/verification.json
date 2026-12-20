@@ -1,0 +1,62 @@
+{
+  "number": 348,
+  "title": "设计井字棋",
+  "slug": "design-tic-tac-toe",
+  "url": "https://leetcode.cn/problems/design-tic-tac-toe/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "348",
+      "internal_id": "348",
+      "slug": "design-tic-tac-toe",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-tic-tac-toe/",
+      "file": "solution.py",
+      "source_sha256": "b7b48b3b17d15d2a348c87b0e6f6ca00a2e93c6c475f6f49c77c5f30e09036d9",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 13,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "348",
+      "internal_id": "348",
+      "slug": "design-tic-tac-toe",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-tic-tac-toe/",
+      "file": "solution.cpp",
+      "source_sha256": "303241eca63ec3d8b191be2b0376a24aa365569ff29d9887bef3e2a64fb041f9",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3bf0fe97daf1b195349a5af2db7c32caa3e1b5789be09bf889510ca070eedbae"
+    },
+    {
+      "question_id": "348",
+      "internal_id": "348",
+      "slug": "design-tic-tac-toe",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-tic-tac-toe/",
+      "file": "Solution.java",
+      "source_sha256": "22ab85b1698cd6ca4881721794c3eeaf5ce048b287591b048837a241ea623495",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3bf0fe97daf1b195349a5af2db7c32caa3e1b5789be09bf889510ca070eedbae"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0348.Design%20Tic-Tac-Toe/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

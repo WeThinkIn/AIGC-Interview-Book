@@ -1,0 +1,21 @@
+{
+  "question_id": "1806",
+  "internal_id": "1935",
+  "slug": "minimum-number-of-operations-to-reinitialize-a-permutation",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-reinitialize-a-permutation/",
+  "language": "python3",
+  "source_sha256": "bd252c074ceb76d98e5b63173d8b164d134db9e2edbfeb2f11f666452a128efa",
+  "snapshot_sha256": "02979061b7d2346fbf32b9357944a12247f3589b957a64570f377ea2000d52b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "53db9ac1f3b88f18ae49970c46dbac9848d53bf3c19d08598f6615616861fc9f"
+  }
+}

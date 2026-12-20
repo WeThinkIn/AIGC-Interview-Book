@@ -1,0 +1,21 @@
+{
+  "question_id": "1625",
+  "internal_id": "1747",
+  "slug": "lexicographically-smallest-string-after-applying-operations",
+  "source_url": "https://leetcode.cn/problems/lexicographically-smallest-string-after-applying-operations/",
+  "language": "python3",
+  "source_sha256": "290733f6d29dd48f952965cfe524b4c6681d563c974b060b9f9833c63776324e",
+  "snapshot_sha256": "af9307e8a49920f8f81f38c9d427cc604d6cabfa8e84900589045dfae182fd1d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "17aed2def2bd98eb7eb29e7e5386e101588397996f345ff6983010bb241632c0"
+  }
+}

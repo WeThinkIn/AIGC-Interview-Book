@@ -1,0 +1,21 @@
+{
+  "question_id": "1305",
+  "internal_id": "1427",
+  "slug": "all-elements-in-two-binary-search-trees",
+  "source_url": "https://leetcode.cn/problems/all-elements-in-two-binary-search-trees/",
+  "language": "python3",
+  "source_sha256": "cb4d1317447e57c320fc44dda29b73eef65c88faf00a133ea00ba54c3d1faa16",
+  "snapshot_sha256": "bfd83a95ab831bf8ce5d227821750afb664e2b71252c964f02bd30db502b3088",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "f0ab1772ebfaf71ef464fcf64e9b2900208010cd45369ab94df02056a4dd4012"
+  }
+}

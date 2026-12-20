@@ -1,0 +1,49 @@
+{
+  "question_id": "208",
+  "internal_id": "208",
+  "slug": "implement-trie-prefix-tree",
+  "source_url": "https://leetcode.cn/problems/implement-trie-prefix-tree/",
+  "language": "python3",
+  "source_sha256": "dee1d6cbe692efe7b1c3c02c163f49f09a12d90306c909dd382566b1de3207eb",
+  "snapshot_sha256": "6255e19658b3500e0600d2bc412ea5df1c95c6966a1e07725130429a1d4fc787",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029129,
+  "runtimePercentile": 97.81060000000001,
+  "memoryPercentile": 92.86439999999918,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:44:49.125444+00:00",
+  "submission_url": "https://leetcode.cn/problems/implement-trie-prefix-tree/submissions/764029129/",
+  "runtimeDisplay": "27 ms",
+  "memoryDisplay": "31.1 MB",
+  "passedTestCaseCnt": 17,
+  "totalTestCaseCnt": 17,
+  "timestamp": 1797403487,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "dee1d6cbe692efe7b1c3c02c163f49f09a12d90306c909dd382566b1de3207eb",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029129"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/implement-trie-prefix-tree/submissions/764029129/",
+    "testCases": 17,
+    "runtime": 97.81060000000001,
+    "memory": 92.86439999999918,
+    "runtimeDisplay": "27 ms",
+    "memoryDisplay": "31.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:44:49.125444+00:00"
+  }
+}

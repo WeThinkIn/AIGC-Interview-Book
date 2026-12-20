@@ -1,0 +1,21 @@
+{
+  "question_id": "2368",
+  "internal_id": "2445",
+  "slug": "reachable-nodes-with-restrictions",
+  "source_url": "https://leetcode.cn/problems/reachable-nodes-with-restrictions/",
+  "language": "python3",
+  "source_sha256": "b2478e4ce671abbb3356fdf3f689620cb93179b27ea856949ff98a481ed50aa2",
+  "snapshot_sha256": "7fb95a6ad41b25bc75443c2e8b502f650c4d65ca7cffc43489b493f0507e4e3f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9bfe4a6eeb44736a2dd97f62a0687f8352fcc5d71d5e295828f84cd7a756b271"
+  }
+}

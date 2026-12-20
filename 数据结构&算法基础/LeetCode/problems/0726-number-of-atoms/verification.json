@@ -1,0 +1,50 @@
+{
+  "question_id": "726",
+  "internal_id": "726",
+  "slug": "number-of-atoms",
+  "source_url": "https://leetcode.cn/problems/number-of-atoms/",
+  "language": "python3",
+  "source_sha256": "4d99568e0ebd3ff10b2e890abb8c078a0540dc40490ec8100679666aba467f60",
+  "snapshot_sha256": "12c1ea862e6ac34711d6f3005ca4a2d7211c60923449271c14ad854f2e83e9ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155358,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 46.91360000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:09:35.388319+00:00",
+  "submission_url": "https://leetcode.cn/problems/number-of-atoms/submissions/764155358/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 39,
+  "totalTestCaseCnt": 39,
+  "timestamp": 1797494971,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "3b8769779300b705d340deda0eaa328c6718a44d37e0f4f05c598389e5e21a4d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4d99568e0ebd3ff10b2e890abb8c078a0540dc40490ec8100679666aba467f60",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155358"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/number-of-atoms/submissions/764155358/",
+    "testCases": 39,
+    "runtime": 100.0,
+    "memory": 46.91360000000003,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:09:35.388319+00:00"
+  }
+}

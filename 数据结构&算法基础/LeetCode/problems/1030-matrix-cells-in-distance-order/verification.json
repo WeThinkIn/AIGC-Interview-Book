@@ -1,0 +1,21 @@
+{
+  "question_id": "1030",
+  "internal_id": "1094",
+  "slug": "matrix-cells-in-distance-order",
+  "source_url": "https://leetcode.cn/problems/matrix-cells-in-distance-order/",
+  "language": "python3",
+  "source_sha256": "b96cb8ad7ce21697a4c055be4d90dd98f6eedd6e2a2f77f23c035da986207aa0",
+  "snapshot_sha256": "638a61e5c22db1595d777c03279405d50f82745b8ab16f694e6791d4605bf8fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e3655a49b56e9749c2ab3016a04a9d6983f995c7c6fda1510534b66d4fd6ac23"
+  }
+}

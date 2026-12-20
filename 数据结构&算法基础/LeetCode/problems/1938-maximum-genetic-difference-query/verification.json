@@ -1,0 +1,21 @@
+{
+  "question_id": "1938",
+  "internal_id": "2068",
+  "slug": "maximum-genetic-difference-query",
+  "source_url": "https://leetcode.cn/problems/maximum-genetic-difference-query/",
+  "language": "python3",
+  "source_sha256": "2c9cb21cb6a1bba85e927981db9d3dcc9203ff116ef736cdba6ba229413d4f85",
+  "snapshot_sha256": "ac4e009322574f92ab8ea76d3d4b2495e427549dfed344087665c5a1622b56ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a35dd9adaea938f61851def4b360e38fa0ba4a1afecb521a11fc2e6a6dd2f8dd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2376",
+  "internal_id": "2457",
+  "slug": "count-special-integers",
+  "source_url": "https://leetcode.cn/problems/count-special-integers/",
+  "language": "python3",
+  "source_sha256": "4b4955b66442568b6ce51146236451906bddc542cfb8dffe839d7dd90a5ddcff",
+  "snapshot_sha256": "52863ca6cffedcf868606cc989f840b4d6eebfeb548c6ff53f5ff407ab97201f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9aff4ed0ad18f54fb5cbe9edf0c29a53f76d4a47e912fe511f5ecfd00934d4e4"
+  }
+}

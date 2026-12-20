@@ -1,0 +1,21 @@
+{
+  "question_id": "2057",
+  "internal_id": "2181",
+  "slug": "smallest-index-with-equal-value",
+  "source_url": "https://leetcode.cn/problems/smallest-index-with-equal-value/",
+  "language": "python3",
+  "source_sha256": "2667c50ef869031d058c7277eacf9718d77eefcadaf56a03f17cc31194c76816",
+  "snapshot_sha256": "501dd59f0519f4cb941148d96feb46cdd3169d3d5d837c48a98a806d730df7f3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "262231b005ebf166fbc300fbbef57dd670ffbfcfcdd0a98a0db70b06b6f84aa3"
+  }
+}

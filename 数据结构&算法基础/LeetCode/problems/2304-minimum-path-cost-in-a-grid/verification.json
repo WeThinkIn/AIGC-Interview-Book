@@ -1,0 +1,21 @@
+{
+  "question_id": "2304",
+  "internal_id": "1394",
+  "slug": "minimum-path-cost-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/minimum-path-cost-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "52e1cbb2d91fdf424874d4f7824890581e7756e11ffcbe6959e4e5619d00f222",
+  "snapshot_sha256": "8cd54d9a53c536d679266767a22d013c6b02981ff641bd8d24e12fd363a5285f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3a84dc3e986ddb34d47e6c3f7abf24635dabe35cf7596fa744dd90d0d1c95f8a"
+  }
+}

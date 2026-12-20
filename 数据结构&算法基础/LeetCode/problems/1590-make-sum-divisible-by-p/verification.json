@@ -1,0 +1,21 @@
+{
+  "question_id": "1590",
+  "internal_id": "1694",
+  "slug": "make-sum-divisible-by-p",
+  "source_url": "https://leetcode.cn/problems/make-sum-divisible-by-p/",
+  "language": "python3",
+  "source_sha256": "3ff15b892c0ab7a61563f3599738c6993cbfb533e142231d90aeb685c0c5d75a",
+  "snapshot_sha256": "78caef1f8fad602d9360f02d576257697835a4697f2fda254af5566bf0267218",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ad9475465d383299f2f1c98e20f17dd5cf2373764318b9198158fc83bc0cce36"
+  }
+}

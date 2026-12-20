@@ -1,0 +1,21 @@
+{
+  "question_id": "1636",
+  "internal_id": "1741",
+  "slug": "sort-array-by-increasing-frequency",
+  "source_url": "https://leetcode.cn/problems/sort-array-by-increasing-frequency/",
+  "language": "python3",
+  "source_sha256": "4c3f67132c55758f8df1d778dc1617d4b702ca12888f8a369a1a1a257fdb2e05",
+  "snapshot_sha256": "a8394539d4d2f71df464012bbcf698ceedc3b82a355da5bb8b060d6ff661b590",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "4c33db8ab601a3fac35a0b14accc1997332405c8253306ac37e1f44f468929ee"
+  }
+}

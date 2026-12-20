@@ -1,0 +1,21 @@
+{
+  "question_id": "2420",
+  "internal_id": "2504",
+  "slug": "find-all-good-indices",
+  "source_url": "https://leetcode.cn/problems/find-all-good-indices/",
+  "language": "python3",
+  "source_sha256": "7eac22a1122c11919bc917005516029ce76396b3beecd47b8f06d8ff802410a1",
+  "snapshot_sha256": "d73d8c8676d293ad3b25ec3a3b5fbdd8126e8af32e14735d9da39183ea17e4c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "848a6734a9570fa23f3c4471a4186010624f986caff1eee1495f6e5ea28db671"
+  }
+}

@@ -1,0 +1,1210 @@
+{
+  "LCR 097": {
+    "directory": "lcr-097-21dk04",
+    "sha256": "6fcbd11c2b9d200bcd3c022e3f69dd7365344d634901fd0d1a657df2b8420055",
+    "snapshot_sha256": "c49e5becbf4535e98dc93ea30fe525b65f5fd746fdd145365dae58affbf4503f",
+    "method": "numDistinct",
+    "examples": [
+      [
+        [
+          "rabbbit",
+          "rabbit"
+        ],
+        [
+          "babgbag",
+          "bag"
+        ]
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 118": {
+    "directory": "lcr-118-7LpjUW",
+    "sha256": "4d8a7bdb9447a908e218823bdb96ab17e0d8b3169898638e2035c10533652986",
+    "snapshot_sha256": "3025e4a00dfee4fa8bdedb03ccb6376df0df3ac4404ed33b552b6b47c1cf76c0",
+    "method": "findRedundantConnection",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 104": {
+    "directory": "lcr-104-D0F0SV",
+    "sha256": "9312b47647b87e4281f6127c058eae51195962ec00fe881a791831ada6e61806",
+    "snapshot_sha256": "e9ba2e8f05042f15dffe8dc0e1391eaf6a4943331605206ac53323d3172ce03c",
+    "method": "combinationSum4",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        [
+          [
+            9
+          ],
+          3
+        ]
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 117": {
+    "directory": "lcr-117-H6lPxb",
+    "sha256": "268a383df4f63d388b7ac0d8af7ee47ea7940acf0f9fb7cf0745b504357d8baa",
+    "snapshot_sha256": "50601dd03647505dbf0071dda13fb0616e53c157d55ea53af9ab91b2a16b9ad9",
+    "method": "numSimilarGroups",
+    "examples": [
+      [
+        [
+          [
+            "tars",
+            "rats",
+            "arts",
+            "star"
+          ]
+        ],
+        [
+          [
+            "omv",
+            "ovm"
+          ]
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 100": {
+    "directory": "lcr-100-IlPe0q",
+    "sha256": "00270aba884e5dba9b59da1e8be235e84e52835808e72f253c8bf4079244b583",
+    "snapshot_sha256": "cc12d97e6a19a6e6aa313b2ee46622be829974dc3e45d7964466f173986f1955",
+    "method": "minimumTotal",
+    "examples": [
+      [
+        [
+          [
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              5,
+              7
+            ],
+            [
+              4,
+              1,
+              8,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -10
+            ]
+          ]
+        ]
+      ],
+      [
+        11,
+        -10
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 091": {
+    "directory": "lcr-091-JEj789",
+    "sha256": "36c770c5d72aad41a4363bb2f0336cfb3df5ad9d850367387db50779b126ca14",
+    "snapshot_sha256": "56defb69d744b789829d405f2c4cc60b917e9844e0619957126a7ed4978925df",
+    "method": "minCost",
+    "examples": [
+      [
+        [
+          [
+            [
+              17,
+              2,
+              17
+            ],
+            [
+              16,
+              16,
+              5
+            ],
+            [
+              14,
+              3,
+              19
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              7,
+              6,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 114": {
+    "directory": "lcr-114-Jf1JuT",
+    "sha256": "4c5213524f96310766cda60e67e63e6b70b6d830d92518de0fa2a1f89af16e49",
+    "snapshot_sha256": "30c089ee896970a6b210c302b4d12f8d19289ccc59d5c337f23194e73306eec5",
+    "method": "alienOrder",
+    "examples": [
+      [
+        [
+          [
+            "wrt",
+            "wrf",
+            "er",
+            "ett",
+            "rftt"
+          ]
+        ],
+        [
+          [
+            "z",
+            "x"
+          ]
+        ],
+        [
+          [
+            "z",
+            "x",
+            "z"
+          ]
+        ]
+      ],
+      [
+        "wertf",
+        "zx",
+        ""
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 113": {
+    "directory": "lcr-113-QA2IGt",
+    "sha256": "2245203b7d994ca68ac5a5afd13563174699ac78be5f41989cf00e60dcbfe10b",
+    "snapshot_sha256": "9614cf62fc114856b5f5d018ef04ca6f6fa7d1e14a859141cb6a2426c0d3f523",
+    "method": "findOrder",
+    "examples": [
+      [
+        [
+          2,
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          4,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ],
+        [
+          1,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 102": {
+    "directory": "lcr-102-YaVDxD",
+    "sha256": "aa4f03a1f2ed27d88348ff9183332f0177ae58a3ac42f1538d1ce194c3ca1bd3",
+    "snapshot_sha256": "2659f6b76b7f3654cbe90fc8b3efcc54f8f0ebe35003e16c301658549d730c92",
+    "method": "findTargetSumWays",
+    "examples": [
+      [
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 105": {
+    "directory": "lcr-105-ZL6zAn",
+    "sha256": "058487cac73a46ae64b99c959ac7279a888c615cfe33a050de98034704d5639c",
+    "snapshot_sha256": "25c9f94f5222d09f5c781c142ef114d1255f763ffbb2a73e26b77ac0a0c86a29",
+    "method": "maxAreaOfIsland",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 116": {
+    "directory": "lcr-116-bLyHh0",
+    "sha256": "d9da4f3896e8cb6107ac1ac6d172d089ac15c8f9ecd4cedae86a5849eacfcd0b",
+    "snapshot_sha256": "4c6de0f878f897643c42b3fd63ea7fe84eb0e95f6a5db4624fab5439fd37f15e",
+    "method": "findCircleNum",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 110": {
+    "directory": "lcr-110-bP4bmD",
+    "sha256": "47f0de69ee45711d451eede9e35be6ac956c8e5a9eaf3a7a1183b8c92f71dd63",
+    "snapshot_sha256": "6a81229a17f4d70a80b859d3ea1484551a32dfe51c379ff209d3da356c08d379",
+    "method": "allPathsSourceTarget",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              3,
+              2,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 168": {
+    "directory": "lcr-168-chou-shu-lcof",
+    "sha256": "56711a56eb3341187566a1890d6fe77248caed21de578a18ad2305252d9d0069",
+    "snapshot_sha256": "a103390a4e1d7f544f321d33fe5fa4fbee8b0418f047c3dbf9e0604f332703c5",
+    "method": "nthUglyNumber",
+    "examples": [
+      [
+        [
+          10
+        ]
+      ],
+      [
+        12
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 092": {
+    "directory": "lcr-092-cyJERH",
+    "sha256": "e6b1dc1146b79203f84da9a0b3455ebd404d3aae365889d4c9dcb646f631d4c5",
+    "snapshot_sha256": "f68274b0637e290ac454955dab00e9d2b8ff8bbf9ac5e7be2695b5d9c53e1768",
+    "method": "minFlipsMonoIncr",
+    "examples": [
+      [
+        [
+          "00110"
+        ],
+        [
+          "010110"
+        ],
+        [
+          "00011000"
+        ]
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 112": {
+    "directory": "lcr-112-fpTFWP",
+    "sha256": "4219ba59f1853f9e9a80be558afe1b946e0906438ad7aa6f77c9c8597f70c7c1",
+    "snapshot_sha256": "99ab36b23899d9b37f70e873da155188958b7825951bebcd922430c4c4c93ef1",
+    "method": "longestIncreasingPath",
+    "examples": [
+      [
+        [
+          [
+            [
+              9,
+              9,
+              4
+            ],
+            [
+              6,
+              6,
+              8
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              3,
+              2,
+              6
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        4,
+        4,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 108": {
+    "directory": "lcr-108-om3reC",
+    "sha256": "84d24c6dacdbca61f26c0e54b93f1e00f25445d7dd2fdbb4a1810bc085d3c77f",
+    "snapshot_sha256": "db1f144d0ca899e3bbbd39bd9393514b7290e0291e8a7b4b55c768aca5032306",
+    "method": "ladderLength",
+    "examples": [
+      [
+        [
+          "hit",
+          "cog",
+          [
+            "hot",
+            "dot",
+            "dog",
+            "lot",
+            "log",
+            "cog"
+          ]
+        ],
+        [
+          "hit",
+          "cog",
+          [
+            "hot",
+            "dot",
+            "dog",
+            "lot",
+            "log"
+          ]
+        ]
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 094": {
+    "directory": "lcr-094-omKAoA",
+    "sha256": "3efddab723229ecf1d39561edf6a066dda98fe5d35abe5fbb435236b07b75e5e",
+    "snapshot_sha256": "cdc2d9e7c5f1fed9dbc8edf163e62d18c09fcb8ba51b8f7b009da0e80e49e456",
+    "method": "minCut",
+    "examples": [
+      [
+        [
+          "aab"
+        ],
+        [
+          "a"
+        ],
+        [
+          "ab"
+        ]
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 115": {
+    "directory": "lcr-115-ur2n8P",
+    "sha256": "62aa4fa6d0f955490e2b5540539ad6e76cd460fc0c80ffa6a597b75af351ab92",
+    "snapshot_sha256": "2b56de2aad6522b777191647f08a3a56a85520afc4e3f2578a365f8d5c7252b1",
+    "method": "sequenceReconstruction",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 106": {
+    "directory": "lcr-106-vEAB3K",
+    "sha256": "c0d0ff55ee66b89ef3bfa0c6636d1a357f7becd641b832aa0c973589b25e7796",
+    "snapshot_sha256": "84da56395b5e7c7ce0f2524a53cc87e8e3a23ade0c13943575e177d734a53027",
+    "method": "isBipartite",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 111": {
+    "directory": "lcr-111-vlzXQL",
+    "sha256": "70dd1c8a862e431315f4cb337c81fb5f1f82ea22f3d9d6f65247b0e1b69667a0",
+    "snapshot_sha256": "d34738e57c3506bc33adbe98cf4efbd78f4ab08cdf6dbdc1614503babe3a9f80",
+    "method": "calcEquation",
+    "examples": [
+      [
+        [
+          [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ]
+          ],
+          [
+            2.0,
+            3.0
+          ],
+          [
+            [
+              "a",
+              "c"
+            ],
+            [
+              "b",
+              "a"
+            ],
+            [
+              "a",
+              "e"
+            ],
+            [
+              "a",
+              "a"
+            ],
+            [
+              "x",
+              "x"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ],
+            [
+              "bc",
+              "cd"
+            ]
+          ],
+          [
+            1.5,
+            2.5,
+            5.0
+          ],
+          [
+            [
+              "a",
+              "c"
+            ],
+            [
+              "c",
+              "b"
+            ],
+            [
+              "bc",
+              "cd"
+            ],
+            [
+              "cd",
+              "bc"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "a",
+              "b"
+            ]
+          ],
+          [
+            0.5
+          ],
+          [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "a"
+            ],
+            [
+              "a",
+              "c"
+            ],
+            [
+              "x",
+              "y"
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          6.0,
+          0.5,
+          -1.0,
+          1.0,
+          -1.0
+        ],
+        [
+          3.75,
+          0.4,
+          5.0,
+          0.2
+        ],
+        [
+          0.5,
+          2.0,
+          -1.0,
+          -1.0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 109": {
+    "directory": "lcr-109-zlDJc7",
+    "sha256": "dd86945078cda72f1fbf456f4bb30d0616c14600907ce5fbc18f44366ae91e31",
+    "snapshot_sha256": "a34b662624e7c3de414116155a3bee0158d6b274c8d0eddd46655774bc533e3d",
+    "method": "openLock",
+    "examples": [
+      [
+        [
+          [
+            "0201",
+            "0101",
+            "0102",
+            "1212",
+            "2002"
+          ],
+          "0202"
+        ],
+        [
+          [
+            "8888"
+          ],
+          "0009"
+        ],
+        [
+          [
+            "8887",
+            "8889",
+            "8878",
+            "8898",
+            "8788",
+            "8988",
+            "7888",
+            "9888"
+          ],
+          "8888"
+        ],
+        [
+          [
+            "0000"
+          ],
+          "8888"
+        ]
+      ],
+      [
+        6,
+        1,
+        -1,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  }
+}

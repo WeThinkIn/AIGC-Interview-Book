@@ -1,0 +1,21 @@
+{
+  "question_id": "2456",
+  "internal_id": "2543",
+  "slug": "most-popular-video-creator",
+  "source_url": "https://leetcode.cn/problems/most-popular-video-creator/",
+  "language": "python3",
+  "source_sha256": "a7df52a837eeee1671f4cc5a52fe509da5de6a060a3598b069243c5ca41ebdfd",
+  "snapshot_sha256": "7795c415ecff9c4049d6da62fb8e62ba6f0de7351621124e128ebabd6abc4c03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "70790064d6a684f02d257240f54360dd2b27656f4f0fbadb642b75e2b1a97ac7"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1813",
+  "internal_id": "1923",
+  "slug": "sentence-similarity-iii",
+  "source_url": "https://leetcode.cn/problems/sentence-similarity-iii/",
+  "language": "python3",
+  "source_sha256": "426a1f290df13cd590fd65db10cbf3e070042f2384e3a240d3694a897b7f681e",
+  "snapshot_sha256": "d35007b53272f7319cc51a9eaaa87072822251bc243390f01002add79dbd1ae9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a8efe66ef66c6f19909b7b0dc8789df07e8cdf3815b961ed34912bb514755c15"
+  }
+}

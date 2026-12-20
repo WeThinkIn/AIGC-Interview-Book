@@ -1,0 +1,21 @@
+{
+  "question_id": "1131",
+  "internal_id": "1230",
+  "slug": "maximum-of-absolute-value-expression",
+  "source_url": "https://leetcode.cn/problems/maximum-of-absolute-value-expression/",
+  "language": "python3",
+  "source_sha256": "f5cb736c61f65abf8cdabdfc778174757309b01bb58e4ec7baa56bd49a21dfb6",
+  "snapshot_sha256": "1b7149686f866c3c2a3317866616f64dc61fcb9d1df37d03ade4d0cc90ab74d1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "5a836d7fb3f911cf6b682368c4c1dbb3535c5af5812c7571398a0efe255efe2e"
+  }
+}

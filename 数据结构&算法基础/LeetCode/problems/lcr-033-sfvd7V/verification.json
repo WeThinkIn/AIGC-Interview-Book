@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 033",
+  "internal_id": "1000275",
+  "slug": "sfvd7V",
+  "source_url": "https://leetcode.cn/problems/sfvd7V/",
+  "language": "python3",
+  "source_sha256": "dd23cec07dc0a9feeea9b10c97624eab410a7ad214099eced75896f1bb19581d",
+  "snapshot_sha256": "3c28b9fcc551214c4c7611632caea7c9e38db2e63d05a9adfa4ee35ac1dcf49a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "87182d9f98441b1198c45ad064e52399e99224d733bfc60fe1b89d7c8f1b2367"
+  }
+}

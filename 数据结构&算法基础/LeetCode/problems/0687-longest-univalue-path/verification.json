@@ -1,0 +1,50 @@
+{
+  "question_id": "687",
+  "internal_id": "687",
+  "slug": "longest-univalue-path",
+  "source_url": "https://leetcode.cn/problems/longest-univalue-path/",
+  "language": "python3",
+  "source_sha256": "940662739f87a91d87ff4173bf65eb783ef3fab43d6d55f24a44142c4da63209",
+  "snapshot_sha256": "3ab3f775fbe04f8cfd10fc5141f59c26143bfb64ba89cdef7a67ddd692ab0402",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153251,
+  "runtimePercentile": 5.449099999999992,
+  "memoryPercentile": 87.82070000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:56:22.194027+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-univalue-path/submissions/764153251/",
+  "runtimeDisplay": "112 ms",
+  "memoryDisplay": "21.6 MB",
+  "passedTestCaseCnt": 71,
+  "totalTestCaseCnt": 71,
+  "timestamp": 1797494177,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "ab59e96e9a23df99266fa2a9d037eda659b4b1bdce67582d280a1217ec5b0d1c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "940662739f87a91d87ff4173bf65eb783ef3fab43d6d55f24a44142c4da63209",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153251"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-univalue-path/submissions/764153251/",
+    "testCases": 71,
+    "runtime": 5.449099999999992,
+    "memory": 87.82070000000002,
+    "runtimeDisplay": "112 ms",
+    "memoryDisplay": "21.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:56:22.194027+00:00"
+  }
+}

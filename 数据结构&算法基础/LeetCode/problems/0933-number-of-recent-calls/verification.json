@@ -1,0 +1,21 @@
+{
+  "question_id": "933",
+  "internal_id": "969",
+  "slug": "number-of-recent-calls",
+  "source_url": "https://leetcode.cn/problems/number-of-recent-calls/",
+  "language": "python3",
+  "source_sha256": "34a81840bca22daa487c422c38adc52318e3c13ccd400211ead750a83feeb68d",
+  "snapshot_sha256": "2e4274258bc20cb9c6cd55fff3518908f8a384d33aab0f812f3bdfe82c9c577a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "37d74dbf7674b5b2bd897d749a3d371ea33bd7443d2ec76dcd7f569c6a793a95"
+  }
+}

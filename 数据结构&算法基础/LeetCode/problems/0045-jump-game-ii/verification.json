@@ -1,0 +1,49 @@
+{
+  "question_id": "45",
+  "internal_id": "45",
+  "slug": "jump-game-ii",
+  "source_url": "https://leetcode.cn/problems/jump-game-ii/",
+  "language": "python3",
+  "source_sha256": "941dd25623a18eeb9556510372304a94c953f6fdec4df9d13d0c67ae8efef9f4",
+  "snapshot_sha256": "7397469b163606d47fce7539d38d9ebf7cb88a20093bc43797934095fde7be24",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030273,
+  "runtimePercentile": 92.0681,
+  "memoryPercentile": 46.494900000000065,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:52:46.095130+00:00",
+  "submission_url": "https://leetcode.cn/problems/jump-game-ii/submissions/764030273/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 111,
+  "totalTestCaseCnt": 111,
+  "timestamp": 1797403964,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "941dd25623a18eeb9556510372304a94c953f6fdec4df9d13d0c67ae8efef9f4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030273"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/jump-game-ii/submissions/764030273/",
+    "testCases": 111,
+    "runtime": 92.0681,
+    "memory": 46.494900000000065,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:52:46.095130+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "421",
+  "internal_id": "421",
+  "slug": "maximum-xor-of-two-numbers-in-an-array",
+  "source_url": "https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/",
+  "language": "python3",
+  "source_sha256": "592459a3f35b6652a2d534a86f2e673107daa16d1ebcdfbdc3de0657b921e61f",
+  "snapshot_sha256": "6f1e032778696554298b4316a5e640928e0859a1bf73fc26005ff1c8d310dd3e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048836,
+  "runtimePercentile": 85.37999999999997,
+  "memoryPercentile": 54.9703999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:44:30.140602+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/submissions/764048836/",
+  "runtimeDisplay": "1084 ms",
+  "memoryDisplay": "66.8 MB",
+  "passedTestCaseCnt": 46,
+  "totalTestCaseCnt": 46,
+  "timestamp": 1797410668,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "7f4a6aa9dee9737f04e957f8d21c149085135ef778a5759acd5f0c55a9c17f9b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "592459a3f35b6652a2d534a86f2e673107daa16d1ebcdfbdc3de0657b921e61f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048836"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/submissions/764048836/",
+    "testCases": 46,
+    "runtime": 85.37999999999997,
+    "memory": 54.9703999999999,
+    "runtimeDisplay": "1084 ms",
+    "memoryDisplay": "66.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:44:30.140602+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "777",
+  "internal_id": "793",
+  "slug": "swap-adjacent-in-lr-string",
+  "source_url": "https://leetcode.cn/problems/swap-adjacent-in-lr-string/",
+  "language": "python3",
+  "source_sha256": "72a308312aa4363c34d6f3a81ba38d1094ea65a65a2907b58f3ec9bb09b4e34f",
+  "snapshot_sha256": "1373298d3f2536968952851fdba88a293036e69a6c5657c19590253d6dc90fbc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "70b7f551a1c83faedc0cc8391e5b8918332433a940f267aa9f7094de2d4e503b"
+  }
+}

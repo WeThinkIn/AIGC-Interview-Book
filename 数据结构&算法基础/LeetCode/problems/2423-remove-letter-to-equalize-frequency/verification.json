@@ -1,0 +1,21 @@
+{
+  "question_id": "2423",
+  "internal_id": "2532",
+  "slug": "remove-letter-to-equalize-frequency",
+  "source_url": "https://leetcode.cn/problems/remove-letter-to-equalize-frequency/",
+  "language": "python3",
+  "source_sha256": "a38aa16205a13165571a40de61df54fbfbc97c79532daaba681540722c5fa4af",
+  "snapshot_sha256": "2303fa04df2eb54a46a441a27427c0aad9a16039eeb1bc93767510b210128172",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "07d1530212089605304a0833048c2979b3dea9a67c67014474c962b7682f3453"
+  }
+}

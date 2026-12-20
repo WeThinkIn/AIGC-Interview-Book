@@ -1,0 +1,21 @@
+{
+  "question_id": "4137",
+  "internal_id": "4372",
+  "slug": "sort-array-using-prefix-reversals-ii",
+  "source_url": "https://leetcode.cn/problems/sort-array-using-prefix-reversals-ii/",
+  "language": "python3",
+  "source_sha256": "cb0811fce2751212d5beee6c3df4cc125bbe58fe3523fc09d03471fe8890a737",
+  "snapshot_sha256": "27e66550031b90c30af3939898df8ed38ba5f81c5469eab49ee030c9c2c29b89",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 295,
+    "examples_sha256": "2899898f6e718a70fcd2ac3d3fe76af11fe413c582381ae509219bfd984c5cc7"
+  }
+}

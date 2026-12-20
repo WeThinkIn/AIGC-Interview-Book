@@ -1,0 +1,21 @@
+{
+  "question_id": "1725",
+  "internal_id": "1843",
+  "slug": "number-of-rectangles-that-can-form-the-largest-square",
+  "source_url": "https://leetcode.cn/problems/number-of-rectangles-that-can-form-the-largest-square/",
+  "language": "python3",
+  "source_sha256": "8bafa593a8237cff570196e42b93fa42f9eb702f373f8086607c2a472859a5dc",
+  "snapshot_sha256": "96d956bc588de908aeb9c524a5d02903c69b132ce455cbc1402ae11626c68a97",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2425437d3d068c18cb6c76917b8e66171421992f4efd7ee49877acb4a4727622"
+  }
+}

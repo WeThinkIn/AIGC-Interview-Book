@@ -1,0 +1,21 @@
+{
+  "question_id": "1441",
+  "internal_id": "1552",
+  "slug": "build-an-array-with-stack-operations",
+  "source_url": "https://leetcode.cn/problems/build-an-array-with-stack-operations/",
+  "language": "python3",
+  "source_sha256": "c98e970b9ac412f380bd37cafa7d0882224f37c1a03b6b8b5ba37e4af88708d4",
+  "snapshot_sha256": "6bbb8c515a1ff84b293094abf10228f8da01d2a298b940ce021dd916afc89c12",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "4a879628b2730a737b4ebab4b1fcffbe14d763b76dc2b7fbe76e6916957ec032"
+  }
+}

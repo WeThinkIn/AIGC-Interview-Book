@@ -1,0 +1,21 @@
+{
+  "question_id": "976",
+  "internal_id": "1018",
+  "slug": "largest-perimeter-triangle",
+  "source_url": "https://leetcode.cn/problems/largest-perimeter-triangle/",
+  "language": "python3",
+  "source_sha256": "e748d91ff6183caffd4cb017864902f74ad8c17ca50d8fc2b40d5c0ac40efdc7",
+  "snapshot_sha256": "db526fd843230ced1b2aa88f311fff2ba5220971a667a74b33b2f62773a7f3e4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "9896e8a5f5398904e8e8f6a5d97bbd969c94483e3bd7b42e81a9d7a51df2c116"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1423",
+  "internal_id": "1538",
+  "slug": "maximum-points-you-can-obtain-from-cards",
+  "source_url": "https://leetcode.cn/problems/maximum-points-you-can-obtain-from-cards/",
+  "language": "python3",
+  "source_sha256": "370b6141d527c1d4a958c2c91a15e0554ae68411856a330d8ab3ba75b119ff0e",
+  "snapshot_sha256": "8c35a781523d9c5bd9d49d4e05a633ffe192d390133581739ecfc2ba15669d32",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "579d03ba78b536c510fa52cdd1b5838e448283902c3d19b3b1e30e44ecc565ec"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1507",
+  "internal_id": "1283",
+  "slug": "reformat-date",
+  "source_url": "https://leetcode.cn/problems/reformat-date/",
+  "language": "python3",
+  "source_sha256": "8caf4552c24fd0b9f34a5ee4205f3bbf2e0e18b43837026718ca1468f2ea25e4",
+  "snapshot_sha256": "d77b04a1f6fb68c6da097bbafad0d31a51d06e5b6bcaafa019bd724df216f277",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e5d6c9bb32055c8cb9e35c177292cfd2a8047f88f90c48d930e5dbf048f66c4b"
+  }
+}

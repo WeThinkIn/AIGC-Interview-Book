@@ -1,0 +1,21 @@
+{
+  "question_id": "946",
+  "internal_id": "983",
+  "slug": "validate-stack-sequences",
+  "source_url": "https://leetcode.cn/problems/validate-stack-sequences/",
+  "language": "python3",
+  "source_sha256": "3af5aa25f0ebfbf7e4df9e0f4ae58720b14b7fd7b52674296cf00c1ed4d87dcf",
+  "snapshot_sha256": "1bff0d8d38ad480399dfbd83dde9f23d353a3b2621434143c24cd7752b1e695e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "2b1d8e6dfe3382412700bf0ec3eb5853cdd04ee21434dd9ee698433b17e88c56"
+  }
+}

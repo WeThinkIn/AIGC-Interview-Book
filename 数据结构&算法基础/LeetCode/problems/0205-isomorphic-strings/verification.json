@@ -1,0 +1,50 @@
+{
+  "question_id": "205",
+  "internal_id": "205",
+  "slug": "isomorphic-strings",
+  "source_url": "https://leetcode.cn/problems/isomorphic-strings/",
+  "language": "python3",
+  "source_sha256": "1edca14853dfc165b96f19219fecb44321236949ae7f800ebd56b0dc5dca3380",
+  "snapshot_sha256": "32a1fe12bf15aeb2ceebe2613cf02f450b742d7ba7a53d0b7bcc21c045075b20",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039593,
+  "runtimePercentile": 95.3164,
+  "memoryPercentile": 14.725600000000048,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:49:25.418118+00:00",
+  "submission_url": "https://leetcode.cn/problems/isomorphic-strings/submissions/764039593/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 49,
+  "totalTestCaseCnt": 49,
+  "timestamp": 1797407366,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 64,
+    "examples_sha256": "c2c423e52df95880200623ebb2d7650914f89fd70f1f4f586d023e94cad45dd5"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1edca14853dfc165b96f19219fecb44321236949ae7f800ebd56b0dc5dca3380",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039593"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/isomorphic-strings/submissions/764039593/",
+    "testCases": 49,
+    "runtime": 95.3164,
+    "memory": 14.725600000000048,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:49:25.418118+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 043",
+  "internal_id": "1000295",
+  "slug": "NaqhDT",
+  "source_url": "https://leetcode.cn/problems/NaqhDT/",
+  "language": "python3",
+  "source_sha256": "2bcc104f8107906da2eb6ce3d87735903ff8854502124e6b2ff5312fa1a9e240",
+  "snapshot_sha256": "5de0acafa17d8dd9030052f5980ddf4a2f648cb9a27461871a7e6c5f39760809",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "e92125b380fd086714cceee914c41017041827a4ebe60169b0398aa11a1b4641"
+  }
+}

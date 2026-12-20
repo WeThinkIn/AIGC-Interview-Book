@@ -1,0 +1,21 @@
+{
+  "question_id": "2457",
+  "internal_id": "2544",
+  "slug": "minimum-addition-to-make-integer-beautiful",
+  "source_url": "https://leetcode.cn/problems/minimum-addition-to-make-integer-beautiful/",
+  "language": "python3",
+  "source_sha256": "43b5f92e20699739abc4a49007bd28d09b6376ffae57b8209cfe11a3a1243745",
+  "snapshot_sha256": "2d1e2f4c47bb22f9bab0be7ebbb045d95a5e58bb980ae50241485c690dc78c9f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0b0244859338e13a53766b97dddb3fdbe22dda3602b5cf3bc723c398a24d9cb3"
+  }
+}

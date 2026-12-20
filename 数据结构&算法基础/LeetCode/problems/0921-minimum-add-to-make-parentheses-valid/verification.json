@@ -1,0 +1,21 @@
+{
+  "question_id": "921",
+  "internal_id": "957",
+  "slug": "minimum-add-to-make-parentheses-valid",
+  "source_url": "https://leetcode.cn/problems/minimum-add-to-make-parentheses-valid/",
+  "language": "python3",
+  "source_sha256": "eb118c497badb101d61df4e7c0133a62958533d248a4a6e66e486e4d641dac5a",
+  "snapshot_sha256": "3ffae62c135c8f0070124e1e3807f3d876b77f71ec4e4cd9f7606e868377281c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "51015bf75f16499aa703df5550c8099c5e649e3eefc7e35a5b79b2fcf30afdaf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "770",
+  "internal_id": "781",
+  "slug": "basic-calculator-iv",
+  "source_url": "https://leetcode.cn/problems/basic-calculator-iv/",
+  "language": "python3",
+  "source_sha256": "c2994d3925edeee7a573a462535d07499fa6e2b4eda10b522a9b42bb4d617bd8",
+  "snapshot_sha256": "afab6fc22537c7c8df01c595b0cffd2ec2f35cd6159a2846808e6dc9b05b2e55",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "0705405708612da882738efcaa11019de2502c18b4d78760a37a511de354cef5"
+  }
+}

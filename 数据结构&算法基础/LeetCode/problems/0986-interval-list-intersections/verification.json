@@ -1,0 +1,21 @@
+{
+  "question_id": "986",
+  "internal_id": "1028",
+  "slug": "interval-list-intersections",
+  "source_url": "https://leetcode.cn/problems/interval-list-intersections/",
+  "language": "python3",
+  "source_sha256": "c2d28e7c9e591d82c09417f3238aace5efe227c4b195eaa8dc65962125107ab3",
+  "snapshot_sha256": "db5266baf54505302e2c61a650420ce2dd3fcb1202e247647166d992e9e5bc05",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "9265d7a76d5079dda8d6c7fed7ec976b9c591b97ac16c4cd60bd6f76ba18ca6b"
+  }
+}

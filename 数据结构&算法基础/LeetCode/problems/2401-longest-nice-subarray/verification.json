@@ -1,0 +1,21 @@
+{
+  "question_id": "2401",
+  "internal_id": "2478",
+  "slug": "longest-nice-subarray",
+  "source_url": "https://leetcode.cn/problems/longest-nice-subarray/",
+  "language": "python3",
+  "source_sha256": "0ff8f8ffb97ace046f7b3fe1e47b2b0e932ff82abf792305aae9071b7bc4b9a1",
+  "snapshot_sha256": "5c7882d5ef2c519658c5161dbef8bd50e2ce1a4f9e5ea3c8939c3f8c7e04fc06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b6ab62cc8cb59ec3bcc413357ea6d9ad3a0d185bc5d55e8ff296397afef5002b"
+  }
+}

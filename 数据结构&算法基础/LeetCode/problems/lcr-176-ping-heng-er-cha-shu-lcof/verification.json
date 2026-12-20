@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 176",
+  "internal_id": "100342",
+  "slug": "ping-heng-er-cha-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/ping-heng-er-cha-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "035b1263810a0436f4825693efb5f9fd39df1d111c404d47d4995b9b4aa85fe5",
+  "snapshot_sha256": "0a643ec5d0ca00df5301279bfadc4f531943472a3dbf6ca312c2fad136968801",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "fabceb627d3a18529d9fb8d74aa1bd878c597fb2bcd7469120a01b5d3af93b8d"
+  }
+}

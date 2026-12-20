@@ -1,0 +1,21 @@
+{
+  "question_id": "1302",
+  "internal_id": "1254",
+  "slug": "deepest-leaves-sum",
+  "source_url": "https://leetcode.cn/problems/deepest-leaves-sum/",
+  "language": "python3",
+  "source_sha256": "30d1cfa26a40935283a9b05f3da11c46fa8b7e7d3e71d13472cc1b7c92b43d37",
+  "snapshot_sha256": "6d4e8340955a504df0404be87691d79382959f2cd32d28d5df4459a753e81fed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "c1b2e26a3adcfaafaeb185991a47e5e7b1c0b5bec267be1cca17b4d59ce6e7a1"
+  }
+}

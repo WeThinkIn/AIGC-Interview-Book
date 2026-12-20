@@ -1,0 +1,50 @@
+{
+  "question_id": "646",
+  "internal_id": "646",
+  "slug": "maximum-length-of-pair-chain",
+  "source_url": "https://leetcode.cn/problems/maximum-length-of-pair-chain/",
+  "language": "python3",
+  "source_sha256": "8cd6ec35acef84bdc8dc4a94e3ba2d64df2447c103a31ad6b3ed7d011b5c163e",
+  "snapshot_sha256": "676c6dfcdac4c062eaef16e4f1eb181b8286afa902b730aef88de2c830658181",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150856,
+  "runtimePercentile": 86.5625,
+  "memoryPercentile": 53.4375,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:42:25.641309+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-length-of-pair-chain/submissions/764150856/",
+  "runtimeDisplay": "7 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 206,
+  "totalTestCaseCnt": 206,
+  "timestamp": 1797493342,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "5e5e997ea3194f2b8e878f727e0db267f8f37d3f5640dfc3a5df82c91e377e90"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8cd6ec35acef84bdc8dc4a94e3ba2d64df2447c103a31ad6b3ed7d011b5c163e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150856"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-length-of-pair-chain/submissions/764150856/",
+    "testCases": 206,
+    "runtime": 86.5625,
+    "memory": 53.4375,
+    "runtimeDisplay": "7 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:42:25.641309+00:00"
+  }
+}

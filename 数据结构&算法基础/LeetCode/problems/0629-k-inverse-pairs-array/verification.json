@@ -1,0 +1,50 @@
+{
+  "question_id": "629",
+  "internal_id": "629",
+  "slug": "k-inverse-pairs-array",
+  "source_url": "https://leetcode.cn/problems/k-inverse-pairs-array/",
+  "language": "python3",
+  "source_sha256": "bf6a6a862fdb0addd8150fecbe9e682d7c3cbd3d72eb2c8c8f092d1a20e30569",
+  "snapshot_sha256": "bb26b564d1e3c4bec6fdd83d77602380fb89a6451d985cb7d58fec249a2131d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150029,
+  "runtimePercentile": 82.53970000000001,
+  "memoryPercentile": 55.55560000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:37:39.855691+00:00",
+  "submission_url": "https://leetcode.cn/problems/k-inverse-pairs-array/submissions/764150029/",
+  "runtimeDisplay": "236 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 81,
+  "totalTestCaseCnt": 81,
+  "timestamp": 1797493055,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 20,
+    "examples_sha256": "38c81b4d6f16d7b98237369fde482a3aa79ab9e5d8e51192bd0322f72c6da9f9"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bf6a6a862fdb0addd8150fecbe9e682d7c3cbd3d72eb2c8c8f092d1a20e30569",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150029"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/k-inverse-pairs-array/submissions/764150029/",
+    "testCases": 81,
+    "runtime": 82.53970000000001,
+    "memory": 55.55560000000003,
+    "runtimeDisplay": "236 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:37:39.855691+00:00"
+  }
+}

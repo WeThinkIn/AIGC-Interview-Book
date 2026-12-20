@@ -1,0 +1,21 @@
+{
+  "question_id": "1976",
+  "internal_id": "2090",
+  "slug": "number-of-ways-to-arrive-at-destination",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-arrive-at-destination/",
+  "language": "python3",
+  "source_sha256": "9989755c1be79336b67567ce641e0f099390a01764cfd62f3ff82388b6554b8b",
+  "snapshot_sha256": "bb19e5a2cb4a76c7dbf9e7bd1a343d20330f7738fcf41ea442c787b4824a5280",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cb5f9f68179d2538d5adbdfb6c7a6e4c4d614c7315261d41e9096ecda7dd5a7a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2163",
+  "internal_id": "2267",
+  "slug": "minimum-difference-in-sums-after-removal-of-elements",
+  "source_url": "https://leetcode.cn/problems/minimum-difference-in-sums-after-removal-of-elements/",
+  "language": "python3",
+  "source_sha256": "415fd1901790f7357d3e15c54927a62cde064d7cdc7e4883cf3e57ad423028c4",
+  "snapshot_sha256": "c95cda8ed0f0218020f52e18f9eb110d75cbbd0887d196f9f1cbef95d75bcf74",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "639c1e8d43800045419e0b83817eab6b90a327a8e131174e8b6f55272077f6ca"
+  }
+}

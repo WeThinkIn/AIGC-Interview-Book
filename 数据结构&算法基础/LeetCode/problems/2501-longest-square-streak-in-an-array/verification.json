@@ -1,0 +1,21 @@
+{
+  "question_id": "2501",
+  "internal_id": "2586",
+  "slug": "longest-square-streak-in-an-array",
+  "source_url": "https://leetcode.cn/problems/longest-square-streak-in-an-array/",
+  "language": "python3",
+  "source_sha256": "8a9250e29119124cb76ce9768bc6617a8d84828b297d08b438d479f1a8d0f5ce",
+  "snapshot_sha256": "b67ffe26eaba59c05054a40f47bd52d3b4e6835b75b76b00ba6c326b40222772",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fcd9686f4e22fbad68ad61c91e4b6900aa0213e73a06d71daf35992d43bdf514"
+  }
+}

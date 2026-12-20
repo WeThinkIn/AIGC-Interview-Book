@@ -1,0 +1,21 @@
+{
+  "question_id": "1928",
+  "internal_id": "2040",
+  "slug": "minimum-cost-to-reach-destination-in-time",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-reach-destination-in-time/",
+  "language": "python3",
+  "source_sha256": "9386f286a2a0981db338aac0e99de2ff42a4602b0f4dc9bb0762c9ef6d8e1fe6",
+  "snapshot_sha256": "2c26e4906be6b40115add2a6991ed2dcbdebbf169d63137bff8a0c4be6cb572f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f80148366dd950d811b3e24ee66fc43ce4d4181539a514f00d3f4fdb3fff3ff6"
+  }
+}

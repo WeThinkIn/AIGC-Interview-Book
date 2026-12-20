@@ -1,0 +1,21 @@
+{
+  "question_id": "2467",
+  "internal_id": "2564",
+  "slug": "most-profitable-path-in-a-tree",
+  "source_url": "https://leetcode.cn/problems/most-profitable-path-in-a-tree/",
+  "language": "python3",
+  "source_sha256": "da3a15a1ec940e758187ddf048e7398916d0bc1718d8178693203e0b0a7b1cad",
+  "snapshot_sha256": "12e4a085f6309ad1f8c629d0919e322a114de62312908f9695eba1fb5d23f866",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "02a75984b426cb325bc182391ecdf4511c76bb95b1723ba468adc29b9b6da6c9"
+  }
+}

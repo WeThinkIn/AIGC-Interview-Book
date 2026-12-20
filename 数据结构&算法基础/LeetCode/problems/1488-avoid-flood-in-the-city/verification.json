@@ -1,0 +1,21 @@
+{
+  "question_id": "1488",
+  "internal_id": "1612",
+  "slug": "avoid-flood-in-the-city",
+  "source_url": "https://leetcode.cn/problems/avoid-flood-in-the-city/",
+  "language": "python3",
+  "source_sha256": "bf7077a2abada0cdbac7787be118a9ac5acd8b8d994c8f2d814396502f59bb01",
+  "snapshot_sha256": "f150e769b600746faded2d17af4f13f8475846cc9f399213bb8dd97925a9dba0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "9ec54dd450f402bf53b5d7261a0f502bab10b56b25ce7b16cc349eaf71d5b668"
+  }
+}

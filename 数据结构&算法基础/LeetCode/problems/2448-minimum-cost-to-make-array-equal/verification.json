@@ -1,0 +1,21 @@
+{
+  "question_id": "2448",
+  "internal_id": "2538",
+  "slug": "minimum-cost-to-make-array-equal",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-make-array-equal/",
+  "language": "python3",
+  "source_sha256": "3534f4a40350320c32461931a15ac7572db9af3b706a03c94b306225944b5fef",
+  "snapshot_sha256": "6d038a9c1b0c7c40fc7a0d0d1624d16ac78156629f26155d1be03aba01c7cf14",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8433effd40c824ff7bf869ea5246b687e717e8f2b75669a321943d48c575f948"
+  }
+}

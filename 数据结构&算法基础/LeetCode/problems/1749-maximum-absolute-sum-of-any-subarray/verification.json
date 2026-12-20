@@ -1,0 +1,21 @@
+{
+  "question_id": "1749",
+  "internal_id": "1849",
+  "slug": "maximum-absolute-sum-of-any-subarray",
+  "source_url": "https://leetcode.cn/problems/maximum-absolute-sum-of-any-subarray/",
+  "language": "python3",
+  "source_sha256": "a712b93e6aacbfdb5ae28261fc9a171692e910db9277745c330cc795352da2a4",
+  "snapshot_sha256": "3101dcf0bfc8da6638681f9c9cdfd637772bb575b801671b2b814bafdcf8635d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "845b9673fbaa3f39a356952275cf9289d77d5df8ee56929101c385f45bbde0b8"
+  }
+}

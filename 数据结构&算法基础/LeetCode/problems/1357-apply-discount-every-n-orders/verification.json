@@ -1,0 +1,21 @@
+{
+  "question_id": "1357",
+  "internal_id": "1459",
+  "slug": "apply-discount-every-n-orders",
+  "source_url": "https://leetcode.cn/problems/apply-discount-every-n-orders/",
+  "language": "python3",
+  "source_sha256": "b0da9abc7c5eeca1fac5cbc846deb3611e696dfd25868dad49a50b13685c9ae3",
+  "snapshot_sha256": "af7992f984121638bec7613ffea8a74158cd6e7e997e3ec0776fe47fef9f2b76",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 84,
+    "examples_sha256": "68483039edd50d152be867f0a6380c6a05334f607d6d5c0a844a5c7e5cc51204"
+  }
+}

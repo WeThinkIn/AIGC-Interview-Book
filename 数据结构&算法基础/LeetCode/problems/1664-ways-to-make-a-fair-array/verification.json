@@ -1,0 +1,21 @@
+{
+  "question_id": "1664",
+  "internal_id": "1783",
+  "slug": "ways-to-make-a-fair-array",
+  "source_url": "https://leetcode.cn/problems/ways-to-make-a-fair-array/",
+  "language": "python3",
+  "source_sha256": "1d766d482f3843e38ae3df050ba04dfd3fbcaccbe7da3519bb4b8d76ecfbf394",
+  "snapshot_sha256": "bb126ffb20408e65bd4770da50b134d2a5ccc0356cb4104362e8eb3e23242c96",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "6a9a84818010cad54d5394513ff7cff96a6c959f9f9657e59fafcadbf1e9c462"
+  }
+}

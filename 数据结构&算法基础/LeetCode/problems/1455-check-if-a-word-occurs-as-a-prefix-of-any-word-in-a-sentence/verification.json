@@ -1,0 +1,21 @@
+{
+  "question_id": "1455",
+  "internal_id": "1566",
+  "slug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+  "source_url": "https://leetcode.cn/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/",
+  "language": "python3",
+  "source_sha256": "0c30816945c24f7a8289cde4fae4073c5286faea1716a40f590d7827f2d008d1",
+  "snapshot_sha256": "5f1cb8c52bf56291369da9550c368e312647d1d8c5f0c520db69f79f386fadb2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "7bd6779e5e7205fd6c6f180551b584f047ba880219c60341936d2b500372edb5"
+  }
+}

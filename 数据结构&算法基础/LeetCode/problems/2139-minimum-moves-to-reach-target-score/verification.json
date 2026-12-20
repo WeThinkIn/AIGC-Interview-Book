@@ -1,0 +1,21 @@
+{
+  "question_id": "2139",
+  "internal_id": "1303",
+  "slug": "minimum-moves-to-reach-target-score",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-reach-target-score/",
+  "language": "python3",
+  "source_sha256": "d8181a7c8cd16f57712a94c20edc9e493bf6d25a9c6b4c5c44eced5ae3fd0074",
+  "snapshot_sha256": "913acf06ee374afa31fea1e0ee5735d254c00dec50f3e0603166c0b9a9fa199b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e3552b852bd1857ea8f8b7140be896abda7c8516526d53e9d4489d8929e15165"
+  }
+}

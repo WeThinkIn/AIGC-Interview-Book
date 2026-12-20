@@ -1,0 +1,50 @@
+{
+  "question_id": "410",
+  "internal_id": "410",
+  "slug": "split-array-largest-sum",
+  "source_url": "https://leetcode.cn/problems/split-array-largest-sum/",
+  "language": "python3",
+  "source_sha256": "ca6caa4e76ac2d3e6c9d43393704806ba6c5b905913506803a927868df5b4e08",
+  "snapshot_sha256": "55b96c8bf1f3988e783fbf08a38282a93061c89b56cec4876a0fe803bb135044",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048357,
+  "runtimePercentile": 81.57390000000001,
+  "memoryPercentile": 89.2514,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:41:33.823615+00:00",
+  "submission_url": "https://leetcode.cn/problems/split-array-largest-sum/submissions/764048357/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 35,
+  "totalTestCaseCnt": 35,
+  "timestamp": 1797410492,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "21d24eaeb5702399e8c8832bf139eb4ef235837bae5b72a8e0c12edf63f1843f"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ca6caa4e76ac2d3e6c9d43393704806ba6c5b905913506803a927868df5b4e08",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048357"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/split-array-largest-sum/submissions/764048357/",
+    "testCases": 35,
+    "runtime": 81.57390000000001,
+    "memory": 89.2514,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:41:33.823615+00:00"
+  }
+}

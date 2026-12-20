@@ -1,0 +1,21 @@
+{
+  "question_id": "1702",
+  "internal_id": "1804",
+  "slug": "maximum-binary-string-after-change",
+  "source_url": "https://leetcode.cn/problems/maximum-binary-string-after-change/",
+  "language": "python3",
+  "source_sha256": "aa448063959af9933f6d3aab928ad0791462e176ebf8d3f1afdc4373b8aebc24",
+  "snapshot_sha256": "0b25dae934c4f9cae071b7ac6719801ec00ddb51321d945fa2c7b4ecc6772fef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "56bde94f6b94e58916625059ea473f1d2a03d9bd326257d452d6f9fcce48253b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1042",
+  "internal_id": "1120",
+  "slug": "flower-planting-with-no-adjacent",
+  "source_url": "https://leetcode.cn/problems/flower-planting-with-no-adjacent/",
+  "language": "python3",
+  "source_sha256": "e5e67ded6601f6b6013bfc85a041346b8cd2a9968c5d356bc0d78f5b77e316fe",
+  "snapshot_sha256": "596bf1d9d887365bfeaf35738a828114b559745b2e0948ff95cd7cbe52a4edbb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e9eb69345c92fb59e155f9b850b6b0c4ab7ae3a00270ca8aef74c1009a09218e"
+  }
+}

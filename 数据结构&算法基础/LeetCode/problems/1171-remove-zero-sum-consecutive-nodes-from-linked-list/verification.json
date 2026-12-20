@@ -1,0 +1,21 @@
+{
+  "question_id": "1171",
+  "internal_id": "1267",
+  "slug": "remove-zero-sum-consecutive-nodes-from-linked-list",
+  "source_url": "https://leetcode.cn/problems/remove-zero-sum-consecutive-nodes-from-linked-list/",
+  "language": "python3",
+  "source_sha256": "250403f432214f0c3c1676c86b83ce556aa0d5e0dbfd2c8d2016c68ebe77fcc8",
+  "snapshot_sha256": "65a862edceac7c0ef81d4bdeca1bee442159ec54ae48b965b24a4daf2ed6f896",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "2bd1787f5025399ac79f91bdb3e8b10058904011e466ae5c27a6efd42a3a247f"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1313",
+  "internal_id": "1241",
+  "slug": "decompress-run-length-encoded-list",
+  "source_url": "https://leetcode.cn/problems/decompress-run-length-encoded-list/",
+  "language": "python3",
+  "source_sha256": "cc628244d343db41d5ae6a6098ca5e87fc77a466fde88978b3d8b72dfe718104",
+  "snapshot_sha256": "8902af51d5d5a0af07e227a84ad3d9e3b853ebef7914b33889f5ccc9a22901d5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "7beca1d4a90bd50f1daaad772148eedb998bdcb6468340c2197f85bf2b6299fd"
+  }
+}

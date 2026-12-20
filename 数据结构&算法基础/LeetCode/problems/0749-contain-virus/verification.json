@@ -1,0 +1,50 @@
+{
+  "question_id": "749",
+  "internal_id": "750",
+  "slug": "contain-virus",
+  "source_url": "https://leetcode.cn/problems/contain-virus/",
+  "language": "python3",
+  "source_sha256": "cd72352683e9b054761ac93a8db04e6071d29fd389b477b06317f4d8cfe6146d",
+  "snapshot_sha256": "04d6a3d03457d66b6b6bdda39261b33dbe07723a28bb122a8aaf2899c8ea5f4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156608,
+  "runtimePercentile": 48.780600000000035,
+  "memoryPercentile": 39.02500000000007,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:16:50.252353+00:00",
+  "submission_url": "https://leetcode.cn/problems/contain-virus/submissions/764156608/",
+  "runtimeDisplay": "28 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 32,
+  "totalTestCaseCnt": 32,
+  "timestamp": 1797495406,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "e0093bd93d4c654e4adcd1ba59b73bd87f58df042f6057543ad4734f18e67f25"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "cd72352683e9b054761ac93a8db04e6071d29fd389b477b06317f4d8cfe6146d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156608"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/contain-virus/submissions/764156608/",
+    "testCases": 32,
+    "runtime": 48.780600000000035,
+    "memory": 39.02500000000007,
+    "runtimeDisplay": "28 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:16:50.252353+00:00"
+  }
+}

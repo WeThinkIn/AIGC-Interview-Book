@@ -1,0 +1,50 @@
+{
+  "question_id": "611",
+  "internal_id": "611",
+  "slug": "valid-triangle-number",
+  "source_url": "https://leetcode.cn/problems/valid-triangle-number/",
+  "language": "python3",
+  "source_sha256": "e855434aa6dc655c6f494eaf7ae04e2060b6a23eb32bc1b97d18a6c05db983ef",
+  "snapshot_sha256": "8cdd5e088c156845fa052c088af5642cf09659e3fc76da970c6b1665f005647d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149507,
+  "runtimePercentile": 80.62439999999992,
+  "memoryPercentile": 40.77169999999986,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:34:53.214925+00:00",
+  "submission_url": "https://leetcode.cn/problems/valid-triangle-number/submissions/764149507/",
+  "runtimeDisplay": "430 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 241,
+  "totalTestCaseCnt": 241,
+  "timestamp": 1797492889,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "c40c02f25a153e665f213795e2b656586dd60ff6d08d320dc8109cdd5daafe5c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e855434aa6dc655c6f494eaf7ae04e2060b6a23eb32bc1b97d18a6c05db983ef",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149507"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/valid-triangle-number/submissions/764149507/",
+    "testCases": 241,
+    "runtime": 80.62439999999992,
+    "memory": 40.77169999999986,
+    "runtimeDisplay": "430 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:34:53.214925+00:00"
+  }
+}

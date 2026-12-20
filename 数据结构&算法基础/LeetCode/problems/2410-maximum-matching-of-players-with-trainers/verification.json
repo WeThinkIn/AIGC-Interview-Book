@@ -1,0 +1,21 @@
+{
+  "question_id": "2410",
+  "internal_id": "2497",
+  "slug": "maximum-matching-of-players-with-trainers",
+  "source_url": "https://leetcode.cn/problems/maximum-matching-of-players-with-trainers/",
+  "language": "python3",
+  "source_sha256": "0bf94b1d66c625b8f75a78bd936f7928688d31ea5e038bae5a8eca35138bb71f",
+  "snapshot_sha256": "82891812949c3c0a31b92d227b5b7a87d6f64180b9a0a30dd10ce7a9286f7a24",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "48616c29420870d50f1306f8569bba46cfea7b7791d4c9e4ab118df74e53e1fd"
+  }
+}

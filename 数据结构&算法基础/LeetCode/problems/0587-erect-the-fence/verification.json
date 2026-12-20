@@ -1,0 +1,50 @@
+{
+  "question_id": "587",
+  "internal_id": "587",
+  "slug": "erect-the-fence",
+  "source_url": "https://leetcode.cn/problems/erect-the-fence/",
+  "language": "python3",
+  "source_sha256": "4a4e27e8d6aa9e18a974e355ca33b3aa764aac60611abe56195f190c923897e2",
+  "snapshot_sha256": "491a88baecae9c69aec9d01b09e98d5a0e177563e299593584694a5e19c8279c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148629,
+  "runtimePercentile": 92.10520000000001,
+  "memoryPercentile": 94.73680000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:29:42.615826+00:00",
+  "submission_url": "https://leetcode.cn/problems/erect-the-fence/submissions/764148629/",
+  "runtimeDisplay": "27 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 88,
+  "totalTestCaseCnt": 88,
+  "timestamp": 1797492578,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 46,
+    "examples_sha256": "30d9e427b0daff5bba91c2c417385d7b18e6d54a900bab29f825d47e9fa909a5"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4a4e27e8d6aa9e18a974e355ca33b3aa764aac60611abe56195f190c923897e2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148629"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/erect-the-fence/submissions/764148629/",
+    "testCases": 88,
+    "runtime": 92.10520000000001,
+    "memory": 94.73680000000002,
+    "runtimeDisplay": "27 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:29:42.615826+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "858",
+  "internal_id": "888",
+  "slug": "mirror-reflection",
+  "source_url": "https://leetcode.cn/problems/mirror-reflection/",
+  "language": "python3",
+  "source_sha256": "c3184132aef0b07050f5aef65c8f0e3548aef2d44f357e5c34dab4aa60a20522",
+  "snapshot_sha256": "7354d3a1555dc2fdacd385585bf4a73b3bfd776e056408d7277742a56d104a33",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c1b1530a9569c5129b2383fb524bd9fba6b134e1954ab595b65dfc9e1aef2cdc"
+  }
+}

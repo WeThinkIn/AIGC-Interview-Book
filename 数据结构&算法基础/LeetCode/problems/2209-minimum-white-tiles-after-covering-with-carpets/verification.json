@@ -1,0 +1,21 @@
+{
+  "question_id": "2209",
+  "internal_id": "2311",
+  "slug": "minimum-white-tiles-after-covering-with-carpets",
+  "source_url": "https://leetcode.cn/problems/minimum-white-tiles-after-covering-with-carpets/",
+  "language": "python3",
+  "source_sha256": "f12eafd72b53ba09bda656c2d79e0cf761cd49240868850325a366c91b0d6dc2",
+  "snapshot_sha256": "a7d0a5460592fa1ed65825fcfc09d1cc6db5ba4136e622e803bf2ad125c25798",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "87d3cbdc44e2f54d6d060dde58dd7a7fd3dc9798967239b9bdf116f36c87601f"
+  }
+}

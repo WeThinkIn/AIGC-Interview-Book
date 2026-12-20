@@ -1,0 +1,21 @@
+{
+  "question_id": "3273",
+  "internal_id": "3531",
+  "slug": "minimum-amount-of-damage-dealt-to-bob",
+  "source_url": "https://leetcode.cn/problems/minimum-amount-of-damage-dealt-to-bob/",
+  "language": "python3",
+  "source_sha256": "169a187e71144d7502eba768f4d6813610e83f02efc67d3c28fa90f55eade2e7",
+  "snapshot_sha256": "5dec215fa3245856a46093c26ba792c11fcd2100e2d3dd889940d4a5031c0a00",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 62,
+    "examples_sha256": "03eb981f6a90c011fc7e736b9f3c0934d04eba50b7d9a4b5cba862f9222e6df2"
+  }
+}

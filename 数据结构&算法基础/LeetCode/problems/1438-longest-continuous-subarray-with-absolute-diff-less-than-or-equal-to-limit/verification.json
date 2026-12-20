@@ -1,0 +1,21 @@
+{
+  "question_id": "1438",
+  "internal_id": "1549",
+  "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+  "source_url": "https://leetcode.cn/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+  "language": "python3",
+  "source_sha256": "1eaa8c74e90db907bcac6b02d515fac7d9d9bbdf48b329ad3fb39e2bec5def52",
+  "snapshot_sha256": "14cc0b9e8bc77146533a43d534880ba9d9157a08dab9b251c17d76e870a27fa9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "d521b9323e507538bf6aa22ca3ddba989faa4bbebdecbd86a2e32f6f11b9dd85"
+  }
+}

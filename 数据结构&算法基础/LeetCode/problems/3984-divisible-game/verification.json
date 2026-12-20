@@ -1,0 +1,21 @@
+{
+  "question_id": "3984",
+  "internal_id": "4188",
+  "slug": "divisible-game",
+  "source_url": "https://leetcode.cn/problems/divisible-game/",
+  "language": "python3",
+  "source_sha256": "769749d32d319196a06d60b295c3b1e2668e42884dc97816a45f2951ad4aeaca",
+  "snapshot_sha256": "19a74bf0f9fef2673bcd9411fca836290f9a3fb44abfcab9e3d42bb6cf543730",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 150,
+    "examples_sha256": "93f1c986aec0b303e5a449850cede57cfea0c93b79fcecace8efa312c79c79d4"
+  }
+}

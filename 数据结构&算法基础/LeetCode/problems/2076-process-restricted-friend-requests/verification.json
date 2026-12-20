@@ -1,0 +1,21 @@
+{
+  "question_id": "2076",
+  "internal_id": "2198",
+  "slug": "process-restricted-friend-requests",
+  "source_url": "https://leetcode.cn/problems/process-restricted-friend-requests/",
+  "language": "python3",
+  "source_sha256": "ad61f7999bf9f17b8d8816596ffd4d4e0e2d26a73c7a315d402fc1ef390979f0",
+  "snapshot_sha256": "ca5845a54a4708ab06971f16dff4149a3b6676b7c8375b3d5291321adb503546",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ab0f34d498b61d287b9343a8256dc0b71a9bd65b0351fd159decc1d240d38586"
+  }
+}

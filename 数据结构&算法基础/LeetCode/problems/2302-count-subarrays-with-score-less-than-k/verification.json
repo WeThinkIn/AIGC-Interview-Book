@@ -1,0 +1,21 @@
+{
+  "question_id": "2302",
+  "internal_id": "2394",
+  "slug": "count-subarrays-with-score-less-than-k",
+  "source_url": "https://leetcode.cn/problems/count-subarrays-with-score-less-than-k/",
+  "language": "python3",
+  "source_sha256": "1279de47a738141408a28e654b4f244235148d81de7f2a5019273e6b34d923b3",
+  "snapshot_sha256": "08f2f2dfc1223aefd6deed5c7c2cde72e6475a56fca8b1647991335b0b703d71",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "834d322a98f9f97a18d7550b7d4e660c7a5208ea73ca560a07d62853bc3fa509"
+  }
+}

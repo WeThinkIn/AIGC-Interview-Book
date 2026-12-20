@@ -1,0 +1,21 @@
+{
+  "question_id": "2106",
+  "internal_id": "2229",
+  "slug": "maximum-fruits-harvested-after-at-most-k-steps",
+  "source_url": "https://leetcode.cn/problems/maximum-fruits-harvested-after-at-most-k-steps/",
+  "language": "python3",
+  "source_sha256": "7321ab26378eeebc113d352edf16cb1cb4e0aab37943ba3681341f3b99ca2dc6",
+  "snapshot_sha256": "be5c1801c410aa1956ca80b683bcaf16364910d1378108edd65e45883dd65a73",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "60f48b83ee2df200947a4046be092f7bbfea4a2f0fdd918c00feef6543bc9eff"
+  }
+}

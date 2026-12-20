@@ -1,0 +1,21 @@
+{
+  "question_id": "2108",
+  "internal_id": "2231",
+  "slug": "find-first-palindromic-string-in-the-array",
+  "source_url": "https://leetcode.cn/problems/find-first-palindromic-string-in-the-array/",
+  "language": "python3",
+  "source_sha256": "139bf5ae12db1dfe4b655f7e33c60e75b3caf8fec7667ef2bce9e9df0bdd3a65",
+  "snapshot_sha256": "928237f63f1e01a854e7740c778206a70395057372e1dc31741fb00be0a62a60",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7dcb0b40d3ef436bb8eb089834b0b388c637f37f6d3ed85c1a19295499305e76"
+  }
+}

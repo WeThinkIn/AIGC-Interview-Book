@@ -1,0 +1,21 @@
+{
+  "question_id": "2540",
+  "internal_id": "2634",
+  "slug": "minimum-common-value",
+  "source_url": "https://leetcode.cn/problems/minimum-common-value/",
+  "language": "python3",
+  "source_sha256": "522960ad87f8a011411d4f4b09038a42fe9280733a112f3e30b3debc7bef3d35",
+  "snapshot_sha256": "d168c4549f53512ad1ffe727bef1413f01ea8155cbc15acf537b094c745c639d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b070abd11c24bc935d2f42873acd7b7001bf2e975fe5efbf505257eb821b7b1d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "957",
+  "internal_id": "994",
+  "slug": "prison-cells-after-n-days",
+  "source_url": "https://leetcode.cn/problems/prison-cells-after-n-days/",
+  "language": "python3",
+  "source_sha256": "e2ad55a1fb9946615324a10f1871c1e31826c21a75ecf6bc8f9f39a1ef613724",
+  "snapshot_sha256": "7d2ef0e5cfd9d0bdf8a85934c6cd1ab60d4342ab417473f4eca04d7194efefc8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "e26c9b343d17171903f80a718d3726193aebdd0b092a8a2c7ba90fbdbd9a6760"
+  }
+}

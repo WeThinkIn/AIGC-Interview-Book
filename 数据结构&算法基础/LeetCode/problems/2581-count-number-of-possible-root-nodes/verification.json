@@ -1,0 +1,21 @@
+{
+  "question_id": "2581",
+  "internal_id": "2652",
+  "slug": "count-number-of-possible-root-nodes",
+  "source_url": "https://leetcode.cn/problems/count-number-of-possible-root-nodes/",
+  "language": "python3",
+  "source_sha256": "b0f8f691c9e677feb11e217ada46bd3d8f1299338030fa10058d45fe5fe668fb",
+  "snapshot_sha256": "1087eeac54402c99008052e3325d122f85cd4216ebf96c7c65988cfaf8c482f7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6deb2f8877b142fa859060d8bc43e31f07ebabb3b4534b43c59b3c0479d2a41f"
+  }
+}

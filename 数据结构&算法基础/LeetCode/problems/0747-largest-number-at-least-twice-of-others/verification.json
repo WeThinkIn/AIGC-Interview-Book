@@ -1,0 +1,50 @@
+{
+  "question_id": "747",
+  "internal_id": "748",
+  "slug": "largest-number-at-least-twice-of-others",
+  "source_url": "https://leetcode.cn/problems/largest-number-at-least-twice-of-others/",
+  "language": "python3",
+  "source_sha256": "75a20c0ddaf8032991cbca5e00076e78858538679c36c767fd1a0726905e526b",
+  "snapshot_sha256": "def7b31bc3bc470b69789ade3d8879a2b140baf0d519fc8f405bd28109a8e4a9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156485,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 79.59189999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:16:01.020707+00:00",
+  "submission_url": "https://leetcode.cn/problems/largest-number-at-least-twice-of-others/submissions/764156485/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 231,
+  "totalTestCaseCnt": 231,
+  "timestamp": 1797495356,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "8b81fceb3e556a32952cc3e3db7ab10c4021447880a163bffda2a70cf22c5e74"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "75a20c0ddaf8032991cbca5e00076e78858538679c36c767fd1a0726905e526b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156485"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/largest-number-at-least-twice-of-others/submissions/764156485/",
+    "testCases": 231,
+    "runtime": 100.0,
+    "memory": 79.59189999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:16:01.020707+00:00"
+  }
+}

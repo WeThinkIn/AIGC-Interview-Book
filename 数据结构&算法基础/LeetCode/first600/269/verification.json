@@ -1,0 +1,62 @@
+{
+  "number": 269,
+  "title": "火星词典",
+  "slug": "alien-dictionary",
+  "url": "https://leetcode.cn/problems/alien-dictionary/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "269",
+      "internal_id": "269",
+      "slug": "alien-dictionary",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/alien-dictionary/",
+      "file": "solution.py",
+      "source_sha256": "51f780124e5a8868e2a65342d680009b70cbbbeb96fab7b657374aeaeab8d4d2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "269",
+      "internal_id": "269",
+      "slug": "alien-dictionary",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/alien-dictionary/",
+      "file": "solution.cpp",
+      "source_sha256": "2281647629384c422a2ebbe18a605f6fff5dc1ead3ae597c2503cef35a593c8a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only",
+      "cases_sha256": "db89829ecb6731d758c7ef3e4436324d055555f51afe1a2ddf2bd0d035c4d1dd"
+    },
+    {
+      "question_id": "269",
+      "internal_id": "269",
+      "slug": "alien-dictionary",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/alien-dictionary/",
+      "file": "Solution.java",
+      "source_sha256": "9a5b3ace5508df5cf737dfe946dc18d038bbc0e777922558e1534a707b344842",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only",
+      "cases_sha256": "db89829ecb6731d758c7ef3e4436324d055555f51afe1a2ddf2bd0d035c4d1dd"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0269.Alien%20Dictionary/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

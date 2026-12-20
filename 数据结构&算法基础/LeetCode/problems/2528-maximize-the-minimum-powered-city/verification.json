@@ -1,0 +1,21 @@
+{
+  "question_id": "2528",
+  "internal_id": "2618",
+  "slug": "maximize-the-minimum-powered-city",
+  "source_url": "https://leetcode.cn/problems/maximize-the-minimum-powered-city/",
+  "language": "python3",
+  "source_sha256": "194d709e0ab1e9c1a4eb31b49c8dd1b0bb4c42a793ba956cd073f275dbb1d555",
+  "snapshot_sha256": "73c403e9afad75ab6e147f4691a9380669884505a9122450587801eddb64234f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a8b541cf2f1cf041be111057487cc400e1bc2ff688e99220d9aba2667ad7dc66"
+  }
+}

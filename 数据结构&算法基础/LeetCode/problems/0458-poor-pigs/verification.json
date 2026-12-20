@@ -1,0 +1,50 @@
+{
+  "question_id": "458",
+  "internal_id": "458",
+  "slug": "poor-pigs",
+  "source_url": "https://leetcode.cn/problems/poor-pigs/",
+  "language": "python3",
+  "source_sha256": "13ad57ab2f4b3d84db52722d5776edc988ae8c98e09d0cd8c4b8afd78785228a",
+  "snapshot_sha256": "ae8e27c1cbef12c1c672a1ba0845cfccb1ab9da88008e4f24f10b59376447c1d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050529,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 76.84230000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:54:21.640007+00:00",
+  "submission_url": "https://leetcode.cn/problems/poor-pigs/submissions/764050529/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 26,
+  "totalTestCaseCnt": 26,
+  "timestamp": 1797411259,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "375fd32faa7d66461656868b0269e32983c90b661e18a12cf7de6f4c4bf3b343"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "13ad57ab2f4b3d84db52722d5776edc988ae8c98e09d0cd8c4b8afd78785228a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050529"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/poor-pigs/submissions/764050529/",
+    "testCases": 26,
+    "runtime": 100.0,
+    "memory": 76.84230000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:54:21.640007+00:00"
+  }
+}

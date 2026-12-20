@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 20",
+  "internal_id": "1000133",
+  "slug": "meChtZ",
+  "source_url": "https://leetcode.cn/problems/meChtZ/",
+  "language": "python3",
+  "source_sha256": "5e7fee25709dbb0b6a4116cbef53715c666028cbbdea61e76ed79b906ddbcffe",
+  "snapshot_sha256": "e6e79da2055d993c0ccda6b6c899f1d18282fa970ee330264ae61f61c50328a1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "7d6303c838e7cc4662158048230f5bbbf192d23c834f923915553340c04a32ce"
+  }
+}

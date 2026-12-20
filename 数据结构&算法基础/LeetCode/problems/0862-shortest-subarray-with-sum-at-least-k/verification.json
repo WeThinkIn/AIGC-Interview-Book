@@ -1,0 +1,21 @@
+{
+  "question_id": "862",
+  "internal_id": "892",
+  "slug": "shortest-subarray-with-sum-at-least-k",
+  "source_url": "https://leetcode.cn/problems/shortest-subarray-with-sum-at-least-k/",
+  "language": "python3",
+  "source_sha256": "ca2190d8d154f316ae4871b18f4c55f22ba47b8055e0b114935dc811c0c270cc",
+  "snapshot_sha256": "f79d5d4ea8b472209ed8d34b8405d9bf58873e92b68727503fcd916bd4cb8bf3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3f60c67a22bbddd4902d5c08e17272b2153e5e8fcc1b034373ba20722c9a40a5"
+  }
+}

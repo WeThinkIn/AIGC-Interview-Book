@@ -1,0 +1,21 @@
+{
+  "question_id": "4141",
+  "internal_id": "4425",
+  "slug": "longest-subsequence-with-prime-differences-ii",
+  "source_url": "https://leetcode.cn/problems/longest-subsequence-with-prime-differences-ii/",
+  "language": "python3",
+  "source_sha256": "e1f30e80ce4c74e08583a1b0bbbd2e8b9cf996c458e7abc4a923ac28b950d358",
+  "snapshot_sha256": "a9b6bb71c638add4e4f534390c903cf4223aba85380c21c4ea260dc6c27755ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 212,
+    "examples_sha256": "ae4c0329132f26f20761487ff6a165fe7aa3d6023e7023e149607497c72a18aa"
+  }
+}

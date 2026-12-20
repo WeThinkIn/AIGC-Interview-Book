@@ -1,0 +1,50 @@
+{
+  "question_id": "698",
+  "internal_id": "698",
+  "slug": "partition-to-k-equal-sum-subsets",
+  "source_url": "https://leetcode.cn/problems/partition-to-k-equal-sum-subsets/",
+  "language": "python3",
+  "source_sha256": "6be1007332aee03f04c7a37f47a881087a0d4bab308274c0fd00eb8cceaf9634",
+  "snapshot_sha256": "e756aad02885a35a445c103f50574f0cc4f451e129c8967cdcfc720a06804d6a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153923,
+  "runtimePercentile": 55.112100000000005,
+  "memoryPercentile": 20.19660000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:00:30.115584+00:00",
+  "submission_url": "https://leetcode.cn/problems/partition-to-k-equal-sum-subsets/submissions/764153923/",
+  "runtimeDisplay": "22 ms",
+  "memoryDisplay": "21.6 MB",
+  "passedTestCaseCnt": 164,
+  "totalTestCaseCnt": 164,
+  "timestamp": 1797494424,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "602046710a7262de46f4abe648af5c55566ddad2d0d2fc250a2585e1d6cfc41c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6be1007332aee03f04c7a37f47a881087a0d4bab308274c0fd00eb8cceaf9634",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153923"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/partition-to-k-equal-sum-subsets/submissions/764153923/",
+    "testCases": 164,
+    "runtime": 55.112100000000005,
+    "memory": 20.19660000000003,
+    "runtimeDisplay": "22 ms",
+    "memoryDisplay": "21.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:00:30.115584+00:00"
+  }
+}

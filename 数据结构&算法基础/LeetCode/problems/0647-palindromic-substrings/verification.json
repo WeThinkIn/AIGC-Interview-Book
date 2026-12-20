@@ -1,0 +1,50 @@
+{
+  "question_id": "647",
+  "internal_id": "647",
+  "slug": "palindromic-substrings",
+  "source_url": "https://leetcode.cn/problems/palindromic-substrings/",
+  "language": "python3",
+  "source_sha256": "97b2ec0d1a21b29549703d7844f76693293a46a909c0ef890458ef828ba2f6e8",
+  "snapshot_sha256": "22b8b94d9f81b8008bb96f777795b84efa110cb045c36e33f875a07af1fb92ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150917,
+  "runtimePercentile": 98.34909999999999,
+  "memoryPercentile": 56.3687,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:42:48.783545+00:00",
+  "submission_url": "https://leetcode.cn/problems/palindromic-substrings/submissions/764150917/",
+  "runtimeDisplay": "5 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 132,
+  "totalTestCaseCnt": 132,
+  "timestamp": 1797493365,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 1022,
+    "examples_sha256": "f6a23eb850e70036958cf3398be075ea2935a0d1d3780c9272282cbee89cec14"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "97b2ec0d1a21b29549703d7844f76693293a46a909c0ef890458ef828ba2f6e8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150917"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/palindromic-substrings/submissions/764150917/",
+    "testCases": 132,
+    "runtime": 98.34909999999999,
+    "memory": 56.3687,
+    "runtimeDisplay": "5 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:42:48.783545+00:00"
+  }
+}

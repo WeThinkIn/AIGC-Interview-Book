@@ -1,0 +1,21 @@
+{
+  "question_id": "1583",
+  "internal_id": "1705",
+  "slug": "count-unhappy-friends",
+  "source_url": "https://leetcode.cn/problems/count-unhappy-friends/",
+  "language": "python3",
+  "source_sha256": "848021862cc870f3b6c28b6299ace9b3d73157e6ddcd695b44d90b395fda8a30",
+  "snapshot_sha256": "379b2832b165117588e5b72cc87a173bb23812ad940ff63785281f29e27889d3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8265ae62d39bbd952ae787d0cf0b2bbc8093c63a2f5adc4df1e53f959b3866ad"
+  }
+}

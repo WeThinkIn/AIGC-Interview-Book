@@ -1,0 +1,21 @@
+{
+  "question_id": "2149",
+  "internal_id": "2271",
+  "slug": "rearrange-array-elements-by-sign",
+  "source_url": "https://leetcode.cn/problems/rearrange-array-elements-by-sign/",
+  "language": "python3",
+  "source_sha256": "914643903ee4a17a70cf7da002cf78b5d60655768c6699efc7b1ea8cc94953db",
+  "snapshot_sha256": "68a1889aaaae2accb636f072307e1cae22bde5c18cc63e750f2718f02a30bc17",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c80d8f35957a660c58d83415ae0e3c26f41997e9cefda29d3295f04e0c6a9834"
+  }
+}

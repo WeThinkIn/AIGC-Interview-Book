@@ -1,0 +1,21 @@
+{
+  "question_id": "4135",
+  "internal_id": "4473",
+  "slug": "minimum-steps-to-target-cell",
+  "source_url": "https://leetcode.cn/problems/minimum-steps-to-target-cell/",
+  "language": "python3",
+  "source_sha256": "3ea0a095dd1e87d9ed0ca6840186f792041a9b3bb2c7a7739ac7e050778b0389",
+  "snapshot_sha256": "26c8fd6d441d10ff6ef7e4190fb90e459693f6e4030b14ecb3c39e492ba2e935",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 400,
+    "examples_sha256": "929970794e42052bc577880173306f6a5f24255a78cb4471bcbba547039c7778"
+  }
+}

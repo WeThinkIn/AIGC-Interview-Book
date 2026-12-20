@@ -1,0 +1,21 @@
+{
+  "question_id": "1567",
+  "internal_id": "1690",
+  "slug": "maximum-length-of-subarray-with-positive-product",
+  "source_url": "https://leetcode.cn/problems/maximum-length-of-subarray-with-positive-product/",
+  "language": "python3",
+  "source_sha256": "891616211673a3184fb2e70a91c1f48ae7396db83e588d88c1ed46090bb889c8",
+  "snapshot_sha256": "91d01d85c1f428d76dc32021626a9f933490d617c501299e3f1df99f07c8804e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d5c6561640029ef478e0408c07ce2f9a64a90a2d662d4d85fd298410b69aa10a"
+  }
+}

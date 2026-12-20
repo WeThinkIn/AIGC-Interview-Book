@@ -1,0 +1,21 @@
+{
+  "question_id": "1278",
+  "internal_id": "1403",
+  "slug": "palindrome-partitioning-iii",
+  "source_url": "https://leetcode.cn/problems/palindrome-partitioning-iii/",
+  "language": "python3",
+  "source_sha256": "86e3705d9c92846ee45f63bcaec2904fa051f1e25fd0f554f52dd6f1683b6c32",
+  "snapshot_sha256": "0312278ff5191cb01829e34c05c568c782a3d60ec4db974a1a278ecfe42f4a2d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "4ebfdb5350f02b8d236a57cf942d12bef0c4d8f4bcebf193730e8249f41386ed"
+  }
+}

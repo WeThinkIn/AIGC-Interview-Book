@@ -1,0 +1,21 @@
+{
+  "question_id": "775",
+  "internal_id": "790",
+  "slug": "global-and-local-inversions",
+  "source_url": "https://leetcode.cn/problems/global-and-local-inversions/",
+  "language": "python3",
+  "source_sha256": "9a1e5ccd41334fff292f37bceda979d8fbf09cb2d2ab26459906bd4cc8d07849",
+  "snapshot_sha256": "683ec6a09bb9870b3f90d6aca74604d7de420664bdcf877a21bdd2ad1f6c6f1b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "ee0ad7ba025e6785def5a0c9f5b636f76fa5e82ed724c3bffe53129523b9bc7b"
+  }
+}

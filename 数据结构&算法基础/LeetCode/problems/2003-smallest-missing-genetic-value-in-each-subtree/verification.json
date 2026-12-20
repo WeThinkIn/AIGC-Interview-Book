@@ -1,0 +1,21 @@
+{
+  "question_id": "2003",
+  "internal_id": "2131",
+  "slug": "smallest-missing-genetic-value-in-each-subtree",
+  "source_url": "https://leetcode.cn/problems/smallest-missing-genetic-value-in-each-subtree/",
+  "language": "python3",
+  "source_sha256": "b34744bc7b557c426e925b8acf6b6f37301080c2958aa729a07321283fa9c7ad",
+  "snapshot_sha256": "ae98e141f38c5580353ec0242bc760669b9fb99c9d1444ec4f4c437714c0c8b3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1fefb350e35afc8e4fdf11858c6f7066e606e3d394bcdf28fc8ba7c661739e4d"
+  }
+}

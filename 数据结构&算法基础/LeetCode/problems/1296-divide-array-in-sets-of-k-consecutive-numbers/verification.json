@@ -1,0 +1,21 @@
+{
+  "question_id": "1296",
+  "internal_id": "1422",
+  "slug": "divide-array-in-sets-of-k-consecutive-numbers",
+  "source_url": "https://leetcode.cn/problems/divide-array-in-sets-of-k-consecutive-numbers/",
+  "language": "python3",
+  "source_sha256": "6981acb243774a076c38327b374de549a7ba1cd2c7bc4b4b9da663c51dff9beb",
+  "snapshot_sha256": "e0c5a2b4dd76bfd7d64071b5484b32dfcf31ecbc8624babc41c163ca9c643523",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 43,
+    "examples_sha256": "ba3a2eb1154ba0e303369089bdbb589e50c8b4f741953167db92679eacf089cd"
+  }
+}

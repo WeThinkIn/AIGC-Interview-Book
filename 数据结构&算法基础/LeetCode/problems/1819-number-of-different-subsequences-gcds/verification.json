@@ -1,0 +1,21 @@
+{
+  "question_id": "1819",
+  "internal_id": "1947",
+  "slug": "number-of-different-subsequences-gcds",
+  "source_url": "https://leetcode.cn/problems/number-of-different-subsequences-gcds/",
+  "language": "python3",
+  "source_sha256": "1dea41c4304b9dff666c1fc8d6b9cc2389a8cea44e6b9c033051d568eba38889",
+  "snapshot_sha256": "1c9c4d5e444f41d49ad04f939b6e3de3145509e9520b87cf09f16ba82ab40696",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "465f1840493ce526ef6e37af2f7b470a4318f755a5e72377dac0c7eb625760a9"
+  }
+}

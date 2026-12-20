@@ -1,0 +1,21 @@
+{
+  "question_id": "818",
+  "internal_id": "836",
+  "slug": "race-car",
+  "source_url": "https://leetcode.cn/problems/race-car/",
+  "language": "python3",
+  "source_sha256": "9686cf580bd05690e01711a6e30aa6f9047c86f4b6b1934e9a5d46cb60576bf7",
+  "snapshot_sha256": "618a71c2c4b67b0b4cbbaa7677966591b5635e0898758433fe7bcc6c1f45859e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 200,
+    "examples_sha256": "0ad1aaf779d2485b7a66b17aeeed141eb81d3cb08535a8acd005da9cbe644f24"
+  }
+}

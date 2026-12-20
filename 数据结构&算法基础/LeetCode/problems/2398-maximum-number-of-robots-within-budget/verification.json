@@ -1,0 +1,21 @@
+{
+  "question_id": "2398",
+  "internal_id": "2449",
+  "slug": "maximum-number-of-robots-within-budget",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-robots-within-budget/",
+  "language": "python3",
+  "source_sha256": "47f45a44e55eecd5c80148284031098c7aae0ec1eaa1f585c402e017a0d600b9",
+  "snapshot_sha256": "ad4a6117dac1e3a43fed6d08be11a1a19b134b35f3be9086ead0a6da4b6fad53",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a2d7a1c64b65c1bbc5ab4270c0b4c0060ffc94515a590d129e5701dbb0265a09"
+  }
+}

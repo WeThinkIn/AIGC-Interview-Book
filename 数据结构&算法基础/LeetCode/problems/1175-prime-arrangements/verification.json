@@ -1,0 +1,21 @@
+{
+  "question_id": "1175",
+  "internal_id": "1279",
+  "slug": "prime-arrangements",
+  "source_url": "https://leetcode.cn/problems/prime-arrangements/",
+  "language": "python3",
+  "source_sha256": "4858e8c507d3ada7ef6e89bcd0ec78f2600b826df6b9417f4d5ed73cca8d289c",
+  "snapshot_sha256": "15431d39cd713b0aef30f6b70bf6f618f77626895ae25616bc45f0192e112f1d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "d1f621c46d4e970c380eefc4acd4336f693edc116753792e0fd323aa755f2953"
+  }
+}

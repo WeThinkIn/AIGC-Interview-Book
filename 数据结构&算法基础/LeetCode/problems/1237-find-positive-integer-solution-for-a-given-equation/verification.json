@@ -1,0 +1,21 @@
+{
+  "question_id": "1237",
+  "internal_id": "1358",
+  "slug": "find-positive-integer-solution-for-a-given-equation",
+  "source_url": "https://leetcode.cn/problems/find-positive-integer-solution-for-a-given-equation/",
+  "language": "python3",
+  "source_sha256": "6a5ba100048d1c1f2538c19ddea7961bf59cfcaa545f2bf45d0b6c7053067d3a",
+  "snapshot_sha256": "ffa30c2e9d91771ec1d16af8879e327c5cf0215548cb1181b6dd6a6e54252da3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "ac385cfe7ed1b7041a662e7da1ec20a3c99534d042d0223c5ac02ad02a0944de"
+  }
+}

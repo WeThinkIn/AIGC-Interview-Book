@@ -1,0 +1,21 @@
+{
+  "question_id": "1608",
+  "internal_id": "1730",
+  "slug": "special-array-with-x-elements-greater-than-or-equal-x",
+  "source_url": "https://leetcode.cn/problems/special-array-with-x-elements-greater-than-or-equal-x/",
+  "language": "python3",
+  "source_sha256": "96b4753d638b96c162c6a0fae327d769ec80ce03645b0e3e6e75d2b98cad2929",
+  "snapshot_sha256": "83d713776cbed91c468af4574aace4d3308cd04909fdfe73174acc0de9248d5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "1f5da6881a83b27b830e46bb677b0d09ad4176aa03da5a8fd55c9fe3dc85e22b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2542",
+  "internal_id": "2636",
+  "slug": "maximum-subsequence-score",
+  "source_url": "https://leetcode.cn/problems/maximum-subsequence-score/",
+  "language": "python3",
+  "source_sha256": "563fa9f8466197766b3b1a7d942415203946adc058681562516c7289f164a97c",
+  "snapshot_sha256": "45391874ff8d790658605ff20f4a54868458f4ede5901218a22d1e08f6f59d91",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f16077e6bff8c60c0041d3a1157ae5b49600b896ac5c584df497e3778145c085"
+  }
+}

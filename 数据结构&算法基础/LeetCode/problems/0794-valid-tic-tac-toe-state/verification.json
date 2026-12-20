@@ -1,0 +1,21 @@
+{
+  "question_id": "794",
+  "internal_id": "810",
+  "slug": "valid-tic-tac-toe-state",
+  "source_url": "https://leetcode.cn/problems/valid-tic-tac-toe-state/",
+  "language": "python3",
+  "source_sha256": "c69e942f33fa9dc8bc2091c4cfdb6b85426c6ceb012795b2d2125e9e9a633e01",
+  "snapshot_sha256": "1c778c5b2bab6271c53651f1dcf366eaa505e7f8b29758fbbac9412fe33a2111",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 165,
+    "examples_sha256": "3b0b1e606a239c90ee48188bcd4c53a2d3e9139165e4b8fdc5c6e1bfec527bc0"
+  }
+}

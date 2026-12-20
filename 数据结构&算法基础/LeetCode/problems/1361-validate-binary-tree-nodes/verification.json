@@ -1,0 +1,21 @@
+{
+  "question_id": "1361",
+  "internal_id": "1275",
+  "slug": "validate-binary-tree-nodes",
+  "source_url": "https://leetcode.cn/problems/validate-binary-tree-nodes/",
+  "language": "python3",
+  "source_sha256": "c03b0905c34a8945d6004570985421d991bf44b1840f2f91457da7a9e08a6659",
+  "snapshot_sha256": "3e69847bcd6db65233e3f9615d79efe0cd34ffdc00f8935bd7def59e1afdf1f8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "09b85560bf7d46546596f5429e59fc42139fb731137d749ad9d6c7b671e665ff"
+  }
+}

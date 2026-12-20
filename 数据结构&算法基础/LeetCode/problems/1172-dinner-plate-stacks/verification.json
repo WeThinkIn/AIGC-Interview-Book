@@ -1,0 +1,21 @@
+{
+  "question_id": "1172",
+  "internal_id": "1270",
+  "slug": "dinner-plate-stacks",
+  "source_url": "https://leetcode.cn/problems/dinner-plate-stacks/",
+  "language": "python3",
+  "source_sha256": "a843f82b988c3ba142d66ac549672b4b07c063b32881b453dc95dff67e9359da",
+  "snapshot_sha256": "0eab6e731fb916b1cfc74be4088aef40a179c9e381d68e3bde7401609dd7d88d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "145cd7d0a6f0a031e65d41186bc11d3857d859acce04e83fd05d804286e72e20"
+  }
+}

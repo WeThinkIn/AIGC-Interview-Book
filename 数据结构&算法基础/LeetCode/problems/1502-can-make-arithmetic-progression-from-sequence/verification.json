@@ -1,0 +1,21 @@
+{
+  "question_id": "1502",
+  "internal_id": "1626",
+  "slug": "can-make-arithmetic-progression-from-sequence",
+  "source_url": "https://leetcode.cn/problems/can-make-arithmetic-progression-from-sequence/",
+  "language": "python3",
+  "source_sha256": "2aae9aee445a0469223fd3d7791ed0731b6350e175623c2c71ffa64d03933bf1",
+  "snapshot_sha256": "9fd00ca9dddb9f1164216b6e09f4fc9435c95314124de6a2a06e262f5a59157b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4c73468cddf1c0a8ab229d44e80a4aa9972c545b67ccdb786949435fb9c78c56"
+  }
+}

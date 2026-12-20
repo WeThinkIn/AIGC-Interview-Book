@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 051",
+  "internal_id": "1000309",
+  "slug": "jC7MId",
+  "source_url": "https://leetcode.cn/problems/jC7MId/",
+  "language": "python3",
+  "source_sha256": "a9169334708246f10b2247a57fdf076438e5dbeb00a53996cb7c1680063f6397",
+  "snapshot_sha256": "b83332c9b002e117f18c3351a80c79418380120838997cd81052190846ac2caf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "a53710f2fb2d0d8083661e795a38910a35ed9f9b95c33420bd27193dff1501c5"
+  }
+}

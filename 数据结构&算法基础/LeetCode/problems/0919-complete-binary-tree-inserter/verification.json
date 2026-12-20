@@ -1,0 +1,21 @@
+{
+  "question_id": "919",
+  "internal_id": "955",
+  "slug": "complete-binary-tree-inserter",
+  "source_url": "https://leetcode.cn/problems/complete-binary-tree-inserter/",
+  "language": "python3",
+  "source_sha256": "2bcc104f8107906da2eb6ce3d87735903ff8854502124e6b2ff5312fa1a9e240",
+  "snapshot_sha256": "439657f2fc720436de7f8f8bdb61f719b2bf6e631392f7ee789be5a37e335ba0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "01393109dbb72cc41839c65f95584bed7e7740a9a306a44b38648bddee5a248e"
+  }
+}

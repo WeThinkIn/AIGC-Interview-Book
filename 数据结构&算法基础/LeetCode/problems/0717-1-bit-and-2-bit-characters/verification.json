@@ -1,0 +1,50 @@
+{
+  "question_id": "717",
+  "internal_id": "717",
+  "slug": "1-bit-and-2-bit-characters",
+  "source_url": "https://leetcode.cn/problems/1-bit-and-2-bit-characters/",
+  "language": "python3",
+  "source_sha256": "e5f411c6396073d568e45406c2012d9410d58a2b403c3a93a8db9c301e65dc77",
+  "snapshot_sha256": "6297e991431d2a9fcfbd1639919629658ad8eb4ae01d3c43db9201b710f20772",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154829,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:06:26.549061+00:00",
+  "submission_url": "https://leetcode.cn/problems/1-bit-and-2-bit-characters/submissions/764154829/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 95,
+  "totalTestCaseCnt": 95,
+  "timestamp": 1797494782,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "5f579db84082048dc4cdcbf1486cf4874ff8aa7739c46576805275a944894178"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e5f411c6396073d568e45406c2012d9410d58a2b403c3a93a8db9c301e65dc77",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154829"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/1-bit-and-2-bit-characters/submissions/764154829/",
+    "testCases": 95,
+    "runtime": 100.0,
+    "memory": 100.0,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:06:26.549061+00:00"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 578,
+  "title": "查询回答率最高的问题",
+  "slug": "get-highest-answer-rate-question",
+  "url": "https://leetcode.cn/problems/get-highest-answer-rate-question/",
+  "category": "数据库",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "578",
+      "internal_id": "578",
+      "slug": "get-highest-answer-rate-question",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/get-highest-answer-rate-question/",
+      "file": "solution.sql",
+      "source_sha256": "48bc90d7c7af3b1ff066f06af1d8f64386a1ffa78f6e151ff4b88a443005dc8d",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "578",
+      "internal_id": "578",
+      "slug": "get-highest-answer-rate-question",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/get-highest-answer-rate-question/",
+      "file": "pandas_answer.py",
+      "source_sha256": "eba5306faedb1ae629e0d6d745a35603e122dfebbb8207b73dcb7d32e40d90f0",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0578.Get%20Highest%20Answer%20Rate%20Question/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

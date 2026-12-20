@@ -1,0 +1,21 @@
+{
+  "question_id": "1326",
+  "internal_id": "1451",
+  "slug": "minimum-number-of-taps-to-open-to-water-a-garden",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+  "language": "python3",
+  "source_sha256": "c4e71774708d69e1db51be1b6c08a239ab8a90413681b67d9075881f7aedb7d3",
+  "snapshot_sha256": "5852e90adca196c96f45d4367c808ca63a2d8b136f73e9ed187b2cf166c2c3c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "763bf989affed0b5deec7332e8c446e43666c52e3c43b1f6e4f35363de579c7c"
+  }
+}

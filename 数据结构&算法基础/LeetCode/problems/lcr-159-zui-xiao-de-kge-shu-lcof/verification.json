@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 159",
+  "internal_id": "100301",
+  "slug": "zui-xiao-de-kge-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/zui-xiao-de-kge-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "f96116841eb338f9ff25127e5b60819bda18ea11b2cc7ce8de649407d49f6638",
+  "snapshot_sha256": "2a06bd71ddc17ae39ea9a49a7fd7672a394bceb64e8ceee4cad64d23fffe73cc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "55393d0dae5326146ebfecbd6773f3216c256fe81d3c7029d39c93956b389339"
+  }
+}

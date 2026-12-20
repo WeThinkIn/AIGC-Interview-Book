@@ -1,0 +1,21 @@
+{
+  "question_id": "890",
+  "internal_id": "926",
+  "slug": "find-and-replace-pattern",
+  "source_url": "https://leetcode.cn/problems/find-and-replace-pattern/",
+  "language": "python3",
+  "source_sha256": "32b7cddd6167031f18ed38f956d3cc2f0418f214da3d7b6b44cefd9c780f67c6",
+  "snapshot_sha256": "8d34f1a4fe1c72710115f684f74e64c6a56e8516acc0774dff9da5a1db215037",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "22d36cac762f4cff9d74e575a0a4dbcff1848ba112224d9cc17047527c050641"
+  }
+}

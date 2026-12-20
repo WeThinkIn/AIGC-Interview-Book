@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 45",
+  "internal_id": "1000375",
+  "slug": "kplEvH",
+  "source_url": "https://leetcode.cn/problems/kplEvH/",
+  "language": "python3",
+  "source_sha256": "75f3f2abfce5a94db9fb0e68fe423ae4ca99334ad78e83efb6afeecd59ce6190",
+  "snapshot_sha256": "587e854ed8525b514ce08e742b453363aa05132773500da1b061e666aefc9923",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "7fe8061a400efbea8e68559586aece7425c4d81fd3030eb772eca3f3ec203073"
+  }
+}

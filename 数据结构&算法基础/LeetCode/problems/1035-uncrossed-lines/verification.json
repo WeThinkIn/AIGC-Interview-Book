@@ -1,0 +1,21 @@
+{
+  "question_id": "1035",
+  "internal_id": "1105",
+  "slug": "uncrossed-lines",
+  "source_url": "https://leetcode.cn/problems/uncrossed-lines/",
+  "language": "python3",
+  "source_sha256": "f99c26ed3e50ebe89476bb2b6981a886c506bc6cdc2f13368ab7bdf495dc7c41",
+  "snapshot_sha256": "04ede0c726e8d3255faaa4cf134a23983c1321abf3b24255aa8eb8382849f04f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "73548e219fb4410fcf9de8d7d1e1967fbfcf3fd1dc63a5bde7bd635c10b0744f"
+  }
+}

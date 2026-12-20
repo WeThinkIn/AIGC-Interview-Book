@@ -1,0 +1,21 @@
+{
+  "question_id": "2379",
+  "internal_id": "2463",
+  "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+  "source_url": "https://leetcode.cn/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+  "language": "python3",
+  "source_sha256": "bf787b08e7becb34ed6de9cf63a68117d9214065c2329519918e66f55657af23",
+  "snapshot_sha256": "17432d2ba424a1e4d3f14e7c1da0473231cb5b1b28c0b1b2105ce2bece4d31d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "07a74b4c2bd03a6c54df16ce2457315d204762e5855fe862b9f1709ecaf478bd"
+  }
+}

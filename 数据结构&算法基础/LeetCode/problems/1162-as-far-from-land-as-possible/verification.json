@@ -1,0 +1,21 @@
+{
+  "question_id": "1162",
+  "internal_id": "1117",
+  "slug": "as-far-from-land-as-possible",
+  "source_url": "https://leetcode.cn/problems/as-far-from-land-as-possible/",
+  "language": "python3",
+  "source_sha256": "ef7305fc75894599a128d04fd633bf365ca9aab7094c264d4fe245e8dbca7169",
+  "snapshot_sha256": "0051dec9fa5bd3d1c6d58e000fe191407653f504dcb20f98b79a5b8ab252adfa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "52957e97ebd560f8da994e2a55b49ff6daedf6b0ef8e2a1a743a423fc6497dd9"
+  }
+}

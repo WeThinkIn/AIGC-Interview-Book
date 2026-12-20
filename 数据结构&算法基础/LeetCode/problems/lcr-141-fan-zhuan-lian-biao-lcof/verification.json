@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 141",
+  "internal_id": "100298",
+  "slug": "fan-zhuan-lian-biao-lcof",
+  "source_url": "https://leetcode.cn/problems/fan-zhuan-lian-biao-lcof/",
+  "language": "python3",
+  "source_sha256": "0c19ec58870ca32b26a4173da9c2257007d6a9e52aa1e8f16229e98ca16f175c",
+  "snapshot_sha256": "52276dbd3c69ba51a9e649720f7e0b73f245a4f06cc67ab9052eed4b40625a1b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "26f03937d7444dd287c6fdd5c9b2617ab80f10c464d29aa579368a8ba95a6333"
+  }
+}

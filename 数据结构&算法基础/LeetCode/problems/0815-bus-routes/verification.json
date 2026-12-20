@@ -1,0 +1,21 @@
+{
+  "question_id": "815",
+  "internal_id": "833",
+  "slug": "bus-routes",
+  "source_url": "https://leetcode.cn/problems/bus-routes/",
+  "language": "python3",
+  "source_sha256": "1fb1e7a4e7c4398f013f239cbea73a22278d9a5b1cd446e214fb4067541a45cd",
+  "snapshot_sha256": "535652701ee23c8a243712b8f382eeafd5cb2dd346610616e04364825ca105c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ec7a17ef5049b0b8f8f235c0c9de3f5491ee87948e61c3abfcd9547646ff01be"
+  }
+}

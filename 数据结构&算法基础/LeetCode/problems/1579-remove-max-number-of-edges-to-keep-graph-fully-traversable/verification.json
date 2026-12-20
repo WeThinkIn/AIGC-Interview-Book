@@ -1,0 +1,21 @@
+{
+  "question_id": "1579",
+  "internal_id": "1701",
+  "slug": "remove-max-number-of-edges-to-keep-graph-fully-traversable",
+  "source_url": "https://leetcode.cn/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/",
+  "language": "python3",
+  "source_sha256": "fc757a18a7fbdb9560fbd54448d40130bcca3e5ae1b1f83731cca4b259580b5f",
+  "snapshot_sha256": "6392f9addb715ca826184b47bca3039cd5c12cb86e1c49c9a63d0856b5d6473b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "76ea1f854518e1235a6b0c5ac45bb10ef830b425028140c46d2f24cafaacc3af"
+  }
+}

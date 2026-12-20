@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 33",
+  "internal_id": "1000221",
+  "slug": "o8SXZn",
+  "source_url": "https://leetcode.cn/problems/o8SXZn/",
+  "language": "python3",
+  "source_sha256": "744582c7433cd778894849ea6f53f7eac713be12e53baed533e52e6d94447cbf",
+  "snapshot_sha256": "48ff1236c73579f3e611dabcb2277b066b5800bfca88b4a9b2b74cb6ad1f1c68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "609c0150a62d1c739b4eed8d1c932772a54355afc9ed1ba4c81c115670f76a44"
+  }
+}

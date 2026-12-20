@@ -1,0 +1,21 @@
+{
+  "question_id": "1723",
+  "internal_id": "1825",
+  "slug": "find-minimum-time-to-finish-all-jobs",
+  "source_url": "https://leetcode.cn/problems/find-minimum-time-to-finish-all-jobs/",
+  "language": "python3",
+  "source_sha256": "4eef8cf10c07b30005767963b8cdb753f94f196691b028443180c367e8ae0740",
+  "snapshot_sha256": "f7dd8f1857a9e60bfde550a1041720b650ce4615d180d5e2b5bfc814a326b804",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1b8bdb1f97195802cc931086664b55af9c0fe42dbd725942a9e56241099043f9"
+  }
+}

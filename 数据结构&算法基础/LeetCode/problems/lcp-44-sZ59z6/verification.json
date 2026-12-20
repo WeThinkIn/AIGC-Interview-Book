@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 44",
+  "internal_id": "1000362",
+  "slug": "sZ59z6",
+  "source_url": "https://leetcode.cn/problems/sZ59z6/",
+  "language": "python3",
+  "source_sha256": "0beb317a30098149b1bc6fbe3505a6f5dfdf1f313995bb5a6143de880ad92e44",
+  "snapshot_sha256": "7258174ef6501005da13501884796c686d93ac91334843842238d4d954d55a8f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "040ebc527e4ae8d92d5f438ce9405a06343d9dabb5632481e07d0098e342d627"
+  }
+}

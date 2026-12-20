@@ -1,0 +1,21 @@
+{
+  "question_id": "959",
+  "internal_id": "999",
+  "slug": "regions-cut-by-slashes",
+  "source_url": "https://leetcode.cn/problems/regions-cut-by-slashes/",
+  "language": "python3",
+  "source_sha256": "3d29f6756dd2ee5eadfdbfb881fe7cdd0d1a0cab6486d663a5b684c4707791df",
+  "snapshot_sha256": "b48e75e35f174e810ea03bfdbcea98a9614796bf286be9d334ee3e6a629cacc3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "3c8d9d189cb21614cb7cb2b03a5e145f5c0985d74dad2a756d877861ca859ab4"
+  }
+}

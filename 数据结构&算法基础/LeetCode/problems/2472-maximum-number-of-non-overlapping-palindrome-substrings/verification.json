@@ -1,0 +1,21 @@
+{
+  "question_id": "2472",
+  "internal_id": "2559",
+  "slug": "maximum-number-of-non-overlapping-palindrome-substrings",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-non-overlapping-palindrome-substrings/",
+  "language": "python3",
+  "source_sha256": "4990f9462583f3c5016d7166ea419b7caad56ee6a9282e1758877d2e8616d2c1",
+  "snapshot_sha256": "49eca979ce13af8c1d06a58e3dcb4c72144fc6c10bde5d4e3be8fa6a5f49b184",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0955aab028a9bcc6f8fee5975a10f51678676d869b5f072dc484213ea66b9487"
+  }
+}

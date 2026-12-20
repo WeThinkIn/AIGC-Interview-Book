@@ -1,0 +1,21 @@
+{
+  "question_id": "2025",
+  "internal_id": "2135",
+  "slug": "maximum-number-of-ways-to-partition-an-array",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-ways-to-partition-an-array/",
+  "language": "python3",
+  "source_sha256": "a6f3113794aeeb8da824a301905da7eb84e4aa7dd8f8edd57967fcc5319d9207",
+  "snapshot_sha256": "58ae3d9d6516e8d7bd51c2ab1a462a1e887bf65b98a66a98f14cf17912198398",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b6523ac0b537c0a4e52a274f68b52b17327a3c4e050286b1222b441ccb2e409e"
+  }
+}

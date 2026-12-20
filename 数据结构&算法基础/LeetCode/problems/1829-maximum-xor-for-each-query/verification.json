@@ -1,0 +1,21 @@
+{
+  "question_id": "1829",
+  "internal_id": "1940",
+  "slug": "maximum-xor-for-each-query",
+  "source_url": "https://leetcode.cn/problems/maximum-xor-for-each-query/",
+  "language": "python3",
+  "source_sha256": "5f05b2d1de6b1c9d0fc9e8901ed4352c8862b3a166b24d1b447332bd03ebaea3",
+  "snapshot_sha256": "fa759b7f055ec6c0d5fd90b7e69a9f949a0097ed8acecab3f6c854f5d40f3b31",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ef4c4bc6fddb50b5606cda0eb513deba135cc389e697fc640e799a97b993a253"
+  }
+}

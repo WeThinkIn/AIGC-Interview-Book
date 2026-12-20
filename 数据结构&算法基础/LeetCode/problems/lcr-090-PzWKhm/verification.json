@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 090",
+  "internal_id": "1000266",
+  "slug": "PzWKhm",
+  "source_url": "https://leetcode.cn/problems/PzWKhm/",
+  "language": "python3",
+  "source_sha256": "f2f150461629bee1f7662abeffbca2c180bf7bdd97babf7c65f2684843a7126f",
+  "snapshot_sha256": "4f253831618774820df852b48c67d52e3ccfefa32c59faf786251b747075a67b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "e637455c4622e783d76874432c5ea3f9616006f09aea2538b0ab6f3d06d872af"
+  }
+}

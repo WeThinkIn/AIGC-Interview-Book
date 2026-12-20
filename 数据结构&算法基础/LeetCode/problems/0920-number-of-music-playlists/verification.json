@@ -1,0 +1,21 @@
+{
+  "question_id": "920",
+  "internal_id": "956",
+  "slug": "number-of-music-playlists",
+  "source_url": "https://leetcode.cn/problems/number-of-music-playlists/",
+  "language": "python3",
+  "source_sha256": "4ec0f3e6e5fce30a5d7e957af70156fbcababdeca14f1f082bbf02b3cb4785a3",
+  "snapshot_sha256": "ee3391a1891c529cfde3ce7fca632579e6e6c8d9ede0794c1b06a8c6ea9be8d9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "1330fd4fbe137415bc248d7885df5615ff9dba770074c96e4e68c0e176a256cb"
+  }
+}

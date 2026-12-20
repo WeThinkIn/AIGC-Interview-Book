@@ -1,0 +1,21 @@
+{
+  "question_id": "1483",
+  "internal_id": "1296",
+  "slug": "kth-ancestor-of-a-tree-node",
+  "source_url": "https://leetcode.cn/problems/kth-ancestor-of-a-tree-node/",
+  "language": "python3",
+  "source_sha256": "c28b43115ca446d473b7a10d8c9e8163e014fe805892b34ed26e5a5c21b6e20c",
+  "snapshot_sha256": "b155a35d84c85494a1b0200eeafa36b8592cab25406f257d56693311970c594d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 82,
+    "examples_sha256": "358389563003d0a94cabc33931663ad02a4b847d59fedeab46bdbc2c98fef088"
+  }
+}

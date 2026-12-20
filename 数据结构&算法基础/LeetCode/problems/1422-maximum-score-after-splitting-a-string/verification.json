@@ -1,0 +1,21 @@
+{
+  "question_id": "1422",
+  "internal_id": "1537",
+  "slug": "maximum-score-after-splitting-a-string",
+  "source_url": "https://leetcode.cn/problems/maximum-score-after-splitting-a-string/",
+  "language": "python3",
+  "source_sha256": "073ade7dd7802c3ae2955fcc7e839e6fc49934b9cabb5367e6b2192d11fc531c",
+  "snapshot_sha256": "2c61666ad9be6f7df7adbb265eb4b452c71cb05be784fa8221db02c5431f71bd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "e9a04d6c54a8c803c7a556e4cb1f6ce481057cb0b38225d8ea30512520c331eb"
+  }
+}

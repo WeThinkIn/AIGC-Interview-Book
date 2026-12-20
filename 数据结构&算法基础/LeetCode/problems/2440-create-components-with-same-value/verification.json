@@ -1,0 +1,21 @@
+{
+  "question_id": "2440",
+  "internal_id": "2531",
+  "slug": "create-components-with-same-value",
+  "source_url": "https://leetcode.cn/problems/create-components-with-same-value/",
+  "language": "python3",
+  "source_sha256": "5a4f862c0cff464d945025de0b1b79f5ecdbeae56fc7d0b6121b4dfac0f9a17d",
+  "snapshot_sha256": "8836afba66a1a95b31f4a4c76ce9c649cea11e0b731e36f943f646d76e8964b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2cb9841bd8470cdd38fefb3a968eead5bdf75804c171c912cc7afa04ed2d2ead"
+  }
+}

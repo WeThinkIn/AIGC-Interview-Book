@@ -1,0 +1,21 @@
+{
+  "question_id": "1420",
+  "internal_id": "1535",
+  "slug": "build-array-where-you-can-find-the-maximum-exactly-k-comparisons",
+  "source_url": "https://leetcode.cn/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/",
+  "language": "python3",
+  "source_sha256": "5c4bb1a26f9c47f66447179b534add43e86d730e59c8f74f4671d63410b07396",
+  "snapshot_sha256": "65f73fea48419f409955619e57bb984a744028744906835e615feed9c6760123",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "da17833a53a06689170bac949c9263294f303e59650cdaa4ea383cb7f43dae23"
+  }
+}

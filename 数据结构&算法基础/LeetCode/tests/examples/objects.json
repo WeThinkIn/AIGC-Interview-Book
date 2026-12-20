@@ -1,0 +1,1932 @@
+{
+  "721": {
+    "directory": "0721-accounts-merge",
+    "sha256": "baa5b7cd534ccba1c7fd928205845bec155c578b7b86206129a39a18f908acc5",
+    "snapshot_sha256": "54ade1fa80fb72a9bde35e8b0fb91faed3c05215445d6795e0fa15e504386ff4",
+    "method": "accountsMerge",
+    "examples": [
+      [
+        [
+          [
+            [
+              "John",
+              "johnsmith@mail.com",
+              "john_newyork@mail.com"
+            ],
+            [
+              "John",
+              "johnsmith@mail.com",
+              "john00@mail.com"
+            ],
+            [
+              "Mary",
+              "mary@mail.com"
+            ],
+            [
+              "John",
+              "johnnybravo@mail.com"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "Gabe",
+              "Gabe0@m.co",
+              "Gabe3@m.co",
+              "Gabe1@m.co"
+            ],
+            [
+              "Kevin",
+              "Kevin3@m.co",
+              "Kevin5@m.co",
+              "Kevin0@m.co"
+            ],
+            [
+              "Ethan",
+              "Ethan5@m.co",
+              "Ethan4@m.co",
+              "Ethan0@m.co"
+            ],
+            [
+              "Hanzo",
+              "Hanzo3@m.co",
+              "Hanzo1@m.co",
+              "Hanzo0@m.co"
+            ],
+            [
+              "Fern",
+              "Fern5@m.co",
+              "Fern1@m.co",
+              "Fern0@m.co"
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "John",
+            "john00@mail.com",
+            "john_newyork@mail.com",
+            "johnsmith@mail.com"
+          ],
+          [
+            "Mary",
+            "mary@mail.com"
+          ],
+          [
+            "John",
+            "johnnybravo@mail.com"
+          ]
+        ],
+        [
+          [
+            "Ethan",
+            "Ethan0@m.co",
+            "Ethan4@m.co",
+            "Ethan5@m.co"
+          ],
+          [
+            "Gabe",
+            "Gabe0@m.co",
+            "Gabe1@m.co",
+            "Gabe3@m.co"
+          ],
+          [
+            "Hanzo",
+            "Hanzo0@m.co",
+            "Hanzo1@m.co",
+            "Hanzo3@m.co"
+          ],
+          [
+            "Kevin",
+            "Kevin0@m.co",
+            "Kevin3@m.co",
+            "Kevin5@m.co"
+          ],
+          [
+            "Fern",
+            "Fern0@m.co",
+            "Fern1@m.co",
+            "Fern5@m.co"
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "803": {
+    "directory": "0803-bricks-falling-when-hit",
+    "sha256": "cc81d5e237f6ddd7af83718789baaa1fa0a76a51944e5d4f2193235138340caa",
+    "snapshot_sha256": "04562a66731ed94f6638ec8030fdf0032f1f55360bce9722424296ffd09cabc6",
+    "method": "hitBricks",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "799": {
+    "directory": "0799-champagne-tower",
+    "sha256": "85b9c865e7f0f8d154f11d0a514848e99dcef30422979eff7063d2bdd7e8fb90",
+    "snapshot_sha256": "c80f02b967696f1213df9e311d7864c51094e0e13f52c3793b4546e03d2e3a2c",
+    "method": "champagneTower",
+    "examples": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "427": {
+    "directory": "0427-construct-quad-tree",
+    "sha256": "9f87f346311a66516eb3cdac151275dcf7a003b11111d1c12d21152efc2acbbb",
+    "snapshot_sha256": "eb49e76bf6a765394d2310c310759d11ca03819c3f79120cd8dd97ab8345e8c5",
+    "method": "construct",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          null,
+          null,
+          null,
+          null,
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "705": {
+    "directory": "0705-design-hashset",
+    "sha256": "2283aee6d2def43bb89d26eef0b25abda06f50d1b21f76108e09ffa1f983f9ab",
+    "snapshot_sha256": "cd9641ca46220aa0cba777b3236887185a37440a3b7582b3d73edb674347f5fb",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MyHashSet",
+            "add",
+            "add",
+            "add",
+            "remove",
+            "contains",
+            "add",
+            "add",
+            "add",
+            "remove",
+            "contains",
+            "add",
+            "add",
+            "add",
+            "remove",
+            "contains",
+            "add",
+            "add",
+            "add",
+            "remove",
+            "contains"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [
+              10001
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              7
+            ],
+            [
+              10007
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              123
+            ],
+            [
+              10123
+            ],
+            [
+              123
+            ],
+            [
+              123
+            ],
+            [
+              123
+            ],
+            [
+              5000
+            ],
+            [
+              15000
+            ],
+            [
+              5000
+            ],
+            [
+              5000
+            ],
+            [
+              5000
+            ]
+          ]
+        ]
+      ],
+      [
+        null
+      ]
+    ],
+    "class": "MyHashSet"
+  },
+  "707": {
+    "directory": "0707-design-linked-list",
+    "sha256": "a9cbdacb87a6e5a8219b666dff6f72bf7c3c8e02db162e0aaede553df9e88bb0",
+    "snapshot_sha256": "31c382440de804bb4b1d87f14d6d568703fd64113c7c3e4eb4b951c3f9aad539",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MyLinkedList",
+            "addAtHead",
+            "deleteAtIndex",
+            "addAtTail",
+            "get"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        null
+      ]
+    ],
+    "class": "MyLinkedList"
+  },
+  "690": {
+    "directory": "0690-employee-importance",
+    "sha256": "11c109b080ef0ecd8a55604df6882d086df079237b10ac978de29c9d1c35098b",
+    "snapshot_sha256": "efe5b35a3d16cb65b83c32b8916c4e21df50194c8525f8a9aefd237515c5ecaa",
+    "method": "getImportance",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              5,
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              2,
+              3,
+              []
+            ],
+            [
+              3,
+              3,
+              []
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              [
+                5
+              ]
+            ],
+            [
+              5,
+              -3,
+              []
+            ]
+          ],
+          5
+        ]
+      ],
+      [
+        11,
+        -3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "535": {
+    "directory": "0535-encode-and-decode-tinyurl",
+    "sha256": "3feb55f1340a8944a79b90d90dbb185d5f5674d80e400e810626e846ffa574c1",
+    "snapshot_sha256": "2d07f9cf9743f078689ec7e0d79d648f97d232249dce80a9c31c24d3393e1d07",
+    "method": null,
+    "examples": [
+      [
+        [
+          "https://leetcode.com/problems/design-tinyurl"
+        ]
+      ],
+      [
+        "https://leetcode.com/problems/design-tinyurl"
+      ]
+    ],
+    "class": "Codec"
+  },
+  "587": {
+    "directory": "0587-erect-the-fence",
+    "sha256": "4a4e27e8d6aa9e18a974e355ca33b3aa764aac60611abe56195f190c923897e2",
+    "snapshot_sha256": "491a88baecae9c69aec9d01b09e98d5a0e177563e299593584694a5e19c8279c",
+    "method": "outerTrees",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "609": {
+    "directory": "0609-find-duplicate-file-in-system",
+    "sha256": "a9559fc6f4a35e9a344e3828930265c9d3b082dfc244b8b47978c2df7e4aee56",
+    "snapshot_sha256": "e9ead4f12611501d8aa2bc1584f1e3c2ff223ac9d7d26872cb1dfec40f79a07a",
+    "method": "findDuplicate",
+    "examples": [
+      [
+        [
+          [
+            "root/a 1.txt(abcd) 2.txt(efgh)",
+            "root/c 3.txt(abcd)",
+            "root/c/d 4.txt(efgh)",
+            "root 4.txt(efgh)"
+          ]
+        ],
+        [
+          [
+            "root/a 1.txt(abcd) 2.txt(efgh)",
+            "root/c 3.txt(abcd)",
+            "root/c/d 4.txt(efgh)"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "root/a/2.txt",
+            "root/c/d/4.txt",
+            "root/4.txt"
+          ],
+          [
+            "root/a/1.txt",
+            "root/c/3.txt"
+          ]
+        ],
+        [
+          [
+            "root/a/2.txt",
+            "root/c/d/4.txt"
+          ],
+          [
+            "root/a/1.txt",
+            "root/c/3.txt"
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "652": {
+    "directory": "0652-find-duplicate-subtrees",
+    "sha256": "2cff5c5b8720f71d5d4476ec90e79668947f74af264398ce68056cb0ef57d796",
+    "snapshot_sha256": "d2283e6c42cf45f02498c579240efd9760c284a8c4782afccb8d0a2ef220a0a2",
+    "method": "findDuplicateSubtrees",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            null,
+            2,
+            4,
+            null,
+            null,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            2,
+            3,
+            null,
+            3,
+            null
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "478": {
+    "directory": "0478-generate-random-point-in-a-circle",
+    "sha256": "8490297ad837807b9910c5e598291b3181de6b670569e5a58ab312d853f23151",
+    "snapshot_sha256": "bb3a37d0589a5b7b92e2b1a43c8014635d8c10e368333dbf4c788e712d960b06",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "randPoint",
+            "randPoint",
+            "randPoint"
+          ],
+          [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          [
+            -0.02493,
+            -0.38077
+          ],
+          [
+            0.82314,
+            0.38945
+          ],
+          [
+            0.36572,
+            0.17248
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "470": {
+    "directory": "0470-implement-rand10-using-rand7",
+    "sha256": "9b80155375c8b054c93f41d8cf30f3eb30371cfbd02806be33e95a7891d09518",
+    "snapshot_sha256": "ec1e649c7d89adf1df60b534cfb87fa032cb70fd9194e7e0477cd7ae8f7f4f0a",
+    "method": "rand10",
+    "examples": [
+      [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8,
+          10
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "381": {
+    "directory": "0381-insert-delete-getrandom-o1-duplicates-allowed",
+    "sha256": "66c60b6825fd7b45ac9d5196f134cb97e7a0f29f83f08e8df272207fa70688d4",
+    "snapshot_sha256": "84a84f6cc3f63c71fdd14703f19d0784d6664c3b578d59a15a11b85892ddf565",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "RandomizedCollection",
+            "insert",
+            "insert",
+            "insert",
+            "getRandom",
+            "remove",
+            "getRandom"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [],
+            [
+              1
+            ],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          true,
+          false,
+          true,
+          2,
+          true,
+          1
+        ]
+      ]
+    ],
+    "class": "RandomizedCollection"
+  },
+  "784": {
+    "directory": "0784-letter-case-permutation",
+    "sha256": "1ece0152e6bc614e5a6f0fc8ac06360f7352f6f242c6a247d3b2ad64ba80a88b",
+    "snapshot_sha256": "44273f903a6f6fabf722c8b1b9b5f07cb85230011338fbee3f4e894c9f3b1563",
+    "method": "letterCasePermutation",
+    "examples": [
+      [
+        [
+          "a1b2"
+        ],
+        [
+          "3z4"
+        ]
+      ],
+      [
+        [
+          "a1b2",
+          "a1B2",
+          "A1b2",
+          "A1B2"
+        ],
+        [
+          "3z4",
+          "3Z4"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "382": {
+    "directory": "0382-linked-list-random-node",
+    "sha256": "cb0508e00dc32f9948da11b509995df6df6302804f50de0f9255c0bed060de0d",
+    "snapshot_sha256": "e4718454021e92aa71b4525cb83f82a401400fee66e5b60a6f4cb7ea5c70a953",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "getRandom",
+            "getRandom",
+            "getRandom",
+            "getRandom",
+            "getRandom"
+          ],
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          1,
+          3,
+          2,
+          2,
+          3
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "558": {
+    "directory": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees",
+    "sha256": "5406c059b86806cadfb1eca10d3a000c2b4b6bd10d1f16b8909fce0d9e02bac5",
+    "snapshot_sha256": "d090db665ccbc501e37b356a3cfcbb9673dcff64e64c1975ed8c461ab9894c0d",
+    "method": "intersect",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            null,
+            null,
+            null,
+            null,
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "388": {
+    "directory": "0388-longest-absolute-file-path",
+    "sha256": "07296cfff42e823faa890263dae6f89b63d8d7cfe643ffbb588a19da0258dbab",
+    "snapshot_sha256": "2c69695a46bf77b8a896926b6a32597ab2a4e3b7973a15ac025f87bd31950c31",
+    "method": "lengthLongestPath",
+    "examples": [
+      [
+        [
+          "dir\n\tsubdir1\n\tsubdir2\n\t\tfile.ext"
+        ],
+        [
+          "dir\n\tsubdir1\n\t\tfile1.ext\n\t\tsubsubdir1\n\tsubdir2\n\t\tsubsubdir2\n\t\t\tfile2.ext"
+        ],
+        [
+          "a"
+        ]
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "559": {
+    "directory": "0559-maximum-depth-of-n-ary-tree",
+    "sha256": "8189b620998b6290f426751b7fbbb4d174a58a7a862407cf8a225b721d2b32ab",
+    "snapshot_sha256": "6c0acb28eea6fef23106718eea110d2b542ec4c71d644c1e3f5ef45458c43aa9",
+    "method": "maxDepth",
+    "examples": [
+      [
+        [
+          [
+            1,
+            null,
+            3,
+            2,
+            4,
+            null,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            null,
+            2,
+            3,
+            4,
+            5,
+            null,
+            null,
+            6,
+            7,
+            null,
+            8,
+            null,
+            9,
+            10,
+            null,
+            null,
+            11,
+            null,
+            12,
+            null,
+            13,
+            null,
+            null,
+            14
+          ]
+        ]
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "385": {
+    "directory": "0385-mini-parser",
+    "sha256": "6150e563f30d1d5139dcf3c893185e0e98d73d430fec0e0eb0e3607eeca0e15e",
+    "snapshot_sha256": "ba9720d9b87f322fd720819bdc48bb5a0e7a624541848517cce3a0193a3c0f96",
+    "method": "deserialize",
+    "examples": [
+      [
+        [
+          "324"
+        ],
+        [
+          "[123,[456,[789]]]"
+        ]
+      ],
+      [
+        324,
+        [
+          123,
+          [
+            456,
+            [
+              789
+            ]
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "429": {
+    "directory": "0429-n-ary-tree-level-order-traversal",
+    "sha256": "67acd5e347bd8913c9cc8ff62661ed623f6259f102e01cc4ddcaf0d3a4161b18",
+    "snapshot_sha256": "0cf77521ad39e6618a161701b618f7f0e51c2ad1b0e72feaaa14d3455e27936f",
+    "method": "levelOrder",
+    "examples": [
+      [
+        [
+          [
+            1,
+            null,
+            3,
+            2,
+            4,
+            null,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            null,
+            2,
+            3,
+            4,
+            5,
+            null,
+            null,
+            6,
+            7,
+            null,
+            8,
+            null,
+            9,
+            10,
+            null,
+            null,
+            11,
+            null,
+            12,
+            null,
+            13,
+            null,
+            null,
+            14
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1
+          ],
+          [
+            3,
+            2,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          [
+            11,
+            12,
+            13
+          ],
+          [
+            14
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "590": {
+    "directory": "0590-n-ary-tree-postorder-traversal",
+    "sha256": "529f44a0e8fcf2db794819397966f77bada377daecbe0f03d9d160df87a21331",
+    "snapshot_sha256": "c7b5bd3b965fbaca45d3005f20bde63c2a21e17be9bb4f68dbecc533b41bc015",
+    "method": "postorder",
+    "examples": [
+      [
+        [
+          [
+            1,
+            null,
+            3,
+            2,
+            4,
+            null,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            null,
+            2,
+            3,
+            4,
+            5,
+            null,
+            null,
+            6,
+            7,
+            null,
+            8,
+            null,
+            9,
+            10,
+            null,
+            null,
+            11,
+            null,
+            12,
+            null,
+            13,
+            null,
+            null,
+            14
+          ]
+        ]
+      ],
+      [
+        [
+          5,
+          6,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          6,
+          14,
+          11,
+          7,
+          3,
+          12,
+          8,
+          4,
+          13,
+          9,
+          10,
+          5,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "589": {
+    "directory": "0589-n-ary-tree-preorder-traversal",
+    "sha256": "e384f81c1a59e5e98698780878b3bed72c31540184f799bb28b99ddf869c2106",
+    "snapshot_sha256": "91033f85707b2adb4d065de3cb1708e86eb461f033eeffaddbba039c251c3571",
+    "method": "preorder",
+    "examples": [
+      [
+        [
+          [
+            1,
+            null,
+            3,
+            2,
+            4,
+            null,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            null,
+            2,
+            3,
+            4,
+            5,
+            null,
+            null,
+            6,
+            7,
+            null,
+            8,
+            null,
+            9,
+            10,
+            null,
+            null,
+            11,
+            null,
+            12,
+            null,
+            13,
+            null,
+            null,
+            14
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          3,
+          5,
+          6,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7,
+          11,
+          14,
+          4,
+          8,
+          12,
+          5,
+          9,
+          13,
+          10
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "519": {
+    "directory": "0519-random-flip-matrix",
+    "sha256": "e8e96f22e0499aded144e72411fbb71781b778d083021561cf349bd876046f17",
+    "snapshot_sha256": "5563fdbf31eeb3d50fdec543c828504eeae9725994f28a3ec9073814f511ac21",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "flip",
+            "flip",
+            "flip",
+            "reset",
+            "flip"
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          null,
+          [
+            2,
+            0
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "398": {
+    "directory": "0398-random-pick-index",
+    "sha256": "65b4ae12e3c6a783885406ada4159e90778e5579d960f3d447f524f336486924",
+    "snapshot_sha256": "3739f0efc619ba1459a53ccf50753c2e8a6217f761d0562b20f6fa7b7e9ae5c0",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "pick",
+            "pick",
+            "pick"
+          ],
+          [
+            [
+              [
+                1,
+                2,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          4,
+          0,
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "710": {
+    "directory": "0710-random-pick-with-blacklist",
+    "sha256": "7070473b80773db5976304a558ae43f1b2339c9d6229343f30d3dbedc9bb6afd",
+    "snapshot_sha256": "a01a1085861c69015856fbc99b21e61d8ca412af4f4bf2af3457f7b6e62ff206",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "pick",
+            "pick",
+            "pick",
+            "pick",
+            "pick",
+            "pick",
+            "pick"
+          ],
+          [
+            [
+              7,
+              [
+                2,
+                3,
+                5
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          0,
+          4,
+          1,
+          6,
+          1,
+          0,
+          4
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "497": {
+    "directory": "0497-random-point-in-non-overlapping-rectangles",
+    "sha256": "8b93fa9a1bacb36b8a5bfdbbd3e547d0dd5acf5a4ab246c46ee9c3fb723d9c36",
+    "snapshot_sha256": "fd241f1b7ee9f5293481c3d67e2c7ead182a535edb169121c63bde0bece016e0",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "pick",
+            "pick",
+            "pick",
+            "pick",
+            "pick"
+          ],
+          [
+            [
+              [
+                [
+                  -2,
+                  -2,
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  2,
+                  4,
+                  6
+                ]
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "449": {
+    "directory": "0449-serialize-and-deserialize-bst",
+    "sha256": "7fa3bb2711c20e77539804489e229ed9aaa91447e86d2b3778acdaab9a969d6a",
+    "snapshot_sha256": "57ac99383b42c3658ebe6be49919d0e29166f4fae8392def63afc955f60fdfe5",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          2,
+          1,
+          3
+        ],
+        []
+      ]
+    ],
+    "class": "Codec"
+  },
+  "384": {
+    "directory": "0384-shuffle-an-array",
+    "sha256": "1f77eeef067b3558014b0d6c1911e44ad4ea149efa2bbd279d7b5c81bc411bd5",
+    "snapshot_sha256": "0f0303867ec6229cf7498f78a0e578b6c2e6b9597063ead3eca9fed4225cbb97",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "shuffle",
+            "reset",
+            "shuffle"
+          ],
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "451": {
+    "directory": "0451-sort-characters-by-frequency",
+    "sha256": "abca886879310c9ac04df267ab326acb504a98fb0e4755788ec7b2a6fc162b3a",
+    "snapshot_sha256": "15f6bdecd8974d11ef6966269da32cd7d40e3e4d66abe80c5fb62f7e0c09237c",
+    "method": "frequencySort",
+    "examples": [
+      [
+        [
+          "tree"
+        ],
+        [
+          "cccaaa"
+        ],
+        [
+          "Aabb"
+        ]
+      ],
+      [
+        "eert",
+        "aaaccc",
+        "bbAa"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "725": {
+    "directory": "0725-split-linked-list-in-parts",
+    "sha256": "b3b99a609c7cd09283da6a0d3c9b0dfa96c565317cd74498d920d3c535e5f69c",
+    "snapshot_sha256": "8fb6ae19797e11344b8f7327d43cc8ae76de1bcbb066e5a3140473016df4de6e",
+    "method": "splitListToParts",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          3
+        ]
+      ],
+      [
+        [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [],
+          []
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "811": {
+    "directory": "0811-subdomain-visit-count",
+    "sha256": "380da70fe08f7fe07ea1c7f73b87f20e1bd25df345c41b8161528fdffc7b98af",
+    "snapshot_sha256": "b40705b5bb60886b306c4e7e8914e2acf5475e75b9c391cb43dece5d78e837d5",
+    "method": "subdomainVisits",
+    "examples": [
+      [
+        [
+          [
+            "9001 discuss.leetcode.com"
+          ]
+        ],
+        [
+          [
+            "900 google.mail.com",
+            "50 yahoo.com",
+            "1 intel.mail.com",
+            "5 wiki.org"
+          ]
+        ]
+      ],
+      [
+        [
+          "9001 leetcode.com",
+          "9001 discuss.leetcode.com",
+          "9001 com"
+        ],
+        [
+          "901 mail.com",
+          "50 yahoo.com",
+          "900 google.mail.com",
+          "5 wiki.org",
+          "5 org",
+          "1 intel.mail.com",
+          "951 com"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  }
+}

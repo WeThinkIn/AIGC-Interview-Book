@@ -1,0 +1,21 @@
+{
+  "question_id": "1787",
+  "internal_id": "1913",
+  "slug": "make-the-xor-of-all-segments-equal-to-zero",
+  "source_url": "https://leetcode.cn/problems/make-the-xor-of-all-segments-equal-to-zero/",
+  "language": "python3",
+  "source_sha256": "b647b2d25ad5d99722b460d325eb487263ced0e73cf2da6b33cef34f7d91b434",
+  "snapshot_sha256": "4e68bfb336327d026359a3dc45e1e75c9ed0d55c31c122f32c49de0465504490",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "67992e5516da03cbbabcff3e4163e5c3ba0b21f1ef922f46837a391488f9b086"
+  }
+}

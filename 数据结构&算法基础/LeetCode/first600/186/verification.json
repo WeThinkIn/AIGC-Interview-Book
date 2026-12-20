@@ -1,0 +1,62 @@
+{
+  "number": 186,
+  "title": "反转字符串中的单词 II",
+  "slug": "reverse-words-in-a-string-ii",
+  "url": "https://leetcode.cn/problems/reverse-words-in-a-string-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "186",
+      "internal_id": "186",
+      "slug": "reverse-words-in-a-string-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/reverse-words-in-a-string-ii/",
+      "file": "solution.py",
+      "source_sha256": "27ca30f46c26c231d0f844853ec9763dd3c67b85a56377f0801049036eb09e80",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 8,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "186",
+      "internal_id": "186",
+      "slug": "reverse-words-in-a-string-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/reverse-words-in-a-string-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "1801616847ade9c43d454383eb22c587be54281da25742b1b4fd673e6da2874d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d448b76120dc123250616eff9c94e7d2e8e6a93fddbf9f75505f23f3191295ec"
+    },
+    {
+      "question_id": "186",
+      "internal_id": "186",
+      "slug": "reverse-words-in-a-string-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/reverse-words-in-a-string-ii/",
+      "file": "Solution.java",
+      "source_sha256": "9c431226b39384af7019505a15fb144f274a86a31665b2a7fffef82bef4bc284",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d448b76120dc123250616eff9c94e7d2e8e6a93fddbf9f75505f23f3191295ec"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0186.Reverse%20Words%20in%20a%20String%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

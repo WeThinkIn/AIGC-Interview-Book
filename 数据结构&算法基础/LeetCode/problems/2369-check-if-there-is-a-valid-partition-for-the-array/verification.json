@@ -1,0 +1,21 @@
+{
+  "question_id": "2369",
+  "internal_id": "2443",
+  "slug": "check-if-there-is-a-valid-partition-for-the-array",
+  "source_url": "https://leetcode.cn/problems/check-if-there-is-a-valid-partition-for-the-array/",
+  "language": "python3",
+  "source_sha256": "f7a8e2067b9734f970e1bbf094c47ced8028168936aac27f78cd662816dedab9",
+  "snapshot_sha256": "29f67f089a4bb678c1f890f5701b433ac7e3adfb2301e5d3488012ca7c68629d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8a0e43fb677a0ba72d2860b828b69d56647d8eebd400f59c2685bd612ee8334e"
+  }
+}

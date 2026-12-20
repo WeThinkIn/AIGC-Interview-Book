@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 039",
+  "internal_id": "1000283",
+  "slug": "0ynMMM",
+  "source_url": "https://leetcode.cn/problems/0ynMMM/",
+  "language": "python3",
+  "source_sha256": "236fee8be715338ac36f9cbc9971d4387583ac7cfd1e054294d53253d3d98ccd",
+  "snapshot_sha256": "8995ff0ec2133ae739f2a37fe09d4432264de7792217f29fff4bc9387e9a5a24",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "7d1afbe6e0cd2fdf36a0d82d814dfa5a3269498176d74ca7cf21b83081324da0"
+  }
+}

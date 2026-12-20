@@ -1,0 +1,21 @@
+{
+  "question_id": "982",
+  "internal_id": "1024",
+  "slug": "triples-with-bitwise-and-equal-to-zero",
+  "source_url": "https://leetcode.cn/problems/triples-with-bitwise-and-equal-to-zero/",
+  "language": "python3",
+  "source_sha256": "6218e764f28b3eb6b17b6cca6f02e329c339782c6baf80c2d902a03724fbc48d",
+  "snapshot_sha256": "097f1f6493c8d9d9f619885305396df9f02b329f68c195ffc0f66976dedb90c1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "3f8bec9250dd89df579918a1082b441500194313c9ce14fad3754de3b9a2b54d"
+  }
+}

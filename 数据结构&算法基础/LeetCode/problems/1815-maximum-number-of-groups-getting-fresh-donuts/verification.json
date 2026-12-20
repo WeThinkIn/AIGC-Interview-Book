@@ -1,0 +1,21 @@
+{
+  "question_id": "1815",
+  "internal_id": "1924",
+  "slug": "maximum-number-of-groups-getting-fresh-donuts",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-groups-getting-fresh-donuts/",
+  "language": "python3",
+  "source_sha256": "6c36ba80c0b09274507b1965eadc3c4edc998e95f4d433078390e36384288517",
+  "snapshot_sha256": "9fba00669c4e1d680353c48aaf5aff6cd2aa87be9ef280ed80a9d84b4bfd9d07",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a55b5695cd92fa30234e8db4d329955a7c5ae5d40b8038f7b6e80bc072c19c08"
+  }
+}

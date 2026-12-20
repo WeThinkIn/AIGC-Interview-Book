@@ -1,0 +1,21 @@
+{
+  "question_id": "2338",
+  "internal_id": "2415",
+  "slug": "count-the-number-of-ideal-arrays",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-ideal-arrays/",
+  "language": "python3",
+  "source_sha256": "2ba0ba46d40c38fe8e50958e07e9f5ef1073f41570a315e03e6fcef60b591d68",
+  "snapshot_sha256": "97afeaffb8488e1ac38933d23590d09eaab2f93dde15ac6b8e614c00145c4d30",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e8277bddd7f21be5fe1de8615100d5d6ba67293ad1be4da5cfe7287a85ba344c"
+  }
+}

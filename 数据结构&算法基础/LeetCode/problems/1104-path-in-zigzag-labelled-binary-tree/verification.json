@@ -1,0 +1,21 @@
+{
+  "question_id": "1104",
+  "internal_id": "1194",
+  "slug": "path-in-zigzag-labelled-binary-tree",
+  "source_url": "https://leetcode.cn/problems/path-in-zigzag-labelled-binary-tree/",
+  "language": "python3",
+  "source_sha256": "b6bcdb1150f3ade880e3408ca2bd528a9638c0db41b5f13d20a82ffa415d5453",
+  "snapshot_sha256": "2fbdf799ff03949a3d01d3399806f0336309eaffa178864066ac8f538ab4f11d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "1a736a7cd995007176708d4781d9118eab384ab46336d1af8aeaef3fb46202c0"
+  }
+}

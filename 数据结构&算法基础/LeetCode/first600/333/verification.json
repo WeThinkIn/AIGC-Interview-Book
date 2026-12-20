@@ -1,0 +1,62 @@
+{
+  "number": 333,
+  "title": "最大二叉搜索子树",
+  "slug": "largest-bst-subtree",
+  "url": "https://leetcode.cn/problems/largest-bst-subtree/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "333",
+      "internal_id": "333",
+      "slug": "largest-bst-subtree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/largest-bst-subtree/",
+      "file": "solution.py",
+      "source_sha256": "d8bd28bdad8a3d6fa80838fdc9678b102492b1111408c1fb971b87209ba49668",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "333",
+      "internal_id": "333",
+      "slug": "largest-bst-subtree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/largest-bst-subtree/",
+      "file": "solution.cpp",
+      "source_sha256": "242636aa3c4ce55cd66e6671827dbbd3fb71bb689bea2545cb8df08c9e70ff57",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c6e9de2c609188faff1cf448e56e5b628a66ce6cbde02daabcffad7259b5c1b4"
+    },
+    {
+      "question_id": "333",
+      "internal_id": "333",
+      "slug": "largest-bst-subtree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/largest-bst-subtree/",
+      "file": "Solution.java",
+      "source_sha256": "ec4fc0dd72477725b0788b64a658c79384a30c9c618383c7c0db60d6e4c1ce96",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c6e9de2c609188faff1cf448e56e5b628a66ce6cbde02daabcffad7259b5c1b4"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0333.Largest%20BST%20Subtree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

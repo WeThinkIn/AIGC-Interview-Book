@@ -1,0 +1,50 @@
+{
+  "question_id": "521",
+  "internal_id": "521",
+  "slug": "longest-uncommon-subsequence-i",
+  "source_url": "https://leetcode.cn/problems/longest-uncommon-subsequence-i/",
+  "language": "python3",
+  "source_sha256": "a1e58cd289a030f47ea0710ce9d1d5df1abecd9eaa86faa22713e9745da02bd9",
+  "snapshot_sha256": "8ed8cc4585af58fb7e875bb07eee18d4de1c7f312bbb04dec8d615a17da88405",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053548,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 97.619,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:12:09.478171+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-uncommon-subsequence-i/submissions/764053548/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 41,
+  "totalTestCaseCnt": 41,
+  "timestamp": 1797412328,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "9aea8da5f51c0d52d746d235edab2ee924e295e50e0052e171a755b1fcaefd43"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "a1e58cd289a030f47ea0710ce9d1d5df1abecd9eaa86faa22713e9745da02bd9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053548"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-uncommon-subsequence-i/submissions/764053548/",
+    "testCases": 41,
+    "runtime": 100.0,
+    "memory": 97.619,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:12:09.478171+00:00"
+  }
+}

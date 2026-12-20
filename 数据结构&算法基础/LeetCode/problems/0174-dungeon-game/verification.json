@@ -1,0 +1,50 @@
+{
+  "question_id": "174",
+  "internal_id": "174",
+  "slug": "dungeon-game",
+  "source_url": "https://leetcode.cn/problems/dungeon-game/",
+  "language": "python3",
+  "source_sha256": "c6aa4c06b809d59232f7d7ea6a815f1339c96cbbfa32df0a2cc5ed59173e2211",
+  "snapshot_sha256": "5ea2c0d1b7f02ffb6691f9d71abc0d466c2e266927766893a20aafe060b55980",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039154,
+  "runtimePercentile": 88.5496,
+  "memoryPercentile": 99.23660000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:47:02.428612+00:00",
+  "submission_url": "https://leetcode.cn/problems/dungeon-game/submissions/764039154/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.6 MB",
+  "passedTestCaseCnt": 46,
+  "totalTestCaseCnt": 46,
+  "timestamp": 1797407223,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "57aa1640c18c7ed8d3e9c8b441037f5efa704b1c904c1d4b6d3f3f95329fb9d1"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c6aa4c06b809d59232f7d7ea6a815f1339c96cbbfa32df0a2cc5ed59173e2211",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039154"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/dungeon-game/submissions/764039154/",
+    "testCases": 46,
+    "runtime": 88.5496,
+    "memory": 99.23660000000001,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:47:02.428612+00:00"
+  }
+}

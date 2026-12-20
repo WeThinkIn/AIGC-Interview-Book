@@ -1,0 +1,21 @@
+{
+  "question_id": "1394",
+  "internal_id": "1510",
+  "slug": "find-lucky-integer-in-an-array",
+  "source_url": "https://leetcode.cn/problems/find-lucky-integer-in-an-array/",
+  "language": "python3",
+  "source_sha256": "c22cbb351d9a4e7c3bbc310a3149fb36ba66a071156be4bd8b760b7d5af1422d",
+  "snapshot_sha256": "ae6754b2ac8e96423b4ba100cbcba25b1ad2aa622c640e3a272bda4ceef091c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "a182e925ca036018a38e46e023b3381bdcefdcf57a61386a5de746fab4d6bf5b"
+  }
+}

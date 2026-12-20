@@ -1,0 +1,21 @@
+{
+  "question_id": "1437",
+  "internal_id": "1548",
+  "slug": "check-if-all-1s-are-at-least-length-k-places-away",
+  "source_url": "https://leetcode.cn/problems/check-if-all-1s-are-at-least-length-k-places-away/",
+  "language": "python3",
+  "source_sha256": "12121910611cf27cfae62d89056a824743cfa9c8ae6fc408e955d1aef2ca2430",
+  "snapshot_sha256": "c499d68cb2a2330f2399c3a970388e94eaa30f865ed4a9e5d72577e95062e21d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "920eb14f5d6f1c28672e3a6a7a2d171b58d9f55e23d8d8da8312820342dd89fd"
+  }
+}

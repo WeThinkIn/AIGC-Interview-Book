@@ -1,0 +1,21 @@
+{
+  "question_id": "1769",
+  "internal_id": "1895",
+  "slug": "minimum-number-of-operations-to-move-all-balls-to-each-box",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/",
+  "language": "python3",
+  "source_sha256": "83320cd4e4fc1d674c4958fb42f015b2be5b4b3f7a66188b74691d7bdfe16b27",
+  "snapshot_sha256": "6dbf9d17c413f2e1a35cd05caa0e217e958b6ddc1ce45d6ad10bd3d31885475b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e29e0d94fee527027d676081f1844e83675913b5984c93ea05119a318f176391"
+  }
+}

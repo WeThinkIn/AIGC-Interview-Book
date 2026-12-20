@@ -1,0 +1,21 @@
+{
+  "question_id": "2024",
+  "internal_id": "2134",
+  "slug": "maximize-the-confusion-of-an-exam",
+  "source_url": "https://leetcode.cn/problems/maximize-the-confusion-of-an-exam/",
+  "language": "python3",
+  "source_sha256": "239298b4c3b827ecff644352505c855c02572e244b9708a6144165226ad5c7f0",
+  "snapshot_sha256": "86a0bc2bba125fe99ed6a774a44de80d4d426169a5adbb31af57094c9a873816",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a59b60369603ef57a91484ebd0b653035de0c6674c5f45bdd7f93d9139566054"
+  }
+}

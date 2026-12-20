@@ -1,0 +1,21 @@
+{
+  "question_id": "1848",
+  "internal_id": "1975",
+  "slug": "minimum-distance-to-the-target-element",
+  "source_url": "https://leetcode.cn/problems/minimum-distance-to-the-target-element/",
+  "language": "python3",
+  "source_sha256": "244170ef6cc67dcecb592b0e7b6ef82f3d8939b32bb3641603da9970f8b9c937",
+  "snapshot_sha256": "41e44e72583f40e1e49a063496fb65b2ef9762723d7e02c374c93ba39db66c1c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "f7433701891c0c6ddb5e3657ed13ab7730ad6c897dc258d30105d9dc6bfde09b"
+  }
+}

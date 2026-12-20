@@ -1,0 +1,21 @@
+{
+  "question_id": "1690",
+  "internal_id": "1808",
+  "slug": "stone-game-vii",
+  "source_url": "https://leetcode.cn/problems/stone-game-vii/",
+  "language": "python3",
+  "source_sha256": "e0ebb55733c45690fa268e56f694a63bb517a0dc16d63fd27005399e24fe2be9",
+  "snapshot_sha256": "4f80e37ac16fdaecfe4f4fd0860245742a9de8669702ad7b0091c40e461dfdbc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "4d0b24b9b6d49677a2308a46705320f61cd9a46644124f3d98d8b85d3a6889f1"
+  }
+}

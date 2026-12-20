@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 133",
+  "internal_id": "100292",
+  "slug": "er-jin-zhi-zhong-1de-ge-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/er-jin-zhi-zhong-1de-ge-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "98acb5b180195b302f7e7cb1f37c64f16d03ed973e0d5b5faf1322efa48eb843",
+  "snapshot_sha256": "700684394102ca65d69009349a85750a5b91f16152466a756ed59388e9fdec48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "09b6ec306bf8735e3f6accb69db7e6cf5a3a0231f0e2348fb30e49cbae95cfc6"
+  }
+}

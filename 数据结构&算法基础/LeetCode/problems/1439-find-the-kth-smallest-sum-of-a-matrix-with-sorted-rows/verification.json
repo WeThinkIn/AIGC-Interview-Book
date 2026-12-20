@@ -1,0 +1,21 @@
+{
+  "question_id": "1439",
+  "internal_id": "1550",
+  "slug": "find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows",
+  "source_url": "https://leetcode.cn/problems/find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/",
+  "language": "python3",
+  "source_sha256": "9611ee3e166b5f78ef07416f3e997add36ba0708543237dd161a18b48a71e3ea",
+  "snapshot_sha256": "f316a4b3724bfd65eccacb1e5aa6c931a7fd1976cb5d17a9e74aa433316d2fc1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "78af62141854a83ae8cf045a1e0203e727b2d1ad6257e134b74d8ba67d09d0e7"
+  }
+}

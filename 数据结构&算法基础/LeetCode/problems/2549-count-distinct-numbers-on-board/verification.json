@@ -1,0 +1,21 @@
+{
+  "question_id": "2549",
+  "internal_id": "2679",
+  "slug": "count-distinct-numbers-on-board",
+  "source_url": "https://leetcode.cn/problems/count-distinct-numbers-on-board/",
+  "language": "python3",
+  "source_sha256": "bfdc1d349be02fcb6ec678c82c0847bf5b29a22d4e1b4874954eefa67a531a8a",
+  "snapshot_sha256": "8e34c2ef1996c53eebd2d612d99819f69ad000fa80b3af926640950880338162",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3ed1af8d8d34f8cd12e67b502487f78638e04d28fd4cfc523ab8b5d9877b30ba"
+  }
+}

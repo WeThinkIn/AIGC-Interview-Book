@@ -1,0 +1,21 @@
+{
+  "question_id": "2161",
+  "internal_id": "2265",
+  "slug": "partition-array-according-to-given-pivot",
+  "source_url": "https://leetcode.cn/problems/partition-array-according-to-given-pivot/",
+  "language": "python3",
+  "source_sha256": "465c240cfbe82a89e5486d511959bf5aa1613caeae9d943b0450b44ddcac201c",
+  "snapshot_sha256": "5beccc7e560c4c25c35e98bf7269d7b3a9f14b265af78b791a93643f32639955",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "329c20a902d735332d378df6228e385fca1b33ce69a959b5b6ab8c02af536f68"
+  }
+}

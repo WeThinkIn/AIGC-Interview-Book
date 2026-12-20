@@ -1,0 +1,21 @@
+{
+  "question_id": "2526",
+  "internal_id": "2620",
+  "slug": "find-consecutive-integers-from-a-data-stream",
+  "source_url": "https://leetcode.cn/problems/find-consecutive-integers-from-a-data-stream/",
+  "language": "python3",
+  "source_sha256": "8b67c315b8a771ea13e90ab2e87898a472a5dbfb5cbe68db66f243f1a78ebc01",
+  "snapshot_sha256": "ae15d82e11d36c85814939e52e13133cd2c87dd91123cf233af8b245dda43a7d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "d6a3eb0aa98ecd90ebcf73971027d4b89f6fd97eb6901e49e764b0b49db85554"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 63",
+  "internal_id": "1000480",
+  "slug": "EXvqDp",
+  "source_url": "https://leetcode.cn/problems/EXvqDp/",
+  "language": "python3",
+  "source_sha256": "0ebd6379ffc8fadf19a8f49345711f1f4155ed6494441c94e8cac1b63aa24c5f",
+  "snapshot_sha256": "10d1ae1a4d59e7b09f97460c6397c9f06bf9ac01f8dfa30cd8d63ac247777386",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 150,
+    "examples_sha256": "a5abe637920891f49c97598f03cb431a353bccc5353d5adb7a259f9035fde512"
+  }
+}

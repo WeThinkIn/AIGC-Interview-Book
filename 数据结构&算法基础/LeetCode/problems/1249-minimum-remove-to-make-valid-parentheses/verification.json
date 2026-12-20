@@ -1,0 +1,21 @@
+{
+  "question_id": "1249",
+  "internal_id": "1371",
+  "slug": "minimum-remove-to-make-valid-parentheses",
+  "source_url": "https://leetcode.cn/problems/minimum-remove-to-make-valid-parentheses/",
+  "language": "python3",
+  "source_sha256": "3a1a4275bf0f72edb14e99e6cfcdd4dba70475f82af149cc3bdc360cec80bfc5",
+  "snapshot_sha256": "f5c38be3615a53be5dbc05c4eaee42d7571ee902b2039d7c1d79786ce2aed863",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "58884c899bddfb2e32e0694818d0f6c49e51a12a1426277737f64af248db6264"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 011",
+  "internal_id": "1000247",
+  "slug": "A1NYOS",
+  "source_url": "https://leetcode.cn/problems/A1NYOS/",
+  "language": "python3",
+  "source_sha256": "5be43fb5dfb64ecb8987b325867f3da60c3d1fba1fa8534775034a97748eaf82",
+  "snapshot_sha256": "54420393cac2c690e0783d132880d3dad4985118882ee01f00a2b03a58cbf185",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "6cd71723cf56deddfb34fd9c9b547bf61ba64ef798ed713785b416fd8a983fa4"
+  }
+}

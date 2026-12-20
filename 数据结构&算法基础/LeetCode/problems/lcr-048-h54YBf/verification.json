@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 048",
+  "internal_id": "1000304",
+  "slug": "h54YBf",
+  "source_url": "https://leetcode.cn/problems/h54YBf/",
+  "language": "python3",
+  "source_sha256": "cdf66cd4f68a256d4cc191d8506de7bc008f40a41d8b7f49c98ae2f78c7a1c30",
+  "snapshot_sha256": "87d2d3238342c9c00c0ae8890755f38e0cd2a351f939b79b14f5fa03fe84e83b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 90,
+    "examples_sha256": "43e2c12bb929f6935c54187c6e63e31d84ba94a1459393f25532bec579ba4631"
+  }
+}

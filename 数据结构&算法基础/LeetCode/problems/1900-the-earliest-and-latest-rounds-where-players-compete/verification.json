@@ -1,0 +1,21 @@
+{
+  "question_id": "1900",
+  "internal_id": "2028",
+  "slug": "the-earliest-and-latest-rounds-where-players-compete",
+  "source_url": "https://leetcode.cn/problems/the-earliest-and-latest-rounds-where-players-compete/",
+  "language": "python3",
+  "source_sha256": "77b9bb55f13813417fdc8c824a3636d902a7f989bc3d9b11d3f95e48c7f6bebb",
+  "snapshot_sha256": "ce77d7dc6daa5d637d02cfe924fd37bf63b537f9eecaf79d45313573c9b60e91",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "af29e244213caa573936976f8c62b92a2a1c56741863267f340aed28873d1119"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2407",
+  "internal_id": "2526",
+  "slug": "longest-increasing-subsequence-ii",
+  "source_url": "https://leetcode.cn/problems/longest-increasing-subsequence-ii/",
+  "language": "python3",
+  "source_sha256": "7b92abee6b79207af067c66b5726391b01b95ff1339ad4d980398317bff33c9c",
+  "snapshot_sha256": "2a9d23aeed6adbd1a7586509e6762999901131457e15a43fc52f6fcdfb2982a5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4b83524ac9635d40c85049a99d6e1c91294879db1633585c5aa2b06642313b24"
+  }
+}

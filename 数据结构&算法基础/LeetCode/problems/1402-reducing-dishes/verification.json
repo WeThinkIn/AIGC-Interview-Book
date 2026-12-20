@@ -1,0 +1,21 @@
+{
+  "question_id": "1402",
+  "internal_id": "1503",
+  "slug": "reducing-dishes",
+  "source_url": "https://leetcode.cn/problems/reducing-dishes/",
+  "language": "python3",
+  "source_sha256": "e6acc5851b76a60ad471cca780502ab5a2d9e9367cf618b8fd93139d990295f9",
+  "snapshot_sha256": "85a3067ac53855b0710263e39a8f702038e4ffd13536023b2211b3a2fb2d3131",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "4901fa3e21dda6b64f1f349fedfa38d71c6242c4386e7e37e4476223072022a5"
+  }
+}

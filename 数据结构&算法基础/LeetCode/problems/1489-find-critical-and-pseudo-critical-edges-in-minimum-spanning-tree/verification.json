@@ -1,0 +1,21 @@
+{
+  "question_id": "1489",
+  "internal_id": "1613",
+  "slug": "find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree",
+  "source_url": "https://leetcode.cn/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/",
+  "language": "python3",
+  "source_sha256": "d74192171ae5d12bcfb51208555461030aba2c8465c61a52d20a3fd898b847b7",
+  "snapshot_sha256": "225858f1d18a38fee316f492ab99e02eb255fdbfea2d1934251a9244c124aee6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "a264847d199ccf118875c266ae591af779677bb29327360f0d1bad74eccf5b82"
+  }
+}

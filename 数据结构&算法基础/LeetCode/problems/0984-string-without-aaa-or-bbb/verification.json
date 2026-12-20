@@ -1,0 +1,21 @@
+{
+  "question_id": "984",
+  "internal_id": "1026",
+  "slug": "string-without-aaa-or-bbb",
+  "source_url": "https://leetcode.cn/problems/string-without-aaa-or-bbb/",
+  "language": "python3",
+  "source_sha256": "3cf4e902e3f1f5b2be532186ad50df4d854bf8f7706f92c5d15e25a4f9df3985",
+  "snapshot_sha256": "a1ee1e88b35d2643fe7e4cdb20ac17bb07aee401123ee38d27d77d3ac97184ed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 260,
+    "examples_sha256": "eb1b43f29c4f50e720b64f822616539fa7e2cdcf7bb259988891ef1b072746c1"
+  }
+}

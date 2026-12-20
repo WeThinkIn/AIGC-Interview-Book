@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 74",
+  "internal_id": "1000562",
+  "slug": "xepqZ5",
+  "source_url": "https://leetcode.cn/problems/xepqZ5/",
+  "language": "python3",
+  "source_sha256": "80c15db6be7f850f54fc38307cf54d389af07a3df584a80bf56b8cf17eca3448",
+  "snapshot_sha256": "04368bf0ff5ffb31f72980ac02fa164c341affec976569a0ff4393ff462fd71c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "9eed7485cf25fbcac6590f578da7a7f8a27b9d3157899c1d6c207da25bd6e828"
+  }
+}

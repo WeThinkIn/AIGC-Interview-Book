@@ -1,0 +1,11 @@
+{
+  "number": 109,
+  "title": "有序链表转换二叉搜索树",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "d60077ce94ac96039f0e78b08b9d167880da0ca44659c138c37ec66fb9e21549",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 101,
+  "official_status": "not_submitted"
+}

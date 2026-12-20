@@ -1,0 +1,21 @@
+{
+  "question_id": "1415",
+  "internal_id": "1516",
+  "slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+  "source_url": "https://leetcode.cn/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/",
+  "language": "python3",
+  "source_sha256": "c9d5a0e823f84be8501f1ee1a98faa4dd5fa727a8266a24a09b3217e56f5edb8",
+  "snapshot_sha256": "3a75b5498421d64bb4c3ddfe43bfa803fc16cceddeb5960b14fb265b2799c1eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "7d22cc8a0fe570128ca70f2f873834bfc1d8f45d6ce53daabe5914619576a53b"
+  }
+}

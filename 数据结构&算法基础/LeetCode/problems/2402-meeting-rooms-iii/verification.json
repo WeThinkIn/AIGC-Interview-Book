@@ -1,0 +1,21 @@
+{
+  "question_id": "2402",
+  "internal_id": "2479",
+  "slug": "meeting-rooms-iii",
+  "source_url": "https://leetcode.cn/problems/meeting-rooms-iii/",
+  "language": "python3",
+  "source_sha256": "2dbf4895cfc52eb4460cdf186da32a3a81f8c3fc4317a4783f3f7163fb1b4799",
+  "snapshot_sha256": "ae582863e634a7126a9c3629f52270189a6fa4994e29eec47f5ed2c507883636",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f9939eecbcdefad9e0e35dc471a0c99f3a0c50bb60fe4ef77cf826e751affd69"
+  }
+}

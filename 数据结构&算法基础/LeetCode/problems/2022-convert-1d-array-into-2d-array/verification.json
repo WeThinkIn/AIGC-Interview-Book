@@ -1,0 +1,21 @@
+{
+  "question_id": "2022",
+  "internal_id": "2132",
+  "slug": "convert-1d-array-into-2d-array",
+  "source_url": "https://leetcode.cn/problems/convert-1d-array-into-2d-array/",
+  "language": "python3",
+  "source_sha256": "1f37fd1abf45e17119cc0eba40f42a9cbb747d0f4f5d9b87ba33807325dc5d4b",
+  "snapshot_sha256": "912d4f7a9de939af5740e842240d64cbb6cc00a8358c6c4d4470e31d9579d05c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e774e94447ec27dc5e81f64887428cb632ca271cb41593e6a09a6d334469f83f"
+  }
+}

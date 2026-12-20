@@ -1,0 +1,62 @@
+{
+  "number": 249,
+  "title": "移位字符串分组",
+  "slug": "group-shifted-strings",
+  "url": "https://leetcode.cn/problems/group-shifted-strings/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "249",
+      "internal_id": "249",
+      "slug": "group-shifted-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/group-shifted-strings/",
+      "file": "solution.py",
+      "source_sha256": "0dc1698a68bfa1f0d6f19cd4484aa09907304b229ebb68f293ff220ad16bc019",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "249",
+      "internal_id": "249",
+      "slug": "group-shifted-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/group-shifted-strings/",
+      "file": "solution.cpp",
+      "source_sha256": "ce317aeb70e6399c817042abe3c91444cf5e4188189678ee20a52d1d4abf0afd",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d6e1471e539cf282bdfb633031c6ed053867701439f6373178b768712b720b46"
+    },
+    {
+      "question_id": "249",
+      "internal_id": "249",
+      "slug": "group-shifted-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/group-shifted-strings/",
+      "file": "Solution.java",
+      "source_sha256": "5dcb62371774cfd5e3dcfa4caeaf0e849a217a87d4480667197297297ce9a774",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d6e1471e539cf282bdfb633031c6ed053867701439f6373178b768712b720b46"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0249.Group%20Shifted%20Strings/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

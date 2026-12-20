@@ -1,0 +1,21 @@
+{
+  "question_id": "2381",
+  "internal_id": "2465",
+  "slug": "shifting-letters-ii",
+  "source_url": "https://leetcode.cn/problems/shifting-letters-ii/",
+  "language": "python3",
+  "source_sha256": "60ea87afc79c619421515ba3ae6fb70625f882759047947669d05cb12880e8d7",
+  "snapshot_sha256": "ed7b2972128b3625dcad3d3b8453c08b8089e287f969fc3e95ba113c2b2cad44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5af80b2ef9dd091e35a5365b0e8580f2d88c9afdde70c02cd8a70d1e20b1e075"
+  }
+}

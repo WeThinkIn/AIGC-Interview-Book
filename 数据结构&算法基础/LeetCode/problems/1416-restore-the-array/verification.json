@@ -1,0 +1,21 @@
+{
+  "question_id": "1416",
+  "internal_id": "1517",
+  "slug": "restore-the-array",
+  "source_url": "https://leetcode.cn/problems/restore-the-array/",
+  "language": "python3",
+  "source_sha256": "89466e73bc3386d151db45011a8d1bbb61d4abd81051ed2700faa9fca0d94fb7",
+  "snapshot_sha256": "3361dda33bd0aa95fb0f426b6931fe99fde9d23e362e496c597107da6fc9d166",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "18126505d0f9bc16c7adb38270642f8ea326df494d5aab80d48ff62fef068706"
+  }
+}

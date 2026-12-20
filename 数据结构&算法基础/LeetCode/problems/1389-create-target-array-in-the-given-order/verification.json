@@ -1,0 +1,21 @@
+{
+  "question_id": "1389",
+  "internal_id": "1505",
+  "slug": "create-target-array-in-the-given-order",
+  "source_url": "https://leetcode.cn/problems/create-target-array-in-the-given-order/",
+  "language": "python3",
+  "source_sha256": "866ea9af161f008f8841420debae0fe7944c9226d587387bc3b2d2d481125f32",
+  "snapshot_sha256": "5a3cf4213c201e30b57216b29fa644bd510dfa5e741d3eb38f0d87decbcac468",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "01d964d5b28f32861bfff7a57d6bac86386daf6e657c16ee9b8ecb40c38e9e45"
+  }
+}

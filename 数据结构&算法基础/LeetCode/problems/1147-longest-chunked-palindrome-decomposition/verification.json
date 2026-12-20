@@ -1,0 +1,21 @@
+{
+  "question_id": "1147",
+  "internal_id": "1251",
+  "slug": "longest-chunked-palindrome-decomposition",
+  "source_url": "https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/",
+  "language": "python3",
+  "source_sha256": "aecae787782eb3ad578b088c4238bb78f2cbc4ab3709cb7a308226189921c0e8",
+  "snapshot_sha256": "132936bd3bf44aef0d4d8bdb047b069206e8fc48a64e0d98ae67e7e6f3b4d312",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "a66e6792e92ebbc1aaf1156c58ace5d4f06be3e1922dd81cb940648556a2b1f9"
+  }
+}

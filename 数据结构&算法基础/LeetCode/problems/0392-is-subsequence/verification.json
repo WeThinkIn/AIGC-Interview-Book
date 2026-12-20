@@ -1,0 +1,50 @@
+{
+  "question_id": "392",
+  "internal_id": "392",
+  "slug": "is-subsequence",
+  "source_url": "https://leetcode.cn/problems/is-subsequence/",
+  "language": "python3",
+  "source_sha256": "9a03ebff227f73665ed807ade486d50fce88dad39acb857adb9dd426de129058",
+  "snapshot_sha256": "fa8259a8feb07ea6581a39fdd54b4d9ebbe343e5c8763e5bd7303cee03ec48fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047331,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.7435,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:35:58.029973+00:00",
+  "submission_url": "https://leetcode.cn/problems/is-subsequence/submissions/764047331/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 23,
+  "totalTestCaseCnt": 23,
+  "timestamp": 1797410156,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "faa804f3fc8d69afec71d28803154721ea9c64b3651aa4ce4ab8e30cc839bd8d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9a03ebff227f73665ed807ade486d50fce88dad39acb857adb9dd426de129058",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047331"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/is-subsequence/submissions/764047331/",
+    "testCases": 23,
+    "runtime": 100.0,
+    "memory": 85.7435,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:35:58.029973+00:00"
+  }
+}

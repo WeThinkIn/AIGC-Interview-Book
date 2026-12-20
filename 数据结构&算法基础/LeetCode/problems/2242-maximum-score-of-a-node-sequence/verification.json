@@ -1,0 +1,21 @@
+{
+  "question_id": "2242",
+  "internal_id": "2353",
+  "slug": "maximum-score-of-a-node-sequence",
+  "source_url": "https://leetcode.cn/problems/maximum-score-of-a-node-sequence/",
+  "language": "python3",
+  "source_sha256": "2b6f8122a16dac02731c40293351aa06b759ab69aed1af170e6a041ef70741ff",
+  "snapshot_sha256": "9d3389a67a2ab2e6ce4db93b5af8688ae7096ebcf26d61497409374178b20d24",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1f790cfe1ac70639b480b8e84faf1eb135a17135dad60c2aca6ba1278538322c"
+  }
+}

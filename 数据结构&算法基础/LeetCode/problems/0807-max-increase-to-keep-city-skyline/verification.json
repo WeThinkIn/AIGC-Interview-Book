@@ -1,0 +1,21 @@
+{
+  "question_id": "807",
+  "internal_id": "825",
+  "slug": "max-increase-to-keep-city-skyline",
+  "source_url": "https://leetcode.cn/problems/max-increase-to-keep-city-skyline/",
+  "language": "python3",
+  "source_sha256": "a5bf6a7fd08faa84f25eeb57c29e2514231d8523b8530a3e4a48d063c954b688",
+  "snapshot_sha256": "4ef1c6447f03d54178c9979b5c578b34fa8c36c58182f98c7916fe01ddb2722a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3ba621269ac9836e7efe6d5e0c1117628ad02feeced381456f2f4b3e59bc458f"
+  }
+}

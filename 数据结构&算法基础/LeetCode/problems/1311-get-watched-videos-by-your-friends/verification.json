@@ -1,0 +1,21 @@
+{
+  "question_id": "1311",
+  "internal_id": "1436",
+  "slug": "get-watched-videos-by-your-friends",
+  "source_url": "https://leetcode.cn/problems/get-watched-videos-by-your-friends/",
+  "language": "python3",
+  "source_sha256": "aabfc28b90fada8406a7798bc54ec9716dfb2c1c1f976ebe1ca0c54c9046a01c",
+  "snapshot_sha256": "a0795225cfbf3b75497544243e51021f513e67dca45349cd91276c1fab4fa26a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "8671101838a3df980a4cdffd163c144b9a2136d66b97bce7f3ec63d720777bb8"
+  }
+}

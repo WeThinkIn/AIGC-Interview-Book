@@ -1,0 +1,50 @@
+{
+  "question_id": "365",
+  "internal_id": "365",
+  "slug": "water-and-jug-problem",
+  "source_url": "https://leetcode.cn/problems/water-and-jug-problem/",
+  "language": "python3",
+  "source_sha256": "be6183f88d1fa97154e48690d19ec58d89059e497f351f83c4475fbafc9f8eaf",
+  "snapshot_sha256": "f4857ed36191801321c978fd2685799d9b18cac47c8e47d86801529e5f955990",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045920,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 96.71050000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:27:53.320105+00:00",
+  "submission_url": "https://leetcode.cn/problems/water-and-jug-problem/submissions/764045920/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 32,
+  "totalTestCaseCnt": 32,
+  "timestamp": 1797409673,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 1300,
+    "examples_sha256": "14fa864ef10b1700f8a547f94b6eb50250e26247f89f258ce82c9da20e4a142d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "be6183f88d1fa97154e48690d19ec58d89059e497f351f83c4475fbafc9f8eaf",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045920"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/water-and-jug-problem/submissions/764045920/",
+    "testCases": 32,
+    "runtime": 100.0,
+    "memory": 96.71050000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:27:53.320105+00:00"
+  }
+}

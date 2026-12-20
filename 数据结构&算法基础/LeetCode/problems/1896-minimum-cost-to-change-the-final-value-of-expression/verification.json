@@ -1,0 +1,21 @@
+{
+  "question_id": "1896",
+  "internal_id": "2008",
+  "slug": "minimum-cost-to-change-the-final-value-of-expression",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-change-the-final-value-of-expression/",
+  "language": "python3",
+  "source_sha256": "db992d085fbab986513025b6b5442e4d6e77083ebff41c44920b0eeca14c531f",
+  "snapshot_sha256": "ecf4daec2f8b80f1e08b321ac81af3762da32dcf02be834428302073e52caaeb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3a8cc6dff704c0e716dfc8499f59db04a3a3dda8655c36fe16d0b647809d9550"
+  }
+}

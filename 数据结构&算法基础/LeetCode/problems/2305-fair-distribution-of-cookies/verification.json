@@ -1,0 +1,21 @@
+{
+  "question_id": "2305",
+  "internal_id": "1418",
+  "slug": "fair-distribution-of-cookies",
+  "source_url": "https://leetcode.cn/problems/fair-distribution-of-cookies/",
+  "language": "python3",
+  "source_sha256": "e82192fffdc1f40c45e1ab165ca09029fdaf3672e895ef0e23fe7f9724aae7ff",
+  "snapshot_sha256": "5e4c85d15ab7bd33ca6a9ae9ea11e846df11071dba9f0281e3b810ff901712d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b472a16c38c3824b11f68d8b24b2e277b225995aa95d37f5daf4852332a856ac"
+  }
+}

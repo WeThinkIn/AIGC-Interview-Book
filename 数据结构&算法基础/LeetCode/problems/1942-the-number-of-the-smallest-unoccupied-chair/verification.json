@@ -1,0 +1,21 @@
+{
+  "question_id": "1942",
+  "internal_id": "2054",
+  "slug": "the-number-of-the-smallest-unoccupied-chair",
+  "source_url": "https://leetcode.cn/problems/the-number-of-the-smallest-unoccupied-chair/",
+  "language": "python3",
+  "source_sha256": "f3fab8e50eaf725efbdcd197dd31b66dfdb1dc096a96cdb2a72d4bf3bc2ab864",
+  "snapshot_sha256": "882cf4bbbfae3009ee9b0565cb79ac331f6ff49040ca3f3c23f06fca764fcbe0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6c2943b755a626f0588fa7e23e581fbaab8e28931c2f84120fbb7f699b19a255"
+  }
+}

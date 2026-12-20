@@ -1,0 +1,21 @@
+{
+  "question_id": "2343",
+  "internal_id": "2422",
+  "slug": "query-kth-smallest-trimmed-number",
+  "source_url": "https://leetcode.cn/problems/query-kth-smallest-trimmed-number/",
+  "language": "python3",
+  "source_sha256": "2ee270c0aaec5b7643d4763fdb3bf3efa9daa3578cb21ff1ebc1fcac18783931",
+  "snapshot_sha256": "b92f01fdef50ba13b6f8c5484495c605fb9604f171ba8334d1d9d59706856e2f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8c195942f22e21f60d1a053204d1ee05646ac62bfa9232ab1f699ada3a9b3af0"
+  }
+}

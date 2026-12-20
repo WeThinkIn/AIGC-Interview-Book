@@ -1,0 +1,21 @@
+{
+  "question_id": "2319",
+  "internal_id": "2398",
+  "slug": "check-if-matrix-is-x-matrix",
+  "source_url": "https://leetcode.cn/problems/check-if-matrix-is-x-matrix/",
+  "language": "python3",
+  "source_sha256": "53a8acfebb264af6f6b42d46cff4c70329bd9c74538c55f66a9c2a42aaaf7f03",
+  "snapshot_sha256": "fc60581f32ee99e6a3ac1dbe2db2960eeac206a9bd5d5687657504a4700f9353",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5d1c1168e731ef7676ef558a68102a91aa9a91ce7ff51aa1a9c834b3d0bb7b35"
+  }
+}

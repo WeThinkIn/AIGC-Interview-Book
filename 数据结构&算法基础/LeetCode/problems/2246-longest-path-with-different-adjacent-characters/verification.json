@@ -1,0 +1,21 @@
+{
+  "question_id": "2246",
+  "internal_id": "2364",
+  "slug": "longest-path-with-different-adjacent-characters",
+  "source_url": "https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/",
+  "language": "python3",
+  "source_sha256": "578a28eedbb5c2d3f8d0e1364d30c366c5a4e12cde145d1bbea833c568dd908e",
+  "snapshot_sha256": "790aee2afe9035c3b5f82000ee994f538279e4960660e2ba32175300e4f0a1a9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "09a416876a0a8237c0dec8804ed22f2fb2ffe7a87e6755ab7d5ed7b6df9a6046"
+  }
+}

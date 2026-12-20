@@ -1,0 +1,50 @@
+{
+  "question_id": "756",
+  "internal_id": "757",
+  "slug": "pyramid-transition-matrix",
+  "source_url": "https://leetcode.cn/problems/pyramid-transition-matrix/",
+  "language": "python3",
+  "source_sha256": "fb6eb8d2f7c49eea95d27c6157bd9a02ec132b5250da0f15c0845277836e0814",
+  "snapshot_sha256": "1da2e1e94cf463b597e04a9fa634c63b5ac2e1da8d6167130219336ea77ce257",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156870,
+  "runtimePercentile": 83.60689999999995,
+  "memoryPercentile": 13.11699999999993,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:18:52.868787+00:00",
+  "submission_url": "https://leetcode.cn/problems/pyramid-transition-matrix/submissions/764156870/",
+  "runtimeDisplay": "94 ms",
+  "memoryDisplay": "23.7 MB",
+  "passedTestCaseCnt": 67,
+  "totalTestCaseCnt": 67,
+  "timestamp": 1797495504,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "9cfd60aaf15e7f222775aaa7f9c28e82f8a507f81640a4b57c7bb7a4b6956c75"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fb6eb8d2f7c49eea95d27c6157bd9a02ec132b5250da0f15c0845277836e0814",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156870"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/pyramid-transition-matrix/submissions/764156870/",
+    "testCases": 67,
+    "runtime": 83.60689999999995,
+    "memory": 13.11699999999993,
+    "runtimeDisplay": "94 ms",
+    "memoryDisplay": "23.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:18:52.868787+00:00"
+  }
+}

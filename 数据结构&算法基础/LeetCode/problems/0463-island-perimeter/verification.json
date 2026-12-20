@@ -1,0 +1,50 @@
+{
+  "question_id": "463",
+  "internal_id": "463",
+  "slug": "island-perimeter",
+  "source_url": "https://leetcode.cn/problems/island-perimeter/",
+  "language": "python3",
+  "source_sha256": "8c5a4d59cbd4807604e241f407f6efe451def46b2bc099b3a8b039845555eed9",
+  "snapshot_sha256": "240df80661f27a08842d6278447fb0e10d6c662c148a71a635aedd940e01364f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050844,
+  "runtimePercentile": 92.2573,
+  "memoryPercentile": 84.51439999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:56:08.287482+00:00",
+  "submission_url": "https://leetcode.cn/problems/island-perimeter/submissions/764050844/",
+  "runtimeDisplay": "24 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 5834,
+  "totalTestCaseCnt": 5834,
+  "timestamp": 1797411364,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "cc6dcf00f925225b9b08caa013b9a625cae0a535f8745c60f9c41fc796afb8c6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8c5a4d59cbd4807604e241f407f6efe451def46b2bc099b3a8b039845555eed9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050844"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/island-perimeter/submissions/764050844/",
+    "testCases": 5834,
+    "runtime": 92.2573,
+    "memory": 84.51439999999992,
+    "runtimeDisplay": "24 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:56:08.287482+00:00"
+  }
+}

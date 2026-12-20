@@ -1,0 +1,21 @@
+{
+  "question_id": "1697",
+  "internal_id": "1815",
+  "slug": "checking-existence-of-edge-length-limited-paths",
+  "source_url": "https://leetcode.cn/problems/checking-existence-of-edge-length-limited-paths/",
+  "language": "python3",
+  "source_sha256": "eafa1adeb67708de833a6ed464547fb811371965aa6a1837b31f1ba848d16dd7",
+  "snapshot_sha256": "53dac2520de433bddc48eb674b5b7a0ac593dc560f9b99e4e00ff7972412dd93",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "c873957c7038bd998b0b4b7fcabf3e1b7fc5b273473cc11e14cd7105fd6bd456"
+  }
+}

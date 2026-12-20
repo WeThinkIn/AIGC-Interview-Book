@@ -1,0 +1,21 @@
+{
+  "question_id": "4142",
+  "internal_id": "4428",
+  "slug": "smallest-balanced-split-queries",
+  "source_url": "https://leetcode.cn/problems/smallest-balanced-split-queries/",
+  "language": "python3",
+  "source_sha256": "d8fbacb3fb5f57d6f540b505456825089d5b10ea10d85d9b526af8dce851190f",
+  "snapshot_sha256": "c931d06d2961bae61e66ba0bd39800d72f98e3e27bd5154459a77974634a57c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 320,
+    "examples_sha256": "8fc6dc49b9883c645d423192e561007ebda11443b45fe505d5ac99adb0dce2d2"
+  }
+}

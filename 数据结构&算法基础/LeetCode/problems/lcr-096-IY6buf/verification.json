@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 096",
+  "internal_id": "1000277",
+  "slug": "IY6buf",
+  "source_url": "https://leetcode.cn/problems/IY6buf/",
+  "language": "python3",
+  "source_sha256": "eabff7f5e142c27a18c9f8cbca3ea69e985a0b6bc483e0906d7ebf1d4c8abbd1",
+  "snapshot_sha256": "83c9b25c4e46efd5225f7cb8b412f833d70f4e804c898693ffe6c9106df9d77a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 32,
+    "examples_sha256": "8ebe79d2efc3863f4800360a45dfa8f9e180693e939f0dccdaa4e1dc4cfebdd3"
+  }
+}

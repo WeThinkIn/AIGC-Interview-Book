@@ -1,0 +1,21 @@
+{
+  "question_id": "2508",
+  "internal_id": "2596",
+  "slug": "add-edges-to-make-degrees-of-all-nodes-even",
+  "source_url": "https://leetcode.cn/problems/add-edges-to-make-degrees-of-all-nodes-even/",
+  "language": "python3",
+  "source_sha256": "940d02b5ee9f2c59e688d8d99bfd6f0d2ccff5a043f1cae2caea35b43d093f1e",
+  "snapshot_sha256": "f9b8a03ba513a7037336e0098169f48dc890dedddc6c2b2c9d250b779e8cd90c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d75e43f1520ce5ed253c7fb95b949ea9416fa4c2b1b3fe6a9d0fce00c13aa28c"
+  }
+}

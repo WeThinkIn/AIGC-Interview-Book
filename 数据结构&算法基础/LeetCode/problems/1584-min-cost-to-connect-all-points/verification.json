@@ -1,0 +1,21 @@
+{
+  "question_id": "1584",
+  "internal_id": "1706",
+  "slug": "min-cost-to-connect-all-points",
+  "source_url": "https://leetcode.cn/problems/min-cost-to-connect-all-points/",
+  "language": "python3",
+  "source_sha256": "9f7f167d28a5c58ce7380b843bb9858393bc78c884dc341f991f01f6f09e7273",
+  "snapshot_sha256": "02950c34e327adbeb80a4529e733d6c43d48df0171b96f7984cd29024fbf0fff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "568e2db49f0d650a46d8f97053cb427f073b869220cdc9d85ca099bfbc91f085"
+  }
+}

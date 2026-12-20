@@ -1,0 +1,21 @@
+{
+  "question_id": "2499",
+  "internal_id": "2592",
+  "slug": "minimum-total-cost-to-make-arrays-unequal",
+  "source_url": "https://leetcode.cn/problems/minimum-total-cost-to-make-arrays-unequal/",
+  "language": "python3",
+  "source_sha256": "883f869cfb5717dfacc2deb532ec101de64bc024122d8070578ecdf1c725befd",
+  "snapshot_sha256": "238a9906e23d38a666afb6ca0ffdbb0f1d1486dcab6ca6d2eeb672b6a0eeef17",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "35933146d853ab1cc7513a28d9a97c7928e45987dc06c1de51a1f8ff3c1c330b"
+  }
+}

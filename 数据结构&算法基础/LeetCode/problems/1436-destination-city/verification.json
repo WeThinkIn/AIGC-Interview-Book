@@ -1,0 +1,21 @@
+{
+  "question_id": "1436",
+  "internal_id": "1547",
+  "slug": "destination-city",
+  "source_url": "https://leetcode.cn/problems/destination-city/",
+  "language": "python3",
+  "source_sha256": "8ed2ef70cefcdbe9afdf58571095b69d893fdce3ad4666bf5e313da775c9f42c",
+  "snapshot_sha256": "c07d9ba854362cda2c4489f59da0614f591710ce6043b1d9b25c6eca1404f8af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "54021b0867d1313be04628b3a5fabfe94c474f4cf3161e1293331fb3c6f01e56"
+  }
+}

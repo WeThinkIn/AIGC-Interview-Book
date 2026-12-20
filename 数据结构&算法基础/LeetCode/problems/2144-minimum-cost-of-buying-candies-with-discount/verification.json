@@ -1,0 +1,21 @@
+{
+  "question_id": "2144",
+  "internal_id": "2248",
+  "slug": "minimum-cost-of-buying-candies-with-discount",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-of-buying-candies-with-discount/",
+  "language": "python3",
+  "source_sha256": "6ff3117931f0c3a99f211f88f165d6ebfc314e0d9531a1d9eb4eef3844318505",
+  "snapshot_sha256": "fe8eac4bc0c75c1e13b8030ec562f9f967f5a2334a1b815dd6a736d6cf943295",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ffcfcc3bd0e1f3d1153203c1375fdcda1d06e3c5fc535b83794bfec5ed1defe3"
+  }
+}

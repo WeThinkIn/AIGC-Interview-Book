@@ -1,0 +1,50 @@
+{
+  "question_id": "119",
+  "internal_id": "119",
+  "slug": "pascals-triangle-ii",
+  "source_url": "https://leetcode.cn/problems/pascals-triangle-ii/",
+  "language": "python3",
+  "source_sha256": "f067b273f30a501a1a84f0ce304b8425b501bf7fa0bb54dc1d66affe99a7c4fa",
+  "snapshot_sha256": "d670d3e7c6e1ae4ae3e62888d1ad0cd6be1797e3194819f1122a8b6f0de8a08e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764037233,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 45.56439999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:35:54.925376+00:00",
+  "submission_url": "https://leetcode.cn/problems/pascals-triangle-ii/submissions/764037233/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 34,
+  "totalTestCaseCnt": 34,
+  "timestamp": 1797406555,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "e678aef2b2dd12a989c3e1679462966634878815f908baecc71fbc781fc4cfb7"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f067b273f30a501a1a84f0ce304b8425b501bf7fa0bb54dc1d66affe99a7c4fa",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764037233"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/pascals-triangle-ii/submissions/764037233/",
+    "testCases": 34,
+    "runtime": 100.0,
+    "memory": 45.56439999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:35:54.925376+00:00"
+  }
+}

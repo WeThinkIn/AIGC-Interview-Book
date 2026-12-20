@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 21",
+  "internal_id": "1000134",
+  "slug": "Za25hA",
+  "source_url": "https://leetcode.cn/problems/Za25hA/",
+  "language": "python3",
+  "source_sha256": "207e311541a6f877c2e67dc13d62b6e6930312153172faae996830454eb8e2ef",
+  "snapshot_sha256": "671c0678e4cfda5a38cd8cd168d7894986bdf0c641a48022d43e3a11d5c1cc44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 4866,
+    "examples_sha256": "b8302334c75b61b38df598d34f2894fa27daec7eddbe0e9bd8903851f555f039"
+  }
+}

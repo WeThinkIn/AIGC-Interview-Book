@@ -1,0 +1,21 @@
+{
+  "question_id": "2170",
+  "internal_id": "2289",
+  "slug": "minimum-operations-to-make-the-array-alternating",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-the-array-alternating/",
+  "language": "python3",
+  "source_sha256": "7f14ee7987c9f2f5d2ce067ee24110ad3a3740fa333286ba8caa312177b1ea5c",
+  "snapshot_sha256": "3aa1aa8cb90b8c8493d451b1ecf78943fa393aced1f6775443e4c719d0bd0a06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a31be16b1a1de79eff1514e7381c55bbb4a79f182eaf1600f667c0d2258fc314"
+  }
+}

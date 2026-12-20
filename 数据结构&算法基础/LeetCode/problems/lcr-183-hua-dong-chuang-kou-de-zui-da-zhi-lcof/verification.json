@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 183",
+  "internal_id": "100336",
+  "slug": "hua-dong-chuang-kou-de-zui-da-zhi-lcof",
+  "source_url": "https://leetcode.cn/problems/hua-dong-chuang-kou-de-zui-da-zhi-lcof/",
+  "language": "python3",
+  "source_sha256": "9a7e6215528795c1a775651edded5a3da6858bf70637002a29ab3f25e6866921",
+  "snapshot_sha256": "7f7dd0fc8cf2c88ac8c3cea4761adbb77629cdd3a2124b0a14c476ec15916531",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "895d8f6ac65bd08247cdbb4fcac9e6d8cdd822437227651882a1cda0c07be79a"
+  }
+}

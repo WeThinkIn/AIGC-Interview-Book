@@ -1,0 +1,21 @@
+{
+  "question_id": "1766",
+  "internal_id": "1875",
+  "slug": "tree-of-coprimes",
+  "source_url": "https://leetcode.cn/problems/tree-of-coprimes/",
+  "language": "python3",
+  "source_sha256": "fb413aa78f2eb08912b1b70ca3748ceaebc3e593b74813b8b5c8dfeaad5f5404",
+  "snapshot_sha256": "b9fe7d262ff948bedfd3da7873f52fcc7e395adb75ca2f1fdbd964eae40d6d91",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2b3154b0a245d530c192635721508d60cd78bb740e0ad285868153b62e856b6f"
+  }
+}

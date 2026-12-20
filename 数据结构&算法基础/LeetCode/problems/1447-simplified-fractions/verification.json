@@ -1,0 +1,21 @@
+{
+  "question_id": "1447",
+  "internal_id": "1543",
+  "slug": "simplified-fractions",
+  "source_url": "https://leetcode.cn/problems/simplified-fractions/",
+  "language": "python3",
+  "source_sha256": "cdaaac00ed26e0b4e66db10d5168b339650663cbb44a876c569b5ef954fca6a3",
+  "snapshot_sha256": "01abeda004d912d72df1428870540e8d4359b1f8663801bcce526e85247a050a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "5d963cb0d4032c236cb083c4c5ccb75c1ce739f55ddec1cab3adc509ccacdb2d"
+  }
+}

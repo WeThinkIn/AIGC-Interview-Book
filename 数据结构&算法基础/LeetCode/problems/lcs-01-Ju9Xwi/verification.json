@@ -1,0 +1,21 @@
+{
+  "question_id": "LCS 01",
+  "internal_id": "1000225",
+  "slug": "Ju9Xwi",
+  "source_url": "https://leetcode.cn/problems/Ju9Xwi/",
+  "language": "python3",
+  "source_sha256": "f6f58a0a5a7fd32b118b588dd6fa44b92f33ad0d36577ea606b02118cd737211",
+  "snapshot_sha256": "dc83f8a6c8c21c35a4bbb330edef7b6101362c73a50a2027b52b4f633e1335d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 148,
+    "examples_sha256": "8e44f82e606fc8b2a1fde3a5fb513b372cf2f2e0456d031bfd3bc0d208b33fba"
+  }
+}

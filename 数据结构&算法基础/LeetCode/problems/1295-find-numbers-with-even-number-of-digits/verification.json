@@ -1,0 +1,21 @@
+{
+  "question_id": "1295",
+  "internal_id": "1421",
+  "slug": "find-numbers-with-even-number-of-digits",
+  "source_url": "https://leetcode.cn/problems/find-numbers-with-even-number-of-digits/",
+  "language": "python3",
+  "source_sha256": "3266c2dab026334401e58141752017d0b9301099e4b88c33ba8db267159f009a",
+  "snapshot_sha256": "44e46a399f1534353ed6cfd2e4922f5fea424ee751d3844e608ee1cb4f56f683",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "834056a6b74101df9e3ca910a0133175eb301c10cb24d86940999078463c8e82"
+  }
+}

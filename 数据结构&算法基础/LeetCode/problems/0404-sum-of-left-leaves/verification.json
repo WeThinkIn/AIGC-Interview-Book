@@ -1,0 +1,50 @@
+{
+  "question_id": "404",
+  "internal_id": "404",
+  "slug": "sum-of-left-leaves",
+  "source_url": "https://leetcode.cn/problems/sum-of-left-leaves/",
+  "language": "python3",
+  "source_sha256": "d4199ff65f65ae00ecc688753d02f3fcbe39a5ffa23091372c1c2e3d5be1c2c8",
+  "snapshot_sha256": "263ca80cc4877b4dbb590208b28fe792646aabba4a3703ab2605a514e511ccbb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047994,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 79.73630000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:39:48.000319+00:00",
+  "submission_url": "https://leetcode.cn/problems/sum-of-left-leaves/submissions/764047994/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 100,
+  "totalTestCaseCnt": 100,
+  "timestamp": 1797410386,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "e9560d37b1adc6d78b9ff8daeb233df1e4dd5336493a29e696014bf191c27c44"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d4199ff65f65ae00ecc688753d02f3fcbe39a5ffa23091372c1c2e3d5be1c2c8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047994"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sum-of-left-leaves/submissions/764047994/",
+    "testCases": 100,
+    "runtime": 100.0,
+    "memory": 79.73630000000006,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:39:48.000319+00:00"
+  }
+}

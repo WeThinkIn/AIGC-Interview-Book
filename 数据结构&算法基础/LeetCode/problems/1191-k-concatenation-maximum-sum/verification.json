@@ -1,0 +1,21 @@
+{
+  "question_id": "1191",
+  "internal_id": "1299",
+  "slug": "k-concatenation-maximum-sum",
+  "source_url": "https://leetcode.cn/problems/k-concatenation-maximum-sum/",
+  "language": "python3",
+  "source_sha256": "f868d5e508cfce95811e6caf3e7f1ab7d2868399ba02ade6bf70a436e3618aeb",
+  "snapshot_sha256": "99a801c69e5e3ba8c055605acd2930d4f3a49b9c7eaaa3fa4c9a85372b3b8738",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "f2123b996820bf0bb3b8021f200d59e59aa979308f301e725c30d506786e8a94"
+  }
+}

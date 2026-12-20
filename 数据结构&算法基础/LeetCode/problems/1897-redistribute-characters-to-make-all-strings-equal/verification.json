@@ -1,0 +1,21 @@
+{
+  "question_id": "1897",
+  "internal_id": "2025",
+  "slug": "redistribute-characters-to-make-all-strings-equal",
+  "source_url": "https://leetcode.cn/problems/redistribute-characters-to-make-all-strings-equal/",
+  "language": "python3",
+  "source_sha256": "1e3797b4a0fdb095759163af02d055574e8e172a9f270726aff1acf8bcb74455",
+  "snapshot_sha256": "93ca1ba29f0942a1e52a59b20528eaef35446161849abf06a86eb4e0c371c2a7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "04a9ac2d3651440a8051794062e79d1907f02d08e5febf56695c7299cd6d1c9e"
+  }
+}

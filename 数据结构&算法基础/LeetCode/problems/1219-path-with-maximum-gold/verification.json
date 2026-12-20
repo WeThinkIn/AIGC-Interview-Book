@@ -1,0 +1,21 @@
+{
+  "question_id": "1219",
+  "internal_id": "1331",
+  "slug": "path-with-maximum-gold",
+  "source_url": "https://leetcode.cn/problems/path-with-maximum-gold/",
+  "language": "python3",
+  "source_sha256": "bb8c14576a93fe36c6213dc2ce1df27db20c272ce59ceefe4612107e001df288",
+  "snapshot_sha256": "8ad3222b5284aed1272fe3e961ec45790ff780238f8c328345b2ee6d514ebac7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "2acb532d8c13933306883d3be30b60b5b2af4060a56b6c91dd6b46c931a72753"
+  }
+}

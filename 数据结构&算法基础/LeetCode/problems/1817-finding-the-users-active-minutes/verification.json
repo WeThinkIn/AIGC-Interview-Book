@@ -1,0 +1,21 @@
+{
+  "question_id": "1817",
+  "internal_id": "1945",
+  "slug": "finding-the-users-active-minutes",
+  "source_url": "https://leetcode.cn/problems/finding-the-users-active-minutes/",
+  "language": "python3",
+  "source_sha256": "91eed388a2de3a437dedd4f4a3f8303670802869b68e1caf5985e6198b4e483c",
+  "snapshot_sha256": "715ae80a49e2c77dab1f9a38025dc7fef60de88b5a9471da05df190dc8db299f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6e7a2d961b8de72ff6b7099fe33f0ca633006e736bb1929261e687270f3b7931"
+  }
+}

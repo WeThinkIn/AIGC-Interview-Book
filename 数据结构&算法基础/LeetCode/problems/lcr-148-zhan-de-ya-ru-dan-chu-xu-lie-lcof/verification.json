@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 148",
+  "internal_id": "100306",
+  "slug": "zhan-de-ya-ru-dan-chu-xu-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/zhan-de-ya-ru-dan-chu-xu-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "7fe040185b4ea10d2dfc578ff9dbc5dff3dc6039b0186e014e92a26bc8184353",
+  "snapshot_sha256": "459a384e1928b18bac07e264b7251ba6f20efe82d0dc97101326304dd066b646",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "dce08f28ed536e651bd5214356e87b346085c7fb5d1eee022426adb6840593bc"
+  }
+}

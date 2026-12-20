@@ -1,0 +1,21 @@
+{
+  "question_id": "1743",
+  "internal_id": "1866",
+  "slug": "restore-the-array-from-adjacent-pairs",
+  "source_url": "https://leetcode.cn/problems/restore-the-array-from-adjacent-pairs/",
+  "language": "python3",
+  "source_sha256": "1be62694f3e40dba9d36f4216c3436fee694b0cb8fb1e06bedb575c095826da6",
+  "snapshot_sha256": "ce7cd39df13aee35acb08eefd1b16b11370c98154d1083ef90a5d681e8568732",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7682445254981962711616f1c15ba836c79270acd4a2f8fdd36981869e483694"
+  }
+}

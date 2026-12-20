@@ -1,0 +1,21 @@
+{
+  "question_id": "1805",
+  "internal_id": "1933",
+  "slug": "number-of-different-integers-in-a-string",
+  "source_url": "https://leetcode.cn/problems/number-of-different-integers-in-a-string/",
+  "language": "python3",
+  "source_sha256": "87606ed18e56ed22fdaa843b988c3b2d2faeae8fc3f6bd481b4a030419cd9b78",
+  "snapshot_sha256": "46e1aeaffe4fadf134acf81d3d5d5dad94c242f552787c7afbdafea681394310",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "0848f9ab8eee372336f615ec667ac8be0d0f049349d4179b71ff689f83e32ca5"
+  }
+}

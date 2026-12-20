@@ -1,0 +1,62 @@
+{
+  "number": 346,
+  "title": "数据流中的移动平均值",
+  "slug": "moving-average-from-data-stream",
+  "url": "https://leetcode.cn/problems/moving-average-from-data-stream/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "346",
+      "internal_id": "346",
+      "slug": "moving-average-from-data-stream",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/moving-average-from-data-stream/",
+      "file": "solution.py",
+      "source_sha256": "bbc9b081506c2475467af69b2b9d4497312329a61e0baa4358a0e23e3a2486be",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 900,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "346",
+      "internal_id": "346",
+      "slug": "moving-average-from-data-stream",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/moving-average-from-data-stream/",
+      "file": "solution.cpp",
+      "source_sha256": "143e75b1998b45366e729af89293b9a5aed8a416655b0941c32528ab80560140",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "41ed44a2d08603d6d75f0c25ea357b1ced1085700b9e57708f6de7d790e7349a"
+    },
+    {
+      "question_id": "346",
+      "internal_id": "346",
+      "slug": "moving-average-from-data-stream",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/moving-average-from-data-stream/",
+      "file": "Solution.java",
+      "source_sha256": "afeae5660c3e8ed6592c36c919e94fd61cb7f07ebe824c0310b0b3cde717b31c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "41ed44a2d08603d6d75f0c25ea357b1ced1085700b9e57708f6de7d790e7349a"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0346.Moving%20Average%20from%20Data%20Stream/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

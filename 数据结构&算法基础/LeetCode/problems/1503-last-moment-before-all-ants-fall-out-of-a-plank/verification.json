@@ -1,0 +1,21 @@
+{
+  "question_id": "1503",
+  "internal_id": "1627",
+  "slug": "last-moment-before-all-ants-fall-out-of-a-plank",
+  "source_url": "https://leetcode.cn/problems/last-moment-before-all-ants-fall-out-of-a-plank/",
+  "language": "python3",
+  "source_sha256": "a4f4870485e3039308ce2b7915d1046fe69413b6fff8a177a5a76bba676b8765",
+  "snapshot_sha256": "e17545151cb3b2b4a8203fc7f48ca37ede6d2c7a54c9b151cb398e0220f58174",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f5769674c3955a39cdfa80f94cd940d93e22a3e94ccb273937f0cc39ca0cf087"
+  }
+}

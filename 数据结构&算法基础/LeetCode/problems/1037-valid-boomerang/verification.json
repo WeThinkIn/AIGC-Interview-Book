@@ -1,0 +1,21 @@
+{
+  "question_id": "1037",
+  "internal_id": "1115",
+  "slug": "valid-boomerang",
+  "source_url": "https://leetcode.cn/problems/valid-boomerang/",
+  "language": "python3",
+  "source_sha256": "c58a316525b743fa4303b2a3ca42efeb11d12c9d332d9c1688b9fe431d5833cb",
+  "snapshot_sha256": "afc44b153eb28dfa759c2ab28ab68d61659f9e73f248b37ad5dd915b5e7d9b77",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "b1fea81a3c3ca57049acc83c87c45a22a84c3dd5d65476b5274fb86b52232891"
+  }
+}

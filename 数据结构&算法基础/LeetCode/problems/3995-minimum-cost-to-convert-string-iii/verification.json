@@ -1,0 +1,21 @@
+{
+  "question_id": "3995",
+  "internal_id": "4088",
+  "slug": "minimum-cost-to-convert-string-iii",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-convert-string-iii/",
+  "language": "python3",
+  "source_sha256": "62f9fbc914ade4be6270e02d3094a2fd838423502928bd91dc3e1ff12f56b5e3",
+  "snapshot_sha256": "b94ac628d14da8eae8d082ea6fb9cf7f1f868764a76f77a101a1c15df01a600e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 85,
+    "examples_sha256": "4ded60244fbf108dde0e154f520af2e67bbdb5e40170fb307f4ea384301ec07c"
+  }
+}

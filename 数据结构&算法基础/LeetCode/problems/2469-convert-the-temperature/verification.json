@@ -1,0 +1,21 @@
+{
+  "question_id": "2469",
+  "internal_id": "2556",
+  "slug": "convert-the-temperature",
+  "source_url": "https://leetcode.cn/problems/convert-the-temperature/",
+  "language": "python3",
+  "source_sha256": "e8e1f1c5063d8744ef3316e4a2f84e2254791740828ec4753ae3e02b0a0f4e8a",
+  "snapshot_sha256": "499bbd64e5d13d12c4120aba1f2e79468431188ebcdc8ba8e98d4e06383f1aab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9484c6d0bf773573619ad9e974c76f5f6f8e5304cce8b02cc3c2cf3979ac1420"
+  }
+}

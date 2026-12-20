@@ -1,0 +1,50 @@
+{
+  "question_id": "149",
+  "internal_id": "149",
+  "slug": "max-points-on-a-line",
+  "source_url": "https://leetcode.cn/problems/max-points-on-a-line/",
+  "language": "python3",
+  "source_sha256": "90b67d0afcc915528711cd61372e45ac14cad3a759443589e7c0880c53d00e31",
+  "snapshot_sha256": "3a73052586e13b52d955d01792cda40354fb161e933ded8c6ba5336d3a38d2be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038380,
+  "runtimePercentile": 93.63300000000001,
+  "memoryPercentile": 86.76690000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:42:28.087223+00:00",
+  "submission_url": "https://leetcode.cn/problems/max-points-on-a-line/submissions/764038380/",
+  "runtimeDisplay": "20 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 43,
+  "totalTestCaseCnt": 43,
+  "timestamp": 1797406948,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "be73541dad710295039b9a91900d11ab263da5af77656b084b9f724275b8e20d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "90b67d0afcc915528711cd61372e45ac14cad3a759443589e7c0880c53d00e31",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038380"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/max-points-on-a-line/submissions/764038380/",
+    "testCases": 43,
+    "runtime": 93.63300000000001,
+    "memory": 86.76690000000004,
+    "runtimeDisplay": "20 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:42:28.087223+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1043",
+  "internal_id": "1121",
+  "slug": "partition-array-for-maximum-sum",
+  "source_url": "https://leetcode.cn/problems/partition-array-for-maximum-sum/",
+  "language": "python3",
+  "source_sha256": "2c355aa9bb3f046eeb6bd66284b51bf4c8f51cc6f5b7ef9fe595a2b81df48919",
+  "snapshot_sha256": "e930a6955be4637ee47a24b643bd528eb0aabcb3daab5dc3ee6d6e559dc7278a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "4b938c8fd2863544818acae7d97f97d464a2930bbbe161984aba261ba0bce3ac"
+  }
+}

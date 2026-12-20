@@ -1,0 +1,21 @@
+{
+  "question_id": "2597",
+  "internal_id": "2696",
+  "slug": "the-number-of-beautiful-subsets",
+  "source_url": "https://leetcode.cn/problems/the-number-of-beautiful-subsets/",
+  "language": "python3",
+  "source_sha256": "36d4efd0f0d231f6b2e94d09bfe061e9b35ceb1bc801a3f684cba42bc5e68c3b",
+  "snapshot_sha256": "d4dd2432ba33c3e6cb129de30959915e00ab2e623cce5ab68aa831127a0a8892",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "199efdf62f3f25782394497cac02cc0e36af59b1da12a47af300d47a216ce4d1"
+  }
+}

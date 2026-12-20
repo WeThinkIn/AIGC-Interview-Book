@@ -1,0 +1,21 @@
+{
+  "question_id": "1671",
+  "internal_id": "1766",
+  "slug": "minimum-number-of-removals-to-make-mountain-array",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-removals-to-make-mountain-array/",
+  "language": "python3",
+  "source_sha256": "44a2a52dbb35d7f8d2f8e1748bd9b5dc07a9904f4c95741f048d90531327e2a7",
+  "snapshot_sha256": "72638cf1435578082316027a6a5234f42f1250d55a01629297d6efdeb2f2bc41",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "13474b6d6fbbe807b517c3d93a6c95926aecfcca7bf20e6d26fed43d7bae4c1d"
+  }
+}

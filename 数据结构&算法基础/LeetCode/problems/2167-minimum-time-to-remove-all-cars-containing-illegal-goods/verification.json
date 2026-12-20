@@ -1,0 +1,21 @@
+{
+  "question_id": "2167",
+  "internal_id": "2286",
+  "slug": "minimum-time-to-remove-all-cars-containing-illegal-goods",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-remove-all-cars-containing-illegal-goods/",
+  "language": "python3",
+  "source_sha256": "b31ef6b703ff696c5d9e7a027931418553b6df94e0fec46cc52f0fa8a396815a",
+  "snapshot_sha256": "305c684c9c5895d680e406b57e65e2a1bd7f5a942f1e908b99ce79265957bbd7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "6f7dbfbc59e347e4567f48b5debaa4a6560620b63f9e96fb246978513c76d310"
+  }
+}

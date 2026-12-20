@@ -1,0 +1,21 @@
+{
+  "question_id": "2558",
+  "internal_id": "2692",
+  "slug": "take-gifts-from-the-richest-pile",
+  "source_url": "https://leetcode.cn/problems/take-gifts-from-the-richest-pile/",
+  "language": "python3",
+  "source_sha256": "2c1aad2cd6f6932fc42a11cc27bb85344fe8e5115757111d609c6998c9ee79ed",
+  "snapshot_sha256": "8530eb2f6714b6d3dbeedeb420bab952fb75a06c4516a51f235785221ee56e29",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5f9e23342a193b69f37b913847d455c40fbfa388828da794acd74db81305f334"
+  }
+}

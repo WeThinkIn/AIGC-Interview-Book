@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 56",
+  "internal_id": "1000439",
+  "slug": "6UEx57",
+  "source_url": "https://leetcode.cn/problems/6UEx57/",
+  "language": "python3",
+  "source_sha256": "a928744dccc212057c40970a5ea501f804ed81b3c2cce60106740ded98e886d5",
+  "snapshot_sha256": "fbc827ede66be2171606c253f4e58c387cbb12ec95fc629bed5a393ec1530679",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 150,
+    "examples_sha256": "5df25942c6b4d291753425206a83e2380a13d419ad1c7e4adb5dc624aa739fb5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2235",
+  "internal_id": "2383",
+  "slug": "add-two-integers",
+  "source_url": "https://leetcode.cn/problems/add-two-integers/",
+  "language": "python3",
+  "source_sha256": "d601b787d28eed4d44d7fc7891cea44cf8308a1ae73a71b21d6822eae0c777b6",
+  "snapshot_sha256": "0b4cb48804669209298a9ea31b8dbd43b54a1d54c58b502e83b1323bae211963",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "55d543fcf8a91d1782e52ebb9ceb212a5a4dcd413683a7dd31dddb475b16472f"
+  }
+}

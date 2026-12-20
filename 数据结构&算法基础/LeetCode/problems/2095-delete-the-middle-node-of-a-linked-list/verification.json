@@ -1,0 +1,21 @@
+{
+  "question_id": "2095",
+  "internal_id": "2216",
+  "slug": "delete-the-middle-node-of-a-linked-list",
+  "source_url": "https://leetcode.cn/problems/delete-the-middle-node-of-a-linked-list/",
+  "language": "python3",
+  "source_sha256": "8c2003a92938bbd7517184514a7f82a01331f6be3f5ae9acf9c7a34f148330c5",
+  "snapshot_sha256": "70fa4c7fa9f2c2e5f6de318e2bb1755ed242ca0772ededb6d6ea9bac9edaa854",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9dcc853c3a492cb0b306f822ebd6626aaa0b3a02f30735f4c2e390caa5f63561"
+  }
+}

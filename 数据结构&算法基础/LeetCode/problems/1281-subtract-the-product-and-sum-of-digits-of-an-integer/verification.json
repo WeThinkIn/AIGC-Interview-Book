@@ -1,0 +1,21 @@
+{
+  "question_id": "1281",
+  "internal_id": "1406",
+  "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+  "source_url": "https://leetcode.cn/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+  "language": "python3",
+  "source_sha256": "19dead11a2c75bb85d9bd61d898212d3d0c470243a5499f55486b00a3d3c3a74",
+  "snapshot_sha256": "936a7370270812ff282583e4fb96e171e18192f2f56fe518a79a0f03f426a9b8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "923f3c0057bbcedbe88a435e4b35835e1225d6a08fc588f21c9a2227c413a03d"
+  }
+}

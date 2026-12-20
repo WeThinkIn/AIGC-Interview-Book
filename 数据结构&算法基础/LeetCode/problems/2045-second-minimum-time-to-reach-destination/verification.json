@@ -1,0 +1,21 @@
+{
+  "question_id": "2045",
+  "internal_id": "2171",
+  "slug": "second-minimum-time-to-reach-destination",
+  "source_url": "https://leetcode.cn/problems/second-minimum-time-to-reach-destination/",
+  "language": "python3",
+  "source_sha256": "3c91d5c8d5090ec2f5efb94b488055f5e93226951940d210cd3dcb241d304dfe",
+  "snapshot_sha256": "5cfa5b6c5b67f9ecfdf0df13ffe52d0b76c309bb60bc7c66033e8f412efe2c77",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b923066b180aa5f77fcd55bea2ac506355e8c552b2b461580dd00c4f7fdadbc9"
+  }
+}

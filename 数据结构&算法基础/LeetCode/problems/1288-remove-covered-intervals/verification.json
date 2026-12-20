@@ -1,0 +1,21 @@
+{
+  "question_id": "1288",
+  "internal_id": "1222",
+  "slug": "remove-covered-intervals",
+  "source_url": "https://leetcode.cn/problems/remove-covered-intervals/",
+  "language": "python3",
+  "source_sha256": "a1d6fefcf7dff7ae252891cacf9e48c81c99eaa1a7961be7b97c0eff904999f2",
+  "snapshot_sha256": "fd7cc41a7abce832c0122a7808b0dd42d856d849c625aeec632a6f903f6c2d45",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "5dd5c8b5ae6b6fd015d55d2cd2d2939ed00810076b5ab2d2c5cbac599ae5a705"
+  }
+}

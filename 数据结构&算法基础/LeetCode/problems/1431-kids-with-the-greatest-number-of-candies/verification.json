@@ -1,0 +1,21 @@
+{
+  "question_id": "1431",
+  "internal_id": "1528",
+  "slug": "kids-with-the-greatest-number-of-candies",
+  "source_url": "https://leetcode.cn/problems/kids-with-the-greatest-number-of-candies/",
+  "language": "python3",
+  "source_sha256": "353b53c15e13c67dd63279b4b13126853e59891cd4dd046591293aa3c2b48ce1",
+  "snapshot_sha256": "ffe09616ede3242e7186055adbed446a687941d42b53e826018bfbd03198ea81",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "23763a985724180144e7a1ef9336d310117a1c13e58ef584291499299742e897"
+  }
+}

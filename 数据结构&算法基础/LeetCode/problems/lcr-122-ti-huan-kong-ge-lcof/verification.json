@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 122",
+  "internal_id": "100280",
+  "slug": "ti-huan-kong-ge-lcof",
+  "source_url": "https://leetcode.cn/problems/ti-huan-kong-ge-lcof/",
+  "language": "python3",
+  "source_sha256": "76986636e892da65ffff014442f615ebbd3f11e8c9ea9592327343ea48873668",
+  "snapshot_sha256": "d0f5e87e9331b239750b4e69c1d985a351c5d0b5823a40d41126f4e55df9104e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "19b30c3a935e8ff73d1e240cd9727398af553433e97ee4bcbfb3689170433f11"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1967",
+  "internal_id": "2099",
+  "slug": "number-of-strings-that-appear-as-substrings-in-word",
+  "source_url": "https://leetcode.cn/problems/number-of-strings-that-appear-as-substrings-in-word/",
+  "language": "python3",
+  "source_sha256": "94c24cde6f5cf6aa2cb82d7d090d1dc5d5089dd388495b973ee16e74c654731f",
+  "snapshot_sha256": "0ab3412e238ec311cbce8dd4e4c14c87c6e4d47fcd4065d1ac55bde79d825993",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7e9b543b615a5175be670df2bf9cf6d1fcc928144462fe6ec8f1c59cd3946648"
+  }
+}

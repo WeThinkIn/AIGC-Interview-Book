@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 047",
+  "internal_id": "1000301",
+  "slug": "pOCWxh",
+  "source_url": "https://leetcode.cn/problems/pOCWxh/",
+  "language": "python3",
+  "source_sha256": "eb72fae71ac06d69abe272a362968650c0fd54c42ad6ad56be53c16738e59ea3",
+  "snapshot_sha256": "43aa99508d97859dbc67e5a5c18dab78a6c9ce639528829aff78d668f7885398",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "98071db77f30caf6c788d754c742f8cea1335309a0bde58198c9600dc392e5ee"
+  }
+}

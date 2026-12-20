@@ -1,0 +1,21 @@
+{
+  "question_id": "1146",
+  "internal_id": "1249",
+  "slug": "snapshot-array",
+  "source_url": "https://leetcode.cn/problems/snapshot-array/",
+  "language": "python3",
+  "source_sha256": "2c7d2cd4ffa66564041e46b691a815478edb6e4ba35aa6840f1baaaa413b838d",
+  "snapshot_sha256": "7ead4d62bcad18210e85da9e4987aba15030895f4832b55f76a840d28caaa811",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "c60fbe3c1db573e252789333128f210a4b96b3726b9d04437a0532e3ffbc5b0c"
+  }
+}

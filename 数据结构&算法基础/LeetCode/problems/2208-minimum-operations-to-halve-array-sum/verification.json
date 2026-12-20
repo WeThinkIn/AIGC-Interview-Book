@@ -1,0 +1,21 @@
+{
+  "question_id": "2208",
+  "internal_id": "2310",
+  "slug": "minimum-operations-to-halve-array-sum",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-halve-array-sum/",
+  "language": "python3",
+  "source_sha256": "d888c9e23739a4bf171e48a8117bb267df1bd22f3cbf079c1f1783edb411a028",
+  "snapshot_sha256": "cd00171a5ad90447db30cf6128cf3a03e00c2c2b82f68a5a67ebff205d5ce2ea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1f26636bf6cadf5fdba6d7cc121f91c99d3aca93a5bc9c9f802a6a26641b0aee"
+  }
+}

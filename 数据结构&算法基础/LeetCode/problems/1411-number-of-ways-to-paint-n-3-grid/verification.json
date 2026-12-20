@@ -1,0 +1,21 @@
+{
+  "question_id": "1411",
+  "internal_id": "1527",
+  "slug": "number-of-ways-to-paint-n-3-grid",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-paint-n-3-grid/",
+  "language": "python3",
+  "source_sha256": "6205ca7f560665fa5c3df24afa12f8f240e4ac15da3d63245ce0ebb00d7cdacd",
+  "snapshot_sha256": "e52c36ba0193649c4b5c1ab5cd074e905654afd0f821b37feb041143b8e8a5a0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "3ffb5944bd5b213ebe3d947ab9ab6aa2257163455aefea3f73503e3c622ed0ad"
+  }
+}

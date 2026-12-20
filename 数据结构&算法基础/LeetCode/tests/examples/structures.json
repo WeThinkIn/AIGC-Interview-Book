@@ -1,0 +1,1059 @@
+{
+  "173": {
+    "directory": "0173-binary-search-tree-iterator",
+    "sha256": "1f7dc10ce8099c6ee3e2159476224f19dc85a9285afd7c6542071e55f00a3a08",
+    "snapshot_sha256": "e35e2ff6d8d5c131c5c82782070ecf0f77218ca0c53be71e5125383692bbf014",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "BSTIterator",
+            "next",
+            "next",
+            "hasNext",
+            "next",
+            "hasNext",
+            "next",
+            "hasNext",
+            "next",
+            "hasNext"
+          ],
+          [
+            [
+              [
+                7,
+                3,
+                15,
+                null,
+                null,
+                9,
+                20
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          3,
+          7,
+          true,
+          9,
+          true,
+          15,
+          true,
+          20,
+          false
+        ]
+      ]
+    ],
+    "class": "BSTIterator"
+  },
+  "133": {
+    "directory": "0133-clone-graph",
+    "sha256": "5d5f505db9efde64c6a3a257cab113a137bd516c857bcc09d30312bbd3b79db2",
+    "snapshot_sha256": "e37522b7bfff59ff07a9bcc13a778dffdfbf6b96d441a9dc6e00b11d83229f5d",
+    "method": "cloneGraph",
+    "examples": [
+      [
+        [
+          [
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            []
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          []
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  },
+  "204": {
+    "directory": "0204-count-primes",
+    "sha256": "bfdf68369b4c3bbb44c93110dfe64b0df244b0f367d9af99dbf9e643e9c3b625",
+    "snapshot_sha256": "602107517f8e09781059fee52035cf1759321cbb95896f93b6c6bba3452b5cbb",
+    "method": "countPrimes",
+    "examples": [
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "352": {
+    "directory": "0352-data-stream-as-disjoint-intervals",
+    "sha256": "3d0a66dbc2dfad71589afe3ebe136adf892b5b7d71ff237a168b79e91590f11f",
+    "snapshot_sha256": "daff4bbbf5ae7604e264bae3306484d854189ee6fb9e9836287cb2f09aee9d61",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "SummaryRanges",
+            "addNum",
+            "getIntervals",
+            "addNum",
+            "getIntervals",
+            "addNum",
+            "getIntervals",
+            "addNum",
+            "getIntervals",
+            "addNum",
+            "getIntervals"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [],
+            [
+              3
+            ],
+            [],
+            [
+              7
+            ],
+            [],
+            [
+              2
+            ],
+            [],
+            [
+              6
+            ],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          [
+            [
+              1,
+              1
+            ]
+          ],
+          null,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          null,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          null,
+          [
+            [
+              1,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          null,
+          [
+            [
+              1,
+              3
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        ]
+      ]
+    ],
+    "class": "SummaryRanges"
+  },
+  "237": {
+    "directory": "0237-delete-node-in-a-linked-list",
+    "sha256": "20c4f5b1401a248abd9a2abd0ff5a37806b7acd31564a1518bd40890c62bd553",
+    "snapshot_sha256": "8c8e10d6e7fe29c0b1e03abae9a810535f21be96bfc77ddd52d161e247d68fdf",
+    "method": "deleteNode",
+    "examples": [
+      [
+        [
+          [
+            4,
+            5,
+            1,
+            9
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            5,
+            1,
+            9
+          ],
+          1
+        ]
+      ],
+      [
+        [
+          4,
+          1,
+          9
+        ],
+        [
+          4,
+          5,
+          9
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "241": {
+    "directory": "0241-different-ways-to-add-parentheses",
+    "sha256": "edf9415b1de1211d33662a355d2de1c3047d5f56fd9e66d9e97647af2995da36",
+    "snapshot_sha256": "cd3eeebe4e8bca2627551311552ebacad14ec48deecb1e62f56eeeb29e0887b8",
+    "method": "diffWaysToCompute",
+    "examples": [
+      [
+        [
+          "2-1-1"
+        ],
+        [
+          "2*3-4*5"
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          -34,
+          -14,
+          -10,
+          -10,
+          10
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "282": {
+    "directory": "0282-expression-add-operators",
+    "sha256": "7a0ef30a5f0e88adc229c3f43ded61365df14f5b45fda04983382d5507fd5d2c",
+    "snapshot_sha256": "53dc8542b9f38db218588dbebd0f5bc577a772a000cb35b513cddec6f8a7a7bb",
+    "method": "addOperators",
+    "examples": [
+      [
+        [
+          "123",
+          6
+        ],
+        [
+          "232",
+          8
+        ],
+        [
+          "3456237490",
+          9191
+        ]
+      ],
+      [
+        [
+          "1*2*3",
+          "1+2+3"
+        ],
+        [
+          "2*3+2",
+          "2+3*2"
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  },
+  "278": {
+    "directory": "0278-first-bad-version",
+    "sha256": "9ba77ac4378026f446ac538f676e2079cd71ba77d992fab386bb8ed5389d4835",
+    "snapshot_sha256": "119e7fae995a5d067be0cb7114f6f689b96e1e33a3fed282c4f0be472ae65027",
+    "method": "firstBadVersion",
+    "examples": [
+      [
+        [
+          5,
+          4
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "430": {
+    "directory": "0430-flatten-a-multilevel-doubly-linked-list",
+    "sha256": "6f3e08be3f2dc50f5919e6c8cb3a15d65e4e45783586ba408f641c7396f4ee93",
+    "snapshot_sha256": "cae51a4705b8ee5c2ea056fa40156b2ee7986cf3ce0a95d4b3999ec715023847",
+    "method": "flatten",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            null,
+            null,
+            null,
+            7,
+            8,
+            9,
+            10,
+            null,
+            null,
+            11,
+            12
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            null,
+            3
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12,
+          9,
+          10,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  },
+  "341": {
+    "directory": "0341-flatten-nested-list-iterator",
+    "sha256": "e87d42322b7e1321161d082774b89f40d564bd4d2821ea0b572d2fc89fa56c46",
+    "snapshot_sha256": "0bd417685142352d89b669cd0eb13e7b4e6713ab6c18f35e5b88a06e8fee0c16",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            2,
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              4,
+              [
+                6
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ]
+    ],
+    "class": "NestedIterator"
+  },
+  "374": {
+    "directory": "0374-guess-number-higher-or-lower",
+    "sha256": "e4aa9f89a8c3ff4bd8f576598d34bf2ab1640926344000db2dd06b2ff19ad661",
+    "snapshot_sha256": "3b5e183a8ff2a6a355c30e055f0e5e9eb215cd5882f3ffcb98e64dfb96c60ae0",
+    "method": "guessNumber",
+    "examples": [
+      [
+        [
+          10,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        6,
+        1,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "380": {
+    "directory": "0380-insert-delete-getrandom-o1",
+    "sha256": "6d7ed6002294ea2ed5533c250fd01e36ddc441c33230b371e106696218edc1b4",
+    "snapshot_sha256": "e777e540c3d29df456a01ab0ee5da659b962c26b6a71269194340682eb3b9c7e",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "RandomizedSet",
+            "insert",
+            "remove",
+            "insert",
+            "getRandom",
+            "remove",
+            "insert",
+            "getRandom"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          true,
+          false,
+          true,
+          2,
+          true,
+          false,
+          2
+        ]
+      ]
+    ],
+    "class": "RandomizedSet"
+  },
+  "350": {
+    "directory": "0350-intersection-of-two-arrays-ii",
+    "sha256": "996ab890c371d74c5ed60f573317b87e38d3466bd7413b9acc1999017d727ec5",
+    "snapshot_sha256": "ae32a62b2c35d7c33694f4c2b79e36d4b21525eb7c6581a3fdc596a10087079b",
+    "method": "intersect",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            9,
+            5
+          ],
+          [
+            9,
+            4,
+            9,
+            8,
+            4
+          ]
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "205": {
+    "directory": "0205-isomorphic-strings",
+    "sha256": "1edca14853dfc165b96f19219fecb44321236949ae7f800ebd56b0dc5dca3380",
+    "snapshot_sha256": "32a1fe12bf15aeb2ceebe2613cf02f450b742d7ba7a53d0b7bcc21c045075b20",
+    "method": "isIsomorphic",
+    "examples": [
+      [
+        [
+          "egg",
+          "add"
+        ],
+        [
+          "foo",
+          "bar"
+        ],
+        [
+          "paper",
+          "title"
+        ]
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "235": {
+    "directory": "0235-lowest-common-ancestor-of-a-binary-search-tree",
+    "sha256": "697ff99f0eab9d94ae2e06916cb4cadfeee024e5a0216f3807d436171d826134",
+    "snapshot_sha256": "28f6ccf988cdc619e6a28fd5c8d830f5e46006b4c5f5d9fa640947e432d4f1d5",
+    "method": "lowestCommonAncestor",
+    "examples": [
+      [
+        [
+          [
+            6,
+            2,
+            8,
+            0,
+            4,
+            7,
+            9,
+            null,
+            null,
+            3,
+            5
+          ],
+          2,
+          8
+        ],
+        [
+          [
+            6,
+            2,
+            8,
+            0,
+            4,
+            7,
+            9,
+            null,
+            null,
+            3,
+            5
+          ],
+          2,
+          4
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          2,
+          1
+        ]
+      ],
+      [
+        6,
+        2,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "284": {
+    "directory": "0284-peeking-iterator",
+    "sha256": "a8ec14bb71b9ff408f4ec6b65055f0d307d73449ef8f2eb6909a31cd02594f46",
+    "snapshot_sha256": "02fd4f1a82a7f5706359d7c81602af2d8df3aed3fb463cbe5b991a7db6c7a8e6",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "PeekingIterator",
+            "next",
+            "peek",
+            "next",
+            "next",
+            "hasNext"
+          ],
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          1,
+          2,
+          2,
+          3,
+          false
+        ]
+      ]
+    ],
+    "class": "PeekingIterator"
+  },
+  "117": {
+    "directory": "0117-populating-next-right-pointers-in-each-node-ii",
+    "sha256": "957aaa78450eae63b67d28151717f141cfb1bd53185328f99a50e67b59978818",
+    "snapshot_sha256": "975346a6519f2841c799a1f7bf73d101238721104da4e5f01137485b17cddf96",
+    "method": "connect",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            null,
+            7
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "116": {
+    "directory": "0116-populating-next-right-pointers-in-each-node",
+    "sha256": "89ef7f22c9383a80fcfd7c8a2162c43e329386d83de52f47533598028a42f3a2",
+    "snapshot_sha256": "82ffb9e58f1474f580f7bbb5ee3e1c0445781d6d92a7ac2dcacea7af8112267f",
+    "method": "connect",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        null,
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "528": {
+    "directory": "0528-random-pick-with-weight",
+    "sha256": "f480ff391255ba37c72e1064b6cd3a07d562bfeef0f953ff81c4c0f1c4be31f3",
+    "snapshot_sha256": "2c0b9fbff5de46f728477607a431374f74928684c62d77fc69d4d28e99a19aa9",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "Solution",
+            "pickIndex"
+          ],
+          [
+            [
+              [
+                1
+              ]
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            "Solution",
+            "pickIndex",
+            "pickIndex",
+            "pickIndex",
+            "pickIndex",
+            "pickIndex"
+          ],
+          [
+            [
+              [
+                1,
+                3
+              ]
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "297": {
+    "directory": "0297-serialize-and-deserialize-binary-tree",
+    "sha256": "cdf66cd4f68a256d4cc191d8506de7bc008f40a41d8b7f49c98ae2f78c7a1c30",
+    "snapshot_sha256": "ff03d035034613c2b15ea86b721be9f53cf386e25b2701fdb0496ae272277c12",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            null,
+            null,
+            4,
+            5
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          null,
+          null,
+          4,
+          5
+        ],
+        []
+      ]
+    ],
+    "class": "Codec"
+  },
+  "365": {
+    "directory": "0365-water-and-jug-problem",
+    "sha256": "be6183f88d1fa97154e48690d19ec58d89059e497f351f83c4475fbafc9f8eaf",
+    "snapshot_sha256": "f4857ed36191801321c978fd2685799d9b18cac47c8e47d86801529e5f955990",
+    "method": "canMeasureWater",
+    "examples": [
+      [
+        [
+          3,
+          5,
+          4
+        ]
+      ],
+      [
+        null
+      ]
+    ],
+    "class": "Solution"
+  },
+  "140": {
+    "directory": "0140-word-break-ii",
+    "sha256": "103f33c15221870193e6a999e9dc70bfbee61030da34ad9960001b5c2b616c3a",
+    "snapshot_sha256": "98876d86e6c43c3faddbb40c5462f642bcc50aff1de3c0e44f61be1a4f5fb4db",
+    "method": "wordBreak",
+    "examples": [
+      [
+        [
+          "catsanddog",
+          [
+            "cat",
+            "cats",
+            "and",
+            "sand",
+            "dog"
+          ]
+        ],
+        [
+          "pineapplepenapple",
+          [
+            "apple",
+            "pen",
+            "applepen",
+            "pine",
+            "pineapple"
+          ]
+        ],
+        [
+          "catsandog",
+          [
+            "cats",
+            "dog",
+            "sand",
+            "and",
+            "cat"
+          ]
+        ]
+      ],
+      [
+        [
+          "cats and dog",
+          "cat sand dog"
+        ],
+        [
+          "pine apple pen apple",
+          "pineapple pen apple",
+          "pine applepen apple"
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  },
+  "212": {
+    "directory": "0212-word-search-ii",
+    "sha256": "60c485b827b24991cc22372397b9f587821d4c92e28d75e2da3a1767b9dfe981",
+    "snapshot_sha256": "e18a50f7bf5028bb4ec2f1548bf6ddf5b42d03202d869403186d9a4fcbec062b",
+    "method": "findWords",
+    "examples": [
+      [
+        [
+          [
+            [
+              "o",
+              "a",
+              "a",
+              "n"
+            ],
+            [
+              "e",
+              "t",
+              "a",
+              "e"
+            ],
+            [
+              "i",
+              "h",
+              "k",
+              "r"
+            ],
+            [
+              "i",
+              "f",
+              "l",
+              "v"
+            ]
+          ],
+          [
+            "oath",
+            "pea",
+            "eat",
+            "rain"
+          ]
+        ],
+        [
+          [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "c",
+              "d"
+            ]
+          ],
+          [
+            "abcb"
+          ]
+        ]
+      ],
+      [
+        [
+          "eat",
+          "oath"
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  }
+}

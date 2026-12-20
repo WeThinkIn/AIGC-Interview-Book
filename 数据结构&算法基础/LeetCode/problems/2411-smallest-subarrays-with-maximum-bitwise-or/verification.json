@@ -1,0 +1,21 @@
+{
+  "question_id": "2411",
+  "internal_id": "2498",
+  "slug": "smallest-subarrays-with-maximum-bitwise-or",
+  "source_url": "https://leetcode.cn/problems/smallest-subarrays-with-maximum-bitwise-or/",
+  "language": "python3",
+  "source_sha256": "cd793ee895c991f2cb7a011cf9bc2578144c8606af6850ab94a619fa220b62a1",
+  "snapshot_sha256": "cb5fabc8101e30696948001d5eac26bc7cf17de9d8ebf7b6016ac7cd93625f54",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "87cb8846bfbb5e4d66be2256946a148e10290181ebf7a57acd8813238b3551bc"
+  }
+}

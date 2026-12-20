@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 115",
+  "internal_id": "1000314",
+  "slug": "ur2n8P",
+  "source_url": "https://leetcode.cn/problems/ur2n8P/",
+  "language": "python3",
+  "source_sha256": "62aa4fa6d0f955490e2b5540539ad6e76cd460fc0c80ffa6a597b75af351ab92",
+  "snapshot_sha256": "2b56de2aad6522b777191647f08a3a56a85520afc4e3f2578a365f8d5c7252b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "a8d90638efd9f2a17bc5b24178a14a744bef3969c330d6f09f9fde53983e63f1"
+  }
+}

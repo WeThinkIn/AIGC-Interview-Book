@@ -1,0 +1,21 @@
+{
+  "question_id": "2525",
+  "internal_id": "2619",
+  "slug": "categorize-box-according-to-criteria",
+  "source_url": "https://leetcode.cn/problems/categorize-box-according-to-criteria/",
+  "language": "python3",
+  "source_sha256": "b5ccba9452abf4fc6dc11ad9db87c22227512bb1f4cad97a19fa4f226d916f96",
+  "snapshot_sha256": "9568bfda36e24c1ccb6341c730b735323069b653cc47c42d72d6f79e9edf84e6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "90e1cc71475a38ac257238d65802a900c2dd52a513f77a0906ae621a29120344"
+  }
+}

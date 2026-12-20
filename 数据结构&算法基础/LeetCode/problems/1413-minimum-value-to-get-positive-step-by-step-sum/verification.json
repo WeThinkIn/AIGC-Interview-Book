@@ -1,0 +1,21 @@
+{
+  "question_id": "1413",
+  "internal_id": "1514",
+  "slug": "minimum-value-to-get-positive-step-by-step-sum",
+  "source_url": "https://leetcode.cn/problems/minimum-value-to-get-positive-step-by-step-sum/",
+  "language": "python3",
+  "source_sha256": "b86981811fdf02f5913909ed095bf7e3185f0a998cde060fe00e6f0248ddf95c",
+  "snapshot_sha256": "b1c02af82ee9b1e8d1c12c7c9f17fe02f3caedc2969b9bc4abcc18ee297c8bfe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "4048d9846674b0a82b7b6b63406846a978a7fb42eaacdecd9819e1f4e57e82dd"
+  }
+}

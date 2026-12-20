@@ -1,0 +1,21 @@
+{
+  "question_id": "2593",
+  "internal_id": "2695",
+  "slug": "find-score-of-an-array-after-marking-all-elements",
+  "source_url": "https://leetcode.cn/problems/find-score-of-an-array-after-marking-all-elements/",
+  "language": "python3",
+  "source_sha256": "93ef308e01823e7ace70c10da033a27c4ea77c23949ff07eb98eae7149aa9e18",
+  "snapshot_sha256": "b84d718dac818b8b5b02a9023fbb82912c4ee41d14937770a036b6679e68ff5b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e81a9581a5671145e2136b3ac8d50ffb484776b026926e95872b7f564ad587f8"
+  }
+}

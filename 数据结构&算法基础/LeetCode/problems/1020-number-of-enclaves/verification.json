@@ -1,0 +1,21 @@
+{
+  "question_id": "1020",
+  "internal_id": "1073",
+  "slug": "number-of-enclaves",
+  "source_url": "https://leetcode.cn/problems/number-of-enclaves/",
+  "language": "python3",
+  "source_sha256": "432c4649dad530f3ffba939172fc4799d1113eea9102cb245222c47135455dab",
+  "snapshot_sha256": "576d89570e14570dba84de32ca02146805076f93a2d73f6031a21cad12042b20",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "b29e26d18ffef29322c08613b280cd5fb76c4a2a97dc3f8c42e611cd126777b0"
+  }
+}

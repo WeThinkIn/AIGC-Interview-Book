@@ -1,0 +1,21 @@
+{
+  "question_id": "1547",
+  "internal_id": "1669",
+  "slug": "minimum-cost-to-cut-a-stick",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-cut-a-stick/",
+  "language": "python3",
+  "source_sha256": "4910c235dcbb900674a9d6f65258243f15c879f26abbfa611873754c320cddab",
+  "snapshot_sha256": "a7b3eacf3914f7c98985a4ff0dbeb7ee21a5ad372ff3ceda52c64dc51c2f5467",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8a9ed41e67c3771c9ddddd6294b402d9d2420a5a138630c7f69ffb5bb2f06b67"
+  }
+}

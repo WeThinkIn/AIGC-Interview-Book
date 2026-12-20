@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 092",
+  "internal_id": "1000269",
+  "slug": "cyJERH",
+  "source_url": "https://leetcode.cn/problems/cyJERH/",
+  "language": "python3",
+  "source_sha256": "e6b1dc1146b79203f84da9a0b3455ebd404d3aae365889d4c9dcb646f631d4c5",
+  "snapshot_sha256": "f68274b0637e290ac454955dab00e9d2b8ff8bbf9ac5e7be2695b5d9c53e1768",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "270af45b48ae1da1d10e5ef8ab792f0a225363b7f22abd51d6fd761d5a1902e4"
+  }
+}

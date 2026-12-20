@@ -1,0 +1,21 @@
+{
+  "question_id": "1946",
+  "internal_id": "2077",
+  "slug": "largest-number-after-mutating-substring",
+  "source_url": "https://leetcode.cn/problems/largest-number-after-mutating-substring/",
+  "language": "python3",
+  "source_sha256": "a70b52debc51035e396a29173023db661cdbd26e4ff356f1ee45b83b4034197f",
+  "snapshot_sha256": "c043957db1c0886331a59d9537497b8607d17a786b5393b32dd4753a1f09022f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "71848e38b313777dc784863d4b51f016ccd9f63eac0a2e969722f3e5d1f2f533"
+  }
+}

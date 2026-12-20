@@ -1,0 +1,21 @@
+{
+  "question_id": "1457",
+  "internal_id": "1568",
+  "slug": "pseudo-palindromic-paths-in-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/pseudo-palindromic-paths-in-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "94ed886eaa8dcb17b722bf6a94dcecd45114396673199fca3e9ade15d9e8cbf7",
+  "snapshot_sha256": "0989b8b42fa84725f8db601492b34d43654c0873aa4d962f00531eb3743587d1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "3c192e7183b7317c34013f1a1d664dfdc81cecd38775b72d420fb96e9523a4e0"
+  }
+}

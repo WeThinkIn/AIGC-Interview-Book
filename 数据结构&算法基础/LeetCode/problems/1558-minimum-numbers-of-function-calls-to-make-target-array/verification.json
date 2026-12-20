@@ -1,0 +1,21 @@
+{
+  "question_id": "1558",
+  "internal_id": "1662",
+  "slug": "minimum-numbers-of-function-calls-to-make-target-array",
+  "source_url": "https://leetcode.cn/problems/minimum-numbers-of-function-calls-to-make-target-array/",
+  "language": "python3",
+  "source_sha256": "3c87da82a0e3bf40911a331b1353a4e12394f986cad4b3ac50c5015e4bc32836",
+  "snapshot_sha256": "79095ea7bef3a3b202c04946fe4623229628e93f0339bff63ee06e161dd1b299",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d5f772149b2f7f8c91c0b3ff468e41b4806dc0cb5d0a8b12ee65e1da7e4bc564"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2273",
+  "internal_id": "1353",
+  "slug": "find-resultant-array-after-removing-anagrams",
+  "source_url": "https://leetcode.cn/problems/find-resultant-array-after-removing-anagrams/",
+  "language": "python3",
+  "source_sha256": "9678bd478e3c4c8f736774a56e5b44b219fc8dc6a4ec17d757b8bfd81c6df1f5",
+  "snapshot_sha256": "9bc9458460058c4238dcd8bba8600341d10a4871b5e8af5ea394d6f0856a697c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "159aff1dbe7e866ce945b999c9dcc0d0e29c30e94841079912e31e9e1072288c"
+  }
+}

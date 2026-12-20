@@ -1,0 +1,21 @@
+{
+  "question_id": "1684",
+  "internal_id": "1786",
+  "slug": "count-the-number-of-consistent-strings",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-consistent-strings/",
+  "language": "python3",
+  "source_sha256": "40c47d66970dfd1547f16ec96d2564e3dbefef14cc70e1809f2fc184e0c60dfb",
+  "snapshot_sha256": "61ac384f16d3d972767e681ec596b11a84674513603a03d62a65c63172faee0d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "ddf7d2e64b0010833b0c6f2299c884eb4aff4789a39d855dff6fe5bcf7f58d8d"
+  }
+}

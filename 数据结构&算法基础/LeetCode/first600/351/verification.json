@@ -1,0 +1,62 @@
+{
+  "number": 351,
+  "title": "安卓系统手势解锁",
+  "slug": "android-unlock-patterns",
+  "url": "https://leetcode.cn/problems/android-unlock-patterns/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "351",
+      "internal_id": "351",
+      "slug": "android-unlock-patterns",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/android-unlock-patterns/",
+      "file": "solution.py",
+      "source_sha256": "97b2f3c826f5e6c4d85bdc449e5b720355a21b9f8d7ec1d515483b80fddf00b2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "351",
+      "internal_id": "351",
+      "slug": "android-unlock-patterns",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/android-unlock-patterns/",
+      "file": "solution.cpp",
+      "source_sha256": "caf55efaaa19ee02c098c6f69349c233063d0be9577e79c3fc5623430e07d07d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10,
+      "official_status": "premium_local_only",
+      "cases_sha256": "56859b9462ab4e6229d62b892f05c27049fe8356d5c4c9caf93e21f093f978a8"
+    },
+    {
+      "question_id": "351",
+      "internal_id": "351",
+      "slug": "android-unlock-patterns",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/android-unlock-patterns/",
+      "file": "Solution.java",
+      "source_sha256": "693b3a9ffb8b7944d2c75a1bcc29edfb60e0e27abdfa743bd1f319f7132db42a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10,
+      "official_status": "premium_local_only",
+      "cases_sha256": "56859b9462ab4e6229d62b892f05c27049fe8356d5c4c9caf93e21f093f978a8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0351.Android%20Unlock%20Patterns/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

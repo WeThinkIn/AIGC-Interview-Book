@@ -1,0 +1,21 @@
+{
+  "question_id": "1208",
+  "internal_id": "1321",
+  "slug": "get-equal-substrings-within-budget",
+  "source_url": "https://leetcode.cn/problems/get-equal-substrings-within-budget/",
+  "language": "python3",
+  "source_sha256": "280b92a46ce0b2f8b6bb54fdd5515b19c20f285a3a5b1a79e8f576d24b689290",
+  "snapshot_sha256": "b205595ab689e24bbed518966caa5d5d078674c32034bd9545d17402dccb8886",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "67d70712b273169299a5837966bb4b13d14c367c9df0050a1e89565163f7d533"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 52",
+  "internal_id": "1000435",
+  "slug": "QO5KpG",
+  "source_url": "https://leetcode.cn/problems/QO5KpG/",
+  "language": "python3",
+  "source_sha256": "7f5fb1bf87aee0323fb69224d1480e13daf01877a15071b00bba7de1316a77ca",
+  "snapshot_sha256": "583e72c12f6795949c214dbfab930bcbd0834663508a2856a3d2bfbf3e01adb1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 150,
+    "examples_sha256": "0311be29b0cef1d01ee6e4261bd48361b4436bf7bf74f6eba8f3042e3ce0bab6"
+  }
+}

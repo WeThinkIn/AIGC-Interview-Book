@@ -1,0 +1,21 @@
+{
+  "question_id": "1655",
+  "internal_id": "1758",
+  "slug": "distribute-repeating-integers",
+  "source_url": "https://leetcode.cn/problems/distribute-repeating-integers/",
+  "language": "python3",
+  "source_sha256": "b2d214193fe3445140f95c66fddafcc87a24cdaabb660c34ae497acd8eeaf8a1",
+  "snapshot_sha256": "65911260e3bd61963c94c34cbeba86c6bcb9604698758bcd031c40a8099121d8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "29e81ed70a5bbc089f0a0348c605b79abf488bd98a1d690dd0a19e9fb444da11"
+  }
+}

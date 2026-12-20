@@ -1,0 +1,21 @@
+{
+  "question_id": "1376",
+  "internal_id": "1492",
+  "slug": "time-needed-to-inform-all-employees",
+  "source_url": "https://leetcode.cn/problems/time-needed-to-inform-all-employees/",
+  "language": "python3",
+  "source_sha256": "7f6f736ff7bb68c760ccfd7eb8bff0a13e6f3d4829c6d94164a1ddb150773797",
+  "snapshot_sha256": "9ecdb5e3f3620c8c26b9aa1f317078ba199418394eda539d0e5e57430dd2672e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "f9ffd432b8d18544644f70069800b6745ed73bc7d29b4e6a57a8a3dd9fa40f30"
+  }
+}

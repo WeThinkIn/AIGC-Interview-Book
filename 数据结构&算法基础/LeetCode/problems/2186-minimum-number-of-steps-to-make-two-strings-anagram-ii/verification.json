@@ -1,0 +1,21 @@
+{
+  "question_id": "2186",
+  "internal_id": "2293",
+  "slug": "minimum-number-of-steps-to-make-two-strings-anagram-ii",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-steps-to-make-two-strings-anagram-ii/",
+  "language": "python3",
+  "source_sha256": "87bbb2b93f897d527c57ce7d3192982a3ea2a0d09ecb35d602270cbc33d5fa5c",
+  "snapshot_sha256": "b1a058ccf3c851ba4e09917144cb62ed20cdf294b2ed76b36f70397eadd867be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "380277796cecfa4e4601a8ae6a01244e765e2d1fd5607fcd7f0278e34ff62bbe"
+  }
+}

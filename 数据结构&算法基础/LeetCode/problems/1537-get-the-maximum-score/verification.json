@@ -1,0 +1,21 @@
+{
+  "question_id": "1537",
+  "internal_id": "1659",
+  "slug": "get-the-maximum-score",
+  "source_url": "https://leetcode.cn/problems/get-the-maximum-score/",
+  "language": "python3",
+  "source_sha256": "f1a088c001167064a212ca61caeb6460799d5bfbb770e11c6d5438285c2564af",
+  "snapshot_sha256": "c703914126fd8296f1af9fe0710d185d76e476f39c0a9c411cceccfd68496900",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "97535c9f7d7890d89032cc757b3afaf3ecdfaec2a9704c702a711da13ad2d987"
+  }
+}

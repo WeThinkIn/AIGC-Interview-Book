@@ -1,0 +1,21 @@
+{
+  "question_id": "2278",
+  "internal_id": "2365",
+  "slug": "percentage-of-letter-in-string",
+  "source_url": "https://leetcode.cn/problems/percentage-of-letter-in-string/",
+  "language": "python3",
+  "source_sha256": "a597b4d55a78f944d43fb64e84a58195dc380069a4a0209828c759d5b80707c5",
+  "snapshot_sha256": "41548da38efd50a83d4f26b1605f5fb99703269f6624a895b35db2ac596f3e0d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5402627d0a6320a5fa07df2ae6965d22eb4e836886421fe9cebae19964346d8e"
+  }
+}

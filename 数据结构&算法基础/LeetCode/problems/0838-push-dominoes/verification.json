@@ -1,0 +1,21 @@
+{
+  "question_id": "838",
+  "internal_id": "868",
+  "slug": "push-dominoes",
+  "source_url": "https://leetcode.cn/problems/push-dominoes/",
+  "language": "python3",
+  "source_sha256": "fe29497cbdd3a5d4aab3a1f2838263c7de123875bf82d641a5c93c99fc952af4",
+  "snapshot_sha256": "752384331e5e76f6887a45358321a98c7bf501a406c53c85f8e51a919cc89c3a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5905be7b719b910ecc8037eb6e3b9bb172830ec22c4a1e1eac8b43339c1decd6"
+  }
+}

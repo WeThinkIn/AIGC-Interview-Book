@@ -1,0 +1,21 @@
+{
+  "question_id": "1155",
+  "internal_id": "1263",
+  "slug": "number-of-dice-rolls-with-target-sum",
+  "source_url": "https://leetcode.cn/problems/number-of-dice-rolls-with-target-sum/",
+  "language": "python3",
+  "source_sha256": "2efa90246abbeb3028931fa5bf969106311285d488d9f8cfa6c60a8310d6c8c1",
+  "snapshot_sha256": "ab8cee73ab751054c8b829de9178e7f3b4cfea26dbbc01e495bd41906ce34d50",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "1228df114fa6414cec48f97463eeb8725a2c70992273dde2302bfbeec5f13aa3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1744",
+  "internal_id": "1872",
+  "slug": "can-you-eat-your-favorite-candy-on-your-favorite-day",
+  "source_url": "https://leetcode.cn/problems/can-you-eat-your-favorite-candy-on-your-favorite-day/",
+  "language": "python3",
+  "source_sha256": "8f77ba0eafc6ee939d6a2b365085508e0d92bc9662df92e6fe932844237741d8",
+  "snapshot_sha256": "d70b26ff6029cdf2d1a1becfadc73ba61456e4cb7293a79b246680d9a3a98a1a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "67378a4ad45b1b8868abfc46580c847b730ebe9770c7ab5a9720b1bd7741e169"
+  }
+}

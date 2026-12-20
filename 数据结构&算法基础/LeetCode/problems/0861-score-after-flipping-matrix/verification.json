@@ -1,0 +1,21 @@
+{
+  "question_id": "861",
+  "internal_id": "891",
+  "slug": "score-after-flipping-matrix",
+  "source_url": "https://leetcode.cn/problems/score-after-flipping-matrix/",
+  "language": "python3",
+  "source_sha256": "1ecf824da72f4ba070ebd5eb5ee4b918dafed3d95ca4c0e8bd175db30494c02d",
+  "snapshot_sha256": "7142f989d71bf4f6ec22a0064dc8696769061441ecd5af740e00aca598a19f73",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8f1fefb6a3719d9922da6be96f15983348ecb9fe9e49f7e1687f8d0b5d20ea38"
+  }
+}

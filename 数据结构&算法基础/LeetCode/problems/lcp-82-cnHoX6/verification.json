@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 82",
+  "internal_id": "1000570",
+  "slug": "cnHoX6",
+  "source_url": "https://leetcode.cn/problems/cnHoX6/",
+  "language": "python3",
+  "source_sha256": "186c8ddfc333fff3d5bfdbaf9ba6c7b4252b0f2340073a8a3e098c6db0a6f453",
+  "snapshot_sha256": "09a285cbc179ca0a98f2aa42af26df639a38727c3dfb5b07fd4352f8ce724000",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 114,
+    "examples_sha256": "437a57c839b8ddb0349fe3aa08c02a08f638578f46d939c099c0a02109febc06"
+  }
+}

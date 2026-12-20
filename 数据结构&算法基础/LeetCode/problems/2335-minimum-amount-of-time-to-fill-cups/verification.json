@@ -1,0 +1,21 @@
+{
+  "question_id": "2335",
+  "internal_id": "2412",
+  "slug": "minimum-amount-of-time-to-fill-cups",
+  "source_url": "https://leetcode.cn/problems/minimum-amount-of-time-to-fill-cups/",
+  "language": "python3",
+  "source_sha256": "d337ecd62b147f5c8068de3bd2c71e7a022ef563f7488b30a2c40185667505d9",
+  "snapshot_sha256": "f84cba8fc34ef04a94aaec1a24f8eb925b75d276d6735ff626c02c8f9cd64969",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ec13551c6e2670a923a9a1d915b79394b7440852aed024a599f6f58b3ba705ac"
+  }
+}

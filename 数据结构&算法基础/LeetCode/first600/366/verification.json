@@ -1,0 +1,62 @@
+{
+  "number": 366,
+  "title": "寻找二叉树的叶子节点",
+  "slug": "find-leaves-of-binary-tree",
+  "url": "https://leetcode.cn/problems/find-leaves-of-binary-tree/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "366",
+      "internal_id": "366",
+      "slug": "find-leaves-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-leaves-of-binary-tree/",
+      "file": "solution.py",
+      "source_sha256": "900bc3fce888ef5e7af9d79e2fb2d2b5cbc748c7fce744493f9b8734937636d1",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "366",
+      "internal_id": "366",
+      "slug": "find-leaves-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-leaves-of-binary-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "fe6c76735d19ab87211a8d1c88843cae27341d100a5eeda44bee9856ed52de6a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d650000c3cdb765d1f4a40fece56b262f1b2deafa44df6fb3ba9f742c269a67b"
+    },
+    {
+      "question_id": "366",
+      "internal_id": "366",
+      "slug": "find-leaves-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-leaves-of-binary-tree/",
+      "file": "Solution.java",
+      "source_sha256": "04e5b6faa9a80bb39f64e25194a6c4f5bd52be63d1b6cb9254939c77f5f703c4",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d650000c3cdb765d1f4a40fece56b262f1b2deafa44df6fb3ba9f742c269a67b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0366.Find%20Leaves%20of%20Binary%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

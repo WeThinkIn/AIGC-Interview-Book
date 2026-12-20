@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 03",
+  "internal_id": "100096",
+  "slug": "programmable-robot",
+  "source_url": "https://leetcode.cn/problems/programmable-robot/",
+  "language": "python3",
+  "source_sha256": "19101725fa916d1d34e10c2ae215774215157eab7f36bb7d20cf5d948010f9ce",
+  "snapshot_sha256": "3d27b06239b322cf3737d5285d1c8f832858bb3f069fdbcc701a8c7d6a252046",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "cc8e97a95f31d3e2243875de2a7e89be58400a195bf111868ba45f68e9506cd9"
+  }
+}

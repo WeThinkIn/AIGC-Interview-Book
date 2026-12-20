@@ -1,0 +1,21 @@
+{
+  "question_id": "941",
+  "internal_id": "978",
+  "slug": "valid-mountain-array",
+  "source_url": "https://leetcode.cn/problems/valid-mountain-array/",
+  "language": "python3",
+  "source_sha256": "516503397f70294b7ea140d2ee285963aa3710c4efecb78b695c602c4b546b68",
+  "snapshot_sha256": "ecd85e03b8e6e1312967f2d13627bcffd6622c19598daabe29f9cef39dbee8af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "d583aa6bbf433917e9fee5a9915f47fb03eb6bc0e6ffb4b81bcb9a5fb66ec1a0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 317,
+  "title": "离建筑物最近的距离",
+  "slug": "shortest-distance-from-all-buildings",
+  "url": "https://leetcode.cn/problems/shortest-distance-from-all-buildings/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "317",
+      "internal_id": "317",
+      "slug": "shortest-distance-from-all-buildings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-distance-from-all-buildings/",
+      "file": "solution.py",
+      "source_sha256": "d7387b997f46bf6f9aa3aae7f9cf4a7604160a44836867f439168d89111a002c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "317",
+      "internal_id": "317",
+      "slug": "shortest-distance-from-all-buildings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-distance-from-all-buildings/",
+      "file": "solution.cpp",
+      "source_sha256": "d1160d5ddab485797e9f7ea9855bb0acb47a9815f3f13f0b21716540d0b44dc8",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b527e4517ad89c44afbbc5376bdee5339b99dc91ec78e3e4549ec5f61ecd8c4b"
+    },
+    {
+      "question_id": "317",
+      "internal_id": "317",
+      "slug": "shortest-distance-from-all-buildings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-distance-from-all-buildings/",
+      "file": "Solution.java",
+      "source_sha256": "6cc042dbe65f4a48ff271d796c5c15664e96631f464e70cde9b6dc60aa9eb804",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b527e4517ad89c44afbbc5376bdee5339b99dc91ec78e3e4549ec5f61ecd8c4b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0317.Shortest%20Distance%20from%20All%20Buildings/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

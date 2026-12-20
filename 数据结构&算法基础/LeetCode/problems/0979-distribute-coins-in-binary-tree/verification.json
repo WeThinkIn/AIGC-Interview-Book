@@ -1,0 +1,21 @@
+{
+  "question_id": "979",
+  "internal_id": "1021",
+  "slug": "distribute-coins-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/distribute-coins-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "9d9a2975c55fd78b52f568aea13373634731dd20a385f94ee9c67f713a199a62",
+  "snapshot_sha256": "982f65fa7840f6e2efa53d351ba5081c5df5484e50a54ede61f910d5ff831e93",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "9213d9051ec3902b7cd287a9b006c9587e413228e9e1eaf80301cc1d76cb9513"
+  }
+}

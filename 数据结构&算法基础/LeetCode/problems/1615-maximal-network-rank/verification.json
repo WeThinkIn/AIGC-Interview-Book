@@ -1,0 +1,21 @@
+{
+  "question_id": "1615",
+  "internal_id": "1738",
+  "slug": "maximal-network-rank",
+  "source_url": "https://leetcode.cn/problems/maximal-network-rank/",
+  "language": "python3",
+  "source_sha256": "d64d2395bc9314b652a240426efbf9594f0837578ddef522c9e22ebf20dfedb1",
+  "snapshot_sha256": "339af645a2e9dd04b4c1b10a07ded0145350de0796890ce9326b8fe41ca40343",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "83e430f9b6a2c73e3c28e693f926ed30ebbeedc37e99383793601dcfac3fe41f"
+  }
+}

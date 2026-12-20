@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 086",
+  "internal_id": "1000240",
+  "slug": "M99OJA",
+  "source_url": "https://leetcode.cn/problems/M99OJA/",
+  "language": "python3",
+  "source_sha256": "ad8abcaa6d5d34e7a01670089f23df20afd86994da7134b138560bdb49f49731",
+  "snapshot_sha256": "6242fc4fa571c910b73026550b4f48e3fcb68f9786165f61470ddf574ea8cadf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "5c95ca41adda1ce6b259178fd3963cd985e2f7408b48fc1274166deee27cca42"
+  }
+}

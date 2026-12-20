@@ -1,0 +1,21 @@
+{
+  "question_id": "4140",
+  "internal_id": "4491",
+  "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+  "source_url": "https://leetcode.cn/problems/count-pairs-with-equal-digit-sum-and-index-gap/",
+  "language": "python3",
+  "source_sha256": "25665a8599b48735eeb6aae460a14166a3b2de79ae59666ab8dd23660116e8e8",
+  "snapshot_sha256": "78163712968dc5d06708cfcc7304f26f50530f235bf9b35afa10042dcf7e7d65",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 282,
+    "examples_sha256": "a246fc50d1380177fab560b7d350f4cdf41f9620cf2e9025dc8ce2805dc893cd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1487",
+  "internal_id": "1611",
+  "slug": "making-file-names-unique",
+  "source_url": "https://leetcode.cn/problems/making-file-names-unique/",
+  "language": "python3",
+  "source_sha256": "e4bc0de00760b073d165f1f36308b1574e8da2236bf3bd09b3a13d31939e1755",
+  "snapshot_sha256": "d761aa08df245478efe08d1432f38c63dc30f838432ec412ec2cd5a668908831",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "3c9033b4ad3067729befb314d38590c828118a43d60690d5043e6dbe388bb484"
+  }
+}

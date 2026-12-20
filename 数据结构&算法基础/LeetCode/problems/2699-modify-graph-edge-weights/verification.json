@@ -1,0 +1,21 @@
+{
+  "question_id": "2699",
+  "internal_id": "2803",
+  "slug": "modify-graph-edge-weights",
+  "source_url": "https://leetcode.cn/problems/modify-graph-edge-weights/",
+  "language": "python3",
+  "source_sha256": "11af44f5a096b14df6ce018ae433164a36c438de0e527d20980d02dadcc65df9",
+  "snapshot_sha256": "94834e710b8d7cd15778f3df965be2eecdd1867d19f35824a1faacfbf6bf41fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 600,
+    "examples_sha256": "9f9b9acaceebc5210dd93a4ec5c06af907445f11325e36ef3f23a6c78f7a9f5a"
+  }
+}

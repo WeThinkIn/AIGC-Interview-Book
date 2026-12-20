@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 060",
+  "internal_id": "1000324",
+  "slug": "g5c51o",
+  "source_url": "https://leetcode.cn/problems/g5c51o/",
+  "language": "python3",
+  "source_sha256": "59e70e64f46cfa5108bbf326b63e7d8811d40994f455ba9d2e3db3e928051975",
+  "snapshot_sha256": "1d3d5fb7fa09078e7ba83853dd5faab9939c84e52fbcc3a337f6097fda7f3f21",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "b8806b099e482f7ee9204ca0ae2caa584f47b3598153a7cadc9246d5f9dbb8a5"
+  }
+}

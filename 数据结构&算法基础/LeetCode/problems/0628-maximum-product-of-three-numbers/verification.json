@@ -1,0 +1,50 @@
+{
+  "question_id": "628",
+  "internal_id": "628",
+  "slug": "maximum-product-of-three-numbers",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-three-numbers/",
+  "language": "python3",
+  "source_sha256": "f745e60d4722af0f7679c61b3b9b06881d933457f333e3848a98184fab4d612e",
+  "snapshot_sha256": "13d44be2c639af05b19d88ea5d55839ea8082e6e0cb2a4370422ab0440e42e29",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149965,
+  "runtimePercentile": 98.3819,
+  "memoryPercentile": 5.179500000000065,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:37:15.857288+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-product-of-three-numbers/submissions/764149965/",
+  "runtimeDisplay": "5 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 98,
+  "totalTestCaseCnt": 98,
+  "timestamp": 1797493032,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "4fc94f15f318419ffc8ccd2bfee0d4149bb04e20c89cd5a2482925267d46b3a0"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f745e60d4722af0f7679c61b3b9b06881d933457f333e3848a98184fab4d612e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149965"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-product-of-three-numbers/submissions/764149965/",
+    "testCases": 98,
+    "runtime": 98.3819,
+    "memory": 5.179500000000065,
+    "runtimeDisplay": "5 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:37:15.857288+00:00"
+  }
+}

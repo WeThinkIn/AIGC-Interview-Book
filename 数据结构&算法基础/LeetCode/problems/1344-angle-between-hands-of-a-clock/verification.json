@@ -1,0 +1,21 @@
+{
+  "question_id": "1344",
+  "internal_id": "1446",
+  "slug": "angle-between-hands-of-a-clock",
+  "source_url": "https://leetcode.cn/problems/angle-between-hands-of-a-clock/",
+  "language": "python3",
+  "source_sha256": "8bee33949988d3a94f718cb3ba7e7786a2304893f99eb84c613e877451a2a65f",
+  "snapshot_sha256": "6afb11da12c8831422ed55652c9f5f8a24096e1621624b6ad1e161452d752e87",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "acac90711995bfa1acbf49bb094e53383fbd2c63b9181e397f6c6aa7d27d1187"
+  }
+}

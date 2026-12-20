@@ -1,0 +1,21 @@
+{
+  "question_id": "951",
+  "internal_id": "988",
+  "slug": "flip-equivalent-binary-trees",
+  "source_url": "https://leetcode.cn/problems/flip-equivalent-binary-trees/",
+  "language": "python3",
+  "source_sha256": "665eca4e0867a321fbbfe1600c1ae0acc2c91ab66383fc793a010b9fa652dd11",
+  "snapshot_sha256": "c8a36af734babc0f68e76a8d39c5d77dd6af9d3f623d0347592c4fdfcc737a39",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "e9c53fcd51df5eb48f14c2bd102b5d7ea1f39d4b637910fb40be8faa0aa0a90d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1916",
+  "internal_id": "1313",
+  "slug": "count-ways-to-build-rooms-in-an-ant-colony",
+  "source_url": "https://leetcode.cn/problems/count-ways-to-build-rooms-in-an-ant-colony/",
+  "language": "python3",
+  "source_sha256": "456e6ed4192fd7ff58c3f7bed08d0977cce3a0fcad38395efc5585b24b2d0f84",
+  "snapshot_sha256": "3355dac6ae07a65636e2f147dcec3513593b59577bdcc5ead3325ef3ca24a547",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5ba7d60d2067f763a2b296b2599b551f54ff889c9692a6f641954bebdae16ae4"
+  }
+}

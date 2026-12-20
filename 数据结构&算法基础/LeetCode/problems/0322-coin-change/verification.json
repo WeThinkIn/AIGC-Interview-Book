@@ -1,0 +1,49 @@
+{
+  "question_id": "322",
+  "internal_id": "322",
+  "slug": "coin-change",
+  "source_url": "https://leetcode.cn/problems/coin-change/",
+  "language": "python3",
+  "source_sha256": "bfcd9904b54cef3682275dda82f433a82c04bd2862fbf61469310c3be7ea1759",
+  "snapshot_sha256": "275b3257aa0ebf211dcad6c1dc702cf327c5d67429c9abc87818ac618fab9550",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030556,
+  "runtimePercentile": 99.28640000000017,
+  "memoryPercentile": 68.03930000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:54:29.096328+00:00",
+  "submission_url": "https://leetcode.cn/problems/coin-change/submissions/764030556/",
+  "runtimeDisplay": "303 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 191,
+  "totalTestCaseCnt": 191,
+  "timestamp": 1797404067,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bfcd9904b54cef3682275dda82f433a82c04bd2862fbf61469310c3be7ea1759",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030556"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/coin-change/submissions/764030556/",
+    "testCases": 191,
+    "runtime": 99.28640000000017,
+    "memory": 68.03930000000014,
+    "runtimeDisplay": "303 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:54:29.096328+00:00"
+  }
+}

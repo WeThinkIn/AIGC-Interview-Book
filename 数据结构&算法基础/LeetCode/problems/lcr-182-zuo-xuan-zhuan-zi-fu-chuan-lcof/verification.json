@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 182",
+  "internal_id": "100330",
+  "slug": "zuo-xuan-zhuan-zi-fu-chuan-lcof",
+  "source_url": "https://leetcode.cn/problems/zuo-xuan-zhuan-zi-fu-chuan-lcof/",
+  "language": "python3",
+  "source_sha256": "26ce08e8e7fbc373cff4bf071160c10b8fcfbab56cec55c98ea92500739f4201",
+  "snapshot_sha256": "6a9a4fedcfdc0c02d3be11243aa1af4b7d75cf5806c4c9ef63b517f059eb7424",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "79781efd68992e804dae04ed93298815362a4b215a0455c9555a2fd35f132076"
+  }
+}

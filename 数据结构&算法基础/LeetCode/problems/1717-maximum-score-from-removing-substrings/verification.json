@@ -1,0 +1,21 @@
+{
+  "question_id": "1717",
+  "internal_id": "1818",
+  "slug": "maximum-score-from-removing-substrings",
+  "source_url": "https://leetcode.cn/problems/maximum-score-from-removing-substrings/",
+  "language": "python3",
+  "source_sha256": "7380b6ffc90c98f24613e2d2d346c7c2f84fdba769f83ff6dab7e715133edc8d",
+  "snapshot_sha256": "1153402627a52265924f01783daff45b4dc08f9a9bcb3efbe91d22c05e153628",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dd2ff9c806f380afd656d77cb7a3ebc45c5852c8189d6daa53b7e01484d8fe28"
+  }
+}

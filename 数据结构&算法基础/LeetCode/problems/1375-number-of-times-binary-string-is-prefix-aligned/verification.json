@@ -1,0 +1,21 @@
+{
+  "question_id": "1375",
+  "internal_id": "1491",
+  "slug": "number-of-times-binary-string-is-prefix-aligned",
+  "source_url": "https://leetcode.cn/problems/number-of-times-binary-string-is-prefix-aligned/",
+  "language": "python3",
+  "source_sha256": "baba085834c985d2ce394c47fee9ce695735b0b336d5a5b33a46a1364f7c66a8",
+  "snapshot_sha256": "1c5828539f57a6167926d40359d6415bf0e59cb6a3444fa4156d6e4e1ea3e94a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "6c8ca711994649b5215477b53478cfd196b514a836e43ffc3b4d513e1cceeae6"
+  }
+}

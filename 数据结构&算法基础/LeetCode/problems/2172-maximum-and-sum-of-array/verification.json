@@ -1,0 +1,21 @@
+{
+  "question_id": "2172",
+  "internal_id": "2291",
+  "slug": "maximum-and-sum-of-array",
+  "source_url": "https://leetcode.cn/problems/maximum-and-sum-of-array/",
+  "language": "python3",
+  "source_sha256": "6d76f6ffbb9cfb9c622d7c0e62738174bb4bd279a1c804a437abcc462a55ad57",
+  "snapshot_sha256": "15b2fb28d1de72b94355792055dc368bf0f94d97cdd1d6a1da0ad23d80834385",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e6d2b36a2580a201b24010e6db3988883b359887724210212f6fc816431aadca"
+  }
+}

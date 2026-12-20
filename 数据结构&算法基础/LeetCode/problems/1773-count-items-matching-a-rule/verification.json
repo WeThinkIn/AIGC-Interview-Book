@@ -1,0 +1,21 @@
+{
+  "question_id": "1773",
+  "internal_id": "1899",
+  "slug": "count-items-matching-a-rule",
+  "source_url": "https://leetcode.cn/problems/count-items-matching-a-rule/",
+  "language": "python3",
+  "source_sha256": "45e4969d1a80fb388b230d0e8c6bb83ac9f21b4512e35117ffe713ad96eba2e1",
+  "snapshot_sha256": "fefa2786687952e3f22ddc417ea94f432efa9cfc91c971f455057c830e3286e8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dab3cb47512ad986d5dde891316464f2df68a222da425b7266e731ae8fd7b0cb"
+  }
+}

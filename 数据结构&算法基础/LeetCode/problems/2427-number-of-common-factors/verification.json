@@ -1,0 +1,21 @@
+{
+  "question_id": "2427",
+  "internal_id": "2507",
+  "slug": "number-of-common-factors",
+  "source_url": "https://leetcode.cn/problems/number-of-common-factors/",
+  "language": "python3",
+  "source_sha256": "9ece1bd9f155a978ca193685e0b924c7aee85c22e46990486164c9d5aba05b0a",
+  "snapshot_sha256": "d26b1432ddf52d94a46c4cf0cca71ae25342bfcbead69a60e7fbeaa6eb8ac6af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "401b6684ae33639d54721641ffa1e70ccf853e8e7bfa3790777dca630a52f279"
+  }
+}

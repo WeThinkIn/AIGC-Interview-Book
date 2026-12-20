@@ -1,0 +1,49 @@
+{
+  "question_id": "108",
+  "internal_id": "108",
+  "slug": "convert-sorted-array-to-binary-search-tree",
+  "source_url": "https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/",
+  "language": "python3",
+  "source_sha256": "55de78614c0c5218589328c842f1f17b6e245dd7562b872f98bb3a204c85bfa0",
+  "snapshot_sha256": "3eee7a003035640618fb27216909cdb10dece86e3f6e803c38e735929a20d6fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028599,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 34.0909999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:41:21.696210+00:00",
+  "submission_url": "https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/submissions/764028599/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 31,
+  "totalTestCaseCnt": 31,
+  "timestamp": 1797403280,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "55de78614c0c5218589328c842f1f17b6e245dd7562b872f98bb3a204c85bfa0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028599"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/submissions/764028599/",
+    "testCases": 31,
+    "runtime": 100.0,
+    "memory": 34.0909999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:41:21.696210+00:00"
+  }
+}

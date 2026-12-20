@@ -1,0 +1,21 @@
+{
+  "question_id": "1903",
+  "internal_id": "2032",
+  "slug": "largest-odd-number-in-string",
+  "source_url": "https://leetcode.cn/problems/largest-odd-number-in-string/",
+  "language": "python3",
+  "source_sha256": "959cbf220883d6d7db897d98ddfc8d7578839414292bf56b4cebcc83b3f17ffe",
+  "snapshot_sha256": "dd94a7bef45831beb9cf1e8e23b7040769eb018a35f2854c0def5c52cef52299",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3b2c6348091cb5e390840f74795b1766d49cb92fcacea82145b645091058295e"
+  }
+}

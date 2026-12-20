@@ -1,0 +1,62 @@
+{
+  "number": 252,
+  "title": "会议室",
+  "slug": "meeting-rooms",
+  "url": "https://leetcode.cn/problems/meeting-rooms/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "252",
+      "internal_id": "252",
+      "slug": "meeting-rooms",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms/",
+      "file": "solution.py",
+      "source_sha256": "79249354ad6b42efce56d0244b0ae3e757dbb4e97f1d69450d8cceaf787dd655",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 200,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "252",
+      "internal_id": "252",
+      "slug": "meeting-rooms",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms/",
+      "file": "solution.cpp",
+      "source_sha256": "a03b10b6a420774d3514f48ff2125b443dd24aa2af0473db74c14a9d592e6794",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b004c47b6370000b46b5e90e1177e4f957f1a068c7c0129c8cf49fe241193b72"
+    },
+    {
+      "question_id": "252",
+      "internal_id": "252",
+      "slug": "meeting-rooms",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms/",
+      "file": "Solution.java",
+      "source_sha256": "bb32dac0a254d3d8e0bbc93f5647bd81f462e3b8164023994513a4500b22e640",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b004c47b6370000b46b5e90e1177e4f957f1a068c7c0129c8cf49fe241193b72"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0252.Meeting%20Rooms/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

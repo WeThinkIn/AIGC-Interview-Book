@@ -1,0 +1,21 @@
+{
+  "question_id": "2610",
+  "internal_id": "2724",
+  "slug": "convert-an-array-into-a-2d-array-with-conditions",
+  "source_url": "https://leetcode.cn/problems/convert-an-array-into-a-2d-array-with-conditions/",
+  "language": "python3",
+  "source_sha256": "d194440878fdd86f3daf771285b0dd0eb9d2409ae2e8acbd908801b5f440cfd5",
+  "snapshot_sha256": "fc7b4bb8fb0c9d37326f6cb7d26a32afc4b174f1f760ce9fb282463c6410e891",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "f345a50d04f322b7383626017f43df03be5dd73c54bd7cf8a208f205ea735b51"
+  }
+}

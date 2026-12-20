@@ -1,0 +1,21 @@
+{
+  "question_id": "2101",
+  "internal_id": "2206",
+  "slug": "detonate-the-maximum-bombs",
+  "source_url": "https://leetcode.cn/problems/detonate-the-maximum-bombs/",
+  "language": "python3",
+  "source_sha256": "edb0ba94e17f90a72d3fc7daad99565c49cf68974e44bbdc99972616c206371d",
+  "snapshot_sha256": "ab271a56669ab66decf3bb0986cf599b857f36f85c823494890f6a4f6311c420",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a08719819e6c661a71d748df76defb97c474850ed387dd2e3defb3ef36df4e14"
+  }
+}

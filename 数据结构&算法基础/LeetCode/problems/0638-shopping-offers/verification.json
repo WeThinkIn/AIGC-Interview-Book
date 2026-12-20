@@ -1,0 +1,50 @@
+{
+  "question_id": "638",
+  "internal_id": "638",
+  "slug": "shopping-offers",
+  "source_url": "https://leetcode.cn/problems/shopping-offers/",
+  "language": "python3",
+  "source_sha256": "acb502c5a89562aa61435905bd3be5f6ba812487f75c124b390a3444486cbd4c",
+  "snapshot_sha256": "478cbc6a8addd936ebdf1939cfac8a25693a5030f4c43b68767ef0eeef5ea4d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150461,
+  "runtimePercentile": 25.45439999999999,
+  "memoryPercentile": 56.363200000000106,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:40:04.309125+00:00",
+  "submission_url": "https://leetcode.cn/problems/shopping-offers/submissions/764150461/",
+  "runtimeDisplay": "23 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 67,
+  "totalTestCaseCnt": 67,
+  "timestamp": 1797493200,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "4e2b9c6f4abe206c2015c4e32cb2fb52d0316c1ade75f0762347e8cf31f5e95e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "acb502c5a89562aa61435905bd3be5f6ba812487f75c124b390a3444486cbd4c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150461"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/shopping-offers/submissions/764150461/",
+    "testCases": 67,
+    "runtime": 25.45439999999999,
+    "memory": 56.363200000000106,
+    "runtimeDisplay": "23 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:40:04.309125+00:00"
+  }
+}

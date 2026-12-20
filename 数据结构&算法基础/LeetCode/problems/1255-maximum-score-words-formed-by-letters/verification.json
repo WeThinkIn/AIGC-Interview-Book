@@ -1,0 +1,21 @@
+{
+  "question_id": "1255",
+  "internal_id": "1381",
+  "slug": "maximum-score-words-formed-by-letters",
+  "source_url": "https://leetcode.cn/problems/maximum-score-words-formed-by-letters/",
+  "language": "python3",
+  "source_sha256": "459cbc56abc51f31bdc4552525adbff101b1fb872984308bb342791b3b4e4a88",
+  "snapshot_sha256": "df7fdb97cac50a8072ab16a940263651f421f3d85a4946eea49c381d940474bd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "374fae33f67b370f61fa5164603af61a693de1bc0ed0c0805c5f91347e6ad17e"
+  }
+}

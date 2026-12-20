@@ -1,0 +1,21 @@
+{
+  "question_id": "1643",
+  "internal_id": "489",
+  "slug": "kth-smallest-instructions",
+  "source_url": "https://leetcode.cn/problems/kth-smallest-instructions/",
+  "language": "python3",
+  "source_sha256": "d0c12d3a472bb29cbbdceb4f8cfdfe50e33e6e5f8580dcff42ca789b7dce619c",
+  "snapshot_sha256": "af569e97f5a8bbeeae4a4f1635578d0a46e1b48c6703a2873d1aba18911f1472",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "e9797ad3791d2036cbb3b3ab625abbdfc5d06d9def78f66c03775abf1c39ba53"
+  }
+}

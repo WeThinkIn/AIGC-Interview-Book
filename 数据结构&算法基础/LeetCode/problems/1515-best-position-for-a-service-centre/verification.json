@@ -1,0 +1,21 @@
+{
+  "question_id": "1515",
+  "internal_id": "1638",
+  "slug": "best-position-for-a-service-centre",
+  "source_url": "https://leetcode.cn/problems/best-position-for-a-service-centre/",
+  "language": "python3",
+  "source_sha256": "877f4adab21cd5d7dd30e4aae4c994f6f107fd0ca1ddf55b22f736fc8226d20f",
+  "snapshot_sha256": "70045c4d7dddf02eef2e704c7c3005b8f6c2ced5500587561cd724dd2206082c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 28,
+    "examples_sha256": "3dea9a5571831bf37501a9c2f266214b716cbaee971114bc9e9e8d42e7c6cc56"
+  }
+}

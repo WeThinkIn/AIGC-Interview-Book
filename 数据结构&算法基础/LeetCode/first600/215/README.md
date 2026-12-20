@@ -1,0 +1,153 @@
+# 215. 数组中的第K个最大元素
+
+中等 · 算法 · [原题](https://leetcode.cn/problems/kth-largest-element-in-an-array/) · [全部题号](../README.md) · [验证记录](verification.json) · [上一题](../214/README.md) · [下一题](../216/README.md)
+
+从允许重复的整数数组中取按降序排列的第 k 项，重复值各占一个名次。题目把值限制在 −10,000 到 10,000 之间。
+
+Python 3 推荐先看[基础解](main.py)。时间击败百分比更高，这一版的内存击败百分比较低。
+
+<div align="center">
+
+| 源码 | 中国站 | 用例 | 耗时 | 时间击败 | 内存 | 内存击败 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [基础解](main.py) | [官网通过](https://leetcode.cn/problems/kth-largest-element-in-an-array/submissions/764026040/) | 47/47 | 26 ms | 99.88% | 30.8 MB | 26.13% |
+| [对照解](alternative.py) | [官网通过](https://leetcode.cn/problems/kth-largest-element-in-an-array/submissions/764026683/) | 47/47 | 100 ms | 39.16% | 30.6 MB | 56.52% |
+| [C++](solution.cpp) | [官网通过](https://leetcode.cn/problems/kth-largest-element-in-an-array/submissions/764166513/) | 47/47 | 4 ms | 90.31% | 67.4 MB | 98.88% |
+| [Java](Solution.java) | [官网通过](https://leetcode.cn/problems/kth-largest-element-in-an-array/submissions/764166577/) | 47/47 | 3 ms | 99.93% | 73.3 MB | 76.53% |
+
+</div>
+
+## 密集值域计数，稀疏值域二分
+
+先找最小值和最大值。若 k 是首尾名次，直接返回对应极值。其余情况设 U = max(nums) − min(nums) + 1。值域较紧时，每个整数占一个桶，从大到小累计名次。例如 [9, 4, 9, 5] 的第 2 大仍是 9，频次为 2 的第一个桶已覆盖所求名次。
+
+值域远比数组长时，改为二分整数值。对候选值 x 统计不小于它的元素个数。数量至少为 k 就能提高下界，否则要降低上界。
+
+### 为什么成立
+
+计数分支中，减去一个桶的频次等于跳过这一整段等值名次，首次使剩余名次不大于零的桶即答案。二分分支的谓词随 x 单调地从真变假，最大的真值正好是第 k 大。中点向上取整，保证只剩相邻两值时仍能缩小区间。
+
+时间复杂度为 `题设范围内 O(n)`，辅助空间为 `计数 O(U)，二分 O(1)`。
+
+计数需要 O(n+U) 时间、O(U) 空间。值域二分需要 O(n log U) 时间和常数空间。题设给出 U ≤ 20,001，二分最多 15 轮。U > 64n 是实现中切换策略的经验阈值，只影响常数。若取消值域上限，应重新分析。另附原地三路选择，固定三数取中在特定排列下仍可能退化到平方时间。
+
+### 边界条件
+
+用集合去重会改变名次。测试逐项对比排序参考，覆盖重复值、负数、极值、升降序、跨度很大的小数组和 100,000 个元素的输入。
+
+### Python 3 · 基础解
+
+```python
+class Solution:
+    def findKthLargest(self, nums: list[int], k: int) -> int:
+        low, high = min(nums), max(nums)
+        if k == 1:
+            return high
+        if k == len(nums):
+            return low
+
+        span = high - low + 1
+        if span > 64 * len(nums):
+            # 值域稀疏时，找出至少有 k 个数不小于它的最大整数。
+            while low < high:
+                mid = (low + high + 1) // 2
+                if sum(value >= mid for value in nums) >= k:
+                    low = mid
+                else:
+                    high = mid - 1
+            return low
+
+        counts = [0] * span
+        for value in nums:
+            counts[value - low] += 1
+        for offset in range(span - 1, -1, -1):
+            k -= counts[offset]
+            if k <= 0:
+                return low + offset
+```
+
+## 原地三路划分
+
+以首、中、尾三个值的中位数为枢轴，把数组划分成小于、等于、大于枢轴的三段。目标秩落在等值区间时直接返回，否则只缩小需要继续处理的范围。划分平衡时总时间 O(n)，最坏 O(n²)，辅助空间 O(1)，会修改输入。
+
+### Python 3 · 对照解
+
+```python
+class Solution:
+    def findKthLargest(self, nums: list[int], k: int) -> int:
+        target = len(nums) - k
+        left, right = 0, len(nums) - 1
+        while left <= right:
+            middle = (left + right) >> 1
+            a, b, c = nums[left], nums[middle], nums[right]
+            if a > b:
+                a, b = b, a
+            if b > c:
+                b, c = c, b
+            if a > b:
+                a, b = b, a
+            pivot = b
+            low, scan, high = left, left, right
+            while scan <= high:
+                value = nums[scan]
+                if value < pivot:
+                    nums[low], nums[scan] = value, nums[low]
+                    low += 1
+                    scan += 1
+                elif value > pivot:
+                    nums[scan], nums[high] = nums[high], value
+                    high -= 1
+                else:
+                    scan += 1
+            if target < low:
+                right = low - 1
+            elif target > high:
+                left = high + 1
+            else:
+                return pivot
+```
+
+## C++ 与 Java 的实现细节
+
+C++ 用 nth_element 原地选择，平均 O(n) 时间。Java 利用题目给定的有限值域，将频数从大到小扣除，时间 O(n+R)，空间 O(R)，R 为最大值与最小值之间的整数个数。
+
+### C++
+
+```cpp
+class Solution {
+public:
+    int findKthLargest(vector<int>& nums, int k) {
+        auto pos = nums.end() - k;
+        nth_element(nums.begin(), pos, nums.end());
+        return *pos;
+    }
+};
+```
+
+### Java
+
+```java
+class Solution {
+    public int findKthLargest(int[] nums, int k) {
+        int min = nums[0], max = nums[0];
+        for (int x : nums) {
+            min = Math.min(min, x);
+            max = Math.max(max, x);
+        }
+        int[] freq = new int[max - min + 1];
+        for (int x : nums) freq[x - min]++;
+        for (int i = freq.length - 1; i >= 0; i--)
+            if ((k -= freq[i]) <= 0)
+                return min + i;
+        return min;
+    }
+}
+```
+
+## 本地复核
+
+基础解 通过 2 + 45 组、对照解 通过 2 + 45 组、C++ 通过 2 + 10 组、Java 通过 2 + 10 组。
+
+组数按公开样例和补充用例分别列出。官网成绩与本地测试独立统计，点击官网通过记录可打开对应提交，查看详情可能需要提交账号登录。
+
+[复现方法](../复现.md) · [本题证据](verification.json)

@@ -1,0 +1,21 @@
+{
+  "question_id": "929",
+  "internal_id": "965",
+  "slug": "unique-email-addresses",
+  "source_url": "https://leetcode.cn/problems/unique-email-addresses/",
+  "language": "python3",
+  "source_sha256": "4998227968bd29687758ce8e364ddb5df34ac543a1bb25e6c5cfe0cb74e0e340",
+  "snapshot_sha256": "2c43e53934284eb38745106ed197f320b4ab0138e084e81557b5cfba8dc40165",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "3c09f5ab12270a61b25dc807c9e9c9072ce3d0ebd1474e457f924441a847376a"
+  }
+}

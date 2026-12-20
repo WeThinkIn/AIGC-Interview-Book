@@ -1,0 +1,50 @@
+{
+  "question_id": "140",
+  "internal_id": "140",
+  "slug": "word-break-ii",
+  "source_url": "https://leetcode.cn/problems/word-break-ii/",
+  "language": "python3",
+  "source_sha256": "103f33c15221870193e6a999e9dc70bfbee61030da34ad9960001b5c2b616c3a",
+  "snapshot_sha256": "98876d86e6c43c3faddbb40c5462f642bcc50aff1de3c0e44f61be1a4f5fb4db",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038080,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:40:43.173618+00:00",
+  "submission_url": "https://leetcode.cn/problems/word-break-ii/submissions/764038080/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 29,
+  "totalTestCaseCnt": 29,
+  "timestamp": 1797406844,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 64,
+    "examples_sha256": "5845b73f4547f085b899ef3d94ff4d9b72543fa3b9e831f42c187da358f23f2b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "103f33c15221870193e6a999e9dc70bfbee61030da34ad9960001b5c2b616c3a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038080"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/word-break-ii/submissions/764038080/",
+    "testCases": 29,
+    "runtime": 100.0,
+    "memory": 100.0,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:40:43.173618+00:00"
+  }
+}

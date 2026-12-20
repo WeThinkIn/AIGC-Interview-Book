@@ -1,0 +1,50 @@
+{
+  "question_id": "691",
+  "internal_id": "691",
+  "slug": "stickers-to-spell-word",
+  "source_url": "https://leetcode.cn/problems/stickers-to-spell-word/",
+  "language": "python3",
+  "source_sha256": "5927092af0a3267406a2dbee65946f0915238563636d4b3b1304ecab40d1f166",
+  "snapshot_sha256": "8bf79a6d85914c64144a6150a19919c703146cef844283935243877f2650c26f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153524,
+  "runtimePercentile": 95.9458,
+  "memoryPercentile": 63.512500000000045,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:58:03.736161+00:00",
+  "submission_url": "https://leetcode.cn/problems/stickers-to-spell-word/submissions/764153524/",
+  "runtimeDisplay": "40 ms",
+  "memoryDisplay": "19.8 MB",
+  "passedTestCaseCnt": 102,
+  "totalTestCaseCnt": 102,
+  "timestamp": 1797494279,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "577e374c8b3bcdc8c728b45889a39f29a08d234066db17066ca1cfc60b355483"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5927092af0a3267406a2dbee65946f0915238563636d4b3b1304ecab40d1f166",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153524"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/stickers-to-spell-word/submissions/764153524/",
+    "testCases": 102,
+    "runtime": 95.9458,
+    "memory": 63.512500000000045,
+    "runtimeDisplay": "40 ms",
+    "memoryDisplay": "19.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:58:03.736161+00:00"
+  }
+}

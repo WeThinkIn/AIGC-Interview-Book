@@ -1,0 +1,21 @@
+{
+  "question_id": "1201",
+  "internal_id": "1307",
+  "slug": "ugly-number-iii",
+  "source_url": "https://leetcode.cn/problems/ugly-number-iii/",
+  "language": "python3",
+  "source_sha256": "96d05e225e4df0cc6414a6da107b27b410b2ab5ce443f11a2f0420faf26dad63",
+  "snapshot_sha256": "f7d30bf81381621ace0f4c0c38f40ec6554a8da9e5d876887ea0602c1ae72021",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "c86e873619863e0601247a25dce176a2e41aa5781691e55ff0edf6ec866cc1d9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 037",
+  "internal_id": "1000281",
+  "slug": "XagZNi",
+  "source_url": "https://leetcode.cn/problems/XagZNi/",
+  "language": "python3",
+  "source_sha256": "ab6d77c2e6c7de422e19332836e2d296cc5fc4494f2c162f396006c341ce41c9",
+  "snapshot_sha256": "b3e60a8b7f222b0b005893d093523ee1fec06438b45159c182b4a16acf5579a6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 100,
+    "examples_sha256": "cd3653b9971c03f34324dc523dd4fedb7ccd893a83160ffc2c134ae21dbf9568"
+  }
+}

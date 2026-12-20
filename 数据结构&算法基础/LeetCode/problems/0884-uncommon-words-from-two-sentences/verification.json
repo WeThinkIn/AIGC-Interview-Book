@@ -1,0 +1,21 @@
+{
+  "question_id": "884",
+  "internal_id": "920",
+  "slug": "uncommon-words-from-two-sentences",
+  "source_url": "https://leetcode.cn/problems/uncommon-words-from-two-sentences/",
+  "language": "python3",
+  "source_sha256": "e8638412e905919785193344b56825d020b4104a036da81a9cdb0d5100b87d29",
+  "snapshot_sha256": "921e7a9a93a89ed47f1d4ebeb840f224431e805acf0be6adea291615caa95f4c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7bedb3722b43b81b0ab9ad7edba939c954349fce2a68cef4fd81a4cf259bf0d4"
+  }
+}

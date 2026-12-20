@@ -1,0 +1,21 @@
+{
+  "question_id": "2428",
+  "internal_id": "2508",
+  "slug": "maximum-sum-of-an-hourglass",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-of-an-hourglass/",
+  "language": "python3",
+  "source_sha256": "1fe4b2002f8e8dc9d9d254c00198db14a92ef323cbf2800f1b00f8e9e3d6eeda",
+  "snapshot_sha256": "4818ef373c648326e1c5e911db48939bd3d19b8e1e65ddcebcb3b1b03ebedb8b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0a1f0b1e4ecdaa4410d85f75bf8de9c4554c204874313da9d39f091beffe5342"
+  }
+}

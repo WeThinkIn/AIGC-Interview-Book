@@ -1,0 +1,21 @@
+{
+  "question_id": "1601",
+  "internal_id": "1723",
+  "slug": "maximum-number-of-achievable-transfer-requests",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-achievable-transfer-requests/",
+  "language": "python3",
+  "source_sha256": "8ad293e385d3a34bf74218ccf9345ad3c04ed2856520098a9b8fde853d0eff7a",
+  "snapshot_sha256": "963df64c5c215780737d2946367c776b7b9c1fd8318f2963d2b45c4f6e7dd607",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "99c0a8405c04d9a87868c50430a57ff1ab7c31ab48ddb87e509ed962963163e9"
+  }
+}

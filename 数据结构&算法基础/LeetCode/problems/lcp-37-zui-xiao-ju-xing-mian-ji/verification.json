@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 37",
+  "internal_id": "1000091",
+  "slug": "zui-xiao-ju-xing-mian-ji",
+  "source_url": "https://leetcode.cn/problems/zui-xiao-ju-xing-mian-ji/",
+  "language": "python3",
+  "source_sha256": "f1c9b69e74204b3f724e0e62dabb8e72354f8bfa6d3efda200019f5e75e19ae1",
+  "snapshot_sha256": "dcac33d1f838b4f51d66bbb147d652b93d64cc75f74e6df54fdd32175e4e5b1f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "8d35e0cffdba9c300fe3986f2718bd81f41fc8f233d4425bfac28883b63468c8"
+  }
+}

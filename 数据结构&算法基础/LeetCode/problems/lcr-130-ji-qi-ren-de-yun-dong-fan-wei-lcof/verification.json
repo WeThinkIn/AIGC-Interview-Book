@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 130",
+  "internal_id": "100281",
+  "slug": "ji-qi-ren-de-yun-dong-fan-wei-lcof",
+  "source_url": "https://leetcode.cn/problems/ji-qi-ren-de-yun-dong-fan-wei-lcof/",
+  "language": "python3",
+  "source_sha256": "a899547d5aeb846c3e3999cc4fba44325fe101277206c2e65d2a5a80a823b3fe",
+  "snapshot_sha256": "3e94b24587980e63f64cc580a2aa414c83a597ec22a91f66a7d90ee22a1e7efd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "172993566c8afe5094cd285f9a875a9124f99fa733f9eb2419581c098504ac4f"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "89",
+  "internal_id": "89",
+  "slug": "gray-code",
+  "source_url": "https://leetcode.cn/problems/gray-code/",
+  "language": "python3",
+  "source_sha256": "61b1b25a845d0fef50a2f1029e7dd62aa5b0d9c9bf55dcf4b760090c5d7d3a81",
+  "snapshot_sha256": "5ab6337ae0a4ea09b54bb71a0ef8a0502e31a3840fd7b1d028c9bffbee65ad5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035908,
+  "runtimePercentile": 73.54490000000001,
+  "memoryPercentile": 40.73859999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:28:38.493719+00:00",
+  "submission_url": "https://leetcode.cn/problems/gray-code/submissions/764035908/",
+  "runtimeDisplay": "7 ms",
+  "memoryDisplay": "22.4 MB",
+  "passedTestCaseCnt": 16,
+  "totalTestCaseCnt": 16,
+  "timestamp": 1797406118,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 16,
+    "examples_sha256": "51a26ade27ffd0f1d0242f25702df8fe927ed49966306d6411118c964eaa909a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "61b1b25a845d0fef50a2f1029e7dd62aa5b0d9c9bf55dcf4b760090c5d7d3a81",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035908"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/gray-code/submissions/764035908/",
+    "testCases": 16,
+    "runtime": 73.54490000000001,
+    "memory": 40.73859999999996,
+    "runtimeDisplay": "7 ms",
+    "memoryDisplay": "22.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:28:38.493719+00:00"
+  }
+}

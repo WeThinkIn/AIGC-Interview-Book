@@ -1,0 +1,62 @@
+{
+  "number": 582,
+  "title": "杀掉进程",
+  "slug": "kill-process",
+  "url": "https://leetcode.cn/problems/kill-process/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "582",
+      "internal_id": "582",
+      "slug": "kill-process",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/kill-process/",
+      "file": "solution.py",
+      "source_sha256": "d7485d7121f838231bc472cf68fb1b895944cf8c4bc8d99a373083e337734cf9",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "582",
+      "internal_id": "582",
+      "slug": "kill-process",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/kill-process/",
+      "file": "solution.cpp",
+      "source_sha256": "54fe6a4efd18e87efd017ae9e6f069ad484da0b36b8d7d68e3a15e4194b8a691",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1b26dde0b7256ed63412712cc3f1054fb60ff0c1765c1c6cca3c0aa02a66f075"
+    },
+    {
+      "question_id": "582",
+      "internal_id": "582",
+      "slug": "kill-process",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/kill-process/",
+      "file": "Solution.java",
+      "source_sha256": "e3faa8e38f1fe155a93a9d8bc3129474d2d73f3305326b530da616c27c324c87",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1b26dde0b7256ed63412712cc3f1054fb60ff0c1765c1c6cca3c0aa02a66f075"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0582.Kill%20Process/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

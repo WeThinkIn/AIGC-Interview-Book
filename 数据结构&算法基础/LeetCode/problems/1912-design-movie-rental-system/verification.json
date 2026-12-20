@@ -1,0 +1,21 @@
+{
+  "question_id": "1912",
+  "internal_id": "2023",
+  "slug": "design-movie-rental-system",
+  "source_url": "https://leetcode.cn/problems/design-movie-rental-system/",
+  "language": "python3",
+  "source_sha256": "d9e8e331429d1bad7fca30ad6a26d4a16ac0018a053ec645fc85c76a4d0f4389",
+  "snapshot_sha256": "a17e3b6ae13922a09baa0e4a5231dcf3ad18634c01db0838dee8248d9fab3980",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "92e009b9f9f3bbe14c857585f13e684238ad645c6597ed0209155e831a3c5aa7"
+  }
+}

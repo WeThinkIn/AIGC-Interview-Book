@@ -1,0 +1,21 @@
+{
+  "question_id": "2513",
+  "internal_id": "2628",
+  "slug": "minimize-the-maximum-of-two-arrays",
+  "source_url": "https://leetcode.cn/problems/minimize-the-maximum-of-two-arrays/",
+  "language": "python3",
+  "source_sha256": "efca56787a10e223fd32f3ba814124f2a41b94e8cded3b245e6f3bba8455485b",
+  "snapshot_sha256": "f55a30108ae2371eae80b331b3494b197a81a358ec32e0959fe0cd6ec7ce9f85",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "313ec7f182858b03ec89b9b43a9d6665b77c4b4b1dcd08bb19f0641360335612"
+  }
+}

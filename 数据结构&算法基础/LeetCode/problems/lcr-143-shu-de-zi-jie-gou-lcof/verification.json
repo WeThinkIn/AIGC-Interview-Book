@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 143",
+  "internal_id": "100287",
+  "slug": "shu-de-zi-jie-gou-lcof",
+  "source_url": "https://leetcode.cn/problems/shu-de-zi-jie-gou-lcof/",
+  "language": "python3",
+  "source_sha256": "195c0c9b20c07b86ce6be38461f3a0fcd5a7ad55df39a381ef0995a4d4dc4dca",
+  "snapshot_sha256": "3d674d52b27661e6b1a6bc50cdee1ea824c06075e05bc78617b62d3a16ca1fb5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "2b19c173b04de9cd2f7868347f3e15b963816f85ac671f98671294dcc80bba4e"
+  }
+}

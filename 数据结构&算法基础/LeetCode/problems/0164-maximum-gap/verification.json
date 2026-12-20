@@ -1,0 +1,50 @@
+{
+  "question_id": "164",
+  "internal_id": "164",
+  "slug": "maximum-gap",
+  "source_url": "https://leetcode.cn/problems/maximum-gap/",
+  "language": "python3",
+  "source_sha256": "3e86f8405c42996e7bf7931104982738e5bb06dce6f3ad92351c017e59f5ad27",
+  "snapshot_sha256": "ce77fc4561e48368be1dfca8e8363e9677e05cc9f5d96d3e1b8498e06e1c4a48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038681,
+  "runtimePercentile": 98.47999999999999,
+  "memoryPercentile": 83.88879999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:44:12.576454+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-gap/submissions/764038681/",
+  "runtimeDisplay": "122 ms",
+  "memoryDisplay": "31.2 MB",
+  "passedTestCaseCnt": 46,
+  "totalTestCaseCnt": 46,
+  "timestamp": 1797407053,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 101,
+    "examples_sha256": "9d1e31ba803a8d1a15f3d42acacf67eee37b92d36d2b9d621fb580a4cbfb4842"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3e86f8405c42996e7bf7931104982738e5bb06dce6f3ad92351c017e59f5ad27",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038681"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-gap/submissions/764038681/",
+    "testCases": 46,
+    "runtime": 98.47999999999999,
+    "memory": 83.88879999999992,
+    "runtimeDisplay": "122 ms",
+    "memoryDisplay": "31.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:44:12.576454+00:00"
+  }
+}

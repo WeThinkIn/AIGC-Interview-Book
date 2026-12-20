@@ -1,0 +1,21 @@
+{
+  "question_id": "3933",
+  "internal_id": "3802",
+  "slug": "largest-local-values-in-a-matrix-ii",
+  "source_url": "https://leetcode.cn/problems/largest-local-values-in-a-matrix-ii/",
+  "language": "python3",
+  "source_sha256": "20a5b4f841eed7d4abd8cff2a1f56bf317c1e65c793deceb030b3edeb34056e5",
+  "snapshot_sha256": "bf08b5967b77f890bd6b80727f8dd24266fd1b09a47dfa5288ef93824c60bae4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "ec1349f74a056adba129d88ee84a9f4ee2e6867fdac89fc7e06d6102c8a68c95"
+  }
+}

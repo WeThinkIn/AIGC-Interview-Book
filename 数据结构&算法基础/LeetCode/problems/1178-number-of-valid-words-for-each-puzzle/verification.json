@@ -1,0 +1,21 @@
+{
+  "question_id": "1178",
+  "internal_id": "1282",
+  "slug": "number-of-valid-words-for-each-puzzle",
+  "source_url": "https://leetcode.cn/problems/number-of-valid-words-for-each-puzzle/",
+  "language": "python3",
+  "source_sha256": "8195574567807cd7cd157bc21a6c93f863047022110443f4e8e5911b4867e932",
+  "snapshot_sha256": "98632ef80303f3860fe6b055cff736fe10f7f3f3b255cc61cfebaf0d6aafa6ac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "a86a4f0b007d095c3d93c04200912f56d6b3562ad02f2c779b69a0316b48d308"
+  }
+}

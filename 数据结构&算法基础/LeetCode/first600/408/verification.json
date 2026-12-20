@@ -1,0 +1,62 @@
+{
+  "number": 408,
+  "title": "有效单词缩写",
+  "slug": "valid-word-abbreviation",
+  "url": "https://leetcode.cn/problems/valid-word-abbreviation/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "408",
+      "internal_id": "408",
+      "slug": "valid-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-abbreviation/",
+      "file": "solution.py",
+      "source_sha256": "b2a1b0eb2f1440da363d8e54255bc24d3d3c237f4169e907d0639296dc10ad85",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2644,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "408",
+      "internal_id": "408",
+      "slug": "valid-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-abbreviation/",
+      "file": "solution.cpp",
+      "source_sha256": "1b99c7e1bbac21a1eb971134dfcfd33cace05f4b63b777087b2cf9de28d7414f",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e58a18d018b4b1ef8b3fa8e5eeeb4f2c239b298e44d126e3ac5b27ccb0b52483"
+    },
+    {
+      "question_id": "408",
+      "internal_id": "408",
+      "slug": "valid-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-abbreviation/",
+      "file": "Solution.java",
+      "source_sha256": "57fc504169a66c2d4de0aef2654d924a641515dbf9aa28e0c1ecf7b44ec2ed68",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e58a18d018b4b1ef8b3fa8e5eeeb4f2c239b298e44d126e3ac5b27ccb0b52483"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0408.Valid%20Word%20Abbreviation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

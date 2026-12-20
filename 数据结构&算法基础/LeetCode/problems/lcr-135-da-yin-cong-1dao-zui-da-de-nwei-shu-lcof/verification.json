@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 135",
+  "internal_id": "100296",
+  "slug": "da-yin-cong-1dao-zui-da-de-nwei-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/da-yin-cong-1dao-zui-da-de-nwei-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "e1284e1d667f0883a571c5c78a4c0c66fd6dd7004fcbf968879b947614c2be33",
+  "snapshot_sha256": "3eff465c4c87bac86b85783c263187a8085587db519284606304351e2ec08747",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 4,
+    "examples_sha256": "e0c2cebf20720275abe4e38c0dbb4cfb74ca315ecb1d712ea3cbec454606a5ed"
+  }
+}

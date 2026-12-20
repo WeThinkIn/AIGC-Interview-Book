@@ -1,0 +1,2966 @@
+{
+  "1": {
+    "class": "Solution",
+    "method": "twoSum",
+    "examples": [
+      [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      [
+        [
+          3,
+          2,
+          4
+        ],
+        6
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        6
+      ]
+    ]
+  },
+  "49": {
+    "class": "Solution",
+    "method": "groupAnagrams",
+    "examples": [
+      [
+        [
+          "eat",
+          "tea",
+          "tan",
+          "ate",
+          "nat",
+          "bat"
+        ]
+      ],
+      [
+        [
+          ""
+        ]
+      ],
+      [
+        [
+          "a"
+        ]
+      ]
+    ]
+  },
+  "128": {
+    "class": "Solution",
+    "method": "longestConsecutive",
+    "examples": [
+      [
+        [
+          100,
+          4,
+          200,
+          1,
+          3,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          3,
+          7,
+          2,
+          5,
+          8,
+          4,
+          6,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          2
+        ]
+      ]
+    ]
+  },
+  "283": {
+    "class": "Solution",
+    "method": "moveZeroes",
+    "examples": [
+      [
+        [
+          0,
+          1,
+          0,
+          3,
+          12
+        ]
+      ],
+      [
+        [
+          0
+        ]
+      ]
+    ]
+  },
+  "11": {
+    "class": "Solution",
+    "method": "maxArea",
+    "examples": [
+      [
+        [
+          1,
+          8,
+          6,
+          2,
+          5,
+          4,
+          8,
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "15": {
+    "class": "Solution",
+    "method": "threeSum",
+    "examples": [
+      [
+        [
+          -1,
+          0,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "42": {
+    "class": "Solution",
+    "method": "trap",
+    "examples": [
+      [
+        [
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          3,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          4,
+          2,
+          0,
+          3,
+          2,
+          5
+        ]
+      ]
+    ]
+  },
+  "3": {
+    "class": "Solution",
+    "method": "lengthOfLongestSubstring",
+    "examples": [
+      [
+        "abcabcbb"
+      ],
+      [
+        "bbbbb"
+      ],
+      [
+        "pwwkew"
+      ]
+    ]
+  },
+  "438": {
+    "class": "Solution",
+    "method": "findAnagrams",
+    "examples": [
+      [
+        "cbaebabacd",
+        "abc"
+      ],
+      [
+        "abab",
+        "ab"
+      ]
+    ]
+  },
+  "560": {
+    "class": "Solution",
+    "method": "subarraySum",
+    "examples": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ],
+        3
+      ]
+    ]
+  },
+  "239": {
+    "class": "Solution",
+    "method": "maxSlidingWindow",
+    "examples": [
+      [
+        [
+          1,
+          3,
+          -1,
+          -3,
+          5,
+          3,
+          6,
+          7
+        ],
+        3
+      ],
+      [
+        [
+          1
+        ],
+        1
+      ]
+    ]
+  },
+  "76": {
+    "class": "Solution",
+    "method": "minWindow",
+    "examples": [
+      [
+        "ADOBECODEBANC",
+        "ABC"
+      ],
+      [
+        "a",
+        "a"
+      ],
+      [
+        "a",
+        "aa"
+      ]
+    ]
+  },
+  "53": {
+    "class": "Solution",
+    "method": "maxSubArray",
+    "examples": [
+      [
+        [
+          -2,
+          1,
+          -3,
+          4,
+          -1,
+          2,
+          1,
+          -5,
+          4
+        ]
+      ],
+      [
+        [
+          1
+        ]
+      ],
+      [
+        [
+          5,
+          4,
+          -1,
+          7,
+          8
+        ]
+      ]
+    ]
+  },
+  "56": {
+    "class": "Solution",
+    "method": "merge",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            15,
+            18
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            4,
+            7
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ]
+    ]
+  },
+  "189": {
+    "class": "Solution",
+    "method": "rotate",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        3
+      ],
+      [
+        [
+          -1,
+          -100,
+          3,
+          99
+        ],
+        2
+      ]
+    ]
+  },
+  "238": {
+    "class": "Solution",
+    "method": "productExceptSelf",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          0,
+          -3,
+          3
+        ]
+      ]
+    ]
+  },
+  "41": {
+    "class": "Solution",
+    "method": "firstMissingPositive",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          4,
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          7,
+          8,
+          9,
+          11,
+          12
+        ]
+      ]
+    ]
+  },
+  "73": {
+    "class": "Solution",
+    "method": "setZeroes",
+    "examples": [
+      [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            5,
+            2
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      ]
+    ]
+  },
+  "54": {
+    "class": "Solution",
+    "method": "spiralOrder",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ]
+        ]
+      ]
+    ]
+  },
+  "48": {
+    "class": "Solution",
+    "method": "rotate",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            5,
+            1,
+            9,
+            11
+          ],
+          [
+            2,
+            4,
+            8,
+            10
+          ],
+          [
+            13,
+            3,
+            6,
+            7
+          ],
+          [
+            15,
+            14,
+            12,
+            16
+          ]
+        ]
+      ]
+    ]
+  },
+  "240": {
+    "class": "Solution",
+    "method": "searchMatrix",
+    "examples": [
+      [
+        [
+          [
+            1,
+            4,
+            7,
+            11,
+            15
+          ],
+          [
+            2,
+            5,
+            8,
+            12,
+            19
+          ],
+          [
+            3,
+            6,
+            9,
+            16,
+            22
+          ],
+          [
+            10,
+            13,
+            14,
+            17,
+            24
+          ],
+          [
+            18,
+            21,
+            23,
+            26,
+            30
+          ]
+        ],
+        5
+      ],
+      [
+        [
+          [
+            1,
+            4,
+            7,
+            11,
+            15
+          ],
+          [
+            2,
+            5,
+            8,
+            12,
+            19
+          ],
+          [
+            3,
+            6,
+            9,
+            16,
+            22
+          ],
+          [
+            10,
+            13,
+            14,
+            17,
+            24
+          ],
+          [
+            18,
+            21,
+            23,
+            26,
+            30
+          ]
+        ],
+        20
+      ]
+    ]
+  },
+  "160": {
+    "class": "Solution",
+    "method": "getIntersectionNode",
+    "examples": [
+      [
+        8,
+        [
+          4,
+          1,
+          8,
+          4,
+          5
+        ],
+        [
+          5,
+          6,
+          1,
+          8,
+          4,
+          5
+        ],
+        2,
+        3
+      ],
+      [
+        2,
+        [
+          1,
+          9,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        3,
+        1
+      ],
+      [
+        0,
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        3,
+        2
+      ]
+    ]
+  },
+  "206": {
+    "class": "Solution",
+    "method": "reverseList",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        []
+      ]
+    ]
+  },
+  "234": {
+    "class": "Solution",
+    "method": "isPalindrome",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  },
+  "141": {
+    "class": "Solution",
+    "method": "hasCycle",
+    "examples": [
+      [
+        [
+          3,
+          2,
+          0,
+          -4
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        0
+      ],
+      [
+        [
+          1
+        ],
+        -1
+      ]
+    ]
+  },
+  "142": {
+    "class": "Solution",
+    "method": "detectCycle",
+    "examples": [
+      [
+        [
+          3,
+          2,
+          0,
+          -4
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        0
+      ],
+      [
+        [
+          1
+        ],
+        -1
+      ]
+    ]
+  },
+  "21": {
+    "class": "Solution",
+    "method": "mergeTwoLists",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      [
+        [],
+        []
+      ],
+      [
+        [],
+        [
+          0
+        ]
+      ]
+    ]
+  },
+  "2": {
+    "class": "Solution",
+    "method": "addTwoNumbers",
+    "examples": [
+      [
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          5,
+          6,
+          4
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          9,
+          9,
+          9,
+          9
+        ]
+      ]
+    ]
+  },
+  "19": {
+    "class": "Solution",
+    "method": "removeNthFromEnd",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        2
+      ],
+      [
+        [
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        1
+      ]
+    ]
+  },
+  "24": {
+    "class": "Solution",
+    "method": "swapPairs",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        []
+      ],
+      [
+        [
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    ]
+  },
+  "25": {
+    "class": "Solution",
+    "method": "reverseKGroup",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        3
+      ]
+    ]
+  },
+  "138": {
+    "class": "Solution",
+    "method": "copyRandomList",
+    "examples": [
+      [
+        [
+          [
+            7,
+            null
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            3,
+            null
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            null
+          ]
+        ]
+      ]
+    ]
+  },
+  "148": {
+    "class": "Solution",
+    "method": "sortList",
+    "examples": [
+      [
+        [
+          4,
+          2,
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          -1,
+          5,
+          3,
+          4,
+          0
+        ]
+      ],
+      [
+        []
+      ]
+    ]
+  },
+  "23": {
+    "class": "Solution",
+    "method": "mergeKLists",
+    "examples": [
+      [
+        [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      [
+        []
+      ],
+      [
+        [
+          []
+        ]
+      ]
+    ]
+  },
+  "146": {
+    "class": "LRUCache",
+    "method": null,
+    "examples": [
+      [
+        [
+          "LRUCache",
+          "put",
+          "put",
+          "get",
+          "put",
+          "get",
+          "put",
+          "get",
+          "get",
+          "get"
+        ],
+        [
+          [
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      ]
+    ]
+  },
+  "94": {
+    "class": "Solution",
+    "method": "inorderTraversal",
+    "examples": [
+      [
+        [
+          1,
+          null,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          null,
+          8,
+          null,
+          null,
+          6,
+          7,
+          9
+        ]
+      ],
+      [
+        []
+      ],
+      [
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "104": {
+    "class": "Solution",
+    "method": "maxDepth",
+    "examples": [
+      [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      [
+        [
+          1,
+          null,
+          2
+        ]
+      ]
+    ]
+  },
+  "226": {
+    "class": "Solution",
+    "method": "invertTree",
+    "examples": [
+      [
+        [
+          4,
+          2,
+          7,
+          1,
+          3,
+          6,
+          9
+        ]
+      ],
+      [
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      [
+        []
+      ]
+    ]
+  },
+  "101": {
+    "class": "Solution",
+    "method": "isSymmetric",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          2,
+          3,
+          4,
+          4,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          2,
+          null,
+          3,
+          null,
+          3
+        ]
+      ]
+    ]
+  },
+  "543": {
+    "class": "Solution",
+    "method": "diameterOfBinaryTree",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  },
+  "102": {
+    "class": "Solution",
+    "method": "levelOrder",
+    "examples": [
+      [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      [
+        [
+          1
+        ]
+      ],
+      [
+        []
+      ]
+    ]
+  },
+  "108": {
+    "class": "Solution",
+    "method": "sortedArrayToBST",
+    "examples": [
+      [
+        [
+          -10,
+          -3,
+          0,
+          5,
+          9
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ]
+      ]
+    ]
+  },
+  "98": {
+    "class": "Solution",
+    "method": "isValidBST",
+    "examples": [
+      [
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          5,
+          1,
+          4,
+          null,
+          null,
+          3,
+          6
+        ]
+      ]
+    ]
+  },
+  "230": {
+    "class": "Solution",
+    "method": "kthSmallest",
+    "examples": [
+      [
+        [
+          3,
+          1,
+          4,
+          null,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          5,
+          3,
+          6,
+          2,
+          4,
+          null,
+          null,
+          1
+        ],
+        3
+      ]
+    ]
+  },
+  "199": {
+    "class": "Solution",
+    "method": "rightSideView",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          null,
+          5,
+          null,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          null,
+          null,
+          null,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          null,
+          3
+        ]
+      ],
+      [
+        []
+      ]
+    ]
+  },
+  "114": {
+    "class": "Solution",
+    "method": "flatten",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          5,
+          3,
+          4,
+          null,
+          6
+        ]
+      ],
+      [
+        []
+      ],
+      [
+        [
+          0
+        ]
+      ]
+    ]
+  },
+  "105": {
+    "class": "Solution",
+    "method": "buildTree",
+    "examples": [
+      [
+        [
+          3,
+          9,
+          20,
+          15,
+          7
+        ],
+        [
+          9,
+          3,
+          15,
+          20,
+          7
+        ]
+      ],
+      [
+        [
+          -1
+        ],
+        [
+          -1
+        ]
+      ]
+    ]
+  },
+  "437": {
+    "class": "Solution",
+    "method": "pathSum",
+    "examples": [
+      [
+        [
+          10,
+          5,
+          -3,
+          3,
+          2,
+          null,
+          11,
+          3,
+          -2,
+          null,
+          1
+        ],
+        8
+      ],
+      [
+        [
+          5,
+          4,
+          8,
+          11,
+          null,
+          13,
+          4,
+          7,
+          2,
+          null,
+          null,
+          5,
+          1
+        ],
+        22
+      ]
+    ]
+  },
+  "236": {
+    "class": "Solution",
+    "method": "lowestCommonAncestor",
+    "examples": [
+      [
+        [
+          3,
+          5,
+          1,
+          6,
+          2,
+          0,
+          8,
+          null,
+          null,
+          7,
+          4
+        ],
+        5,
+        1
+      ],
+      [
+        [
+          3,
+          5,
+          1,
+          6,
+          2,
+          0,
+          8,
+          null,
+          null,
+          7,
+          4
+        ],
+        5,
+        4
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        1,
+        2
+      ]
+    ]
+  },
+  "124": {
+    "class": "Solution",
+    "method": "maxPathSum",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          -10,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ]
+    ]
+  },
+  "200": {
+    "class": "Solution",
+    "method": "numIslands",
+    "examples": [
+      [
+        [
+          [
+            "1",
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "1"
+          ]
+        ]
+      ]
+    ]
+  },
+  "994": {
+    "method": "orangesRotting",
+    "class": "Solution",
+    "examples": [
+      [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  "207": {
+    "class": "Solution",
+    "method": "canFinish",
+    "examples": [
+      [
+        2,
+        [
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ]
+  },
+  "208": {
+    "class": "Trie",
+    "method": null,
+    "examples": [
+      [
+        [
+          "Trie",
+          "insert",
+          "search",
+          "search",
+          "startsWith",
+          "insert",
+          "search"
+        ],
+        [
+          [],
+          [
+            "apple"
+          ],
+          [
+            "apple"
+          ],
+          [
+            "app"
+          ],
+          [
+            "app"
+          ],
+          [
+            "app"
+          ],
+          [
+            "app"
+          ]
+        ]
+      ]
+    ]
+  },
+  "46": {
+    "class": "Solution",
+    "method": "permute",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "78": {
+    "class": "Solution",
+    "method": "subsets",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          0
+        ]
+      ]
+    ]
+  },
+  "17": {
+    "class": "Solution",
+    "method": "letterCombinations",
+    "examples": [
+      [
+        "23"
+      ],
+      [
+        "2"
+      ]
+    ]
+  },
+  "39": {
+    "class": "Solution",
+    "method": "combinationSum",
+    "examples": [
+      [
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        7
+      ],
+      [
+        [
+          2,
+          3,
+          5
+        ],
+        8
+      ],
+      [
+        [
+          2
+        ],
+        1
+      ]
+    ]
+  },
+  "22": {
+    "class": "Solution",
+    "method": "generateParenthesis",
+    "examples": [
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "79": {
+    "class": "Solution",
+    "method": "exist",
+    "examples": [
+      [
+        [
+          [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          [
+            "S",
+            "F",
+            "C",
+            "S"
+          ],
+          [
+            "A",
+            "D",
+            "E",
+            "E"
+          ]
+        ],
+        "ABCCED"
+      ],
+      [
+        [
+          [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          [
+            "S",
+            "F",
+            "C",
+            "S"
+          ],
+          [
+            "A",
+            "D",
+            "E",
+            "E"
+          ]
+        ],
+        "SEE"
+      ],
+      [
+        [
+          [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          [
+            "S",
+            "F",
+            "C",
+            "S"
+          ],
+          [
+            "A",
+            "D",
+            "E",
+            "E"
+          ]
+        ],
+        "ABCB"
+      ]
+    ]
+  },
+  "131": {
+    "class": "Solution",
+    "method": "partition",
+    "examples": [
+      [
+        "aab"
+      ],
+      [
+        "a"
+      ]
+    ]
+  },
+  "51": {
+    "class": "Solution",
+    "method": "solveNQueens",
+    "examples": [
+      [
+        4
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "35": {
+    "class": "Solution",
+    "method": "searchInsert",
+    "examples": [
+      [
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        5
+      ],
+      [
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        7
+      ]
+    ]
+  },
+  "74": {
+    "class": "Solution",
+    "method": "searchMatrix",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          [
+            10,
+            11,
+            16,
+            20
+          ],
+          [
+            23,
+            30,
+            34,
+            60
+          ]
+        ],
+        3
+      ],
+      [
+        [
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          [
+            10,
+            11,
+            16,
+            20
+          ],
+          [
+            23,
+            30,
+            34,
+            60
+          ]
+        ],
+        13
+      ]
+    ]
+  },
+  "34": {
+    "class": "Solution",
+    "method": "searchRange",
+    "examples": [
+      [
+        [
+          5,
+          7,
+          7,
+          8,
+          8,
+          10
+        ],
+        8
+      ],
+      [
+        [
+          5,
+          7,
+          7,
+          8,
+          8,
+          10
+        ],
+        6
+      ],
+      [
+        [],
+        0
+      ]
+    ]
+  },
+  "33": {
+    "class": "Solution",
+    "method": "search",
+    "examples": [
+      [
+        [
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2
+        ],
+        0
+      ],
+      [
+        [
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2
+        ],
+        3
+      ],
+      [
+        [
+          1
+        ],
+        0
+      ]
+    ]
+  },
+  "153": {
+    "class": "Solution",
+    "method": "findMin",
+    "examples": [
+      [
+        [
+          3,
+          4,
+          5,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          5,
+          6,
+          7,
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          11,
+          13,
+          15,
+          17
+        ]
+      ]
+    ]
+  },
+  "4": {
+    "class": "Solution",
+    "method": "findMedianSortedArrays",
+    "examples": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    ]
+  },
+  "20": {
+    "class": "Solution",
+    "method": "isValid",
+    "examples": [
+      [
+        "()"
+      ],
+      [
+        "()[]{}"
+      ],
+      [
+        "(]"
+      ],
+      [
+        "([])"
+      ],
+      [
+        "([)]"
+      ]
+    ]
+  },
+  "155": {
+    "class": "MinStack",
+    "method": null,
+    "examples": [
+      [
+        [
+          "MinStack",
+          "push",
+          "push",
+          "push",
+          "getMin",
+          "pop",
+          "top",
+          "getMin"
+        ],
+        [
+          [],
+          [
+            -2
+          ],
+          [
+            0
+          ],
+          [
+            -3
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    ]
+  },
+  "394": {
+    "class": "Solution",
+    "method": "decodeString",
+    "examples": [
+      [
+        "3[a]2[bc]"
+      ],
+      [
+        "3[a2[c]]"
+      ],
+      [
+        "2[abc]3[cd]ef"
+      ]
+    ]
+  },
+  "739": {
+    "method": "dailyTemperatures",
+    "class": "Solution",
+    "examples": [
+      [
+        [
+          73,
+          74,
+          75,
+          71,
+          69,
+          72,
+          76,
+          73
+        ]
+      ],
+      [
+        [
+          30,
+          40,
+          50,
+          60
+        ]
+      ],
+      [
+        [
+          30,
+          60,
+          90
+        ]
+      ]
+    ]
+  },
+  "84": {
+    "class": "Solution",
+    "method": "largestRectangleArea",
+    "examples": [
+      [
+        [
+          2,
+          1,
+          5,
+          6,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ]
+      ]
+    ]
+  },
+  "215": {
+    "class": "Solution",
+    "method": "findKthLargest",
+    "examples": [
+      [
+        [
+          3,
+          2,
+          1,
+          5,
+          6,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          2,
+          3,
+          1,
+          2,
+          4,
+          5,
+          5,
+          6
+        ],
+        4
+      ]
+    ]
+  },
+  "347": {
+    "class": "Solution",
+    "method": "topKFrequent",
+    "examples": [
+      [
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        2
+      ],
+      [
+        [
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          3,
+          1,
+          3,
+          2
+        ],
+        2
+      ]
+    ]
+  },
+  "295": {
+    "class": "MedianFinder",
+    "method": null,
+    "examples": [
+      [
+        [
+          "MedianFinder",
+          "addNum",
+          "addNum",
+          "findMedian",
+          "addNum",
+          "findMedian"
+        ],
+        [
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [],
+          [
+            3
+          ],
+          []
+        ]
+      ]
+    ]
+  },
+  "121": {
+    "class": "Solution",
+    "method": "maxProfit",
+    "examples": [
+      [
+        [
+          7,
+          1,
+          5,
+          3,
+          6,
+          4
+        ]
+      ],
+      [
+        [
+          7,
+          6,
+          4,
+          3,
+          1
+        ]
+      ]
+    ]
+  },
+  "55": {
+    "class": "Solution",
+    "method": "canJump",
+    "examples": [
+      [
+        [
+          2,
+          3,
+          1,
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          2,
+          1,
+          0,
+          4
+        ]
+      ]
+    ]
+  },
+  "45": {
+    "class": "Solution",
+    "method": "jump",
+    "examples": [
+      [
+        [
+          2,
+          3,
+          1,
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3,
+          0,
+          1,
+          4
+        ]
+      ]
+    ]
+  },
+  "763": {
+    "method": "partitionLabels",
+    "class": "Solution",
+    "examples": [
+      [
+        "ababcbacadefegdehijhklij"
+      ],
+      [
+        "eccbbbbdec"
+      ]
+    ]
+  },
+  "70": {
+    "class": "Solution",
+    "method": "climbStairs",
+    "examples": [
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  "118": {
+    "class": "Solution",
+    "method": "generate",
+    "examples": [
+      [
+        5
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "198": {
+    "class": "Solution",
+    "method": "rob",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          7,
+          9,
+          3,
+          1
+        ]
+      ]
+    ]
+  },
+  "279": {
+    "class": "Solution",
+    "method": "numSquares",
+    "examples": [
+      [
+        12
+      ],
+      [
+        13
+      ]
+    ]
+  },
+  "322": {
+    "class": "Solution",
+    "method": "coinChange",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          5
+        ],
+        11
+      ],
+      [
+        [
+          2
+        ],
+        3
+      ],
+      [
+        [
+          1
+        ],
+        0
+      ]
+    ]
+  },
+  "139": {
+    "class": "Solution",
+    "method": "wordBreak",
+    "examples": [
+      [
+        "leetcode",
+        [
+          "leet",
+          "code"
+        ]
+      ],
+      [
+        "applepenapple",
+        [
+          "apple",
+          "pen"
+        ]
+      ],
+      [
+        "catsandog",
+        [
+          "cats",
+          "dog",
+          "sand",
+          "and",
+          "cat"
+        ]
+      ]
+    ]
+  },
+  "300": {
+    "class": "Solution",
+    "method": "lengthOfLIS",
+    "examples": [
+      [
+        [
+          10,
+          9,
+          2,
+          5,
+          3,
+          7,
+          101,
+          18
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          3,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ]
+    ]
+  },
+  "152": {
+    "class": "Solution",
+    "method": "maxProduct",
+    "examples": [
+      [
+        [
+          2,
+          3,
+          -2,
+          4
+        ]
+      ],
+      [
+        [
+          -2,
+          0,
+          -1
+        ]
+      ]
+    ]
+  },
+  "416": {
+    "class": "Solution",
+    "method": "canPartition",
+    "examples": [
+      [
+        [
+          1,
+          5,
+          11,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ]
+    ]
+  },
+  "32": {
+    "class": "Solution",
+    "method": "longestValidParentheses",
+    "examples": [
+      [
+        "(()"
+      ],
+      [
+        ")()())"
+      ],
+      [
+        ""
+      ]
+    ]
+  },
+  "62": {
+    "class": "Solution",
+    "method": "uniquePaths",
+    "examples": [
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  "64": {
+    "class": "Solution",
+    "method": "minPathSum",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            4,
+            2,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      ]
+    ]
+  },
+  "5": {
+    "class": "Solution",
+    "method": "longestPalindrome",
+    "examples": [
+      [
+        "babad"
+      ],
+      [
+        "cbbd"
+      ]
+    ]
+  },
+  "1143": {
+    "method": "longestCommonSubsequence",
+    "class": "Solution",
+    "examples": [
+      [
+        "abcde",
+        "ace"
+      ],
+      [
+        "abc",
+        "abc"
+      ],
+      [
+        "abc",
+        "def"
+      ]
+    ]
+  },
+  "72": {
+    "class": "Solution",
+    "method": "minDistance",
+    "examples": [
+      [
+        "horse",
+        "ros"
+      ],
+      [
+        "intention",
+        "execution"
+      ]
+    ]
+  },
+  "136": {
+    "class": "Solution",
+    "method": "singleNumber",
+    "examples": [
+      [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          4,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "169": {
+    "class": "Solution",
+    "method": "majorityElement",
+    "examples": [
+      [
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    ]
+  },
+  "75": {
+    "class": "Solution",
+    "method": "sortColors",
+    "examples": [
+      [
+        [
+          2,
+          0,
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "31": {
+    "class": "Solution",
+    "method": "nextPermutation",
+    "examples": [
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          5
+        ]
+      ]
+    ]
+  },
+  "287": {
+    "class": "Solution",
+    "method": "findDuplicate",
+    "examples": [
+      [
+        [
+          1,
+          3,
+          4,
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          1,
+          3,
+          4,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    ]
+  }
+}

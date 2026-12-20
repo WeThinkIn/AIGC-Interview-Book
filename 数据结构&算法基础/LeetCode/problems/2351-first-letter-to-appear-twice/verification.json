@@ -1,0 +1,21 @@
+{
+  "question_id": "2351",
+  "internal_id": "2427",
+  "slug": "first-letter-to-appear-twice",
+  "source_url": "https://leetcode.cn/problems/first-letter-to-appear-twice/",
+  "language": "python3",
+  "source_sha256": "8bbb7e263cdcfd453f0d9c2c5285faf77eff0fba4bfe74d95bccf5f4b317ef46",
+  "snapshot_sha256": "b12ac35e19c57d2eb7ac46b16435def93381837592288a185314169a6686bc30",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7de567b0d40d0a39328f592c09e43064fec1a75139705f313d3f24cfd54c05e5"
+  }
+}

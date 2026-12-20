@@ -1,0 +1,50 @@
+{
+  "question_id": "232",
+  "internal_id": "232",
+  "slug": "implement-queue-using-stacks",
+  "source_url": "https://leetcode.cn/problems/implement-queue-using-stacks/",
+  "language": "python3",
+  "source_sha256": "f6aeae715908d94fb4fa4e3a81903166b27660a27373c01c9a71d94edc5f992e",
+  "snapshot_sha256": "fb3fec05c77092918ef534e05c85dd58cfacfc041d3576bb136543d3ec6dbf68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764043127,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 17.51539999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:11:09.345748+00:00",
+  "submission_url": "https://leetcode.cn/problems/implement-queue-using-stacks/submissions/764043127/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 23,
+  "totalTestCaseCnt": 23,
+  "timestamp": 1797408670,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "14fad496b985a64d6246301bd862719efe7ef2422bb94a487c3f67ca10f47c13"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f6aeae715908d94fb4fa4e3a81903166b27660a27373c01c9a71d94edc5f992e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764043127"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/implement-queue-using-stacks/submissions/764043127/",
+    "testCases": 23,
+    "runtime": 100.0,
+    "memory": 17.51539999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:11:09.345748+00:00"
+  }
+}

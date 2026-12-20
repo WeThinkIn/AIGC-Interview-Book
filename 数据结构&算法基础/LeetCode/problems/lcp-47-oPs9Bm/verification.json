@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 47",
+  "internal_id": "1000361",
+  "slug": "oPs9Bm",
+  "source_url": "https://leetcode.cn/problems/oPs9Bm/",
+  "language": "python3",
+  "source_sha256": "07784da77d3f436dd8454b8a858dcffa13267908b2e824fa09d6443ae44fd505",
+  "snapshot_sha256": "d18bdd5fbebb417acf1d0eebb32eba6f4e897bbb458142e25f90a899df8275b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 120,
+    "examples_sha256": "918e8858f651f1045b6f00931a5c516060a64ba2321db1cc925a9b6745938307"
+  }
+}

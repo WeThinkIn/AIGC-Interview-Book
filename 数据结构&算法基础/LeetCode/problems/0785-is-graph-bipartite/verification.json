@@ -1,0 +1,21 @@
+{
+  "question_id": "785",
+  "internal_id": "801",
+  "slug": "is-graph-bipartite",
+  "source_url": "https://leetcode.cn/problems/is-graph-bipartite/",
+  "language": "python3",
+  "source_sha256": "c0d0ff55ee66b89ef3bfa0c6636d1a357f7becd641b832aa0c973589b25e7796",
+  "snapshot_sha256": "696494fb559740143d448a65d599c6ed435e2a9187a286db510cb167fc3e030f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "ab227d05fd8948585a6155c7c654ef3616b4b7f0f4f7e5f00b6952c8155c3591"
+  }
+}

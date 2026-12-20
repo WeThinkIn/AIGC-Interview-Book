@@ -1,0 +1,21 @@
+{
+  "question_id": "1451",
+  "internal_id": "1561",
+  "slug": "rearrange-words-in-a-sentence",
+  "source_url": "https://leetcode.cn/problems/rearrange-words-in-a-sentence/",
+  "language": "python3",
+  "source_sha256": "194103907c49e5cee1f73a80d0dcd97ea271e58a7f393e9c083106847107fd71",
+  "snapshot_sha256": "b69c12e51e1daac8cdaca4917cc8d25b5a7a3224b36fc0004d9b357db2bbde44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "8228934ee7051254adaa01ba605608b6df7edafbf275c7990f2467701b570fa3"
+  }
+}

@@ -1,0 +1,2541 @@
+{
+  "717": {
+    "directory": "0717-1-bit-and-2-bit-characters",
+    "sha256": "e5f411c6396073d568e45406c2012d9410d58a2b403c3a93a8db9c301e65dc77",
+    "snapshot_sha256": "6297e991431d2a9fcfbd1639919629658ad8eb4ae01d3c43db9201b710f20772",
+    "method": "isOneBitCharacter",
+    "examples": [
+      [
+        [
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "770": {
+    "directory": "0770-basic-calculator-iv",
+    "sha256": "c2994d3925edeee7a573a462535d07499fa6e2b4eda10b522a9b42bb4d617bd8",
+    "snapshot_sha256": "afab6fc22537c7c8df01c595b0cffd2ec2f35cd6159a2846808e6dc9b05b2e55",
+    "method": "basicCalculatorIV",
+    "examples": [
+      [
+        [
+          "e + 8 - a + 5",
+          [
+            "e"
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          "e - 8 + temperature - pressure",
+          [
+            "e",
+            "temperature"
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          "(e + 8) * (e - 8)",
+          [],
+          []
+        ]
+      ],
+      [
+        [
+          "-1*a",
+          "14"
+        ],
+        [
+          "-1*pressure",
+          "5"
+        ],
+        [
+          "1*e*e",
+          "-64"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "714": {
+    "directory": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee",
+    "sha256": "901137421aea88c601c5668819e46096d948a108106097b82e6865334615dca7",
+    "snapshot_sha256": "1b8ef522b43b74522eec819ca45a06594f1adc9256d19c5b4a1a7137f619f316",
+    "method": "maxProfit",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            2,
+            8,
+            4,
+            9
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            3,
+            7,
+            5,
+            10,
+            3
+          ],
+          3
+        ]
+      ],
+      [
+        8,
+        6
+      ]
+    ],
+    "class": "Solution"
+  },
+  "704": {
+    "directory": "0704-binary-search",
+    "sha256": "c79fdc729d7a317d0067e9124a338cd5e15d7e56813a5e33aa28a34597f1e43b",
+    "snapshot_sha256": "f87de91842b239d11dc3c9f02b424a0f3d6627f031c309c0f4ec636540e4def7",
+    "method": "search",
+    "examples": [
+      [
+        [
+          [
+            -1,
+            0,
+            3,
+            5,
+            9,
+            12
+          ],
+          9
+        ],
+        [
+          [
+            -1,
+            0,
+            3,
+            5,
+            9,
+            12
+          ],
+          2
+        ]
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "787": {
+    "directory": "0787-cheapest-flights-within-k-stops",
+    "sha256": "b1315dc1db7031b2f4147986285c7ad757c3fef914b9ebe4f45971316b5666e3",
+    "snapshot_sha256": "5f413c762da1a040cee2b7a34bb85211ebd34f939c894c93c285e554f4cf5fa7",
+    "method": "findCheapestPrice",
+    "examples": [
+      [
+        [
+          4,
+          [
+            [
+              0,
+              1,
+              100
+            ],
+            [
+              1,
+              2,
+              100
+            ],
+            [
+              2,
+              0,
+              100
+            ],
+            [
+              1,
+              3,
+              600
+            ],
+            [
+              2,
+              3,
+              200
+            ]
+          ],
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          [
+            [
+              0,
+              1,
+              100
+            ],
+            [
+              1,
+              2,
+              100
+            ],
+            [
+              0,
+              2,
+              500
+            ]
+          ],
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          [
+            [
+              0,
+              1,
+              100
+            ],
+            [
+              1,
+              2,
+              100
+            ],
+            [
+              0,
+              2,
+              500
+            ]
+          ],
+          0,
+          2,
+          0
+        ]
+      ],
+      [
+        700,
+        200,
+        500
+      ]
+    ],
+    "class": "Solution"
+  },
+  "741": {
+    "directory": "0741-cherry-pickup",
+    "sha256": "7ec19c4d00c9c23662393e156437b0c5372676c8f2e9a870b1077b9778011fe3",
+    "snapshot_sha256": "581cd3be190c9dfee84e65ff806c7411eec75906ed72752b8a2eef7866eb49ea",
+    "method": "cherryPickup",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              -1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "749": {
+    "directory": "0749-contain-virus",
+    "sha256": "cd72352683e9b054761ac93a8db04e6071d29fd389b477b06317f4d8cfe6146d",
+    "snapshot_sha256": "04d6a3d03457d66b6b6bdda39261b33dbe07723a28bb122a8aaf2899c8ea5f4f",
+    "method": "containVirus",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        10,
+        4,
+        13
+      ]
+    ],
+    "class": "Solution"
+  },
+  "730": {
+    "directory": "0730-count-different-palindromic-subsequences",
+    "sha256": "440124ba04dbee56adb675be74970ac387d7d09d201c68ae60bffe8f29210e3f",
+    "snapshot_sha256": "172ab365caa5dfe3e9e84868c3abb200c7fba66a39b46ea896ac9d537ab90220",
+    "method": "countPalindromicSubsequences",
+    "examples": [
+      [
+        [
+          "bccb"
+        ],
+        [
+          "abcdabcdabcdabcdabcdabcdabcdabcddcbadcbadcbadcbadcbadcbadcbadcba"
+        ]
+      ],
+      [
+        6,
+        104860361
+      ]
+    ],
+    "class": "Solution"
+  },
+  "765": {
+    "directory": "0765-couples-holding-hands",
+    "sha256": "43dfd152daa08033d523693ff3dce7fcc6bfb4552dd4d3aeb766ac41d71ad08d",
+    "snapshot_sha256": "af64682f9855829781ecc1167579ba4753cde127650d619ad3fb5b1bbd1f6622",
+    "method": "minSwapsCouples",
+    "examples": [
+      [
+        [
+          [
+            0,
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "753": {
+    "directory": "0753-cracking-the-safe",
+    "sha256": "02bf6bed36d272a4a97461c101e561ce4a60d7f831803fb20f19e2342c3a2be7",
+    "snapshot_sha256": "79df16f538b12ad3f3ab854efcb50882db8468e84daf52e56d75699f4baca538",
+    "method": "crackSafe",
+    "examples": [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        "10",
+        "01100"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "791": {
+    "directory": "0791-custom-sort-string",
+    "sha256": "72abb5f1ec81922e72337209fee58568a742235fbc307757437bc2da29b6449e",
+    "snapshot_sha256": "6f389d2b8a0a0849357e7ff1e48dd23ee4d651cab1d27a9a7f6fa8b0eccf610f",
+    "method": "customSortString",
+    "examples": [
+      [
+        [
+          "cba",
+          "abcd"
+        ],
+        [
+          "bcafg",
+          "abcd"
+        ]
+      ],
+      [
+        "cbad",
+        "bcad"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "740": {
+    "directory": "0740-delete-and-earn",
+    "sha256": "5b7c5ab34f346e44a8402540dd165bf467910852bb5fc82347d28446981c76cc",
+    "snapshot_sha256": "f680e0eb256291e123b205ed5af3cf18330e20147ecb3c3ed710d427cfaf5a79",
+    "method": "deleteAndEarn",
+    "examples": [
+      [
+        [
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        6,
+        9
+      ]
+    ],
+    "class": "Solution"
+  },
+  "706": {
+    "directory": "0706-design-hashmap",
+    "sha256": "17f8e1ad614ee090d201d6a5c585bd0a17d5232b0bc939b321b243fe07aa9365",
+    "snapshot_sha256": "514595686f8ee0fe66e0ec8d2da03e8ca1c98ee993ee3cd7caa56407f50938dc",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MyHashMap",
+            "put",
+            "put",
+            "get",
+            "get",
+            "put",
+            "get",
+            "remove",
+            "get"
+          ],
+          [
+            [],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          1,
+          -1,
+          null,
+          1,
+          null,
+          -1
+        ]
+      ]
+    ],
+    "class": "MyHashMap"
+  },
+  "790": {
+    "directory": "0790-domino-and-tromino-tiling",
+    "sha256": "d96b38a0c5733e472d5062ae48095581d6f51e58c9263603b7079f1c6bd311ca",
+    "snapshot_sha256": "50c521018643933e21a77b0bb7fdb82050a18846c56e14394a61a04050b5ae74",
+    "method": "numTilings",
+    "examples": [
+      [
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "789": {
+    "directory": "0789-escape-the-ghosts",
+    "sha256": "550189b0438a186bd1e56e33a2ee5dbc9ff6083d2c97c3c666980956c0610301",
+    "snapshot_sha256": "9e5f201725928b56a6c383e3a784b56a7ff8b4d097d167c86f020600cd1ca7fa",
+    "method": "escapeGhosts",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "719": {
+    "directory": "0719-find-k-th-smallest-pair-distance",
+    "sha256": "d59e4454ba1573a54c4f3ddcbd3152d04384946a04ce741e8fa264bad8941f66",
+    "snapshot_sha256": "0c2d350973f298333dd98adef457d398663f07c12912bac33142f3f381fb8068",
+    "method": "smallestDistancePair",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            6,
+            1
+          ],
+          3
+        ]
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "744": {
+    "directory": "0744-find-smallest-letter-greater-than-target",
+    "sha256": "93b65ea3ab682208e364b7db31313a281fa6e63f5aa43125605400f9ffa12e02",
+    "snapshot_sha256": "300b27df7bbcc0fdad15409946c7b8b9b6e54b911da4365ed832f89e5442f0b3",
+    "method": "nextGreatestLetter",
+    "examples": [
+      [
+        [
+          [
+            "c",
+            "f",
+            "j"
+          ],
+          "a"
+        ],
+        [
+          [
+            "c",
+            "f",
+            "j"
+          ],
+          "c"
+        ],
+        [
+          [
+            "x",
+            "x",
+            "y",
+            "y"
+          ],
+          "z"
+        ]
+      ],
+      [
+        "c",
+        "f",
+        "x"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "733": {
+    "directory": "0733-flood-fill",
+    "sha256": "729c1261b0140cbfdae4eb1b16bf9558eead46a1a95263024b9a46b79d945f1f",
+    "snapshot_sha256": "b2c4dc59b7f0ade94e6f2a5e1aa8311d33bd09534330ab3bcf5e8dd892bea055",
+    "method": "floodFill",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          1,
+          1,
+          2
+        ],
+        [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "775": {
+    "directory": "0775-global-and-local-inversions",
+    "sha256": "9a1e5ccd41334fff292f37bceda979d8fbf09cb2d2ab26459906bd4cc8d07849",
+    "snapshot_sha256": "683ec6a09bb9870b3f90d6aca74604d7de420664bdcf877a21bdd2ad1f6c6f1b",
+    "method": "isIdealPermutation",
+    "examples": [
+      [
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "701": {
+    "directory": "0701-insert-into-a-binary-search-tree",
+    "sha256": "5b569cde3e07c31c0d6d9a3a02db869f2031312f69914ff55a0421e4ba0f4958",
+    "snapshot_sha256": "e02a99cbde77d43415357057bc0092e8851c17182a20738435a52e7e2ab9e744",
+    "method": "insertIntoBST",
+    "examples": [
+      [
+        [
+          [
+            4,
+            2,
+            7,
+            1,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            40,
+            20,
+            60,
+            10,
+            30,
+            50,
+            70
+          ],
+          25
+        ],
+        [
+          [
+            4,
+            2,
+            7,
+            1,
+            3,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          5
+        ]
+      ],
+      [
+        [
+          4,
+          2,
+          7,
+          1,
+          3,
+          5
+        ],
+        [
+          40,
+          20,
+          60,
+          10,
+          30,
+          50,
+          70,
+          null,
+          null,
+          25
+        ],
+        [
+          4,
+          2,
+          7,
+          1,
+          3,
+          5
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "771": {
+    "directory": "0771-jewels-and-stones",
+    "sha256": "71c57b4be4aab58bc13c1b64f942c11273e8b5b104cffea5310aad92f5a77a0d",
+    "snapshot_sha256": "63dd347c34c3f0970de6b66e9c5cef2b1048c1f25dde678bf74aa97ada8e86bd",
+    "method": "numJewelsInStones",
+    "examples": [
+      [
+        [
+          "aA",
+          "aAAbbbb"
+        ],
+        [
+          "z",
+          "ZZ"
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "786": {
+    "directory": "0786-k-th-smallest-prime-fraction",
+    "sha256": "24fa3fffed0741cd14abb156ded1c21d70248b354b3916ed2a160a363d0d8cd0",
+    "snapshot_sha256": "308e2658f42fa8807c5528f4a3f13ec9498816e5da4048f3fa1a89bfcb03ce18",
+    "method": "kthSmallestPrimeFraction",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            7
+          ],
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          7
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "779": {
+    "directory": "0779-k-th-symbol-in-grammar",
+    "sha256": "8644571cea4860ae54403e401dae5ca8934af00ad9aa35c5eb8dbe5eece682ee",
+    "snapshot_sha256": "54fe23f4682866b5846f2b5e207a13872746a72a13044d642661181a79b8033b",
+    "method": "kthGrammar",
+    "examples": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "747": {
+    "directory": "0747-largest-number-at-least-twice-of-others",
+    "sha256": "75a20c0ddaf8032991cbca5e00076e78858538679c36c767fd1a0726905e526b",
+    "snapshot_sha256": "def7b31bc3bc470b69789ade3d8879a2b140baf0d519fc8f405bd28109a8e4a9",
+    "method": "dominantIndex",
+    "examples": [
+      [
+        [
+          [
+            3,
+            6,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "764": {
+    "directory": "0764-largest-plus-sign",
+    "sha256": "d8f13322abd2c576f6bcdcaa6f29a2ec0989588e3cfe627b41e0366cf30a7468",
+    "snapshot_sha256": "13a628924a565faea112d6990042ff9eff4b3ff4a9e17b16bbbe3835faf26b3d",
+    "method": "orderOfLargestPlusSign",
+    "examples": [
+      [
+        [
+          5,
+          [
+            [
+              4,
+              2
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "720": {
+    "directory": "0720-longest-word-in-dictionary",
+    "sha256": "8e3d296f5e8ead10d0a2c4abb52229e7fc75911005228e379c4e312a9ee0a694",
+    "snapshot_sha256": "bb18703c954c904fc6f0505bf4f971e7a1759b1cb11bde4a1c3bb81e296d1840",
+    "method": "longestWord",
+    "examples": [
+      [
+        [
+          [
+            "w",
+            "wo",
+            "wor",
+            "worl",
+            "world"
+          ]
+        ],
+        [
+          [
+            "a",
+            "banana",
+            "app",
+            "appl",
+            "ap",
+            "apply",
+            "apple"
+          ]
+        ]
+      ],
+      [
+        "world",
+        "apple"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "768": {
+    "directory": "0768-max-chunks-to-make-sorted-ii",
+    "sha256": "0650bd87d2a288743a922e8005be34286a9b17c966112c2cf01241fe7d27529d",
+    "snapshot_sha256": "92828eb52141ce7d8df98bda56d4289ce7c626e215dd98134c4df2668e9d4798",
+    "method": "maxChunksToSorted",
+    "examples": [
+      [
+        [
+          [
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3,
+            4,
+            4
+          ]
+        ]
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "769": {
+    "directory": "0769-max-chunks-to-make-sorted",
+    "sha256": "e9b225072a3853adbc387f62379febce109e385b1570d4c874ab631bbfb05d81",
+    "snapshot_sha256": "2398edc6c1f763938e9fd77a599df0494ee0472770228c9d2bf8b6ee7155f30c",
+    "method": "maxChunksToSorted",
+    "examples": [
+      [
+        [
+          [
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "718": {
+    "directory": "0718-maximum-length-of-repeated-subarray",
+    "sha256": "9fee1d6f93fcc366236320f6b7105117af8d991339b69408a7507f3a2c4601d9",
+    "snapshot_sha256": "01f775ec98ce9ad670b8b13790545d3bf3b4e5445c88187f9679d0be829470a2",
+    "method": "findLength",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1,
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "712": {
+    "directory": "0712-minimum-ascii-delete-sum-for-two-strings",
+    "sha256": "53866459b6852918f88906704023f561e90dc1d9dcf688fbd1ef509c72bf0690",
+    "snapshot_sha256": "43fd6d62df72a73d3bbb338497c17c27ef7f517cdc033db6ce7071ca7e269bea",
+    "method": "minimumDeleteSum",
+    "examples": [
+      [
+        [
+          "sea",
+          "eat"
+        ],
+        [
+          "delete",
+          "leet"
+        ]
+      ],
+      [
+        231,
+        403
+      ]
+    ],
+    "class": "Solution"
+  },
+  "783": {
+    "directory": "0783-minimum-distance-between-bst-nodes",
+    "sha256": "fcc54f54ec78e3d1dd27a2e6bf951995c03e1d5b852bf58297ce3725f18467e6",
+    "snapshot_sha256": "ab5d6d46e2820e8fbf1302eb17753f8506a54f6890b2b94f7464a1f8269501d0",
+    "method": "minDiffInBST",
+    "examples": [
+      [
+        [
+          [
+            4,
+            2,
+            6,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            48,
+            null,
+            null,
+            12,
+            49
+          ]
+        ]
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "738": {
+    "directory": "0738-monotone-increasing-digits",
+    "sha256": "55ad7ae55e563b62500e92eb48d8e194956a87514c3dbd5543a688df2dfc35f8",
+    "snapshot_sha256": "fce95fba14570ea2cd7df467e24ad7699911e526fc91da4004a21135b66803cf",
+    "method": "monotoneIncreasingDigits",
+    "examples": [
+      [
+        [
+          10
+        ],
+        [
+          1234
+        ],
+        [
+          332
+        ]
+      ],
+      [
+        9,
+        1234,
+        299
+      ]
+    ],
+    "class": "Solution"
+  },
+  "731": {
+    "directory": "0731-my-calendar-ii",
+    "sha256": "3fba069aa231f003ff8dda1d70aace33ee84bf327fb8e0a74ff4f3795d55c14e",
+    "snapshot_sha256": "3d30a8f6175ba4c08a93a67e7d9a7548114011d66f57f7ec847abeb28fd04463",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MyCalendarTwo",
+            "book",
+            "book",
+            "book",
+            "book",
+            "book",
+            "book"
+          ],
+          [
+            [],
+            [
+              10,
+              20
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              10,
+              40
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              25,
+              55
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      ]
+    ],
+    "class": "MyCalendarTwo"
+  },
+  "732": {
+    "directory": "0732-my-calendar-iii",
+    "sha256": "6c71b08a1641e530e56c6b4c7faa218608a0d886476562ad2d25b678bcf09246",
+    "snapshot_sha256": "28528eeac8451152935e48bb49c4b2b79a5f0054c708a38aeac0ad580c34ec67",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MyCalendarThree",
+            "book",
+            "book",
+            "book",
+            "book",
+            "book",
+            "book"
+          ],
+          [
+            [],
+            [
+              10,
+              20
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              10,
+              40
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              25,
+              55
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3
+        ]
+      ]
+    ],
+    "class": "MyCalendarThree"
+  },
+  "743": {
+    "directory": "0743-network-delay-time",
+    "sha256": "8b00d0e184a88f996f0c75c72d5b7711462839240696d1473f057d7dfeb2834e",
+    "snapshot_sha256": "def92ffedd2319d606fc05cf9b89eb73c03a7a60bb4351e75a4d3026a92c8d10",
+    "method": "networkDelayTime",
+    "examples": [
+      [
+        [
+          [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          4,
+          2
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          2,
+          1
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          2,
+          2
+        ]
+      ],
+      [
+        2,
+        1,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "726": {
+    "directory": "0726-number-of-atoms",
+    "sha256": "4d99568e0ebd3ff10b2e890abb8c078a0540dc40490ec8100679666aba467f60",
+    "snapshot_sha256": "12c1ea862e6ac34711d6f3005ca4a2d7211c60923449271c14ad854f2e83e9ee",
+    "method": "countOfAtoms",
+    "examples": [
+      [
+        [
+          "H2O"
+        ],
+        [
+          "Mg(OH)2"
+        ],
+        [
+          "K4(ON(SO3)2)2"
+        ]
+      ],
+      [
+        "H2O",
+        "H2MgO2",
+        "K4N2O14S4"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "792": {
+    "directory": "0792-number-of-matching-subsequences",
+    "sha256": "4ee6809fa8797635481382d1943f96784d27249a983592e59b6a5f6f72fc1b68",
+    "snapshot_sha256": "bc79d6036765220e0291169c2e93c4cf4ff61eaf262f0429836aec52e115bced",
+    "method": "numMatchingSubseq",
+    "examples": [
+      [
+        [
+          "abcde",
+          [
+            "a",
+            "bb",
+            "acd",
+            "ace"
+          ]
+        ],
+        [
+          "dsahjpjauf",
+          [
+            "ahjpjau",
+            "ja",
+            "ahbwzgqnuk",
+            "tnmlanowax"
+          ]
+        ]
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "795": {
+    "directory": "0795-number-of-subarrays-with-bounded-maximum",
+    "sha256": "5ec0a493d0a77d65aafcab1e8adff658e4f53ba06ab4d809b86a5d09f782511c",
+    "snapshot_sha256": "b4733299be6bca8e902204eb6aab111fdad451cfb7eac390a2eab1b55e43e2fa",
+    "method": "numSubarrayBoundedMax",
+    "examples": [
+      [
+        [
+          [
+            2,
+            1,
+            4,
+            3
+          ],
+          2,
+          3
+        ],
+        [
+          [
+            2,
+            9,
+            2,
+            5,
+            6
+          ],
+          2,
+          8
+        ]
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "class": "Solution"
+  },
+  "736": {
+    "directory": "0736-parse-lisp-expression",
+    "sha256": "4dd0cde6345675c053c4559902424357c9712d1f05a961644048142adb1f0b66",
+    "snapshot_sha256": "719211f166782a4d7f89ef26c1e14933bbb127281f06afba0da94f0cf2ae3e07",
+    "method": "evaluate",
+    "examples": [
+      [
+        [
+          "(let x 2 (mult x (let x 3 y 4 (add x y))))"
+        ],
+        [
+          "(let x 3 x 2 x)"
+        ],
+        [
+          "(let x 1 y 2 x (add x y) (add x y))"
+        ]
+      ],
+      [
+        14,
+        2,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "745": {
+    "directory": "0745-prefix-and-suffix-search",
+    "sha256": "7238a970347998cd3c429419700c5d5092589699043ec3a85d9b55085a675032",
+    "snapshot_sha256": "4ec660444744e9f87db142621ff31f99c3dc9668a307a0aff8701fa8647f05e7",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "WordFilter",
+            "f"
+          ],
+          [
+            [
+              [
+                "apple"
+              ]
+            ],
+            [
+              "a",
+              "e"
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          0
+        ]
+      ]
+    ],
+    "class": "WordFilter"
+  },
+  "793": {
+    "directory": "0793-preimage-size-of-factorial-zeroes-function",
+    "sha256": "03fca2a7e27e23a99b9762f0ec44091a611ad22370ea2a1f53f07af19f0c6f87",
+    "snapshot_sha256": "26aa59d4d4c0e662138b455710e7f724b4b9a14f340477ed4d6df5d118184151",
+    "method": "preimageSizeFZF",
+    "examples": [
+      [
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        5,
+        0,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "762": {
+    "directory": "0762-prime-number-of-set-bits-in-binary-representation",
+    "sha256": "90ca444e4f453edf32e77a8e9891595c26e59d9d3a7d8db812c533ee253f446a",
+    "snapshot_sha256": "6d3ee0afa03d526b6f8805c410b2fff984a817ededd12b3d373af398aa7fd22b",
+    "method": "countPrimeSetBits",
+    "examples": [
+      [
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "756": {
+    "directory": "0756-pyramid-transition-matrix",
+    "sha256": "fb6eb8d2f7c49eea95d27c6157bd9a02ec132b5250da0f15c0845277836e0814",
+    "snapshot_sha256": "1da2e1e94cf463b597e04a9fa634c63b5ac2e1da8d6167130219336ea77ce257",
+    "method": "pyramidTransition",
+    "examples": [
+      [
+        [
+          "BCD",
+          [
+            "BCC",
+            "CDE",
+            "CEA",
+            "FFF"
+          ]
+        ],
+        [
+          "AAAA",
+          [
+            "AAB",
+            "AAC",
+            "BCD",
+            "BBE",
+            "DEF"
+          ]
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "781": {
+    "directory": "0781-rabbits-in-forest",
+    "sha256": "244b51dc1278f8be07644cde0ef98fbb01dedbccfb4feb6650f9f481da9c7cf1",
+    "snapshot_sha256": "4ff591a95290cc822b9f8b584ccf01b07540d2c64746ce5a27662ec38a130afc",
+    "method": "numRabbits",
+    "examples": [
+      [
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            10,
+            10,
+            10
+          ]
+        ]
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "class": "Solution"
+  },
+  "715": {
+    "directory": "0715-range-module",
+    "sha256": "81f32ace3e582264ddd6611ab80e189ebda3eb47df95bb3e09362ed71b28e067",
+    "snapshot_sha256": "8e3a94fe8f133e9097454cfc58cb8a31065d3bd066520a5d4ba351fba54ccc24",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "RangeModule",
+            "addRange",
+            "removeRange",
+            "queryRange",
+            "queryRange",
+            "queryRange"
+          ],
+          [
+            [],
+            [
+              10,
+              20
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              16,
+              17
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          true,
+          false,
+          true
+        ]
+      ]
+    ],
+    "class": "RangeModule"
+  },
+  "754": {
+    "directory": "0754-reach-a-number",
+    "sha256": "e031b687cdb33e78f1eab24f999e415e6ac6f3ad9210abe4f6b16273edbc58a1",
+    "snapshot_sha256": "49034642a12f5850c011f9527947725e26fea7b26a19388ec9833f58afc45ac3",
+    "method": "reachNumber",
+    "examples": [
+      [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "780": {
+    "directory": "0780-reaching-points",
+    "sha256": "3a5e6a90748c157e950c1d9fac146278d689c12e935f8c354dde448e029219cc",
+    "snapshot_sha256": "9423289757a55f9a4835dc349f55df719cc77492f96d8948838f887c35df0af0",
+    "method": "reachingPoints",
+    "examples": [
+      [
+        [
+          1,
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  },
+  "722": {
+    "directory": "0722-remove-comments",
+    "sha256": "12c72a83cb729dced2ac3c39f8d594b434a3f48e12976a62d8706396d14f9b89",
+    "snapshot_sha256": "821f6fa03897bf69fd09a398ae2854e8a0ab60b6650ccb133fc770e4e41c8d1e",
+    "method": "removeComments",
+    "examples": [
+      [
+        [
+          [
+            "/*Test program */",
+            "int main()",
+            "{ ",
+            "  // variable declaration ",
+            "int a, b, c;",
+            "/* This is a test",
+            "   multiline  ",
+            "   comment for ",
+            "   testing */",
+            "a = b + c;",
+            "}"
+          ]
+        ],
+        [
+          [
+            "a/*comment",
+            "line",
+            "more_comment*/b"
+          ]
+        ]
+      ],
+      [
+        [
+          "int main()",
+          "{ ",
+          "  ",
+          "int a, b, c;",
+          "a = b + c;",
+          "}"
+        ],
+        [
+          "ab"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "767": {
+    "directory": "0767-reorganize-string",
+    "sha256": "9ad5fbaa56a06eb15dd06106e1c3f5d51fd822dae09cf80970d50456ef1a4cef",
+    "snapshot_sha256": "09a9ced0790bafa93fe0d54e501dcf96f0614c65b16fbf41454ed1dc72043967",
+    "method": "reorganizeString",
+    "examples": [
+      [
+        [
+          "aab"
+        ],
+        [
+          "aaab"
+        ]
+      ],
+      [
+        "aba",
+        ""
+      ]
+    ],
+    "class": "Solution"
+  },
+  "796": {
+    "directory": "0796-rotate-string",
+    "sha256": "b530b1bb47ac009d2ea18680d62602b082f035010184be33680cb9309a77f099",
+    "snapshot_sha256": "bb916c7b93b33dbb6bfbe2bba30e95d2be59a0dfa3060f404b213b16d5e5ea0f",
+    "method": "rotateString",
+    "examples": [
+      [
+        [
+          "abcde",
+          "cdeab"
+        ],
+        [
+          "abcde",
+          "abced"
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "788": {
+    "directory": "0788-rotated-digits",
+    "sha256": "cfb820a8ef64474a5926bc4bb0fb3524f5428aea9bc9d4a45276ec4a39588b28",
+    "snapshot_sha256": "6e55f5c3e30089a0f2c4bc3b33f9a9b24ee13a0e6cb5b549a2e8e44ff94ca08c",
+    "method": "rotatedDigits",
+    "examples": [
+      [
+        [
+          10
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "728": {
+    "directory": "0728-self-dividing-numbers",
+    "sha256": "0764e0c55d9bb135740b127ebfc8b94525741a622a0e43d607315bcf05192daf",
+    "snapshot_sha256": "f783bb040cb0c4d264a85e6e8f4615e6ff58637220a243b153be3a89041d6a74",
+    "method": "selfDividingNumbers",
+    "examples": [
+      [
+        [
+          1,
+          22
+        ],
+        [
+          47,
+          85
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          15,
+          22
+        ],
+        [
+          48,
+          55,
+          66,
+          77
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "757": {
+    "directory": "0757-set-intersection-size-at-least-two",
+    "sha256": "e394e0fd29bae35f8aca279975752e62bcae8eeaeeff53e954e377c6104cd04d",
+    "snapshot_sha256": "f9532cc32ca8d070b86e97ab0d5900071c31cc6ada0b4f4c8278a5b5e4350f63",
+    "method": "intersectionSizeTwo",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              8,
+              9
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        5,
+        3,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "748": {
+    "directory": "0748-shortest-completing-word",
+    "sha256": "27988c69045de20c99eb32dcfa2ac01f3cc99d1fe0b055ba1431a429acbe94d4",
+    "snapshot_sha256": "def7a42e7290862e92d29c46d52a8fe14fccae936031566d07804d6bc8264a71",
+    "method": "shortestCompletingWord",
+    "examples": [
+      [
+        [
+          "1s3 PSt",
+          [
+            "step",
+            "steps",
+            "stripe",
+            "stepple"
+          ]
+        ],
+        [
+          "1s3 456",
+          [
+            "looks",
+            "pest",
+            "stew",
+            "show"
+          ]
+        ]
+      ],
+      [
+        "steps",
+        "pest"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "773": {
+    "directory": "0773-sliding-puzzle",
+    "sha256": "ccc897b52f79c0493080c40066d7d8abe6bf010198e2f4cf2be68544f23ba684",
+    "snapshot_sha256": "a2310167a1beecb2b7a7bac5173053a12567e9d438a894334af335462bb85f07",
+    "method": "slidingPuzzle",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              0,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              5,
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              4,
+              1,
+              2
+            ],
+            [
+              5,
+              0,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        -1,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "798": {
+    "directory": "0798-smallest-rotation-with-highest-score",
+    "sha256": "bb51b2622f615fbd12456ab663588d0176ae1dc68446d420bcc06a52764dc5c3",
+    "snapshot_sha256": "bd95d886807c559671f5307878eff03f6f8e79bd8ee2ff3df5eb45d30e26c672",
+    "method": "bestRotation",
+    "examples": [
+      [
+        [
+          [
+            2,
+            3,
+            1,
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            0,
+            2,
+            4
+          ]
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "761": {
+    "directory": "0761-special-binary-string",
+    "sha256": "6ef636b85d104eeffbbdf517eb7af7f48db8704ea930837e97d53c3f1f23840e",
+    "snapshot_sha256": "69e64cc7a626a20127dd456597942c8e828c99ac6e867a7e2d62862b8d0d9f44",
+    "method": "makeLargestSpecial",
+    "examples": [
+      [
+        [
+          "11011000"
+        ],
+        [
+          "10"
+        ]
+      ],
+      [
+        "11100100",
+        "10"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "777": {
+    "directory": "0777-swap-adjacent-in-lr-string",
+    "sha256": "72a308312aa4363c34d6f3a81ba38d1094ea65a65a2907b58f3ec9bb09b4e34f",
+    "snapshot_sha256": "1373298d3f2536968952851fdba88a293036e69a6c5657c19590253d6dc90fbc",
+    "method": "canTransform",
+    "examples": [
+      [
+        [
+          "RXXLRXRXL",
+          "XRLXXRRLX"
+        ],
+        [
+          "X",
+          "L"
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "778": {
+    "directory": "0778-swim-in-rising-water",
+    "sha256": "0ff54e0e7356636cd4371726cd62fd040bbaba2ba06e77c3d8504f9c5571f352",
+    "snapshot_sha256": "009a44bda5ac37feae4beb9537fecbaf0ea47aadfe778bbc1746a916e8ac64a5",
+    "method": "swimInWater",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              24,
+              23,
+              22,
+              21,
+              5
+            ],
+            [
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            [
+              11,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              10,
+              9,
+              8,
+              7,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        3,
+        16
+      ]
+    ],
+    "class": "Solution"
+  },
+  "709": {
+    "directory": "0709-to-lower-case",
+    "sha256": "d1e45de1bc53e231620f21dd60d289d8c3576bcd0fbe99647b612db057a53e00",
+    "snapshot_sha256": "c8a3298afbe4982085e4325e8936cb2f987001eec1c36db01a23515baeaf6eda",
+    "method": "toLowerCase",
+    "examples": [
+      [
+        [
+          "Hello"
+        ],
+        [
+          "here"
+        ],
+        [
+          "LOVELY"
+        ]
+      ],
+      [
+        "hello",
+        "here",
+        "lovely"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "766": {
+    "directory": "0766-toeplitz-matrix",
+    "sha256": "7d5858b971e89c035b1f51e1ff27676b1d924883b83f3cd1345e4480bc619990",
+    "snapshot_sha256": "fdd1f0fa5379834f85f985b644edb398d9e4c83106c37b8f654958c2c0629279",
+    "method": "isToeplitzMatrix",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              1,
+              2,
+              3
+            ],
+            [
+              9,
+              5,
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "782": {
+    "directory": "0782-transform-to-chessboard",
+    "sha256": "86bd649af2eb7d9b7d1e9ce6d8758358d8c0dc56ff84d8ae680452b898f2f7df",
+    "snapshot_sha256": "fd82d8f8d1e1d47480fb93faf0d25b00240f2aafc085e82d0377f20bf0d6dcb6",
+    "method": "movesToChessboard",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        2,
+        0,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "794": {
+    "directory": "0794-valid-tic-tac-toe-state",
+    "sha256": "c69e942f33fa9dc8bc2091c4cfdb6b85426c6ceb012795b2d2125e9e9a633e01",
+    "snapshot_sha256": "1c778c5b2bab6271c53651f1dcf366eaa505e7f8b29758fbbac9412fe33a2111",
+    "method": "validTicTacToe",
+    "examples": [
+      [
+        [
+          [
+            "O  ",
+            "   ",
+            "   "
+          ]
+        ],
+        [
+          [
+            "XOX",
+            " X ",
+            "   "
+          ]
+        ],
+        [
+          [
+            "XOX",
+            "O O",
+            "XOX"
+          ]
+        ]
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  }
+}

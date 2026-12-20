@@ -1,0 +1,21 @@
+{
+  "question_id": "2260",
+  "internal_id": "2338",
+  "slug": "minimum-consecutive-cards-to-pick-up",
+  "source_url": "https://leetcode.cn/problems/minimum-consecutive-cards-to-pick-up/",
+  "language": "python3",
+  "source_sha256": "0a09eb1ef165095978b1535c35f4d62f9e0c45623e121a5d621a5587d613a675",
+  "snapshot_sha256": "480b076969ee5fad3398607c8baef19dcd13ca6d7fe5e6a6a313d8d212eb5347",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1e4c2338a0a174239b23e8b3dff4ce961f2dfbcdae61ef6557ee91f76415fbdb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 81",
+  "internal_id": "1000569",
+  "slug": "ryfUiz",
+  "source_url": "https://leetcode.cn/problems/ryfUiz/",
+  "language": "python3",
+  "source_sha256": "078c592a16614ad7e6a90228d519abc040052a12693d858664ba28764e5c3d87",
+  "snapshot_sha256": "45ed244c56eef4457c41b344832941a5f49dc2469d88dde09ec3f46e8b5f3f9e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "83a22d6bf41061837b576a660736d3f4a5826a0d1bcc02b869f2caa7263d888e"
+  }
+}

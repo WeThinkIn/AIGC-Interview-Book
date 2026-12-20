@@ -1,0 +1,50 @@
+{
+  "question_id": "741",
+  "internal_id": "741",
+  "slug": "cherry-pickup",
+  "source_url": "https://leetcode.cn/problems/cherry-pickup/",
+  "language": "python3",
+  "source_sha256": "7ec19c4d00c9c23662393e156437b0c5372676c8f2e9a870b1077b9778011fe3",
+  "snapshot_sha256": "581cd3be190c9dfee84e65ff806c7411eec75906ed72752b8a2eef7866eb49ea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156106,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:13:58.670046+00:00",
+  "submission_url": "https://leetcode.cn/problems/cherry-pickup/submissions/764156106/",
+  "runtimeDisplay": "93 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 60,
+  "totalTestCaseCnt": 60,
+  "timestamp": 1797495234,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "1fee82018ecc6b925c6b3a091bbbff28127aa7469c2a316d30bef1335c7e5d84"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7ec19c4d00c9c23662393e156437b0c5372676c8f2e9a870b1077b9778011fe3",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156106"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/cherry-pickup/submissions/764156106/",
+    "testCases": 60,
+    "runtime": 100.0,
+    "memory": 100.0,
+    "runtimeDisplay": "93 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:13:58.670046+00:00"
+  }
+}

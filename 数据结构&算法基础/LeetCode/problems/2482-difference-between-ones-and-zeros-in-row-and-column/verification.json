@@ -1,0 +1,21 @@
+{
+  "question_id": "2482",
+  "internal_id": "2606",
+  "slug": "difference-between-ones-and-zeros-in-row-and-column",
+  "source_url": "https://leetcode.cn/problems/difference-between-ones-and-zeros-in-row-and-column/",
+  "language": "python3",
+  "source_sha256": "7154fa0da3fd5b2efb12e50ed35b0ef28e05ea436dcecffe7d4008666da19147",
+  "snapshot_sha256": "ac42b4dc044932e2188b08cc9c55d0f64d082bb92a8f3af86958fcbf9ecb7a69",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6025cd21e68d7b01f1bb403e09e9156ac3dc6fe0f579a0484cc1df55d7095091"
+  }
+}

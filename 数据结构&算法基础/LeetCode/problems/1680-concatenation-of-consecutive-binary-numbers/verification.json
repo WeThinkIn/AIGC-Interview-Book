@@ -1,0 +1,21 @@
+{
+  "question_id": "1680",
+  "internal_id": "1800",
+  "slug": "concatenation-of-consecutive-binary-numbers",
+  "source_url": "https://leetcode.cn/problems/concatenation-of-consecutive-binary-numbers/",
+  "language": "python3",
+  "source_sha256": "04bae072e33c3bcc8bcb9748d0163605c35a7ac56567dcb954cf4d8cf337d1a5",
+  "snapshot_sha256": "dcdf79bb6ad5d2ef251f79d6bdc9994cecc8b3e4bafe430635e95b53b5901cfb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "0dc5463485ba549d3b22809f2d57ab48a041976a6467004ac026d5038f756acb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "882",
+  "internal_id": "918",
+  "slug": "reachable-nodes-in-subdivided-graph",
+  "source_url": "https://leetcode.cn/problems/reachable-nodes-in-subdivided-graph/",
+  "language": "python3",
+  "source_sha256": "36ba26e2c57ca84a12b82b0859bc6abb97917a328873d1781ec09d4084683871",
+  "snapshot_sha256": "365ed89744ba7a6f30bb7bf714bb31172e4798576f969209ce3ab8425e8808b0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1a6c4371c23f37cd0ab768fc0f2e6cec1fa0b689decf0832723a667c7da768a5"
+  }
+}

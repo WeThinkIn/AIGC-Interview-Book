@@ -1,0 +1,21 @@
+{
+  "question_id": "1803",
+  "internal_id": "1907",
+  "slug": "count-pairs-with-xor-in-a-range",
+  "source_url": "https://leetcode.cn/problems/count-pairs-with-xor-in-a-range/",
+  "language": "python3",
+  "source_sha256": "ea4ac5c1669e1ec95bbdcc9fd163f3dde9390f3b43956f3821806dc0519511a5",
+  "snapshot_sha256": "962a8e797e740d37a0d98e93aa559d8262e14fa13488bbe0b3a6f0cd7e93f3af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4ea8ded3090198e59b313c34c5af4695d998d68bc80f3e9ca72c55abf8b487f5"
+  }
+}

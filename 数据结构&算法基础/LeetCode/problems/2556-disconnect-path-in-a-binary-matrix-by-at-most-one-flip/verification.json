@@ -1,0 +1,21 @@
+{
+  "question_id": "2556",
+  "internal_id": "2641",
+  "slug": "disconnect-path-in-a-binary-matrix-by-at-most-one-flip",
+  "source_url": "https://leetcode.cn/problems/disconnect-path-in-a-binary-matrix-by-at-most-one-flip/",
+  "language": "python3",
+  "source_sha256": "e901f8c4b7d4889d73b7003e90440b74779881820e6d0231356e1ebb32b456ea",
+  "snapshot_sha256": "12ff2ce36651edb37f8bdaae0455689e6c5607de274c7c3c32ef65fa23722d08",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c8ae67bfb2c6c9d2d37bab077a56ea7adf1c5c19653d5307cc010ce25f6c9e55"
+  }
+}

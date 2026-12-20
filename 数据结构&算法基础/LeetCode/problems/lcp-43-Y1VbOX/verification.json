@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 43",
+  "internal_id": "1000367",
+  "slug": "Y1VbOX",
+  "source_url": "https://leetcode.cn/problems/Y1VbOX/",
+  "language": "python3",
+  "source_sha256": "2896609111f3e19ed2928b1ba27ad957f9c2ae2c4f341ee83c6a598e011137dd",
+  "snapshot_sha256": "8f25646d693a8d776877367d8ae575a3f378bb47949f1b6bca4aea4841c29a49",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 311,
+    "examples_sha256": "ca90ff2e220eb74346cb12a8791a247c3d52fd03afa22f1049e19c0aba6943d1"
+  }
+}

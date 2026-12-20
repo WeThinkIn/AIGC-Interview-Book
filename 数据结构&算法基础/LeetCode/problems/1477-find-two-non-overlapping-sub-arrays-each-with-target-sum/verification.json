@@ -1,0 +1,21 @@
+{
+  "question_id": "1477",
+  "internal_id": "1573",
+  "slug": "find-two-non-overlapping-sub-arrays-each-with-target-sum",
+  "source_url": "https://leetcode.cn/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/",
+  "language": "python3",
+  "source_sha256": "fbfffd24f021eb85375472ba7249812ec148d790323588f5fa5461e194c0f7de",
+  "snapshot_sha256": "9dd942b8f9f74249addeaf18ce045eff7ae34ea093b7d8a4c63d31d10d50e917",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "af334bb5c14d18d5d9faf42a44853384ff358066fde2c71856c5655a42a38849"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 167",
+  "internal_id": "100332",
+  "slug": "zui-chang-bu-han-zhong-fu-zi-fu-de-zi-zi-fu-chuan-lcof",
+  "source_url": "https://leetcode.cn/problems/zui-chang-bu-han-zhong-fu-zi-fu-de-zi-zi-fu-chuan-lcof/",
+  "language": "python3",
+  "source_sha256": "c314d7bf7b93932e819b9304a98e8f1879507276d880a5a5b7483444ea3a0aa8",
+  "snapshot_sha256": "b1d9849f5269344881d4c5206b96244c3776b9e469e045a8ae6711c825bda802",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "23102a49c324dbe92768922abf466af4a38afdd4677a26b04f305bd7c58c34af"
+  }
+}

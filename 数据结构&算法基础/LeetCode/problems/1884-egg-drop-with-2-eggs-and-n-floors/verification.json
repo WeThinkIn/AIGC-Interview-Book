@@ -1,0 +1,21 @@
+{
+  "question_id": "1884",
+  "internal_id": "2031",
+  "slug": "egg-drop-with-2-eggs-and-n-floors",
+  "source_url": "https://leetcode.cn/problems/egg-drop-with-2-eggs-and-n-floors/",
+  "language": "python3",
+  "source_sha256": "b425f4de3b708a70e5d04bfa8fe8e5f20b61fdcc6fabea48b805e27add1149eb",
+  "snapshot_sha256": "90f4bcf9ce13d81403c1324f21962224817c6461335a086142e05ec6d2ff5b62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0f2a23275b5765542bd2efd21a7315a81294ece0c1ace1ae8921bfe49d3e17eb"
+  }
+}

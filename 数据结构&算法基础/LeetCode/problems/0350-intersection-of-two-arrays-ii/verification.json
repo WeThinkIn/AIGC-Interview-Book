@@ -1,0 +1,50 @@
+{
+  "question_id": "350",
+  "internal_id": "350",
+  "slug": "intersection-of-two-arrays-ii",
+  "source_url": "https://leetcode.cn/problems/intersection-of-two-arrays-ii/",
+  "language": "python3",
+  "source_sha256": "996ab890c371d74c5ed60f573317b87e38d3466bd7413b9acc1999017d727ec5",
+  "snapshot_sha256": "ae32a62b2c35d7c33694f4c2b79e36d4b21525eb7c6581a3fdc596a10087079b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045571,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.49760000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:25:46.379575+00:00",
+  "submission_url": "https://leetcode.cn/problems/intersection-of-two-arrays-ii/submissions/764045571/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 61,
+  "totalTestCaseCnt": 61,
+  "timestamp": 1797409547,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 64,
+    "examples_sha256": "050a9f24e710d0162c9eb766e78a7607996ea5da7154a709cefb0b7521c54051"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "996ab890c371d74c5ed60f573317b87e38d3466bd7413b9acc1999017d727ec5",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045571"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/intersection-of-two-arrays-ii/submissions/764045571/",
+    "testCases": 61,
+    "runtime": 100.0,
+    "memory": 85.49760000000006,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:25:46.379575+00:00"
+  }
+}

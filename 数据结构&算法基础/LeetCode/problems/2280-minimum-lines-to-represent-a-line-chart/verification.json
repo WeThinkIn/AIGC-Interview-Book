@@ -1,0 +1,21 @@
+{
+  "question_id": "2280",
+  "internal_id": "2367",
+  "slug": "minimum-lines-to-represent-a-line-chart",
+  "source_url": "https://leetcode.cn/problems/minimum-lines-to-represent-a-line-chart/",
+  "language": "python3",
+  "source_sha256": "6ca53a906616f7543b7bffe5491d826dc9a94f284458132ed35c5ca59331966f",
+  "snapshot_sha256": "fcad56713ef51609bb5fdc217f490246a5e67e8238f7b8afdbbfe413b86958c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5bcd168ffbffb3ea44ac4d9357c989a9929e872d41894c3782812d8b3d545bf9"
+  }
+}

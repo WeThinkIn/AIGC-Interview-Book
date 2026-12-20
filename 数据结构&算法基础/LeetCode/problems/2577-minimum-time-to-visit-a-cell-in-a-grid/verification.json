@@ -1,0 +1,21 @@
+{
+  "question_id": "2577",
+  "internal_id": "2711",
+  "slug": "minimum-time-to-visit-a-cell-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-visit-a-cell-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "c79369a228e0bd077450584457e723c717ac961597e56b8625f34cb954801510",
+  "snapshot_sha256": "0c7e43f4d68f1f0aea63361bd656708f15f5e350c84e503855292f470bc09b0a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1516aab3626d93d96ffd7bac0436ea79308e5db5ff7f368b2fa9729eb18e4c01"
+  }
+}

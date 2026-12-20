@@ -1,0 +1,21 @@
+{
+  "question_id": "1504",
+  "internal_id": "1628",
+  "slug": "count-submatrices-with-all-ones",
+  "source_url": "https://leetcode.cn/problems/count-submatrices-with-all-ones/",
+  "language": "python3",
+  "source_sha256": "b3fdb749fe58594a1184a64577cee48548ed6464934605a1ed313086026e38ac",
+  "snapshot_sha256": "ebdc01cacb03b625c173d9937614a6c8d6b2f33c9f96d2cfe7f3357611913899",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5df9ad4a19fec0d52163bfc020c8f779b49a447b2a96d183c6bea9e6039d037f"
+  }
+}

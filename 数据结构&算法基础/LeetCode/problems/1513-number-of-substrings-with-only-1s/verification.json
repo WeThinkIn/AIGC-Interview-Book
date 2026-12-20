@@ -1,0 +1,21 @@
+{
+  "question_id": "1513",
+  "internal_id": "1636",
+  "slug": "number-of-substrings-with-only-1s",
+  "source_url": "https://leetcode.cn/problems/number-of-substrings-with-only-1s/",
+  "language": "python3",
+  "source_sha256": "dbf0a3e187c2c1a50487192532c475cb30f0e31239333eaac5ad674f743c11fd",
+  "snapshot_sha256": "b0bb066ecd1322a5b1afcd3719d74ea12a6ba3feebdc7babea8dc61cf92f38e5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4d947536c71b55617eb27422bf4c1c162706bdf4ce74174b26e61e606d23100d"
+  }
+}

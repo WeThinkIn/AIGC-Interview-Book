@@ -1,0 +1,21 @@
+{
+  "question_id": "2306",
+  "internal_id": "2390",
+  "slug": "naming-a-company",
+  "source_url": "https://leetcode.cn/problems/naming-a-company/",
+  "language": "python3",
+  "source_sha256": "08b11f804051e66e3f26ed32206e84b2fcd39552449d9304b1c9972ffb4e3006",
+  "snapshot_sha256": "a93169261d003ec7e05fa446c1255c3a35c4ab28a9e76aa8a1515a5163a601f5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c3a1771a899ef3a5c8bc223f24a4dd55a4939b5baa5acbacf900aa0f992f0d73"
+  }
+}

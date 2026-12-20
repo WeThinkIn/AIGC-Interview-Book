@@ -1,0 +1,21 @@
+{
+  "question_id": "942",
+  "internal_id": "979",
+  "slug": "di-string-match",
+  "source_url": "https://leetcode.cn/problems/di-string-match/",
+  "language": "python3",
+  "source_sha256": "688e6fb1bda867170015cf2cc0328b10282d76d930ad031d5bacca90d643b272",
+  "snapshot_sha256": "03bfc90f384ba1810e3fa9244dcbe907bf0b94efbd723260ba9a0c597ee869f1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "8bd98246fbf8c7afbd198559178dffc62b87cd7702ffa57aeeaa1c2fef8d3d22"
+  }
+}

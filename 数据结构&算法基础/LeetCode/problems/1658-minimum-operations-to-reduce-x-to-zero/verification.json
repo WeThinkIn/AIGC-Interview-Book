@@ -1,0 +1,21 @@
+{
+  "question_id": "1658",
+  "internal_id": "1776",
+  "slug": "minimum-operations-to-reduce-x-to-zero",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-reduce-x-to-zero/",
+  "language": "python3",
+  "source_sha256": "993ef8cc55431b5c8a705fb3f1a5e532ad346cb84d8007251ddb2611b6493280",
+  "snapshot_sha256": "839999e1a9ece127acb5535df0f4f40b1b2a7a91792e17de0a0370d218f37c75",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "361f5d875f8acaf53e4cedcca0d9f235afaed0839af0976872508666ffb13f4a"
+  }
+}

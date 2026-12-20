@@ -1,0 +1,21 @@
+{
+  "question_id": "1012",
+  "internal_id": "1057",
+  "slug": "numbers-with-repeated-digits",
+  "source_url": "https://leetcode.cn/problems/numbers-with-repeated-digits/",
+  "language": "python3",
+  "source_sha256": "3c84f617972cbf34efbe180d24716bc9da1697a7ae3821d22685e108fb06a092",
+  "snapshot_sha256": "9ee5cf4dedbcfa2b2026d43ae9a90f0ea9b5dfd175bb6508da388184ba8eb171",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "bdabf11fc332ffc06cdce6b4751f1732d031b574794e5456f686322ef47fbdc0"
+  }
+}

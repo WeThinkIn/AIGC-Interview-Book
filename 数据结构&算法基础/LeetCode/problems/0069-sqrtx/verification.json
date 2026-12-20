@@ -1,0 +1,50 @@
+{
+  "question_id": "69",
+  "internal_id": "69",
+  "slug": "sqrtx",
+  "source_url": "https://leetcode.cn/problems/sqrtx/",
+  "language": "python3",
+  "source_sha256": "3427019249c255fda2a9f99c2f5d341816cdd6890131031f477e0a849b4a1ffb",
+  "snapshot_sha256": "f433d0baf4d70a47008acbc2f65cfb509bd6824f07f8273b129c2f2a793d7fb7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035319,
+  "runtimePercentile": 75.727,
+  "memoryPercentile": 78.69329999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:24:49.070556+00:00",
+  "submission_url": "https://leetcode.cn/problems/sqrtx/submissions/764035319/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 1019,
+  "totalTestCaseCnt": 1019,
+  "timestamp": 1797405889,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 111,
+    "examples_sha256": "f9d198230572a580ae3577408a9ec811440198cfa24c7292939e56607db0b5ed"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3427019249c255fda2a9f99c2f5d341816cdd6890131031f477e0a849b4a1ffb",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035319"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sqrtx/submissions/764035319/",
+    "testCases": 1019,
+    "runtime": 75.727,
+    "memory": 78.69329999999995,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:24:49.070556+00:00"
+  }
+}

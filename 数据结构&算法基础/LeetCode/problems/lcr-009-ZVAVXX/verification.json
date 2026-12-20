@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 009",
+  "internal_id": "1000244",
+  "slug": "ZVAVXX",
+  "source_url": "https://leetcode.cn/problems/ZVAVXX/",
+  "language": "python3",
+  "source_sha256": "53712c1d13fde88ea6c8711d82346d0fdef7638b6cfd057a5d757a771895abf4",
+  "snapshot_sha256": "5721182243f80bc0e43edf398b1a64272885944f806395dab4d0519995225c38",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "5e3d2093c7a5bd842bedb86abcbcbe4371357447a617ea024cbe2d351d27d491"
+  }
+}

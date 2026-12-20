@@ -1,0 +1,62 @@
+{
+  "number": 250,
+  "title": "统计同值子树",
+  "slug": "count-univalue-subtrees",
+  "url": "https://leetcode.cn/problems/count-univalue-subtrees/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "250",
+      "internal_id": "250",
+      "slug": "count-univalue-subtrees",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/count-univalue-subtrees/",
+      "file": "solution.py",
+      "source_sha256": "3c416de416614d1513d952adb3937a4aaad965e7c36332cda4fcf251e0fd5e10",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "250",
+      "internal_id": "250",
+      "slug": "count-univalue-subtrees",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/count-univalue-subtrees/",
+      "file": "solution.cpp",
+      "source_sha256": "80882e60fecce4ebf8717f752f7625de68b9f8941798fe3cf58b7c4f732c9932",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "47f462f1f3283a9a493be3cc28107f60bd8b726ec32815bd02cd40c70893fee0"
+    },
+    {
+      "question_id": "250",
+      "internal_id": "250",
+      "slug": "count-univalue-subtrees",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/count-univalue-subtrees/",
+      "file": "Solution.java",
+      "source_sha256": "d02d81ecce2f22b41874028a885873ce30e4ef6ee0f5cc49c802133b5ff8ad0d",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "47f462f1f3283a9a493be3cc28107f60bd8b726ec32815bd02cd40c70893fee0"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0250.Count%20Univalue%20Subtrees/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

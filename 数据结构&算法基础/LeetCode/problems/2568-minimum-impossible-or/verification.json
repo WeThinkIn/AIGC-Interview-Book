@@ -1,0 +1,21 @@
+{
+  "question_id": "2568",
+  "internal_id": "2705",
+  "slug": "minimum-impossible-or",
+  "source_url": "https://leetcode.cn/problems/minimum-impossible-or/",
+  "language": "python3",
+  "source_sha256": "3fb4b19ec6431ed435d3f6d6776f0cc49c1e1425ba9df4d1b0f6157969942dac",
+  "snapshot_sha256": "5c00f93130a2cea5dff057b14af56448df6363a7484dad2e81710e4cdcfbb437",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "99e29a35551dfa99b4708f1ac91fc6f0e11f9805b0d48c9c2b965678f590ed7d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "971",
+  "internal_id": "1011",
+  "slug": "flip-binary-tree-to-match-preorder-traversal",
+  "source_url": "https://leetcode.cn/problems/flip-binary-tree-to-match-preorder-traversal/",
+  "language": "python3",
+  "source_sha256": "73b1866a3e61127ffc8274b2fa3df4f18d82de444430989c6533ae34464d13ea",
+  "snapshot_sha256": "8a471e01a56e20bc26619df7fda8dbb34653a5805d7798449304649fc47deb37",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "046c362db04cebf275999b7ebda61993b40cb58af2148b5582d0005a3eb52a59"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2470",
+  "internal_id": "2557",
+  "slug": "number-of-subarrays-with-lcm-equal-to-k",
+  "source_url": "https://leetcode.cn/problems/number-of-subarrays-with-lcm-equal-to-k/",
+  "language": "python3",
+  "source_sha256": "ef5fb992196b6483953b557b7addb9bf528aa564d6fdd2affa3533c43318fbc3",
+  "snapshot_sha256": "1f9b90cc99e848f377e22a632a0ae0394c424ae3c3e2e247177a739283943ed0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4eba097aeedc1af434a28abb765af4895fb68d814529f847d39b2f5047a9c0f9"
+  }
+}

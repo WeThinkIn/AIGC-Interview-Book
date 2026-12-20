@@ -1,0 +1,21 @@
+{
+  "question_id": "1790",
+  "internal_id": "1915",
+  "slug": "check-if-one-string-swap-can-make-strings-equal",
+  "source_url": "https://leetcode.cn/problems/check-if-one-string-swap-can-make-strings-equal/",
+  "language": "python3",
+  "source_sha256": "673ea0b20e51d06ad656e43d0fea366307ef339975602809af177c3bf7b2bfe8",
+  "snapshot_sha256": "cd4447a1aee418ed83da23a39600b486fbb99b84ff6aea35e0ce3155a7993a53",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "fe7688b6925c8cc194e8a670c514dca3c00dc3c66d14f4d4d602f15e619033b3"
+  }
+}

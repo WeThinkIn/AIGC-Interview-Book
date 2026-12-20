@@ -1,0 +1,21 @@
+{
+  "question_id": "2543",
+  "internal_id": "2635",
+  "slug": "check-if-point-is-reachable",
+  "source_url": "https://leetcode.cn/problems/check-if-point-is-reachable/",
+  "language": "python3",
+  "source_sha256": "d3f197578e3065b1ec82c10d8df44f5581460614e06dcb2964e1d4e71c61cc4f",
+  "snapshot_sha256": "556f3e02162c57dfce5d0eb71037b3fb65e046ad94e1dda14f9ced5c26f5609c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ebe59fe0583bbb9a07caf44a8ca47904a619e0716bc0c12b425a4096c20860ab"
+  }
+}

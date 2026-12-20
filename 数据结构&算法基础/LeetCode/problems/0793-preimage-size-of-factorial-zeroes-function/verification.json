@@ -1,0 +1,21 @@
+{
+  "question_id": "793",
+  "internal_id": "809",
+  "slug": "preimage-size-of-factorial-zeroes-function",
+  "source_url": "https://leetcode.cn/problems/preimage-size-of-factorial-zeroes-function/",
+  "language": "python3",
+  "source_sha256": "03fca2a7e27e23a99b9762f0ec44091a611ad22370ea2a1f53f07af19f0c6f87",
+  "snapshot_sha256": "26aa59d4d4c0e662138b455710e7f724b4b9a14f340477ed4d6df5d118184151",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "41cf1adbb94462c15bd20ef795c5cced9433a1ff7825afb2cad1debd5e444b99"
+  }
+}

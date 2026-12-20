@@ -1,0 +1,50 @@
+{
+  "question_id": "598",
+  "internal_id": "598",
+  "slug": "range-addition-ii",
+  "source_url": "https://leetcode.cn/problems/range-addition-ii/",
+  "language": "python3",
+  "source_sha256": "197d98cb28e23d4121e589f072e226686071c7cfca057ebdb5c408e46a815512",
+  "snapshot_sha256": "d74249c5519bdb8a899a86f904cda09ee6f947505b4cd22a17e7b8271d103bfe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149084,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 53.102699999999956,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:32:28.855196+00:00",
+  "submission_url": "https://leetcode.cn/problems/range-addition-ii/submissions/764149084/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.2 MB",
+  "passedTestCaseCnt": 69,
+  "totalTestCaseCnt": 69,
+  "timestamp": 1797492745,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "1bafd518582e768dcf5122611546c7943325b6e7feef25aa0d1d9377f79e2090"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "197d98cb28e23d4121e589f072e226686071c7cfca057ebdb5c408e46a815512",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149084"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/range-addition-ii/submissions/764149084/",
+    "testCases": 69,
+    "runtime": 100.0,
+    "memory": 53.102699999999956,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:32:28.855196+00:00"
+  }
+}

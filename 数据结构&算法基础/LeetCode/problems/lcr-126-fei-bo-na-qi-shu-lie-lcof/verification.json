@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 126",
+  "internal_id": "100274",
+  "slug": "fei-bo-na-qi-shu-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/fei-bo-na-qi-shu-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "095513a4366bcd0442e50c337aeba0b24693203f353d6edf6b0119e331c4cb4f",
+  "snapshot_sha256": "6a5063e4fb6d00c76104b1fae495eff7b728848077200d2c7d889de34c4520f3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 101,
+    "examples_sha256": "dc88769a60c92bd0b811a1c4c02eea340075b62fc9ea25e70233c7500b7ca153"
+  }
+}

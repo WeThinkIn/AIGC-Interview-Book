@@ -1,0 +1,21 @@
+{
+  "question_id": "2418",
+  "internal_id": "2502",
+  "slug": "sort-the-people",
+  "source_url": "https://leetcode.cn/problems/sort-the-people/",
+  "language": "python3",
+  "source_sha256": "b71866ab8e7d8a81409fc6542bed00f5f0f51c75dcf277ec11def71f25842e01",
+  "snapshot_sha256": "91c45a00f60aa389baa1713e6d6a0f5de9c6f1a92247a32887f4ad9ab42574e3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "059eda330237ce22169ef81e6f0ef64ca7feff94b33d450221395341558e04c6"
+  }
+}

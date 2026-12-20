@@ -1,0 +1,50 @@
+{
+  "question_id": "540",
+  "internal_id": "540",
+  "slug": "single-element-in-a-sorted-array",
+  "source_url": "https://leetcode.cn/problems/single-element-in-a-sorted-array/",
+  "language": "python3",
+  "source_sha256": "e339f2a7b51707d76e9744a8a5d19fccd914f0d6168b3ea463f4d8880bb78525",
+  "snapshot_sha256": "07a58c105d8cf6a5c31633cd0c4e65687c665343a9eeb000efedb1d021a6eb6f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764054314,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 67.92400000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:17:03.875334+00:00",
+  "submission_url": "https://leetcode.cn/problems/single-element-in-a-sorted-array/submissions/764054314/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "26.5 MB",
+  "passedTestCaseCnt": 18,
+  "totalTestCaseCnt": 18,
+  "timestamp": 1797412622,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "60f98ca515f3ed0d4294782b397e060461ea98930a498661a95e0323f1772703"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e339f2a7b51707d76e9744a8a5d19fccd914f0d6168b3ea463f4d8880bb78525",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764054314"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/single-element-in-a-sorted-array/submissions/764054314/",
+    "testCases": 18,
+    "runtime": 100.0,
+    "memory": 67.92400000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "26.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:17:03.875334+00:00"
+  }
+}

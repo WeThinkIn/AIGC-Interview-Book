@@ -1,0 +1,21 @@
+{
+  "question_id": "1870",
+  "internal_id": "2000",
+  "slug": "minimum-speed-to-arrive-on-time",
+  "source_url": "https://leetcode.cn/problems/minimum-speed-to-arrive-on-time/",
+  "language": "python3",
+  "source_sha256": "ba10f54bbf314bc329b0f18137f0c29e2648aaf9cc234be25575607c2e61431c",
+  "snapshot_sha256": "46a9f68f045265d76e74b444d763e97d2ca1d84ecb7e7b353b1ad225c58c8404",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3bec74f28a520ba7962afbdb5f324a117abecfb5171e83bdaa6718a59e3b14e6"
+  }
+}

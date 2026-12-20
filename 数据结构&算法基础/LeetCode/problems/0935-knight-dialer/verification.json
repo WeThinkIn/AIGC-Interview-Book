@@ -1,0 +1,21 @@
+{
+  "question_id": "935",
+  "internal_id": "972",
+  "slug": "knight-dialer",
+  "source_url": "https://leetcode.cn/problems/knight-dialer/",
+  "language": "python3",
+  "source_sha256": "d81eba217cc69fa92b9d85e0903f6fd34cdbc03092b92e7dde133b753e1bd482",
+  "snapshot_sha256": "049731f94d1c77097ba38f12d4673e9c3b38822eb499a84cd5b86bc65b1e4102",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "2d8843ffdb3444a8dc1685733af6d379b26adc5a988d3505b40d7faf3635e90c"
+  }
+}

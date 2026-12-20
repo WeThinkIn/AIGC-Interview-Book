@@ -1,0 +1,21 @@
+{
+  "question_id": "2465",
+  "internal_id": "2561",
+  "slug": "number-of-distinct-averages",
+  "source_url": "https://leetcode.cn/problems/number-of-distinct-averages/",
+  "language": "python3",
+  "source_sha256": "a7c247c71f0a97a74b0616827236467c40ef177a234f6212c825334d4191cdf8",
+  "snapshot_sha256": "f5cafa3ecb0f28b243b706c70bfadc8306061c5f2bf3627f93e1a35453f4d934",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e8d168a0075a168fbd42bb5d6ccc96e7d2b7b1f7e0e59ddfe0359d9d61569739"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 29",
+  "internal_id": "1000216",
+  "slug": "SNJvJP",
+  "source_url": "https://leetcode.cn/problems/SNJvJP/",
+  "language": "python3",
+  "source_sha256": "1236e6b372647f186dc285a7f827bd9a0bfb68d28b70559db6513b2455c65da3",
+  "snapshot_sha256": "fd6b5975debb831d54a83604857ab94548ebcba79ffb91b21c8540fbd92c95cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "d146d207c187ea96b00999656b02072e99d965e3a18714ef8803f481fd60bee5"
+  }
+}

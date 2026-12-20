@@ -1,0 +1,21 @@
+{
+  "question_id": "1734",
+  "internal_id": "1835",
+  "slug": "decode-xored-permutation",
+  "source_url": "https://leetcode.cn/problems/decode-xored-permutation/",
+  "language": "python3",
+  "source_sha256": "b7e0b39b130d3259a870ebaf0812f1c1085646d20d0bbac4856c47b59008e7e2",
+  "snapshot_sha256": "426fd115f441d2663910ba2ef333d275d37f5a0eda9026a0629296a6a2b3d907",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "15f4bdab9143b8c5963a1bc25da455f945c8a9c8b17939879f441cbfd98afc55"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1314",
+  "internal_id": "1242",
+  "slug": "matrix-block-sum",
+  "source_url": "https://leetcode.cn/problems/matrix-block-sum/",
+  "language": "python3",
+  "source_sha256": "1c76af2c999cf6010f15247a438580433536d939a77419fe4d7f88385827f5fa",
+  "snapshot_sha256": "c4855480f1aaf6c53ad5172271355782718de8abc060d39ea1e5f07d4f2b4af9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "837645c3729eceeecf01256606305d7320ad56a7c02e06c24764749ab1a63924"
+  }
+}

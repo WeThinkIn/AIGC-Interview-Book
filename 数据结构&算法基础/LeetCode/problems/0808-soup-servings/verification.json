@@ -1,0 +1,21 @@
+{
+  "question_id": "808",
+  "internal_id": "826",
+  "slug": "soup-servings",
+  "source_url": "https://leetcode.cn/problems/soup-servings/",
+  "language": "python3",
+  "source_sha256": "889687c417b2d6f52d4a1413505e90d781e424b4ea4feae108ed3d1237d13c69",
+  "snapshot_sha256": "ec02348aae9a651e6ef29a25ceb3e11ef6bec26a198b83587d4002a2f2533f89",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 95,
+    "examples_sha256": "debc69a51efced85432b024110ca4b611ef0f3af18f04c91569edb67df3d2d3e"
+  }
+}

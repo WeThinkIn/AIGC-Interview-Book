@@ -1,0 +1,21 @@
+{
+  "question_id": "2133",
+  "internal_id": "2254",
+  "slug": "check-if-every-row-and-column-contains-all-numbers",
+  "source_url": "https://leetcode.cn/problems/check-if-every-row-and-column-contains-all-numbers/",
+  "language": "python3",
+  "source_sha256": "d08b03db1cc8fd52042abb5cb9060fe718424280380bf7a25371336f1d1a9d1a",
+  "snapshot_sha256": "276bd786a87f6b48be0402929082d98e91d704187d4604d12b1bdf3a70b45839",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b868ca175324dbca106ba7971fd2556cba0d6bfe4363ca9b7f90efef9791b024"
+  }
+}

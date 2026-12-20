@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 104",
+  "internal_id": "1000290",
+  "slug": "D0F0SV",
+  "source_url": "https://leetcode.cn/problems/D0F0SV/",
+  "language": "python3",
+  "source_sha256": "9312b47647b87e4281f6127c058eae51195962ec00fe881a791831ada6e61806",
+  "snapshot_sha256": "e9ba2e8f05042f15dffe8dc0e1391eaf6a4943331605206ac53323d3172ce03c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "bd0f8b0de53077546ed8d7e248a654b91d692697c8527b1787a097521864d2df"
+  }
+}

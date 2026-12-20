@@ -1,0 +1,21 @@
+{
+  "question_id": "1665",
+  "internal_id": "1784",
+  "slug": "minimum-initial-energy-to-finish-tasks",
+  "source_url": "https://leetcode.cn/problems/minimum-initial-energy-to-finish-tasks/",
+  "language": "python3",
+  "source_sha256": "9f05d42044a53a0ac2b93d501a68a008908a259f9d8283fd7c1ae6742e4bfa49",
+  "snapshot_sha256": "1cd5dc7e6edd609cd157fb636bbade5f74e935781e09be594cf7b49c7cfdeed4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "5ef7f6820b477b5770bcdcdb6c9396a2797fc20313e48aa7991accc0351ee18c"
+  }
+}

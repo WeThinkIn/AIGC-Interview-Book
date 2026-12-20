@@ -1,0 +1,50 @@
+{
+  "question_id": "659",
+  "internal_id": "659",
+  "slug": "split-array-into-consecutive-subsequences",
+  "source_url": "https://leetcode.cn/problems/split-array-into-consecutive-subsequences/",
+  "language": "python3",
+  "source_sha256": "118c45e132adec6033b02b632cef5dd61db36d1524a5add58eea35c4ac42d1e2",
+  "snapshot_sha256": "817497d50afccc04c3ea55db03fa9fed31cd34f2b68efc7d451b13f609980f92",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151632,
+  "runtimePercentile": 97.36840000000001,
+  "memoryPercentile": 18.420500000000036,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:46:46.840837+00:00",
+  "submission_url": "https://leetcode.cn/problems/split-array-into-consecutive-subsequences/submissions/764151632/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 187,
+  "totalTestCaseCnt": 187,
+  "timestamp": 1797493603,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "779a1d8c9f4b3b867b008be7c75fab1b0bd2e647896f9ac9a54733b5c23f0738"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "118c45e132adec6033b02b632cef5dd61db36d1524a5add58eea35c4ac42d1e2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151632"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/split-array-into-consecutive-subsequences/submissions/764151632/",
+    "testCases": 187,
+    "runtime": 97.36840000000001,
+    "memory": 18.420500000000036,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:46:46.840837+00:00"
+  }
+}

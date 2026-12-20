@@ -1,0 +1,21 @@
+{
+  "question_id": "2202",
+  "internal_id": "1346",
+  "slug": "maximize-the-topmost-element-after-k-moves",
+  "source_url": "https://leetcode.cn/problems/maximize-the-topmost-element-after-k-moves/",
+  "language": "python3",
+  "source_sha256": "0c505395ce5b8e24d27f3325a3bdc4dd47e283ff1df55c042f190cc5eef710ca",
+  "snapshot_sha256": "c93c28a6f49186b4129bd1db83f7cf8a1e695a3a2d67bae261ee2072b92ab632",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d6c0023645a6d2903a348843dea529403fb8a4b6faf984dd6a70b77b478ca9e0"
+  }
+}

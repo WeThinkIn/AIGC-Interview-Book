@@ -1,0 +1,21 @@
+{
+  "question_id": "1044",
+  "internal_id": "1122",
+  "slug": "longest-duplicate-substring",
+  "source_url": "https://leetcode.cn/problems/longest-duplicate-substring/",
+  "language": "python3",
+  "source_sha256": "dec90aa058bfb6ac30b0efb3e3196917742c59ce712f4dfb4d142d0dd50217b4",
+  "snapshot_sha256": "d683a984378aa6ae1718fbac325d916bfaaac998ceb303cddab380c9379ddb6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 78,
+    "examples_sha256": "a8789d3c7127edc3859d10b2ff319cd318a9d78578fcaefa026dafe13df20517"
+  }
+}

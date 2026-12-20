@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 80",
+  "internal_id": "1000568",
+  "slug": "qoQAMX",
+  "source_url": "https://leetcode.cn/problems/qoQAMX/",
+  "language": "python3",
+  "source_sha256": "d6f68a672df89709eeeada33b6f0a66e90f955d84d49493cff1fb055ef14201a",
+  "snapshot_sha256": "ad8a0d451a56c3d30e8305c3cc674ae6ac312b48d9df53664c3052a9064c871d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "4810fa20c1c726d4def8e5bb87b72ff3729413c849a8436f29bb94360e693348"
+  }
+}

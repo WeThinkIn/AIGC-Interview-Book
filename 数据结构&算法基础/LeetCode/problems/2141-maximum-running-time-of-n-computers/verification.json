@@ -1,0 +1,21 @@
+{
+  "question_id": "2141",
+  "internal_id": "2263",
+  "slug": "maximum-running-time-of-n-computers",
+  "source_url": "https://leetcode.cn/problems/maximum-running-time-of-n-computers/",
+  "language": "python3",
+  "source_sha256": "3f861b061ba2c4790684bcfc9d8b2b247dd51ac47b69cce1487dbf1c95a27344",
+  "snapshot_sha256": "41e63db017bc41d45165eec1ce7797c05bc71022504292a43c2856df7312c32f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "174f378e4f1270f08d59f9ae6a5c2ca2f15d49c77f9a7e60141f8c0ac38fbafb"
+  }
+}

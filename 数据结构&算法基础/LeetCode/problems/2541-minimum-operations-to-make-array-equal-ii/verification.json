@@ -1,0 +1,21 @@
+{
+  "question_id": "2541",
+  "internal_id": "2604",
+  "slug": "minimum-operations-to-make-array-equal-ii",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-array-equal-ii/",
+  "language": "python3",
+  "source_sha256": "2aa096e732172decad9f1e659239780f2278888d8eeca9855fd3de372aab68eb",
+  "snapshot_sha256": "77437d126c3c08592b9765838a29e9f1082d354847cc0d638d05f68c621fa542",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "485b3c185b8ddf9f6d2e27994d54670ace7607ed412a18955cc009722558ed77"
+  }
+}

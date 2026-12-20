@@ -1,0 +1,21 @@
+{
+  "question_id": "1577",
+  "internal_id": "1699",
+  "slug": "number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/",
+  "language": "python3",
+  "source_sha256": "44e997930d02a9164186bc7750fe71409dedd845009731297db01526dc925fd3",
+  "snapshot_sha256": "2215cfe01d78f381bfae18b96fe7b3536491604ab9709381759e21ea7a96f215",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "54e68d35a9bd94443c254112d615d5085197a2273e36fca461b07c684970c0ad"
+  }
+}

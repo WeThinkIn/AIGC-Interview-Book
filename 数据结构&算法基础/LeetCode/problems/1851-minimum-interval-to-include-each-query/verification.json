@@ -1,0 +1,21 @@
+{
+  "question_id": "1851",
+  "internal_id": "1977",
+  "slug": "minimum-interval-to-include-each-query",
+  "source_url": "https://leetcode.cn/problems/minimum-interval-to-include-each-query/",
+  "language": "python3",
+  "source_sha256": "c17156f272f07b11572ae63d54fc48f0dfd74ba1c395ee08b9638502f072bf9d",
+  "snapshot_sha256": "3b37a919879a4eabd7c54110e5b1de4d1254ee45e02efae4a65ac345de05c042",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "eb65493dc2e97628fc9854b6dacf60f81c0c539e7af8ee42ff3e9fd0eebb3d49"
+  }
+}

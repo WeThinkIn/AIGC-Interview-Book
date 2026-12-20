@@ -1,0 +1,21 @@
+{
+  "question_id": "1496",
+  "internal_id": "1619",
+  "slug": "path-crossing",
+  "source_url": "https://leetcode.cn/problems/path-crossing/",
+  "language": "python3",
+  "source_sha256": "b1041e9c0f05d4a707fbbfbf41146416fb7ffce403b1fa8b31e1a4bcfdc93ab6",
+  "snapshot_sha256": "2a64a9cec6c6e940ef0f0e805d47c32c524f59337c97c085ce446e4faceac95d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "94bc819ecf08c03da5c12e40dc9df963a3c82958922ba108842c98c217c05ea0"
+  }
+}

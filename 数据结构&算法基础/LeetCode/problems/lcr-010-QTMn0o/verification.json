@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 010",
+  "internal_id": "1000246",
+  "slug": "QTMn0o",
+  "source_url": "https://leetcode.cn/problems/QTMn0o/",
+  "language": "python3",
+  "source_sha256": "210d98749af007b1505075682abd6168c0c752f83555b95f6fac9d528cbeeb0a",
+  "snapshot_sha256": "83a639d5dfdb550c71f9cf4ccde6857e97c08d9f36120a448c39e4c075663e01",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "3a419841e369a304fe6312924d790036b7d75f6fd1af5a84382973a516f6624f"
+  }
+}

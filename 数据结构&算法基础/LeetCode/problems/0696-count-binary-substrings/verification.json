@@ -1,0 +1,50 @@
+{
+  "question_id": "696",
+  "internal_id": "696",
+  "slug": "count-binary-substrings",
+  "source_url": "https://leetcode.cn/problems/count-binary-substrings/",
+  "language": "python3",
+  "source_sha256": "00b9e572b2667ab260a91f94fab39ca8ba6b12448d085834b412b1207317264f",
+  "snapshot_sha256": "f0a0c19fd007c0b42b3a89e26c6fc30eb37a1236419f1022da159695461fed39",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153799,
+  "runtimePercentile": 85.81569999999999,
+  "memoryPercentile": 30.497200000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:59:40.774316+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-binary-substrings/submissions/764153799/",
+  "runtimeDisplay": "54 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 91,
+  "totalTestCaseCnt": 91,
+  "timestamp": 1797494377,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "d84a0e54fe4db702ea2708f2fbf46ec892eab77711b2c369d5608c55e90604de"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "00b9e572b2667ab260a91f94fab39ca8ba6b12448d085834b412b1207317264f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153799"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-binary-substrings/submissions/764153799/",
+    "testCases": 91,
+    "runtime": 85.81569999999999,
+    "memory": 30.497200000000014,
+    "runtimeDisplay": "54 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:59:40.774316+00:00"
+  }
+}

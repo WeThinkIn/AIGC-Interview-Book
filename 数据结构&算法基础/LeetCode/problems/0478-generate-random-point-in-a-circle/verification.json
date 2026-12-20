@@ -1,0 +1,50 @@
+{
+  "question_id": "478",
+  "internal_id": "915",
+  "slug": "generate-random-point-in-a-circle",
+  "source_url": "https://leetcode.cn/problems/generate-random-point-in-a-circle/",
+  "language": "python3",
+  "source_sha256": "8490297ad837807b9910c5e598291b3181de6b670569e5a58ab312d853f23151",
+  "snapshot_sha256": "bb3a37d0589a5b7b92e2b1a43c8014635d8c10e368333dbf4c788e712d960b06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051581,
+  "runtimePercentile": 85.7143,
+  "memoryPercentile": 25.27479999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:00:23.234832+00:00",
+  "submission_url": "https://leetcode.cn/problems/generate-random-point-in-a-circle/submissions/764051581/",
+  "runtimeDisplay": "16 ms",
+  "memoryDisplay": "29.3 MB",
+  "passedTestCaseCnt": 8,
+  "totalTestCaseCnt": 8,
+  "timestamp": 1797411621,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 46,
+    "examples_sha256": "c9a59d979d3105c4c0cfd9ec5446d70918ef7f6cfa453de10c5b86fe11cd71f4"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8490297ad837807b9910c5e598291b3181de6b670569e5a58ab312d853f23151",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051581"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/generate-random-point-in-a-circle/submissions/764051581/",
+    "testCases": 8,
+    "runtime": 85.7143,
+    "memory": 25.27479999999997,
+    "runtimeDisplay": "16 ms",
+    "memoryDisplay": "29.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:00:23.234832+00:00"
+  }
+}

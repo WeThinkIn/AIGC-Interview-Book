@@ -1,0 +1,21 @@
+{
+  "question_id": "4079",
+  "internal_id": "4433",
+  "slug": "prime-subset-selection-i",
+  "source_url": "https://leetcode.cn/problems/prime-subset-selection-i/",
+  "language": "python3",
+  "source_sha256": "763092c01fbf9caf2491331a7c56c20506e6acac647b34af68907d6ba03a7f60",
+  "snapshot_sha256": "965ec141bb87587c2b7eb59e8b38adbb425507a071df7913cb53780f26fec572",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "d6250aac20a74177039ed48333c37ec87ed5798ae8e64593ac91cb94bb1746ce"
+  }
+}

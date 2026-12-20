@@ -1,0 +1,21 @@
+{
+  "question_id": "2092",
+  "internal_id": "2213",
+  "slug": "find-all-people-with-secret",
+  "source_url": "https://leetcode.cn/problems/find-all-people-with-secret/",
+  "language": "python3",
+  "source_sha256": "15a5f84753561f56f9fa106bb37444a1070c3e7b308702f430b6276f34ca0b6c",
+  "snapshot_sha256": "7d9b1697840220079bf7dec53303b106d8a46dd2682a8db1ccbb003cf446f318",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "fe4a2e0cde64085a5e2626314322459bbd236c4e4191e48bffc08583d9c65755"
+  }
+}

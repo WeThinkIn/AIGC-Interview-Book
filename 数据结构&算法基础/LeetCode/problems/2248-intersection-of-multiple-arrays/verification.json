@@ -1,0 +1,21 @@
+{
+  "question_id": "2248",
+  "internal_id": "2331",
+  "slug": "intersection-of-multiple-arrays",
+  "source_url": "https://leetcode.cn/problems/intersection-of-multiple-arrays/",
+  "language": "python3",
+  "source_sha256": "67a2181bca01a556bac39cf9f314f90387bfb4183b12ed683c4dd3a37a3710b2",
+  "snapshot_sha256": "b28eca59771c8886864ae85a9bfc7a6936e5d6ca3723b5b09adaaad9e8b090e3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "703d908f555e2de51d3122e312712e2686d14f68222e3fdcf57f39460a6e13e6"
+  }
+}

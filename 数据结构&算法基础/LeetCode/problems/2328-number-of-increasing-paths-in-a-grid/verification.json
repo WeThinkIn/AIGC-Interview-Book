@@ -1,0 +1,21 @@
+{
+  "question_id": "2328",
+  "internal_id": "2409",
+  "slug": "number-of-increasing-paths-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/number-of-increasing-paths-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "08fec0328d9050c17ea5244ccb4e166264726cd5dbdd4624afe28f4c7c34a83d",
+  "snapshot_sha256": "3ed75a26e5eb4a3aeb4d47106473d44d97904677a73d24546576ac9d23ba033d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6651a76ef8fd7e9fe30e0422c062b9aa977b851914183deb6e24d80df572649e"
+  }
+}

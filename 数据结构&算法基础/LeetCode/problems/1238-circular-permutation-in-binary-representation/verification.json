@@ -1,0 +1,21 @@
+{
+  "question_id": "1238",
+  "internal_id": "1359",
+  "slug": "circular-permutation-in-binary-representation",
+  "source_url": "https://leetcode.cn/problems/circular-permutation-in-binary-representation/",
+  "language": "python3",
+  "source_sha256": "9111b9ef13468977ec99d497feffb4e4b56302d67917f1623e4c30bac132c637",
+  "snapshot_sha256": "3be718296189d21b02a64b581d111c973b5a58589da74e4d8dd68e7dda1e5286",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "2b1b89b93afbe9456c3e11d7d9e74f4303438cb493e76a73c4e91e1ed4238672"
+  }
+}

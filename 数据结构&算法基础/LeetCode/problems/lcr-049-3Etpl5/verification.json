@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 049",
+  "internal_id": "1000306",
+  "slug": "3Etpl5",
+  "source_url": "https://leetcode.cn/problems/3Etpl5/",
+  "language": "python3",
+  "source_sha256": "bc7b0b4b4d5e2000ef36f1bfca4c08ce47c8623df785b55e430b774cde60461f",
+  "snapshot_sha256": "8c3fabc32a9f3381d34fca2b5d6e5a1a540a0a3adc62889ab646d5c35d6c20e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "aadd2241eae42746eba9a3054a6367b16c6f674e348655e9522bb55c28114368"
+  }
+}

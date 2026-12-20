@@ -1,0 +1,21 @@
+{
+  "question_id": "2288",
+  "internal_id": "2373",
+  "slug": "apply-discount-to-prices",
+  "source_url": "https://leetcode.cn/problems/apply-discount-to-prices/",
+  "language": "python3",
+  "source_sha256": "7a090d967795210a70cefd2a8b548882eba58d600bb59a58ee6e5f896b1c3b1d",
+  "snapshot_sha256": "f1a055fc7336c3ba22af3e03c8837e0729cbdaad74a78be415564b311fae4619",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "112e5a2f32f7bc2bd59dc881188faf534f464e6db198bfe05696178b1b3f710d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1685",
+  "internal_id": "1787",
+  "slug": "sum-of-absolute-differences-in-a-sorted-array",
+  "source_url": "https://leetcode.cn/problems/sum-of-absolute-differences-in-a-sorted-array/",
+  "language": "python3",
+  "source_sha256": "ec80835a765bdb316511c9053fabcf0155d314d7873619a70600fd6f5ffc5ff3",
+  "snapshot_sha256": "55c9df938abdbdc3fdcee4ecb02db50e069aab2557cf8ef6914a06e6ee2d8ed5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "206beed1035147ed89db302b4745c75d9cf79261b28152b29ef7a3eb60deb80c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1222",
+  "internal_id": "1342",
+  "slug": "queens-that-can-attack-the-king",
+  "source_url": "https://leetcode.cn/problems/queens-that-can-attack-the-king/",
+  "language": "python3",
+  "source_sha256": "aabaf0256c4a4442a9d1ddf53965e7ac02d942c3812a1d3b6df830eb3662ed89",
+  "snapshot_sha256": "9026384eea0ab4d48ac30558b6c405ffc0cdc419040a23c7c2fcf1a4ed475d48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "32afe79c906ee0e18818a239f0cef5ad7ed4b6f20351e96c86f3706319c6258f"
+  }
+}

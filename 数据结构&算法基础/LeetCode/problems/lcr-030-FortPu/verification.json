@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 030",
+  "internal_id": "1000267",
+  "slug": "FortPu",
+  "source_url": "https://leetcode.cn/problems/FortPu/",
+  "language": "python3",
+  "source_sha256": "6d7ed6002294ea2ed5533c250fd01e36ddc441c33230b371e106696218edc1b4",
+  "snapshot_sha256": "a5a9eac5c4c7bf1d42f97d8b750be84c1b78f7d9f4e82f0c1ee958caadd01e01",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "6e99be7c55aec439b914d0054785b8c7d67bc59d3c9d0c39443241d555649113"
+  }
+}

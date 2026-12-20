@@ -1,0 +1,21 @@
+{
+  "question_id": "1991",
+  "internal_id": "2102",
+  "slug": "find-the-middle-index-in-array",
+  "source_url": "https://leetcode.cn/problems/find-the-middle-index-in-array/",
+  "language": "python3",
+  "source_sha256": "cb3b52e93ba6e7e09061d4e14060756dab32b7488c5fa199e750a3c629f66b4e",
+  "snapshot_sha256": "1c781f8280d2ab310faa37839b1734ade91ecd2a0fe7ebf5357bc203aec7415e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0489f2e8f06c3a354ad49b3ebe54629867bda695e782129a655cf9a77517e177"
+  }
+}

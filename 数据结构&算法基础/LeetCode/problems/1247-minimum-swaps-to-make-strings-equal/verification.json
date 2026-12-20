@@ -1,0 +1,21 @@
+{
+  "question_id": "1247",
+  "internal_id": "1369",
+  "slug": "minimum-swaps-to-make-strings-equal",
+  "source_url": "https://leetcode.cn/problems/minimum-swaps-to-make-strings-equal/",
+  "language": "python3",
+  "source_sha256": "2fb36264fff35c851b3706bb6d417aeca1268f491cd33385d8193f4bdd7e1dea",
+  "snapshot_sha256": "2938a7bd3848b3ef8af8ddbb439c41e81ec7cfaeac5c708b68ac455d28d19c54",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "e4564ea02dcd74dbe3499112d50a6a10929e6e7e1d769394baf75b82c49be55b"
+  }
+}

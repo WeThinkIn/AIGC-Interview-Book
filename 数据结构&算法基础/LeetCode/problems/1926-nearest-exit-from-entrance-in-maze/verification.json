@@ -1,0 +1,21 @@
+{
+  "question_id": "1926",
+  "internal_id": "2038",
+  "slug": "nearest-exit-from-entrance-in-maze",
+  "source_url": "https://leetcode.cn/problems/nearest-exit-from-entrance-in-maze/",
+  "language": "python3",
+  "source_sha256": "04d9754513a6439174ea34d29024c81e425077deb6943192d239ddf38809dea4",
+  "snapshot_sha256": "65e121fed7e134d748d467ba5776f29caf8069097d66d05a05fe5230c7bfd1af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "483117439bccc8e77ab4dcceb315b81530453e48ac7984ff08c0aabe55eb2f48"
+  }
+}

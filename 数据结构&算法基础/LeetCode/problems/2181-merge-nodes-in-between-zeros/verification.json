@@ -1,0 +1,21 @@
+{
+  "question_id": "2181",
+  "internal_id": "2299",
+  "slug": "merge-nodes-in-between-zeros",
+  "source_url": "https://leetcode.cn/problems/merge-nodes-in-between-zeros/",
+  "language": "python3",
+  "source_sha256": "e37f52207a83c866cf50ab21e9d515ff399f837829d4c6b57d15b0ce07102017",
+  "snapshot_sha256": "f11b259f00839a26c33846958c34bdb9d88bf76e6dd6244779816f5128a5802f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5146b05d2bb835207a7245a61a51a3b6e54004a7d84703fd783bdfa4a074e203"
+  }
+}

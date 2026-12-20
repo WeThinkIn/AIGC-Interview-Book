@@ -1,0 +1,50 @@
+{
+  "question_id": "730",
+  "internal_id": "730",
+  "slug": "count-different-palindromic-subsequences",
+  "source_url": "https://leetcode.cn/problems/count-different-palindromic-subsequences/",
+  "language": "python3",
+  "source_sha256": "440124ba04dbee56adb675be74970ac387d7d09d201c68ae60bffe8f29210e3f",
+  "snapshot_sha256": "172ab365caa5dfe3e9e84868c3abb200c7fba66a39b46ea896ac9d537ab90220",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155568,
+  "runtimePercentile": 98.2143,
+  "memoryPercentile": 98.2143,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:10:46.288234+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-different-palindromic-subsequences/submissions/764155568/",
+  "runtimeDisplay": "266 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 367,
+  "totalTestCaseCnt": 367,
+  "timestamp": 1797495042,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "e82e143a866d3d4baf18f8defd0f49593bd73fa2a036af2bfb1ebd80c71fe088"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "440124ba04dbee56adb675be74970ac387d7d09d201c68ae60bffe8f29210e3f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155568"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-different-palindromic-subsequences/submissions/764155568/",
+    "testCases": 367,
+    "runtime": 98.2143,
+    "memory": 98.2143,
+    "runtimeDisplay": "266 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:10:46.288234+00:00"
+  }
+}

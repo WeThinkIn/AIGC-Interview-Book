@@ -1,0 +1,50 @@
+{
+  "question_id": "514",
+  "internal_id": "514",
+  "slug": "freedom-trail",
+  "source_url": "https://leetcode.cn/problems/freedom-trail/",
+  "language": "python3",
+  "source_sha256": "5897b3ee5f8684efe59d1c55ec6235de26986d7194e8220f931e67f81e61c742",
+  "snapshot_sha256": "35b40031a3620663bdeebf64579629f3d13665391781aad215aa357202406313",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053178,
+  "runtimePercentile": 96.0,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:09:47.460010+00:00",
+  "submission_url": "https://leetcode.cn/problems/freedom-trail/submissions/764053178/",
+  "runtimeDisplay": "24 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 303,
+  "totalTestCaseCnt": 303,
+  "timestamp": 1797412186,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "887b727b3d04960c0c228b0f33c5284181e40c9f0a3849e45bc692b490deba7d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5897b3ee5f8684efe59d1c55ec6235de26986d7194e8220f931e67f81e61c742",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053178"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/freedom-trail/submissions/764053178/",
+    "testCases": 303,
+    "runtime": 96.0,
+    "memory": 100.0,
+    "runtimeDisplay": "24 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:09:47.460010+00:00"
+  }
+}

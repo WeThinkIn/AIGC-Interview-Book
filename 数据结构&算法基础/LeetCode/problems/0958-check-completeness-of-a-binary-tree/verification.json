@@ -1,0 +1,21 @@
+{
+  "question_id": "958",
+  "internal_id": "998",
+  "slug": "check-completeness-of-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/check-completeness-of-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "83df18cb1ea9b3a8cf6c4d240b0d29df64f07c79887b3bfff9f5e8548b409882",
+  "snapshot_sha256": "239cbd0237121d397c67653daa626ac7995d19af6ddfc02d43da52242a65241b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "66359eea9fa22402e5623eca6c7d69da3613c101d951c2b5a297ae8d35e72675"
+  }
+}

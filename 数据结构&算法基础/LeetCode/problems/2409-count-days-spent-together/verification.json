@@ -1,0 +1,21 @@
+{
+  "question_id": "2409",
+  "internal_id": "2496",
+  "slug": "count-days-spent-together",
+  "source_url": "https://leetcode.cn/problems/count-days-spent-together/",
+  "language": "python3",
+  "source_sha256": "524f3c903b81a1bc91f83125713490d7c2afe19c514318d3b4d8ecd5092c4714",
+  "snapshot_sha256": "26fc9f57cde87340e0333b72d3065aa68d76d081ad6a58245372e2b71a11a47e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "118c6afcb1434507cc54633744492d9bc0942d28f123627bfadc9d2dbd419244"
+  }
+}

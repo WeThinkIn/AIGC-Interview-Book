@@ -1,0 +1,21 @@
+{
+  "question_id": "1170",
+  "internal_id": "1273",
+  "slug": "compare-strings-by-frequency-of-the-smallest-character",
+  "source_url": "https://leetcode.cn/problems/compare-strings-by-frequency-of-the-smallest-character/",
+  "language": "python3",
+  "source_sha256": "9a2daff1355d97991f501f55d6fae67919a84187743467c9e4d8e551664fb946",
+  "snapshot_sha256": "9118a1f8ad476c64b5eef6079a211ef79de376644752888b4ea84200c34200a7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "f7ffe3bbc4b8d6d5737785a3065b58371cfe20165e81f463151cb381efb64ac6"
+  }
+}

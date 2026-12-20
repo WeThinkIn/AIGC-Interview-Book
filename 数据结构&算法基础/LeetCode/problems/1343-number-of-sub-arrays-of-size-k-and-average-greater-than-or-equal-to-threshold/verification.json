@@ -1,0 +1,21 @@
+{
+  "question_id": "1343",
+  "internal_id": "1445",
+  "slug": "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+  "source_url": "https://leetcode.cn/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+  "language": "python3",
+  "source_sha256": "ef53674b1efb5c263d8ff3c975693e3b2066d3f750ee57df8a9c790a4b285b55",
+  "snapshot_sha256": "a4b541d2fe3f0c05f6b9bd6b3ada6771e176de5581c4cdbed1b8725d735cf272",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "065cf43bf3b455538de0f1eddfdebe5ae718530612e45de0ac5b80bd56fde991"
+  }
+}

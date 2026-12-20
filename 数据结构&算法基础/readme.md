@@ -26,6 +26,8 @@
 
 - [数据结构知识导航](数据结构基础.md)：按操作需求查结构。
 - [LeetCode Hot 100 学习路线](LeetCode%20Hot100深入浅出讲解.md)：代表题、反例与顺序。
+- [力扣中国站 Hot 100 三语言题解](LeetCode/hot100/README.md)按 17 个主题收录完整题单。100 道题均有 Python 3、C++ 和 Java 的官方通过记录，可查看[同题多解实测](LeetCode/hot100/实测对照.md)和[复现方法](LeetCode/hot100/复现.md)。
+- [题单外保留的解法](LeetCode/retained/README.md)分别列出已有官网对照成绩和仅做过本地测试的版本。另可查阅[原有前 600 题快照](LeetCode/first600/README.md)与[原 Python 3 题库](LeetCode/README.md)。
 - [三语言代码与契约](codes/README.md)：接口、共同数值域、运行与所有权。
 - [性能报告](codes/BENCHMARKS.md)：标准库对照、原始数据与复现条件。
 - [参考项目与版本](codes/REFERENCES.md)：经典原理及当前工程证据。

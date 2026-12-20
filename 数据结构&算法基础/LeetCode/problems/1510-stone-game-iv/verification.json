@@ -1,0 +1,21 @@
+{
+  "question_id": "1510",
+  "internal_id": "1617",
+  "slug": "stone-game-iv",
+  "source_url": "https://leetcode.cn/problems/stone-game-iv/",
+  "language": "python3",
+  "source_sha256": "0fb244a2a9ff408c9de825bfb442a86ba9b33dffb7230c416316311be149dff7",
+  "snapshot_sha256": "078064743f41689c2b7631181275fb920f1b7b95a7080d2a3a9dfd1899125a00",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5b8da1dffa8b2f012410c9c65721da8b0d137d14dc3e86e40f3fa43177dd40ee"
+  }
+}

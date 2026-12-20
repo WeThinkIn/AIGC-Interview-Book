@@ -1,0 +1,50 @@
+{
+  "question_id": "436",
+  "internal_id": "436",
+  "slug": "find-right-interval",
+  "source_url": "https://leetcode.cn/problems/find-right-interval/",
+  "language": "python3",
+  "source_sha256": "fda1ca67c37c7476db582852be8015b8ae5185fb573eb8d9945069535a539dbb",
+  "snapshot_sha256": "03fc833dbe1fd99ec1df3ae752cc95d04b477129538e26ca2f2d0e32c4b25c00",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049407,
+  "runtimePercentile": 94.22229999999998,
+  "memoryPercentile": 37.33569999999987,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:48:00.411672+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-right-interval/submissions/764049407/",
+  "runtimeDisplay": "17 ms",
+  "memoryDisplay": "24.2 MB",
+  "passedTestCaseCnt": 21,
+  "totalTestCaseCnt": 21,
+  "timestamp": 1797410878,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "589c30483c4757df68fd45240936baf635eaad84e0e1454c803e065e70c07c17"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fda1ca67c37c7476db582852be8015b8ae5185fb573eb8d9945069535a539dbb",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049407"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-right-interval/submissions/764049407/",
+    "testCases": 21,
+    "runtime": 94.22229999999998,
+    "memory": 37.33569999999987,
+    "runtimeDisplay": "17 ms",
+    "memoryDisplay": "24.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:48:00.411672+00:00"
+  }
+}

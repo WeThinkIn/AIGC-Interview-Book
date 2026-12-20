@@ -1,0 +1,21 @@
+{
+  "question_id": "1312",
+  "internal_id": "1437",
+  "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+  "source_url": "https://leetcode.cn/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+  "language": "python3",
+  "source_sha256": "e87e142e7541c96a7c8604d58a4ffcc6781f42363229f3dca80fe343c5b1572d",
+  "snapshot_sha256": "ade372c7eb9691e93a05852ca9ba36293cdd6d93aa8d0ade2ad62593a19af534",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "e8ccc90d3b76f8d237c3fcc0b121d0680bcdb6f0d72ff33c71f0cbd55c5c31f7"
+  }
+}

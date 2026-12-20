@@ -1,0 +1,21 @@
+{
+  "question_id": "888",
+  "internal_id": "924",
+  "slug": "fair-candy-swap",
+  "source_url": "https://leetcode.cn/problems/fair-candy-swap/",
+  "language": "python3",
+  "source_sha256": "348bdc46ce9ab4360506e7bdc81be549f6cd8f0a644cd91dc54d3b8fa4d11f0b",
+  "snapshot_sha256": "e6770edd5846b5d115cb732a9d68807e2d1abd9bf17456135fb98551f336244f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e02fb8d1c00a6f026d87447e67834a10c813ffec5aa52500d0c8998de788efe2"
+  }
+}

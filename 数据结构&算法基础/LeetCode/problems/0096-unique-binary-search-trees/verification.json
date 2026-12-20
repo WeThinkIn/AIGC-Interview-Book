@@ -1,0 +1,50 @@
+{
+  "question_id": "96",
+  "internal_id": "96",
+  "slug": "unique-binary-search-trees",
+  "source_url": "https://leetcode.cn/problems/unique-binary-search-trees/",
+  "language": "python3",
+  "source_sha256": "5b73360816e8fa932b90f6491fae9c427b92e548856c74c3fe0245d66d74095a",
+  "snapshot_sha256": "ea27e318dd34cf1252f27fda0dfdc4a0838d7120bc23b102cd3a1848dc229627",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764036300,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 46.40799999999993,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:30:42.719840+00:00",
+  "submission_url": "https://leetcode.cn/problems/unique-binary-search-trees/submissions/764036300/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 19,
+  "totalTestCaseCnt": 19,
+  "timestamp": 1797406243,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 19,
+    "examples_sha256": "3f36cfe55deb65fac870cb2de7c27ee23089d1aa12a73bdae5d1a9b1789b09f0"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5b73360816e8fa932b90f6491fae9c427b92e548856c74c3fe0245d66d74095a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764036300"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/unique-binary-search-trees/submissions/764036300/",
+    "testCases": 19,
+    "runtime": 100.0,
+    "memory": 46.40799999999993,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:30:42.719840+00:00"
+  }
+}

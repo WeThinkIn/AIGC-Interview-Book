@@ -1,0 +1,62 @@
+{
+  "number": 340,
+  "title": "至多包含 K 个不同字符的最长子串",
+  "slug": "longest-substring-with-at-most-k-distinct-characters",
+  "url": "https://leetcode.cn/problems/longest-substring-with-at-most-k-distinct-characters/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "340",
+      "internal_id": "340",
+      "slug": "longest-substring-with-at-most-k-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-k-distinct-characters/",
+      "file": "solution.py",
+      "source_sha256": "4cf4fbe1869b21e94fda3537d81381ab95ac135089be41d9b329de684ea0774b",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 13120,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "340",
+      "internal_id": "340",
+      "slug": "longest-substring-with-at-most-k-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-k-distinct-characters/",
+      "file": "solution.cpp",
+      "source_sha256": "e1b8a741aa3556f1b49cd4780383782039f703f474f0760cc0bb3a27edb02d2d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "573bcb43a703cc7fb566977abe3a4ee99d069d52f8da5e2c30f26adf4ff1f79d"
+    },
+    {
+      "question_id": "340",
+      "internal_id": "340",
+      "slug": "longest-substring-with-at-most-k-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-k-distinct-characters/",
+      "file": "Solution.java",
+      "source_sha256": "d1b7abdc749085297af4171997fad897b298f97289cfd7e28c2d2260c2cf38c6",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "573bcb43a703cc7fb566977abe3a4ee99d069d52f8da5e2c30f26adf4ff1f79d"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0340.Longest%20Substring%20with%20At%20Most%20K%20Distinct%20Characters/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

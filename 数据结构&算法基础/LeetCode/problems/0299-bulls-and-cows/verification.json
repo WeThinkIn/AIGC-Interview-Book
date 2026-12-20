@@ -1,0 +1,50 @@
+{
+  "question_id": "299",
+  "internal_id": "299",
+  "slug": "bulls-and-cows",
+  "source_url": "https://leetcode.cn/problems/bulls-and-cows/",
+  "language": "python3",
+  "source_sha256": "312948dc25373e07dd0c2d7c71c9e0e12e6f9875e11b873ef24b758b89759874",
+  "snapshot_sha256": "edfea358ddadd02d0902d120d69f3e112ea420d93396e717b8dc7dadc24c9585",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764043813,
+  "runtimePercentile": 96.3731,
+  "memoryPercentile": 15.026499999999984,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:15:17.327745+00:00",
+  "submission_url": "https://leetcode.cn/problems/bulls-and-cows/submissions/764043813/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 152,
+  "totalTestCaseCnt": 152,
+  "timestamp": 1797408917,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "94fb22d67c9885282b3471d4b7382c83c43eb4f1776dab98cdacdd0600c16a8e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "312948dc25373e07dd0c2d7c71c9e0e12e6f9875e11b873ef24b758b89759874",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764043813"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/bulls-and-cows/submissions/764043813/",
+    "testCases": 152,
+    "runtime": 96.3731,
+    "memory": 15.026499999999984,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:15:17.327745+00:00"
+  }
+}

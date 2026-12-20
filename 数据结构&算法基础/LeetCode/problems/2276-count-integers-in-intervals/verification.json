@@ -1,0 +1,21 @@
+{
+  "question_id": "2276",
+  "internal_id": "2357",
+  "slug": "count-integers-in-intervals",
+  "source_url": "https://leetcode.cn/problems/count-integers-in-intervals/",
+  "language": "python3",
+  "source_sha256": "3fd3b7a891a8b629bdd7da27585622748cd1e13a18b9874c16a26bf71c68868a",
+  "snapshot_sha256": "933f4007c29a908fe28af94ecd627efa5d93157de9c5c57b78234860a7fff647",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "4ada99a2ac4633e13878922dd6878640d965eab146743c1e34abbfa26b123ccf"
+  }
+}

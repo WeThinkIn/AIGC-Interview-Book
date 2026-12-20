@@ -1,0 +1,21 @@
+{
+  "question_id": "3435",
+  "internal_id": "3713",
+  "slug": "frequencies-of-shortest-supersequences",
+  "source_url": "https://leetcode.cn/problems/frequencies-of-shortest-supersequences/",
+  "language": "python3",
+  "source_sha256": "c323557753fcf6506838156a1da386b821b5f4649e62761cf03f70f39a305f8d",
+  "snapshot_sha256": "e72137ce3ed89714d34f84037f3c80832713d87d23022920f9db2a9d107f73f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 40,
+    "examples_sha256": "167349ade54c6b91ba2cafbff9db21554a1a3ae40d5973b0371aa7df75dc3424"
+  }
+}

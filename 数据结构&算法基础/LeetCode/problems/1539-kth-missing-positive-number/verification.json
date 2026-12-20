@@ -1,0 +1,21 @@
+{
+  "question_id": "1539",
+  "internal_id": "1646",
+  "slug": "kth-missing-positive-number",
+  "source_url": "https://leetcode.cn/problems/kth-missing-positive-number/",
+  "language": "python3",
+  "source_sha256": "072f3fa5e3a1e0aa44978e2e844aa7a73e3f5676e8c147f89b5c62a87e3b9ccc",
+  "snapshot_sha256": "00a835992c8ce6bb7466ecd4ba44fb95112d5eb265c35cca720ebaaa0f62b9de",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a0c46430b2e7de1c9c896002b46a21578718fc2120bfdf20706ecedf37f9963a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "883",
+  "internal_id": "919",
+  "slug": "projection-area-of-3d-shapes",
+  "source_url": "https://leetcode.cn/problems/projection-area-of-3d-shapes/",
+  "language": "python3",
+  "source_sha256": "eefe25e7b630542e0601a1925626b03df13f0b641c0067865a07df614918426b",
+  "snapshot_sha256": "ee34b682f48f27131cd89a149fb0c8c5b3a21685e04a513ea39183ca0dd48665",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "020459b02d41112009bdc1d70599df289e765b9432b96b6d36c975fd13e840ee"
+  }
+}

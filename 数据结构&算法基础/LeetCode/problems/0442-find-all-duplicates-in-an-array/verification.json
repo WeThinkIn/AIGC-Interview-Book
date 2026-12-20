@@ -1,0 +1,50 @@
+{
+  "question_id": "442",
+  "internal_id": "442",
+  "slug": "find-all-duplicates-in-an-array",
+  "source_url": "https://leetcode.cn/problems/find-all-duplicates-in-an-array/",
+  "language": "python3",
+  "source_sha256": "fab20e3753d835ecb1608f1375b27186f88e6922357e813862f2f1102d951b75",
+  "snapshot_sha256": "e51e676c124d4a794756d3a908bb8f8cdadf1eee4107ef37e180de4536304744",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049607,
+  "runtimePercentile": 72.7275,
+  "memoryPercentile": 18.598200000000062,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:49:02.776523+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-all-duplicates-in-an-array/submissions/764049607/",
+  "runtimeDisplay": "32 ms",
+  "memoryDisplay": "29.6 MB",
+  "passedTestCaseCnt": 29,
+  "totalTestCaseCnt": 29,
+  "timestamp": 1797410940,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "7796837d1fa318e145ef985079560b3fdfd26de4b527c7a8af5112a4b76fedd9"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fab20e3753d835ecb1608f1375b27186f88e6922357e813862f2f1102d951b75",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049607"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-all-duplicates-in-an-array/submissions/764049607/",
+    "testCases": 29,
+    "runtime": 72.7275,
+    "memory": 18.598200000000062,
+    "runtimeDisplay": "32 ms",
+    "memoryDisplay": "29.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:49:02.776523+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1403",
+  "internal_id": "1519",
+  "slug": "minimum-subsequence-in-non-increasing-order",
+  "source_url": "https://leetcode.cn/problems/minimum-subsequence-in-non-increasing-order/",
+  "language": "python3",
+  "source_sha256": "b2bf3235527fdaa8bdf832ecc1c4f7c07c094e919b979f6ed267dfd55f23ad17",
+  "snapshot_sha256": "b2f1729af90ee43738db2838e436a69b64df36f67b8823bc20f77a6c27a65405",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "ba03b49827a607d836cc0fecf5e69b0c3b54241bac3767fb02ff4532735ee9fd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2012",
+  "internal_id": "2138",
+  "slug": "sum-of-beauty-in-the-array",
+  "source_url": "https://leetcode.cn/problems/sum-of-beauty-in-the-array/",
+  "language": "python3",
+  "source_sha256": "d458ee364e73854271da603d8c23ce35e0d2bc3037c1f8303a687aa6d15ab812",
+  "snapshot_sha256": "44a0e28f2caeb13e533d256f9dd297a82d889a5e9ebee82dc3595071443031a0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c8f07128d3c1f56cd371572414200e7295b44710b5f78bf63b42d4846237671d"
+  }
+}

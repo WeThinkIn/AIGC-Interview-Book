@@ -1,0 +1,21 @@
+{
+  "question_id": "1138",
+  "internal_id": "1238",
+  "slug": "alphabet-board-path",
+  "source_url": "https://leetcode.cn/problems/alphabet-board-path/",
+  "language": "python3",
+  "source_sha256": "a39e438dc7beee4c05d4bfa235e01f85e08162e0220bf8dd65a87391c7c77496",
+  "snapshot_sha256": "326e52cae063119bf57de7b8828ce45343764a39acdc102f30070cc82f015b1c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 43,
+    "examples_sha256": "028e7c4a21c367b0742b8c6be59b77e05f835c8cc8263219c57e6cc18452d9a1"
+  }
+}

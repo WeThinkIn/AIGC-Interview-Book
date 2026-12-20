@@ -1,0 +1,21 @@
+{
+  "question_id": "1905",
+  "internal_id": "2035",
+  "slug": "count-sub-islands",
+  "source_url": "https://leetcode.cn/problems/count-sub-islands/",
+  "language": "python3",
+  "source_sha256": "e1780ace70ea5f803336a16ac8cc0e258b1c3b2c77d53dabde55252ec708a77d",
+  "snapshot_sha256": "fc2ac01a0b48bdb77730be66917ffbbf07dcb0d520b3030dfe3903379915ab87",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7ebfea0ea2b565f7717dd5176dfbc1698d53ba95317ce3065f529699c6ada1e9"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "429",
+  "internal_id": "764",
+  "slug": "n-ary-tree-level-order-traversal",
+  "source_url": "https://leetcode.cn/problems/n-ary-tree-level-order-traversal/",
+  "language": "python3",
+  "source_sha256": "67acd5e347bd8913c9cc8ff62661ed623f6259f102e01cc4ddcaf0d3a4161b18",
+  "snapshot_sha256": "0cf77521ad39e6618a161701b618f7f0e51c2ad1b0e72feaaa14d3455e27936f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049081,
+  "runtimePercentile": 82.56989999999999,
+  "memoryPercentile": 94.5254,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:45:54.769693+00:00",
+  "submission_url": "https://leetcode.cn/problems/n-ary-tree-level-order-traversal/submissions/764049081/",
+  "runtimeDisplay": "57 ms",
+  "memoryDisplay": "20.6 MB",
+  "passedTestCaseCnt": 38,
+  "totalTestCaseCnt": 38,
+  "timestamp": 1797410752,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 47,
+    "examples_sha256": "eedc2fb8e22998b486724e67e73ad65a700b8f3131b185fa3e0e2bac86449609"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "67acd5e347bd8913c9cc8ff62661ed623f6259f102e01cc4ddcaf0d3a4161b18",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049081"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/n-ary-tree-level-order-traversal/submissions/764049081/",
+    "testCases": 38,
+    "runtime": 82.56989999999999,
+    "memory": 94.5254,
+    "runtimeDisplay": "57 ms",
+    "memoryDisplay": "20.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:45:54.769693+00:00"
+  }
+}

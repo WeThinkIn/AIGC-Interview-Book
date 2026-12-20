@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 153",
+  "internal_id": "100317",
+  "slug": "er-cha-shu-zhong-he-wei-mou-yi-zhi-de-lu-jing-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-shu-zhong-he-wei-mou-yi-zhi-de-lu-jing-lcof/",
+  "language": "python3",
+  "source_sha256": "41ce6fe911867d725e8980ab702663978c6875a3fd73ced5994136cae613f86c",
+  "snapshot_sha256": "2143c2cbd59df7976e970d43ad2bf371df755c996fd399fb892adcd064f67839",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "71f0285ee999831d8a7768f02abdc47f3d02368952a897ef8fa536b1b63ad665"
+  }
+}

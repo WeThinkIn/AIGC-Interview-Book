@@ -1,0 +1,21 @@
+{
+  "question_id": "2068",
+  "internal_id": "2177",
+  "slug": "check-whether-two-strings-are-almost-equivalent",
+  "source_url": "https://leetcode.cn/problems/check-whether-two-strings-are-almost-equivalent/",
+  "language": "python3",
+  "source_sha256": "8bd87136a47eb5b177405d4b85a813d5f6b4f7300b7c5f8fcaffe6df6f74f13e",
+  "snapshot_sha256": "3130e1a693f66f287f8e92dca24e064b74ad12c244c4ef9bf875053e74ac60f1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1f63e9e092393058f73854264a0c7c23b7e2fb9f25b5e51fd32a7ca4c5663303"
+  }
+}

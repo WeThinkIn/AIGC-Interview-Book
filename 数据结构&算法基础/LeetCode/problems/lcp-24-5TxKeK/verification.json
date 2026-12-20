@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 24",
+  "internal_id": "1000131",
+  "slug": "5TxKeK",
+  "source_url": "https://leetcode.cn/problems/5TxKeK/",
+  "language": "python3",
+  "source_sha256": "79b21be41a7237c6fa17b0eebd624ad9e00b413f94fea6257f2b8af97291e6df",
+  "snapshot_sha256": "1518c397e32ab5e92e553f80a3d42c5798dcd2e01ec16553f50c8ade490df1a3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "f9b386ca63940b43885cf1e604f84d7e71bec14685b0459c5be9c07ab05fbc38"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1252",
+  "internal_id": "1378",
+  "slug": "cells-with-odd-values-in-a-matrix",
+  "source_url": "https://leetcode.cn/problems/cells-with-odd-values-in-a-matrix/",
+  "language": "python3",
+  "source_sha256": "8019b1c8a9da11f31e84b5470b657612f17117bfaf0fcd8afa15cdb9f14a9ca7",
+  "snapshot_sha256": "6e7f5c96721f31b23fd65d8c084f15d24bc3a284fadee2b3889bc1db52f80614",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "f14aa8a4ef6da5892589717f624b91c8ffc9bbe607b50bf688c84377b564db4c"
+  }
+}

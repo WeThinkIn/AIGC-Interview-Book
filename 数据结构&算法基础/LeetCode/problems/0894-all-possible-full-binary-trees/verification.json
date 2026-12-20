@@ -1,0 +1,21 @@
+{
+  "question_id": "894",
+  "internal_id": "930",
+  "slug": "all-possible-full-binary-trees",
+  "source_url": "https://leetcode.cn/problems/all-possible-full-binary-trees/",
+  "language": "python3",
+  "source_sha256": "3abc6e81834cb40018e0ae28c0dd2d8d72c7c84cec6839998d2e925fd794641a",
+  "snapshot_sha256": "990961efa47b1ed65234549e2881490f3eefa2879e0838b814349d9578f65c6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 15,
+    "examples_sha256": "f235ec59e40302bade62d4ad9888761bbe2faa1b3743c560132100811a75aea8"
+  }
+}

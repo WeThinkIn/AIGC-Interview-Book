@@ -1,0 +1,21 @@
+{
+  "question_id": "2567",
+  "internal_id": "2706",
+  "slug": "minimum-score-by-changing-two-elements",
+  "source_url": "https://leetcode.cn/problems/minimum-score-by-changing-two-elements/",
+  "language": "python3",
+  "source_sha256": "4a494ef2d4a9a9d0ccfbfcea559fbbac8ccfd5feb5a2b71605d74e5a3c6a1c91",
+  "snapshot_sha256": "2b321738d6ac6a03633c5607c800e69deff3ded98055d4f03ef832a6207834e6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6fe797e330e4a917e1d67bb3a40bb5d2029d53c36bb451f01e258500ed62efd4"
+  }
+}

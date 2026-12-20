@@ -1,0 +1,21 @@
+{
+  "question_id": "833",
+  "internal_id": "862",
+  "slug": "find-and-replace-in-string",
+  "source_url": "https://leetcode.cn/problems/find-and-replace-in-string/",
+  "language": "python3",
+  "source_sha256": "2195b6c32cd5a766df902ad0e344289adb10559b80d231a439fa2581f7c79b8b",
+  "snapshot_sha256": "6e430bb68f997467ca1ae814e7beadc6936a05baa9133077c10983355e1b46de",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "54424b6e56aea27a47ec3056d7c15bdc87c7608f96ddda0bee8119fc790e748b"
+  }
+}

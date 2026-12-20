@@ -1,0 +1,21 @@
+{
+  "question_id": "912",
+  "internal_id": "948",
+  "slug": "sort-an-array",
+  "source_url": "https://leetcode.cn/problems/sort-an-array/",
+  "language": "python3",
+  "source_sha256": "ef27aab6b017ca4587f695433aa0114de8208260a3f71e9b9a6aa8f632654bbb",
+  "snapshot_sha256": "c10dd8cbef66d197f928bd1039ce7ae9ea54bf1b596a2e7c671c49d7daf26063",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "cd8b331d32b059449ca507439414aa7f1dd2f926ff5c81a242f98d30acd23982"
+  }
+}

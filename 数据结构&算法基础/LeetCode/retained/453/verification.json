@@ -1,0 +1,11 @@
+{
+  "number": 453,
+  "title": "最小操作次数使数组元素相等",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "bebc2cf5f5d43ef39ef0038120ae79d7dccbd72827920c7ffb0fe136905908b2",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 65,
+  "official_status": "not_submitted"
+}

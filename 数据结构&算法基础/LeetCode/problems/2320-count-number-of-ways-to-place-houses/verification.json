@@ -1,0 +1,21 @@
+{
+  "question_id": "2320",
+  "internal_id": "2397",
+  "slug": "count-number-of-ways-to-place-houses",
+  "source_url": "https://leetcode.cn/problems/count-number-of-ways-to-place-houses/",
+  "language": "python3",
+  "source_sha256": "08fb496a4d488e40f9b1263e337a8e579f80762819d7519a5990c90e9c5fd13d",
+  "snapshot_sha256": "e7ea3ea6e9641c4ea7d436fee86abecdeab53fcf5b6bfded5136f2ec2eae9cec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0c65e45454187a27460a08664893d2961af9d0e4f1bff24a52e2c069cf8bbfef"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 053",
+  "internal_id": "1000313",
+  "slug": "P5rCT8",
+  "source_url": "https://leetcode.cn/problems/P5rCT8/",
+  "language": "python3",
+  "source_sha256": "3d99205769dbe3100f88fd3d7ea17c8acc94f329019b49b524ee5b17a1dedf16",
+  "snapshot_sha256": "78f2e7ef3413a2a0a58b075bf0fc6ac3304ed90ee25ac48edfa13d058b62a350",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "19b9f21fe42fe44f226813b66e3b72a5c0f517945f7b93b82847f67d1432979d"
+  }
+}

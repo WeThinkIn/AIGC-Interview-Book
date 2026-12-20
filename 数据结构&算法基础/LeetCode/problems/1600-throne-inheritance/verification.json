@@ -1,0 +1,21 @@
+{
+  "question_id": "1600",
+  "internal_id": "1722",
+  "slug": "throne-inheritance",
+  "source_url": "https://leetcode.cn/problems/throne-inheritance/",
+  "language": "python3",
+  "source_sha256": "8b782eeeae776b0fe16fd0694be7c2cae5b3dbdc4f210acce9ed77bb76a71368",
+  "snapshot_sha256": "be57c1bc0c7e26f9aa0162318730514b7ba359be7f2be0bce85bf8f684fe8792",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 65,
+    "examples_sha256": "0172b6ad6f28eda3e3d8e60cb8943c88e095c1346cdd16eda44a0307ddb594ff"
+  }
+}

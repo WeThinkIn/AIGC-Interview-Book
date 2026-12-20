@@ -1,0 +1,62 @@
+{
+  "number": 562,
+  "title": "矩阵中最长的连续1线段",
+  "slug": "longest-line-of-consecutive-one-in-matrix",
+  "url": "https://leetcode.cn/problems/longest-line-of-consecutive-one-in-matrix/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "562",
+      "internal_id": "562",
+      "slug": "longest-line-of-consecutive-one-in-matrix",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-line-of-consecutive-one-in-matrix/",
+      "file": "solution.py",
+      "source_sha256": "0b515fce572614db5fb6394a966d2a3d3f34ae01c0e945424b42f07ac7b02bd6",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "562",
+      "internal_id": "562",
+      "slug": "longest-line-of-consecutive-one-in-matrix",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-line-of-consecutive-one-in-matrix/",
+      "file": "solution.cpp",
+      "source_sha256": "ebd9c7828e21aecf894541e245a99fb3775da2c8eb1c4bdc9b3bf7d0a304709d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6e20f9a87c6550ef52303281c4473b75e668f1a5978ddd0a3244d1c3f6704c39"
+    },
+    {
+      "question_id": "562",
+      "internal_id": "562",
+      "slug": "longest-line-of-consecutive-one-in-matrix",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-line-of-consecutive-one-in-matrix/",
+      "file": "Solution.java",
+      "source_sha256": "a70cb47b4018d9840907e6e68e521a7467f1dad61836142c9068a490cbd8d77c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6e20f9a87c6550ef52303281c4473b75e668f1a5978ddd0a3244d1c3f6704c39"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0562.Longest%20Line%20of%20Consecutive%20One%20in%20Matrix/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

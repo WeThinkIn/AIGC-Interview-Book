@@ -1,0 +1,21 @@
+{
+  "question_id": "2225",
+  "internal_id": "1354",
+  "slug": "find-players-with-zero-or-one-losses",
+  "source_url": "https://leetcode.cn/problems/find-players-with-zero-or-one-losses/",
+  "language": "python3",
+  "source_sha256": "d00ac3ee46cef00b568125c1e6df3a1e82ea9c55f50ee12dcba5bb8535377705",
+  "snapshot_sha256": "e20cc95d718d9d0402b994bd116fcc00d28271288333792b0f6da4bed53088c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e615e78e71c74869494679fb327b0864bdfe3c7d5ecf0b8bedc0c7e025f170b1"
+  }
+}

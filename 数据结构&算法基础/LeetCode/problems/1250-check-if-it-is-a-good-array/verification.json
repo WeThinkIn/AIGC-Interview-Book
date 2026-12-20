@@ -1,0 +1,21 @@
+{
+  "question_id": "1250",
+  "internal_id": "1372",
+  "slug": "check-if-it-is-a-good-array",
+  "source_url": "https://leetcode.cn/problems/check-if-it-is-a-good-array/",
+  "language": "python3",
+  "source_sha256": "0161d3f66afd3510e4756dc8a6a7331649ab588f5bde9cdc9f80e1bbef11dddf",
+  "snapshot_sha256": "bceb626a9ee24974df63d9c1c26a52cf8ac77871d901d1113f3470b96f33d8c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "e779f45fcb23d718761e4b8cd1903b4cc34fa6f5e23d26cc3017dcbc0feaeb58"
+  }
+}

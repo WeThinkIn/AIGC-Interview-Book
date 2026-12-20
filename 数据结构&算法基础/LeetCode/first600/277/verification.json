@@ -1,0 +1,62 @@
+{
+  "number": 277,
+  "title": "搜寻名人",
+  "slug": "find-the-celebrity",
+  "url": "https://leetcode.cn/problems/find-the-celebrity/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "277",
+      "internal_id": "277",
+      "slug": "find-the-celebrity",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-the-celebrity/",
+      "file": "solution.py",
+      "source_sha256": "6106995c0f60071770ab03ba77f148a7d271cdbb286be28c7bbd486b1ccdada7",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 102,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "277",
+      "internal_id": "277",
+      "slug": "find-the-celebrity",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-the-celebrity/",
+      "file": "solution.cpp",
+      "source_sha256": "dafe54b2515594f374724c7ebd689b242f5866e8fafeb5d198ad3aeb59043031",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "464bcdb76578377c83add3d170ee43d333dfa55d7464247fbc126a48962ad8cc"
+    },
+    {
+      "question_id": "277",
+      "internal_id": "277",
+      "slug": "find-the-celebrity",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-the-celebrity/",
+      "file": "Solution.java",
+      "source_sha256": "3983274c6243e922df2d32eaa6aad59d1e1589f97b284d8afc1c5e03cbf2817c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "464bcdb76578377c83add3d170ee43d333dfa55d7464247fbc126a48962ad8cc"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0277.Find%20the%20Celebrity/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

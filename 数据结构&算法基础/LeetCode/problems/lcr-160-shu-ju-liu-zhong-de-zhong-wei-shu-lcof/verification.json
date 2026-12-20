@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 160",
+  "internal_id": "100303",
+  "slug": "shu-ju-liu-zhong-de-zhong-wei-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/shu-ju-liu-zhong-de-zhong-wei-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "24c732f057a0b30a8e373b14f78f5ec647a8c142fd72c59590e476bde5981c70",
+  "snapshot_sha256": "97d86bae50d82f59c694e717dd6c2b692841d4844203b39a00a4e2e09c329494",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "a6644ea7a97340f2350a2a490ded989e5e491f6e8c461f9de2d3b29f9f37b26f"
+  }
+}

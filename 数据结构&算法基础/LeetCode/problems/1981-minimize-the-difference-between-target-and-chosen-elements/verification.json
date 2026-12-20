@@ -1,0 +1,21 @@
+{
+  "question_id": "1981",
+  "internal_id": "2108",
+  "slug": "minimize-the-difference-between-target-and-chosen-elements",
+  "source_url": "https://leetcode.cn/problems/minimize-the-difference-between-target-and-chosen-elements/",
+  "language": "python3",
+  "source_sha256": "d064626e6e05567601da7d42fb158e60945bdeee9ffaf17bb0ac0db192104566",
+  "snapshot_sha256": "54adeea16b1e92f25e40815fe00a6013146dd7188bfbf5bb99e03c4dd2eb893e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "42611984fd5d82aaff229f4a30e44509e3104569c3927d78d4627f19ef37d370"
+  }
+}

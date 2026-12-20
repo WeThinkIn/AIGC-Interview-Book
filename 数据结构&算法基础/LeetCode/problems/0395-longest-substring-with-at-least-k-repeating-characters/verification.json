@@ -1,0 +1,50 @@
+{
+  "question_id": "395",
+  "internal_id": "395",
+  "slug": "longest-substring-with-at-least-k-repeating-characters",
+  "source_url": "https://leetcode.cn/problems/longest-substring-with-at-least-k-repeating-characters/",
+  "language": "python3",
+  "source_sha256": "a41c039474b164c8e1d0f8a8815e8f21a74904a8feac56e470ece43bd02ab57b",
+  "snapshot_sha256": "c7f941904774bee926f956fe35565272acf6071a280a65745b31dfea4a2320af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047454,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 87.75520000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:36:39.844997+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-substring-with-at-least-k-repeating-characters/submissions/764047454/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 38,
+  "totalTestCaseCnt": 38,
+  "timestamp": 1797410197,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "045718c5271423cc2de5701c1e22e9c93cfa3fba87c9de54ead55da2ced39334"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "a41c039474b164c8e1d0f8a8815e8f21a74904a8feac56e470ece43bd02ab57b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047454"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-substring-with-at-least-k-repeating-characters/submissions/764047454/",
+    "testCases": 38,
+    "runtime": 100.0,
+    "memory": 87.75520000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:36:39.844997+00:00"
+  }
+}

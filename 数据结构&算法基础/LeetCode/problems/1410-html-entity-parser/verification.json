@@ -1,0 +1,21 @@
+{
+  "question_id": "1410",
+  "internal_id": "1526",
+  "slug": "html-entity-parser",
+  "source_url": "https://leetcode.cn/problems/html-entity-parser/",
+  "language": "python3",
+  "source_sha256": "16876aadb43d5c9d4a3e55e62050861ea666353dcf25ed761441a703669f9995",
+  "snapshot_sha256": "ddef25d6c48a5bbd7580cbde3e3a38450c2357ce974c638a82fcaf54853926a1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "c26ba9b7619c2e17e0862725e7e8eeafc83c345dc3e62b3d21ec5a4593f52809"
+  }
+}

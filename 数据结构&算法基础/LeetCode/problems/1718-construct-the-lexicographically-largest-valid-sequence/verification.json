@@ -1,0 +1,21 @@
+{
+  "question_id": "1718",
+  "internal_id": "1819",
+  "slug": "construct-the-lexicographically-largest-valid-sequence",
+  "source_url": "https://leetcode.cn/problems/construct-the-lexicographically-largest-valid-sequence/",
+  "language": "python3",
+  "source_sha256": "108cc9b0af19095debbd60105484179ec07ce97d58d7dbf6b79ed3c93decfa94",
+  "snapshot_sha256": "d8e3c58e2b2b96094a3071732bf73b1fbc6afcd8d3b14b8c5560693073f1cf21",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bda8b91d14ba5d04d12de2fe99413722e294a3286282741e26c3403ac2dd00de"
+  }
+}

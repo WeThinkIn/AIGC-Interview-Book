@@ -1,0 +1,21 @@
+{
+  "question_id": "1763",
+  "internal_id": "1873",
+  "slug": "longest-nice-substring",
+  "source_url": "https://leetcode.cn/problems/longest-nice-substring/",
+  "language": "python3",
+  "source_sha256": "aef61940420f120079731f282a223c06a3e9dd3532d10f8869272527836b677a",
+  "snapshot_sha256": "21d5cf572b6a34b655bfb8f1f66e4ddcb8fc7629e98a3bff56e19bf568a499b4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b571a038f8c46576cad567a9914058d267b42d7b6f8387670e10f8d0e95085ae"
+  }
+}

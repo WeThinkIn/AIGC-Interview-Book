@@ -1,0 +1,21 @@
+{
+  "question_id": "1359",
+  "internal_id": "1461",
+  "slug": "count-all-valid-pickup-and-delivery-options",
+  "source_url": "https://leetcode.cn/problems/count-all-valid-pickup-and-delivery-options/",
+  "language": "python3",
+  "source_sha256": "494ef33738b3c48036f7754eabeddb0233a18894a706a11aa96e9388bb18d648",
+  "snapshot_sha256": "dfb1d317a7c9d7145c5ab86cae96cbe0ab3bd29085f4b34cb70d8fc2addd0a99",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "4aaaa22a6c4b6fc94023aeda727edd5593306146fa0a142ffa31d3fd2543d370"
+  }
+}

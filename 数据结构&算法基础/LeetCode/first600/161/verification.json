@@ -1,0 +1,62 @@
+{
+  "number": 161,
+  "title": "相隔为 1 的编辑距离",
+  "slug": "one-edit-distance",
+  "url": "https://leetcode.cn/problems/one-edit-distance/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "161",
+      "internal_id": "161",
+      "slug": "one-edit-distance",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/one-edit-distance/",
+      "file": "solution.py",
+      "source_sha256": "bfc128c4d6784665ef958713a99bd6a121c7bc9621348ae71da2bb8f2e1c8f05",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3969,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "161",
+      "internal_id": "161",
+      "slug": "one-edit-distance",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/one-edit-distance/",
+      "file": "solution.cpp",
+      "source_sha256": "e85571a61d5756ade1d011b2ebbbc73d8bf1451c2a17c7bc8af7407e2d787851",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8fa60eea68e6f4693987a40ef3b23df0573409270fa55dfea02698f7ebff643c"
+    },
+    {
+      "question_id": "161",
+      "internal_id": "161",
+      "slug": "one-edit-distance",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/one-edit-distance/",
+      "file": "Solution.java",
+      "source_sha256": "63358ca1aeb86297fc8eec24e134303e7d44705df14a1901670da1cf43e78563",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8fa60eea68e6f4693987a40ef3b23df0573409270fa55dfea02698f7ebff643c"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0161.One%20Edit%20Distance/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

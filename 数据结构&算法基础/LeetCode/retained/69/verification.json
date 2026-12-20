@@ -1,0 +1,11 @@
+{
+  "number": 69,
+  "title": "x 的平方根",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "b895e6003312ae00d0fba5832b14b530d18668818143388678e76e7de682de76",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 111,
+  "official_status": "not_submitted"
+}

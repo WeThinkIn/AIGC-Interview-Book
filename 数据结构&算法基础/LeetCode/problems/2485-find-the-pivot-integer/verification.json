@@ -1,0 +1,21 @@
+{
+  "question_id": "2485",
+  "internal_id": "2571",
+  "slug": "find-the-pivot-integer",
+  "source_url": "https://leetcode.cn/problems/find-the-pivot-integer/",
+  "language": "python3",
+  "source_sha256": "3cfeb7b6d34579939a384d2d0f48999c458e90e0147489d1f6202552df64b6b7",
+  "snapshot_sha256": "b3b3b4039ed5496af87d770a496937565a5d0e88ca076de89f425a0fb7ea9006",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8420c818f98be2b7385f6d19cd4d2655b3c3851351015af23661432755d2e668"
+  }
+}

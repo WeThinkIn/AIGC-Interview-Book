@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 094",
+  "internal_id": "1000272",
+  "slug": "omKAoA",
+  "source_url": "https://leetcode.cn/problems/omKAoA/",
+  "language": "python3",
+  "source_sha256": "3efddab723229ecf1d39561edf6a066dda98fe5d35abe5fbb435236b07b75e5e",
+  "snapshot_sha256": "cdc2d9e7c5f1fed9dbc8edf163e62d18c09fcb8ba51b8f7b009da0e80e49e456",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "6a9241639454c51b85aee1e09785dd8bd8e2fb02daec1ce69dd5284945db947b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "811",
+  "internal_id": "829",
+  "slug": "subdomain-visit-count",
+  "source_url": "https://leetcode.cn/problems/subdomain-visit-count/",
+  "language": "python3",
+  "source_sha256": "380da70fe08f7fe07ea1c7f73b87f20e1bd25df345c41b8161528fdffc7b98af",
+  "snapshot_sha256": "b40705b5bb60886b306c4e7e8914e2acf5475e75b9c391cb43dece5d78e837d5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 46,
+    "examples_sha256": "ce56ecc6b5f199a2f468b0dceadd239920cb8aa449e2a9bb34b0113073dfbbb4"
+  }
+}

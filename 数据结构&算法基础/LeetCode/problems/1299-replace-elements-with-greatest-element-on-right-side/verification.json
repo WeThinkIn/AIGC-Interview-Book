@@ -1,0 +1,21 @@
+{
+  "question_id": "1299",
+  "internal_id": "1231",
+  "slug": "replace-elements-with-greatest-element-on-right-side",
+  "source_url": "https://leetcode.cn/problems/replace-elements-with-greatest-element-on-right-side/",
+  "language": "python3",
+  "source_sha256": "5f03202d630b4c79f2b1ae454e58948d8aabd31a3e97c71d5278e6144b714770",
+  "snapshot_sha256": "3301177cc8b2531f273c9d60c39a0227b1006382a13c05dfa46056ffd542eb34",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "077b78b99466399fc26b4ace19d82dcc84b053e1e492ced389d9126c10ed3491"
+  }
+}

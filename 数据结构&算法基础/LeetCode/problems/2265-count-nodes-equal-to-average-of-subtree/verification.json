@@ -1,0 +1,21 @@
+{
+  "question_id": "2265",
+  "internal_id": "2347",
+  "slug": "count-nodes-equal-to-average-of-subtree",
+  "source_url": "https://leetcode.cn/problems/count-nodes-equal-to-average-of-subtree/",
+  "language": "python3",
+  "source_sha256": "92ed7db1ca8097716590f9ca458c3e487f9a45bdf2174caed6eb6a7c6620439f",
+  "snapshot_sha256": "398c76748014b9c56e54ecf4186bd57b97396ada6033ed79ecba01fbd5be4b65",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "acf57280b7e8862299867877e66347582375bc00ea58c90735f34036b9a88742"
+  }
+}

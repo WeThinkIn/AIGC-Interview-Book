@@ -1,0 +1,21 @@
+{
+  "question_id": "1721",
+  "internal_id": "528",
+  "slug": "swapping-nodes-in-a-linked-list",
+  "source_url": "https://leetcode.cn/problems/swapping-nodes-in-a-linked-list/",
+  "language": "python3",
+  "source_sha256": "72bdc318108c583e544f999fb52f31f2175c5a85cc8a2c8b233342ab4f0f8e64",
+  "snapshot_sha256": "cda285f553f2382b1e8edc0f02cdff32724daa4265bc54b8c845e091fc9e6196",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fc6075d31f903dfb42d194ae8c4ecc9e87cd1ccfcd49335243d02183dd2b333d"
+  }
+}

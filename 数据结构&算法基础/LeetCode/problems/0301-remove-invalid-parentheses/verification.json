@@ -1,0 +1,50 @@
+{
+  "question_id": "301",
+  "internal_id": "301",
+  "slug": "remove-invalid-parentheses",
+  "source_url": "https://leetcode.cn/problems/remove-invalid-parentheses/",
+  "language": "python3",
+  "source_sha256": "468f8dccd565f0cebe312d5cb6cf5b48b1c2969202fed7cd6507f7d013b498fa",
+  "snapshot_sha256": "0e6e772aab2d558ead3b134f2d9ff05e8794c56013d12559f72c38eff2d7d295",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764043869,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 98.3203,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:15:38.475074+00:00",
+  "submission_url": "https://leetcode.cn/problems/remove-invalid-parentheses/submissions/764043869/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 129,
+  "totalTestCaseCnt": 129,
+  "timestamp": 1797408938,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 203,
+    "examples_sha256": "afc64e7e8aef17732055029326fceb090733be3aac8c1aba7c00802634f88ac7"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "468f8dccd565f0cebe312d5cb6cf5b48b1c2969202fed7cd6507f7d013b498fa",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764043869"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/remove-invalid-parentheses/submissions/764043869/",
+    "testCases": 129,
+    "runtime": 100.0,
+    "memory": 98.3203,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:15:38.475074+00:00"
+  }
+}

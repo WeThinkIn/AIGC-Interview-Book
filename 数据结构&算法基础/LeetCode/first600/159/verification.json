@@ -1,0 +1,62 @@
+{
+  "number": 159,
+  "title": "至多包含两个不同字符的最长子串",
+  "slug": "longest-substring-with-at-most-two-distinct-characters",
+  "url": "https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "159",
+      "internal_id": "159",
+      "slug": "longest-substring-with-at-most-two-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/",
+      "file": "solution.py",
+      "source_sha256": "aeee1b25d2bfe49c84ca9efcfdabb34026d8e1f630ca27f830c183b8ab9c2047",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3280,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "159",
+      "internal_id": "159",
+      "slug": "longest-substring-with-at-most-two-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/",
+      "file": "solution.cpp",
+      "source_sha256": "0acc8501c376f6d40b20dab1d2f3661223570bf1c5c6add01c517b76b2881dc3",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "72995fc94b6484d3b4064df85a747e0ad5b85eda4830bcbf1322811e48198b9d"
+    },
+    {
+      "question_id": "159",
+      "internal_id": "159",
+      "slug": "longest-substring-with-at-most-two-distinct-characters",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/",
+      "file": "Solution.java",
+      "source_sha256": "483018fab1f7ebfc6549890993cd1859cc273059f4309ead97db7381dbfb4f34",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "72995fc94b6484d3b4064df85a747e0ad5b85eda4830bcbf1322811e48198b9d"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0159.Longest%20Substring%20with%20At%20Most%20Two%20Distinct%20Characters/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

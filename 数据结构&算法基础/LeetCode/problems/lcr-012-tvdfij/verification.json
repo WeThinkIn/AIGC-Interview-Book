@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 012",
+  "internal_id": "1000248",
+  "slug": "tvdfij",
+  "source_url": "https://leetcode.cn/problems/tvdfij/",
+  "language": "python3",
+  "source_sha256": "190e058067684656b772bbdb2e02ee8c261b9a911597b1c2b97ffc20c277757e",
+  "snapshot_sha256": "9683ee19816b402113d8c9bb4c2e699d461d44b73c8c91b3c1efcae621a4e29f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "6aaa827629cd26b2a53c3aee90cd2a6bd165c869e3485a9d0a5b54cf21b6eac8"
+  }
+}

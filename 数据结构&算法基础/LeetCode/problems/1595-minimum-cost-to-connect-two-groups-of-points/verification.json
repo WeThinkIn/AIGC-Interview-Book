@@ -1,0 +1,21 @@
+{
+  "question_id": "1595",
+  "internal_id": "1717",
+  "slug": "minimum-cost-to-connect-two-groups-of-points",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-connect-two-groups-of-points/",
+  "language": "python3",
+  "source_sha256": "c55a1c408c31280ab13dcda785eb24875407680575fdbe6c28b09aec390c535f",
+  "snapshot_sha256": "880da975010eac0e5b11f8fc8347593cda9add16896ab03c85d498dc3dfd1074",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d0417b94c104d91cd403e617d2cf8329cab36bfa9cff61fbeb5c61c0409f9154"
+  }
+}

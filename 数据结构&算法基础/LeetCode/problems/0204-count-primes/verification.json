@@ -1,0 +1,50 @@
+{
+  "question_id": "204",
+  "internal_id": "204",
+  "slug": "count-primes",
+  "source_url": "https://leetcode.cn/problems/count-primes/",
+  "language": "python3",
+  "source_sha256": "bfdf68369b4c3bbb44c93110dfe64b0df244b0f367d9af99dbf9e643e9c3b625",
+  "snapshot_sha256": "602107517f8e09781059fee52035cf1759321cbb95896f93b6c6bba3452b5cbb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039533,
+  "runtimePercentile": 97.8372,
+  "memoryPercentile": 99.6184,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:49:05.117945+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-primes/submissions/764039533/",
+  "runtimeDisplay": "65 ms",
+  "memoryDisplay": "22.4 MB",
+  "passedTestCaseCnt": 182,
+  "totalTestCaseCnt": 182,
+  "timestamp": 1797407345,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 64,
+    "examples_sha256": "48727a9f02cf0535e370cd66474d274f52ac1993254a76d5868101ae4f8bd872"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bfdf68369b4c3bbb44c93110dfe64b0df244b0f367d9af99dbf9e643e9c3b625",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039533"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-primes/submissions/764039533/",
+    "testCases": 182,
+    "runtime": 97.8372,
+    "memory": 99.6184,
+    "runtimeDisplay": "65 ms",
+    "memoryDisplay": "22.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:49:05.117945+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1910",
+  "internal_id": "2021",
+  "slug": "remove-all-occurrences-of-a-substring",
+  "source_url": "https://leetcode.cn/problems/remove-all-occurrences-of-a-substring/",
+  "language": "python3",
+  "source_sha256": "06e2080ced31579f4fa355747c87fbf5ab740ec29b2e5b7088e9886abae76d55",
+  "snapshot_sha256": "5da25e46c9bd4c17bc916c0b8333a85cba81600a80e62dc53d3fbbc4925cc574",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9bf8570a467528987c284560917b393e8d63c4dc4afe23faf279cd9a3bb0590a"
+  }
+}

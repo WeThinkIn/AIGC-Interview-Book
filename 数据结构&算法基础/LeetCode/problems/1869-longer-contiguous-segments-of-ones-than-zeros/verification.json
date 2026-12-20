@@ -1,0 +1,21 @@
+{
+  "question_id": "1869",
+  "internal_id": "1999",
+  "slug": "longer-contiguous-segments-of-ones-than-zeros",
+  "source_url": "https://leetcode.cn/problems/longer-contiguous-segments-of-ones-than-zeros/",
+  "language": "python3",
+  "source_sha256": "dd4cbf86561bbd5989111498664b54038d733cf68d2c2783876010955ddd6055",
+  "snapshot_sha256": "94f714086a41f47362d019aacc24834a915627420be32ea4e8787cf3546a8810",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "128fed2f276d398960077da70211cee90d67f81ae2d0991c6930ff6b5ace4d3c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2166",
+  "internal_id": "2285",
+  "slug": "design-bitset",
+  "source_url": "https://leetcode.cn/problems/design-bitset/",
+  "language": "python3",
+  "source_sha256": "cb218ebea286298dac444067356a466859754c2800ec66dcc6a600a8be17da21",
+  "snapshot_sha256": "d35e92bd17c77784b25c53e08954a2f557e79c818dc69f6f781a7b0dd795a1a8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "e4b7587556f9411a8e0a0107a2544a375b000c09ca14c0944fd6db9922fcc3a2"
+  }
+}

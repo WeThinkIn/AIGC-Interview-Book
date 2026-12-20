@@ -1,0 +1,50 @@
+{
+  "question_id": "58",
+  "internal_id": "58",
+  "slug": "length-of-last-word",
+  "source_url": "https://leetcode.cn/problems/length-of-last-word/",
+  "language": "python3",
+  "source_sha256": "ced21c8ad844c52606e2c85e162144a2d8cef075ba76472e23c7124f1e294a5f",
+  "snapshot_sha256": "5ef92011e76b91322a8fdf3559fed6f64572460d918d61a07fcf51fb362a474e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764034807,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 82.5721,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:21:43.828221+00:00",
+  "submission_url": "https://leetcode.cn/problems/length-of-last-word/submissions/764034807/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 60,
+  "totalTestCaseCnt": 60,
+  "timestamp": 1797405704,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "a2f32e1bb8fe269f6105f318308a3a0191c5189723920b36f980dd6d80e02c8f"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ced21c8ad844c52606e2c85e162144a2d8cef075ba76472e23c7124f1e294a5f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764034807"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/length-of-last-word/submissions/764034807/",
+    "testCases": 60,
+    "runtime": 100.0,
+    "memory": 82.5721,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:21:43.828221+00:00"
+  }
+}

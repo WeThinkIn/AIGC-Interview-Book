@@ -1,0 +1,50 @@
+{
+  "question_id": "315",
+  "internal_id": "315",
+  "slug": "count-of-smaller-numbers-after-self",
+  "source_url": "https://leetcode.cn/problems/count-of-smaller-numbers-after-self/",
+  "language": "python3",
+  "source_sha256": "f8a6a88065b2cb8778a79d29668d16b30661387b7d0d88eb50e9a488aa0a6eb2",
+  "snapshot_sha256": "6dd64846b77436202799e2174a5c04de9708ff07c4469e8f35da44c7458d088e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044360,
+  "runtimePercentile": 97.49199999999996,
+  "memoryPercentile": 81.81699999999977,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:18:27.717967+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-of-smaller-numbers-after-self/submissions/764044360/",
+  "runtimeDisplay": "561 ms",
+  "memoryDisplay": "36.7 MB",
+  "passedTestCaseCnt": 66,
+  "totalTestCaseCnt": 66,
+  "timestamp": 1797409108,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "8298db0788225d23d6f9b62cf84073454f2c41a16d52db90b44d6a7d4b052b76"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f8a6a88065b2cb8778a79d29668d16b30661387b7d0d88eb50e9a488aa0a6eb2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044360"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-of-smaller-numbers-after-self/submissions/764044360/",
+    "testCases": 66,
+    "runtime": 97.49199999999996,
+    "memory": 81.81699999999977,
+    "runtimeDisplay": "561 ms",
+    "memoryDisplay": "36.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:18:27.717967+00:00"
+  }
+}

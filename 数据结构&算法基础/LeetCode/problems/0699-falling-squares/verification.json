@@ -1,0 +1,50 @@
+{
+  "question_id": "699",
+  "internal_id": "699",
+  "slug": "falling-squares",
+  "source_url": "https://leetcode.cn/problems/falling-squares/",
+  "language": "python3",
+  "source_sha256": "eddec177a9f44b47fc52b979d67fd11540169ff77774f706b82f46020e6a3de0",
+  "snapshot_sha256": "5b5ae8135bde3fa3d7d3e27b84b093bd18689c4f5a3a75b3b7320d9816c357eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153993,
+  "runtimePercentile": 81.03470000000002,
+  "memoryPercentile": 32.75980000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:00:54.066747+00:00",
+  "submission_url": "https://leetcode.cn/problems/falling-squares/submissions/764153993/",
+  "runtimeDisplay": "86 ms",
+  "memoryDisplay": "21.2 MB",
+  "passedTestCaseCnt": 48,
+  "totalTestCaseCnt": 48,
+  "timestamp": 1797494450,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "910ca37c93f5bb835164fa0e4c44ba68681e75f41a9aaf35727f96b17cf6134d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "eddec177a9f44b47fc52b979d67fd11540169ff77774f706b82f46020e6a3de0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153993"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/falling-squares/submissions/764153993/",
+    "testCases": 48,
+    "runtime": 81.03470000000002,
+    "memory": 32.75980000000005,
+    "runtimeDisplay": "86 ms",
+    "memoryDisplay": "21.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:00:54.066747+00:00"
+  }
+}

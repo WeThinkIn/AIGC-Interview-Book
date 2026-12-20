@@ -1,0 +1,21 @@
+{
+  "question_id": "1591",
+  "internal_id": "1696",
+  "slug": "strange-printer-ii",
+  "source_url": "https://leetcode.cn/problems/strange-printer-ii/",
+  "language": "python3",
+  "source_sha256": "3fbca7250942b91abaeca68f3663dcd60c7c327995907d36eb86be78c581786a",
+  "snapshot_sha256": "940c75035c8cdca3a51b56772279f0c0f8db161819ecb6d89bddeb15493e41a8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "218c97b22881a87f1bae39574d0a4d95f8efe9e32109aa0394d3ad619f0256b0"
+  }
+}

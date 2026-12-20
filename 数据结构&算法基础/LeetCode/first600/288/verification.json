@@ -1,0 +1,62 @@
+{
+  "number": 288,
+  "title": "单词的唯一缩写",
+  "slug": "unique-word-abbreviation",
+  "url": "https://leetcode.cn/problems/unique-word-abbreviation/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "288",
+      "internal_id": "288",
+      "slug": "unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/unique-word-abbreviation/",
+      "file": "solution.py",
+      "source_sha256": "79043d07eaee86086f39b3cc65ab9ce521f18ac13f5f5e1f0bd5a95d6e0711ba",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "288",
+      "internal_id": "288",
+      "slug": "unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/unique-word-abbreviation/",
+      "file": "solution.cpp",
+      "source_sha256": "b792a6ed91145bfe524b7487f229e7fe2567a8f1af7fbab44bdf3ac0cb235646",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7f04377f4411a7701ebe6423ba4b109eccb4b1ec7f8a7c76ad4e44a27f770c04"
+    },
+    {
+      "question_id": "288",
+      "internal_id": "288",
+      "slug": "unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/unique-word-abbreviation/",
+      "file": "Solution.java",
+      "source_sha256": "f07ea166adec1fa76f1701a3f179e329470f115d3a1f0cf37334f6cdd7e3c976",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7f04377f4411a7701ebe6423ba4b109eccb4b1ec7f8a7c76ad4e44a27f770c04"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0288.Unique%20Word%20Abbreviation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

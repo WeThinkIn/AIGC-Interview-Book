@@ -1,0 +1,62 @@
+{
+  "number": 360,
+  "title": "有序转化数组",
+  "slug": "sort-transformed-array",
+  "url": "https://leetcode.cn/problems/sort-transformed-array/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "360",
+      "internal_id": "360",
+      "slug": "sort-transformed-array",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sort-transformed-array/",
+      "file": "solution.py",
+      "source_sha256": "3776148cf91b25d3dd5f78ed432c6d56f738bfbba3aa33db3a408e35290e61df",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 200,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "360",
+      "internal_id": "360",
+      "slug": "sort-transformed-array",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sort-transformed-array/",
+      "file": "solution.cpp",
+      "source_sha256": "b86716f02e7be2ea6cc39c6bed0c7977d210c5bce86e7680ba09747caee02e6d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f0e06cc97163b9f5d1fd053116578a30a58c1887ef65955c44d0589e35492924"
+    },
+    {
+      "question_id": "360",
+      "internal_id": "360",
+      "slug": "sort-transformed-array",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sort-transformed-array/",
+      "file": "Solution.java",
+      "source_sha256": "8c65ff7e2470a7c381e64812c87887e4ca950aadb5b7195a88ccca35d2f407ed",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f0e06cc97163b9f5d1fd053116578a30a58c1887ef65955c44d0589e35492924"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0360.Sort%20Transformed%20Array/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

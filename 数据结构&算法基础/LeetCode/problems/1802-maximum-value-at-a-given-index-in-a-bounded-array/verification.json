@@ -1,0 +1,21 @@
+{
+  "question_id": "1802",
+  "internal_id": "1929",
+  "slug": "maximum-value-at-a-given-index-in-a-bounded-array",
+  "source_url": "https://leetcode.cn/problems/maximum-value-at-a-given-index-in-a-bounded-array/",
+  "language": "python3",
+  "source_sha256": "1a3b8df7bc8e536fe671abfe6079885e67e5ae42dc1cee46f28cfb88f23dbaa6",
+  "snapshot_sha256": "3ca959c8c744fccb239dd7b66c5e21fe1415b74db11bc94d5ee50ec8cda52e96",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c0ee1714774ad3c9023cb58d08b7b9a132487a586afc8dd355b1007c1d30a23f"
+  }
+}

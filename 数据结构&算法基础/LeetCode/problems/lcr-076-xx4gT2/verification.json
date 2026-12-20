@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 076",
+  "internal_id": "1000340",
+  "slug": "xx4gT2",
+  "source_url": "https://leetcode.cn/problems/xx4gT2/",
+  "language": "python3",
+  "source_sha256": "f8c052da196a215e52d37efd590e3f84d53112d589ebb2f017281f4860584fdd",
+  "snapshot_sha256": "9832b2059244b93840e7ab1e53b29ea9da21f87e0aa7d48570f6bf5dac8f7172",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "8b4689f453df15054f03169959be3d757b14ef2258dc00888ada1aba75fce5a2"
+  }
+}

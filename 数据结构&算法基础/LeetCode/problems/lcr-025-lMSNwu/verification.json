@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 025",
+  "internal_id": "1000261",
+  "slug": "lMSNwu",
+  "source_url": "https://leetcode.cn/problems/lMSNwu/",
+  "language": "python3",
+  "source_sha256": "19d33103d505e7a3e46024394266da0b54925544060e1c24e88fc8af9442afc5",
+  "snapshot_sha256": "40821bb259f8c642b472b342599f847be4dde1c8e1be7c408ff8dd77bcb92fbf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "18d9e2482fc42745b538cad9db3662029459e3226dbd5b9ef21944feb143e891"
+  }
+}

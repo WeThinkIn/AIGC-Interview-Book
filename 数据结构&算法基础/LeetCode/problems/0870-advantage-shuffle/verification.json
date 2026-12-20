@@ -1,0 +1,21 @@
+{
+  "question_id": "870",
+  "internal_id": "901",
+  "slug": "advantage-shuffle",
+  "source_url": "https://leetcode.cn/problems/advantage-shuffle/",
+  "language": "python3",
+  "source_sha256": "47555eaa473ec49411a54d03f1083f89d9703d2bfbe0c1b2a59fd43a3a202b16",
+  "snapshot_sha256": "2179cc8badb0ce1713edd3b4bc498effa70ccdb56230e0f7b677fc1521de8357",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "caf996f8b5e26c5b3478182a9af50dc7d82685224d46f01e0bd5d027fbddb96a"
+  }
+}

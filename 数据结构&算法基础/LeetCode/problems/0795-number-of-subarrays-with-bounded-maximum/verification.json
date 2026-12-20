@@ -1,0 +1,21 @@
+{
+  "question_id": "795",
+  "internal_id": "811",
+  "slug": "number-of-subarrays-with-bounded-maximum",
+  "source_url": "https://leetcode.cn/problems/number-of-subarrays-with-bounded-maximum/",
+  "language": "python3",
+  "source_sha256": "5ec0a493d0a77d65aafcab1e8adff658e4f53ba06ab4d809b86a5d09f782511c",
+  "snapshot_sha256": "b4733299be6bca8e902204eb6aab111fdad451cfb7eac390a2eab1b55e43e2fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "26936def93e01777de1feec3a71c4447782eb526494f68282f8f6bfe9b9b0210"
+  }
+}

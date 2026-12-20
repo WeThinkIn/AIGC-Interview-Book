@@ -1,0 +1,21 @@
+{
+  "question_id": "1358",
+  "internal_id": "1460",
+  "slug": "number-of-substrings-containing-all-three-characters",
+  "source_url": "https://leetcode.cn/problems/number-of-substrings-containing-all-three-characters/",
+  "language": "python3",
+  "source_sha256": "b6822a00e96d89795889db2ce02aebe16b228fc10325df8013c9bf6ba4e7cb44",
+  "snapshot_sha256": "bf46ea7a9685bd50ca85a68c9eaa41d7439a6fd842b64460e60190f629974fa5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "99ee41ef89b383c372de262fe97c18956049f8177e2463b3e3668abd36b4ecad"
+  }
+}

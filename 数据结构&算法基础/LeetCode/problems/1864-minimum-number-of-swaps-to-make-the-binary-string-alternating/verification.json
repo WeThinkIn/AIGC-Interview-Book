@@ -1,0 +1,21 @@
+{
+  "question_id": "1864",
+  "internal_id": "1994",
+  "slug": "minimum-number-of-swaps-to-make-the-binary-string-alternating",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-swaps-to-make-the-binary-string-alternating/",
+  "language": "python3",
+  "source_sha256": "0dcda8ccf1c10f346d84d39203b686e1627ad38a084a2c1d12feb039e8986b21",
+  "snapshot_sha256": "c38ee685428287953c724b39796ff5d989af9e31a484b757b7785967e4dc4796",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8a1e422ded288d3f6b417123fd09a25ce2fe638cdafbaff3fc864855157a58a3"
+  }
+}

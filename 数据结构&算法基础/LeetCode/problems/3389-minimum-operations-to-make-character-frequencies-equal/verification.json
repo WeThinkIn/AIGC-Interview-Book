@@ -1,0 +1,21 @@
+{
+  "question_id": "3389",
+  "internal_id": "3638",
+  "slug": "minimum-operations-to-make-character-frequencies-equal",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-character-frequencies-equal/",
+  "language": "python3",
+  "source_sha256": "2d6df5515cce235cf4489f889f55e4bd5dad1abbc21fe98a68d44da8b9fd4349",
+  "snapshot_sha256": "f08838f6c3fabb93140bb4c970041322bdde864bbba7345089157ab8e9c03a70",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 180,
+    "examples_sha256": "3e3def0534fa86d6ccf2c5d5183652cf02d49736ec24cf23a702213fc7d5f0b4"
+  }
+}

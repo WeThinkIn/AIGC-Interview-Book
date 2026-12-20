@@ -1,0 +1,21 @@
+{
+  "question_id": "1103",
+  "internal_id": "1195",
+  "slug": "distribute-candies-to-people",
+  "source_url": "https://leetcode.cn/problems/distribute-candies-to-people/",
+  "language": "python3",
+  "source_sha256": "dbbfc8a0003c7f005c633bac1007c652b7ab2dec816922d3015e9a4b4b63da3c",
+  "snapshot_sha256": "98b2a880814d998fcda807316f8e8662c9d98c4ae28051fb88588b7e46c314cc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "9c46365d930566d7d1469bba3ce65c20150d01cda233dc5ebdaedf72c70932b1"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "376",
+  "internal_id": "376",
+  "slug": "wiggle-subsequence",
+  "source_url": "https://leetcode.cn/problems/wiggle-subsequence/",
+  "language": "python3",
+  "source_sha256": "0bb35f6ccf25001364fb68f11deac13e3598b1049bb6ee201ea1c4eb305bc27f",
+  "snapshot_sha256": "2330f88c83db882248e61fb995beb2b0bcc99a2c814b4e92bf919cbc738c5b86",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046398,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 83.27730000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:30:39.688284+00:00",
+  "submission_url": "https://leetcode.cn/problems/wiggle-subsequence/submissions/764046398/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 32,
+  "totalTestCaseCnt": 32,
+  "timestamp": 1797409840,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "29a6f28c6464201746451faca28f754499c55de47b395f3f28a0a6a3e6904d06"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0bb35f6ccf25001364fb68f11deac13e3598b1049bb6ee201ea1c4eb305bc27f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046398"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/wiggle-subsequence/submissions/764046398/",
+    "testCases": 32,
+    "runtime": 100.0,
+    "memory": 83.27730000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:30:39.688284+00:00"
+  }
+}

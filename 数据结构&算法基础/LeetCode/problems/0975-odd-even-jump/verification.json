@@ -1,0 +1,21 @@
+{
+  "question_id": "975",
+  "internal_id": "1017",
+  "slug": "odd-even-jump",
+  "source_url": "https://leetcode.cn/problems/odd-even-jump/",
+  "language": "python3",
+  "source_sha256": "b18d80a94c6c9bff9ea3ee04591886dd58a766997beb1349b644193a354f268b",
+  "snapshot_sha256": "8a66cc30d89682f52ed15c7f25284e95d1d68a436fc078a4f2cfbd8f90cdd900",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "ac11754e8f94fac22853a4fdd2172c8870a84dcdc0f54b6f3bc8404226b10454"
+  }
+}

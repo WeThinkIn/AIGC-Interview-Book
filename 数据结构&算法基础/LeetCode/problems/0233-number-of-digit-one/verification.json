@@ -1,0 +1,50 @@
+{
+  "question_id": "233",
+  "internal_id": "233",
+  "slug": "number-of-digit-one",
+  "source_url": "https://leetcode.cn/problems/number-of-digit-one/",
+  "language": "python3",
+  "source_sha256": "fa55ab0b1526d531523f6d3a49daeb2e6c65c4424a06616b5f30da237fb29563",
+  "snapshot_sha256": "ba68d67eb4cc6fa316a10b4920e74deea51c2adab8715df643b6c6717b9ecba1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039938,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 56.15830000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:51:38.100422+00:00",
+  "submission_url": "https://leetcode.cn/problems/number-of-digit-one/submissions/764039938/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 38,
+  "totalTestCaseCnt": 38,
+  "timestamp": 1797407497,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "1f5a426d13d227874da251c02d4f8483544476928a46c8c70aed0eabee8fb297"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fa55ab0b1526d531523f6d3a49daeb2e6c65c4424a06616b5f30da237fb29563",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039938"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/number-of-digit-one/submissions/764039938/",
+    "testCases": 38,
+    "runtime": 100.0,
+    "memory": 56.15830000000004,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:51:38.100422+00:00"
+  }
+}

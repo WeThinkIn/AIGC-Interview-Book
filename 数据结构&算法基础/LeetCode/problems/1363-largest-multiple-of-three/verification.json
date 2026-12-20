@@ -1,0 +1,21 @@
+{
+  "question_id": "1363",
+  "internal_id": "1277",
+  "slug": "largest-multiple-of-three",
+  "source_url": "https://leetcode.cn/problems/largest-multiple-of-three/",
+  "language": "python3",
+  "source_sha256": "28362fcccf75434bdcf13230c0dc7972467085defe09ac752c81da2d5dc1d2cf",
+  "snapshot_sha256": "5054d3f4c87e714cb8b61fda3f529b3ad1e735131fc518093cd55e363a306b8c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "62f3bf809e65b9d9e14ef7c2854eba85f1df4301ff1344a3623763d95b5f0a9a"
+  }
+}

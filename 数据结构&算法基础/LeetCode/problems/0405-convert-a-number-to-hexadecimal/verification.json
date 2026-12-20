@@ -1,0 +1,50 @@
+{
+  "question_id": "405",
+  "internal_id": "405",
+  "slug": "convert-a-number-to-hexadecimal",
+  "source_url": "https://leetcode.cn/problems/convert-a-number-to-hexadecimal/",
+  "language": "python3",
+  "source_sha256": "7b65fcb534f6c3709dfdb56d69dc990220b8c1067eaf65e6dae40c9128aa3cab",
+  "snapshot_sha256": "6110509f9481d08df4931ab1089e91dc7511187988a12af71765c057e5bd89e8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048057,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 20.5,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:40:09.275379+00:00",
+  "submission_url": "https://leetcode.cn/problems/convert-a-number-to-hexadecimal/submissions/764048057/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 100,
+  "totalTestCaseCnt": 100,
+  "timestamp": 1797410407,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "3f56b8719a70f67d0da2efbc5ed5ae262ee8913e2cb196b1df4290ef65cc582f"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7b65fcb534f6c3709dfdb56d69dc990220b8c1067eaf65e6dae40c9128aa3cab",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048057"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/convert-a-number-to-hexadecimal/submissions/764048057/",
+    "testCases": 100,
+    "runtime": 100.0,
+    "memory": 20.5,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:40:09.275379+00:00"
+  }
+}

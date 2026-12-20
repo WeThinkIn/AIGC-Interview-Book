@@ -1,0 +1,21 @@
+{
+  "question_id": "2193",
+  "internal_id": "1356",
+  "slug": "minimum-number-of-moves-to-make-palindrome",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-moves-to-make-palindrome/",
+  "language": "python3",
+  "source_sha256": "6ee24b7b30bc2187c8240a59a4662349ef483d4fb86b34bb2b27431472350e55",
+  "snapshot_sha256": "aa5ab0df1d4222308a6feac5b8eadc3a1c48583495c880f0059ee3c83325387c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "00498a9f8a7983e0c82e179a6ee8784b4e23003eb43306f03c8dfa1a47cfd2de"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1711",
+  "internal_id": "1830",
+  "slug": "count-good-meals",
+  "source_url": "https://leetcode.cn/problems/count-good-meals/",
+  "language": "python3",
+  "source_sha256": "0923129e2a690b1764a79560b74f2477ddc175c2081ba328bd6297d4c954b165",
+  "snapshot_sha256": "5914589c0567a7808c8a9880c4d7300e736502c5baacb46508c958cede212561",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7c44898873a79b8f384c5d5411ad02226eb451d0bd9bb69f87937e6ac1c61aa3"
+  }
+}

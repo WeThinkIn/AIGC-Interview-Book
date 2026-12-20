@@ -1,0 +1,21 @@
+{
+  "question_id": "824",
+  "internal_id": "851",
+  "slug": "goat-latin",
+  "source_url": "https://leetcode.cn/problems/goat-latin/",
+  "language": "python3",
+  "source_sha256": "285a4001547c150d90c29ab3d85965c3230aa732268fb0c8932fcd6a4066361c",
+  "snapshot_sha256": "15cea210b7201eba9680327b2c5d8ed0954b82158e4a5abc6f30fc617baf43f0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9cd91414e955440578dd47a62bfc0cdc2ab6fd68211ce35345fc665886f9cc0a"
+  }
+}

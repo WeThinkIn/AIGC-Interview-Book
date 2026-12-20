@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 40",
+  "internal_id": "1000368",
+  "slug": "uOAnQW",
+  "source_url": "https://leetcode.cn/problems/uOAnQW/",
+  "language": "python3",
+  "source_sha256": "a80e440d88635c1ed27d516f77f95e865c3aab77a04d08ac48f259b073dd0ed1",
+  "snapshot_sha256": "01e60819d4a8b7db7d2a8cf6369cefcf3a1ff90115f69d11495fd33e0b2260fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 150,
+    "examples_sha256": "94eed570e188779529917323800db64951855a1d08e95a0752e66ef26933c87c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "965",
+  "internal_id": "1005",
+  "slug": "univalued-binary-tree",
+  "source_url": "https://leetcode.cn/problems/univalued-binary-tree/",
+  "language": "python3",
+  "source_sha256": "6118c4281e5e935a564c5301f0cb06bd3f112c19f78d19f74225ea2b71072b05",
+  "snapshot_sha256": "9546b630daee7c1c309fbda90b9e0683aaf3bf842e47ff5548277590b0424ee8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "7212ab56a421887ed41012743dad9fe1536720e38d934a46a576c4ba6d53c6e6"
+  }
+}

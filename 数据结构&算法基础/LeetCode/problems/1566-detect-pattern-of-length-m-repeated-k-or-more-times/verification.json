@@ -1,0 +1,21 @@
+{
+  "question_id": "1566",
+  "internal_id": "1689",
+  "slug": "detect-pattern-of-length-m-repeated-k-or-more-times",
+  "source_url": "https://leetcode.cn/problems/detect-pattern-of-length-m-repeated-k-or-more-times/",
+  "language": "python3",
+  "source_sha256": "7bb1b987fc215bb319511945331b7d73de668463a9bb92f40cc1ed27819aa961",
+  "snapshot_sha256": "4dec51847883540900ee4da19bd7231882511210c16f1d9ab04a51bbc6c332e3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "23b7295092fda7bc8da26948edde201bbf10b12b4bd26926d356ab7276cb10ee"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1109",
+  "internal_id": "1206",
+  "slug": "corporate-flight-bookings",
+  "source_url": "https://leetcode.cn/problems/corporate-flight-bookings/",
+  "language": "python3",
+  "source_sha256": "a62282d6d5c1b6a1677ac491849c74c713c9b6b595c2b24160d2feb665f2c4df",
+  "snapshot_sha256": "f7257e52449a6b2460ceb09dc7edcfdc527e592ddb1fd898e1e152fb45601e73",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "6de2a79a7654c1d067b4cedc26645e0f314ce074e6c120f57465b329d6af6075"
+  }
+}

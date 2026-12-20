@@ -1,0 +1,21 @@
+{
+  "question_id": "1262",
+  "internal_id": "1388",
+  "slug": "greatest-sum-divisible-by-three",
+  "source_url": "https://leetcode.cn/problems/greatest-sum-divisible-by-three/",
+  "language": "python3",
+  "source_sha256": "a0e0667c2a12ba57ae54afa951a500a3ad4a3095160ee7dabfaca6454184ecfd",
+  "snapshot_sha256": "3de9b1903213e5263b902aca65c5241aea2ca39f011abdc75254c1db67e327f9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "447a1ff26eaeec1828c0be71a37d0a5b8435ae142428d0cf6da62f784d98ee14"
+  }
+}

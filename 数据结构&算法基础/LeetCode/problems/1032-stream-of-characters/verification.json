@@ -1,0 +1,21 @@
+{
+  "question_id": "1032",
+  "internal_id": "1097",
+  "slug": "stream-of-characters",
+  "source_url": "https://leetcode.cn/problems/stream-of-characters/",
+  "language": "python3",
+  "source_sha256": "4eeaf3995dc5a916124727cdd9e3b1b7f30d4657f5ce05494e6fe84aa3a1a858",
+  "snapshot_sha256": "6c37940fa5eff3426503f410f6e3ade03a6867545fca942f7c772e97ba09eb05",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 72,
+    "examples_sha256": "60d287d96ae9aa8ba93b97c0020a126e609039b0be44cdadedcb46d978bf3397"
+  }
+}

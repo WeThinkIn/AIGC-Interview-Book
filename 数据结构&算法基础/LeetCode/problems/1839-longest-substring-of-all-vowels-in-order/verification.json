@@ -1,0 +1,21 @@
+{
+  "question_id": "1839",
+  "internal_id": "1967",
+  "slug": "longest-substring-of-all-vowels-in-order",
+  "source_url": "https://leetcode.cn/problems/longest-substring-of-all-vowels-in-order/",
+  "language": "python3",
+  "source_sha256": "fc4a2e0f37222dca31c729ecc9482e773bfd11cfd2d5e679b3be9ed2a502370f",
+  "snapshot_sha256": "6281cd8a0161147b8a8f4cc08521cc5ac44eeaca279d1389479131663463b26b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "392a1210773a007a9a19c1a66fef663c93ecb453be29c5f0356a850c9f88bda5"
+  }
+}

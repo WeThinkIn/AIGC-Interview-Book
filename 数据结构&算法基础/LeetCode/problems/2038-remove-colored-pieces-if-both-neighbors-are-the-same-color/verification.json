@@ -1,0 +1,21 @@
+{
+  "question_id": "2038",
+  "internal_id": "2149",
+  "slug": "remove-colored-pieces-if-both-neighbors-are-the-same-color",
+  "source_url": "https://leetcode.cn/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color/",
+  "language": "python3",
+  "source_sha256": "d69d5d4983a480bcc1b9ebf186062ba551cecc6baddd597cfe0c8abb13040579",
+  "snapshot_sha256": "fbb0acbdcab7982ba8cfcda74fada8853cbdbe8e4ad32b27ee3c00bfd699da9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d0434886a423acec0530d30186ca0961b806284ddc460a1343add5f92563930b"
+  }
+}

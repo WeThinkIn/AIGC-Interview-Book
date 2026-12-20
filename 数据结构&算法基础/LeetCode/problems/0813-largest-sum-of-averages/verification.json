@@ -1,0 +1,21 @@
+{
+  "question_id": "813",
+  "internal_id": "831",
+  "slug": "largest-sum-of-averages",
+  "source_url": "https://leetcode.cn/problems/largest-sum-of-averages/",
+  "language": "python3",
+  "source_sha256": "e210608a40a0f449b46ab6831c8447fa4b5297fa6b3ec06f55f49470beb62ab6",
+  "snapshot_sha256": "2f2d196364b26ab030c55c0dfdfeb139febcfca3c97c445687de0101a90ee160",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cb87c3f18877cb84bdb1861bb5bf33d87107a1909bebb627f544ac53e9b75df7"
+  }
+}

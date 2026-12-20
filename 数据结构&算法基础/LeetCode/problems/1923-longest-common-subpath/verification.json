@@ -1,0 +1,21 @@
+{
+  "question_id": "1923",
+  "internal_id": "2051",
+  "slug": "longest-common-subpath",
+  "source_url": "https://leetcode.cn/problems/longest-common-subpath/",
+  "language": "python3",
+  "source_sha256": "00d7323a31df402aed01b23800289bed10fe0df6f79dab7b95fcc311dd11f50f",
+  "snapshot_sha256": "1eb500d95159030a377d8ba74539fe28c5ad7c28836fcfd6a88baac94a5c50ed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f1190930796464dd1d679a27001462cce37789c418986072fd922bea14525c19"
+  }
+}

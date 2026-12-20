@@ -1,0 +1,50 @@
+{
+  "question_id": "688",
+  "internal_id": "688",
+  "slug": "knight-probability-in-chessboard",
+  "source_url": "https://leetcode.cn/problems/knight-probability-in-chessboard/",
+  "language": "python3",
+  "source_sha256": "8d45f312b477b4fbc2689cc1dcedb90e117c8b6dc7aa9946647fe817bae2da1a",
+  "snapshot_sha256": "367e61cd49bc11d347971d4caf18be4425ac65b92c9c7c25e015cedeb41e3122",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153317,
+  "runtimePercentile": 99.0741,
+  "memoryPercentile": 59.26000000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:56:50.497316+00:00",
+  "submission_url": "https://leetcode.cn/problems/knight-probability-in-chessboard/submissions/764153317/",
+  "runtimeDisplay": "41 ms",
+  "memoryDisplay": "21.8 MB",
+  "passedTestCaseCnt": 22,
+  "totalTestCaseCnt": 22,
+  "timestamp": 1797494204,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "02bba5208b4e5e27c1b16ea080ba61b835895d2844a588be5bbc1eb732fac765"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8d45f312b477b4fbc2689cc1dcedb90e117c8b6dc7aa9946647fe817bae2da1a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153317"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/knight-probability-in-chessboard/submissions/764153317/",
+    "testCases": 22,
+    "runtime": 99.0741,
+    "memory": 59.26000000000005,
+    "runtimeDisplay": "41 ms",
+    "memoryDisplay": "21.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:56:50.497316+00:00"
+  }
+}

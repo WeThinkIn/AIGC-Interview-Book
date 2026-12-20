@@ -1,0 +1,21 @@
+{
+  "question_id": "849",
+  "internal_id": "879",
+  "slug": "maximize-distance-to-closest-person",
+  "source_url": "https://leetcode.cn/problems/maximize-distance-to-closest-person/",
+  "language": "python3",
+  "source_sha256": "995cdeb9d847f56519da138bffdd71999446ffb552c211c0cd6286521063b588",
+  "snapshot_sha256": "9f38825a4420429e709297e7b99a60c986713b383438dd9f879636efdcc7255a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e74a33896ed173dab244a4b08b866677c7f8588c2e1cebefe5a894816b0e0cd2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1605",
+  "internal_id": "1711",
+  "slug": "find-valid-matrix-given-row-and-column-sums",
+  "source_url": "https://leetcode.cn/problems/find-valid-matrix-given-row-and-column-sums/",
+  "language": "python3",
+  "source_sha256": "319c2ffd59519557496b41b592cfd73d78b38963300b94486369ab090af9730a",
+  "snapshot_sha256": "339a511dfbf39f23e2347949acc24e3c2540628e46c99a6415536cb1d5edf259",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "3ef611fef8cd293ded942756dd527ac61ed410cd907deda2b451e6dd31a272cb"
+  }
+}

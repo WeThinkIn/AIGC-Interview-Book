@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 60",
+  "internal_id": "1000442",
+  "slug": "WInSav",
+  "source_url": "https://leetcode.cn/problems/WInSav/",
+  "language": "python3",
+  "source_sha256": "c90fa1adcf278790ec2a85b1edaa14cff8ec95fc18045fe6f16fff7dd20ff641",
+  "snapshot_sha256": "772058dcd6c6455c5eea85f1ff23cc3c6df2a3b99a22f2a95d5e699b972fd8f5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 120,
+    "examples_sha256": "fc4fc79b28716d9af7e9c8782ca53e71790acbb15865c523bf420d75e67f8727"
+  }
+}

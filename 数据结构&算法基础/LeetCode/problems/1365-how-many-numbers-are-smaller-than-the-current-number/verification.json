@@ -1,0 +1,21 @@
+{
+  "question_id": "1365",
+  "internal_id": "1482",
+  "slug": "how-many-numbers-are-smaller-than-the-current-number",
+  "source_url": "https://leetcode.cn/problems/how-many-numbers-are-smaller-than-the-current-number/",
+  "language": "python3",
+  "source_sha256": "00e14f304e4ad13b475570b7f5c7e93c0b577e0695d0e954cd123309e54b26c7",
+  "snapshot_sha256": "7be842162435b91d3519564f68488fe39c75632a8b36e4318d74562b354311cd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "7f482e649dcf9789d40bc2fc6c4a1876bd4fb02fc8be1749621f03a051ef9cbd"
+  }
+}

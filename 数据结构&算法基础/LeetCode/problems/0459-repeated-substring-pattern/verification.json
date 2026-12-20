@@ -1,0 +1,50 @@
+{
+  "question_id": "459",
+  "internal_id": "459",
+  "slug": "repeated-substring-pattern",
+  "source_url": "https://leetcode.cn/problems/repeated-substring-pattern/",
+  "language": "python3",
+  "source_sha256": "fe0f79dee1616b16901ab28f819894777be4c12edfeb45aa7dd480645f93a752",
+  "snapshot_sha256": "95ace00d989140d31f8ce19923fb54fb90495e27eaf369927e3112e3c425683b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050591,
+  "runtimePercentile": 72.9511,
+  "memoryPercentile": 87.1620000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:54:42.442019+00:00",
+  "submission_url": "https://leetcode.cn/problems/repeated-substring-pattern/submissions/764050591/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 134,
+  "totalTestCaseCnt": 134,
+  "timestamp": 1797411280,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "8f40230a6ed2ac20129bf9910a9c25aa976091eb514c4d6666248c9486bda2c2"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fe0f79dee1616b16901ab28f819894777be4c12edfeb45aa7dd480645f93a752",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050591"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/repeated-substring-pattern/submissions/764050591/",
+    "testCases": 134,
+    "runtime": 72.9511,
+    "memory": 87.1620000000001,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:54:42.442019+00:00"
+  }
+}

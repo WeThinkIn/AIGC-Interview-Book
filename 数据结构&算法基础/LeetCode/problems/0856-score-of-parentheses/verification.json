@@ -1,0 +1,21 @@
+{
+  "question_id": "856",
+  "internal_id": "886",
+  "slug": "score-of-parentheses",
+  "source_url": "https://leetcode.cn/problems/score-of-parentheses/",
+  "language": "python3",
+  "source_sha256": "1092077e1c775558bf90764745c3ddeb6d187ed029983e5a5556a06651c881d9",
+  "snapshot_sha256": "fb7d450923fa874f31448337e1a8c8a830bbdc7e0a24a8dc8c0e1e2a4812850e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0106acaa8b28201960968ac7dc248f708038832fcf21d8cdf37fa06b32bd875e"
+  }
+}

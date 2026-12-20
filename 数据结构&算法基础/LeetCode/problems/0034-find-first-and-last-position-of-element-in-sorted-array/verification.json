@@ -1,0 +1,49 @@
+{
+  "question_id": "34",
+  "internal_id": "34",
+  "slug": "find-first-and-last-position-of-element-in-sorted-array",
+  "source_url": "https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/",
+  "language": "python3",
+  "source_sha256": "c75d081be1bef168f7b52f3a8521926c355847b9309ca8d061e004c1e4e2e0d5",
+  "snapshot_sha256": "a94b68f35d59a1125caa85434dae68279ca2de204aea4c7d6c8d06145d3d1d80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029686,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 38.895799999999966,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:48:40.022564+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/764029686/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 88,
+  "totalTestCaseCnt": 88,
+  "timestamp": 1797403718,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c75d081be1bef168f7b52f3a8521926c355847b9309ca8d061e004c1e4e2e0d5",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029686"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/764029686/",
+    "testCases": 88,
+    "runtime": 100.0,
+    "memory": 38.895799999999966,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:48:40.022564+00:00"
+  }
+}

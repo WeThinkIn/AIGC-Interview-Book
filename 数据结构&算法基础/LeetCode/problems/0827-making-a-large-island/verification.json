@@ -1,0 +1,21 @@
+{
+  "question_id": "827",
+  "internal_id": "854",
+  "slug": "making-a-large-island",
+  "source_url": "https://leetcode.cn/problems/making-a-large-island/",
+  "language": "python3",
+  "source_sha256": "c402d04bc443e8ca3e98aafc97181ada9021ad52ac2ae2ba0aa5cf827f34ce00",
+  "snapshot_sha256": "bc96b7129b8673ca60796f6ee00ff6f4a8e71194a54d03f22fecebd7cff7c1a9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "36486849d378efdefd0fe7390dc3d3af075a8c4b32c97fbee9e3726fe1c56fea"
+  }
+}

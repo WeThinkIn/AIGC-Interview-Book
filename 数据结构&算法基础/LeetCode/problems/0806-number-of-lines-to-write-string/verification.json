@@ -1,0 +1,21 @@
+{
+  "question_id": "806",
+  "internal_id": "824",
+  "slug": "number-of-lines-to-write-string",
+  "source_url": "https://leetcode.cn/problems/number-of-lines-to-write-string/",
+  "language": "python3",
+  "source_sha256": "bd89a0bddd4c5709fd8c40d781a96dc5e43e89d2b633cc2a812c7a3d1e63b631",
+  "snapshot_sha256": "2b3c11c9848924b77209a2202cf662151dd45275a3608ac8e0b8d4d2b4ef7f95",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8aa3440f8afbf4a1d425ddd17bfd0f4f0a9211cdaa50423c49bdee9d5c953f5c"
+  }
+}

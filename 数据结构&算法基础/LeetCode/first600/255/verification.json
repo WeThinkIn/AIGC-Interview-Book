@@ -1,0 +1,62 @@
+{
+  "number": 255,
+  "title": "验证二叉搜索树的前序遍历序列",
+  "slug": "verify-preorder-sequence-in-binary-search-tree",
+  "url": "https://leetcode.cn/problems/verify-preorder-sequence-in-binary-search-tree/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "255",
+      "internal_id": "255",
+      "slug": "verify-preorder-sequence-in-binary-search-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/verify-preorder-sequence-in-binary-search-tree/",
+      "file": "solution.py",
+      "source_sha256": "32f7c2ac8162bb4727bbe29185a34f551e09d6375d6f33ccf743809d62cd2cd0",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5040,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "255",
+      "internal_id": "255",
+      "slug": "verify-preorder-sequence-in-binary-search-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/verify-preorder-sequence-in-binary-search-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "e38cdb3d0967472991901ca1f3e533a03ddfe0e31b2046bfffc4136ee3ae055f",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "a54f87ab84f79e5a065cd97807bf5a799effe5275bf4557eab6b1e2bc82d3a01"
+    },
+    {
+      "question_id": "255",
+      "internal_id": "255",
+      "slug": "verify-preorder-sequence-in-binary-search-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/verify-preorder-sequence-in-binary-search-tree/",
+      "file": "Solution.java",
+      "source_sha256": "1ee92cc9322b7f0ca9d19286500f28156fc29e745a97d4d2d6b8d05ba5c6123c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "a54f87ab84f79e5a065cd97807bf5a799effe5275bf4557eab6b1e2bc82d3a01"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0255.Verify%20Preorder%20Sequence%20in%20Binary%20Search%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

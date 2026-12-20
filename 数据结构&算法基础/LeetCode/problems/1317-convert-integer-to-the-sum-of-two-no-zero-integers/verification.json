@@ -1,0 +1,21 @@
+{
+  "question_id": "1317",
+  "internal_id": "1440",
+  "slug": "convert-integer-to-the-sum-of-two-no-zero-integers",
+  "source_url": "https://leetcode.cn/problems/convert-integer-to-the-sum-of-two-no-zero-integers/",
+  "language": "python3",
+  "source_sha256": "940ec428541121b3a6e11a76adb6b7aa924696583b67cd24ab694ffae439f614",
+  "snapshot_sha256": "2a697631fcf79dfdd092debb88c40329d3616160b486a69fbe72719dc2ea15e5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 9999,
+    "examples_sha256": "ade896ce1fbb493a97d46d28d5b82dca599c51afcc210385c322526e3861ea3c"
+  }
+}

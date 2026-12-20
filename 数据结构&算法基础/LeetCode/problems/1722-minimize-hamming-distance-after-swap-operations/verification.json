@@ -1,0 +1,21 @@
+{
+  "question_id": "1722",
+  "internal_id": "1840",
+  "slug": "minimize-hamming-distance-after-swap-operations",
+  "source_url": "https://leetcode.cn/problems/minimize-hamming-distance-after-swap-operations/",
+  "language": "python3",
+  "source_sha256": "df5c5d168ea5d60d1781f34d9b1e52de33789df7dd1c87e5ec0c2b36b5dc07be",
+  "snapshot_sha256": "34f72c9f4333f0f63d25f095d58cfb1b48d9635bcc6bf52db047fd76fbdca1a4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e3a354a8e63f9ef6550b33d8e0f15b7720f1cff7caa10b92ce66a6e17fa315b8"
+  }
+}

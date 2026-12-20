@@ -1,0 +1,21 @@
+{
+  "question_id": "1497",
+  "internal_id": "1620",
+  "slug": "check-if-array-pairs-are-divisible-by-k",
+  "source_url": "https://leetcode.cn/problems/check-if-array-pairs-are-divisible-by-k/",
+  "language": "python3",
+  "source_sha256": "3b7f868fb9c5a96a841423c5e0f86aa09acfbb47b164ace303d8a9b837e76580",
+  "snapshot_sha256": "18711b765c4c1df4dcc5c3ce70637f226e45ab725af618d123537665f1cf2a23",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "347d887526c18e97c89d07617fb6e9a85097a7dd3392a08353567842e6d5ac8d"
+  }
+}

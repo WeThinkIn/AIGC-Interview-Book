@@ -1,0 +1,21 @@
+{
+  "question_id": "1240",
+  "internal_id": "1361",
+  "slug": "tiling-a-rectangle-with-the-fewest-squares",
+  "source_url": "https://leetcode.cn/problems/tiling-a-rectangle-with-the-fewest-squares/",
+  "language": "python3",
+  "source_sha256": "9d4393aefeb2d7c29e8434c8cf63e7f58e02be4dd9ec466892cf5ea3a5b13ee8",
+  "snapshot_sha256": "aab2a424d07f8fb223f1e35a59ef8f85402cb2f960ddb3fb8995d24c33d222d2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 88,
+    "examples_sha256": "9ca507b7a32df3dbd34c566dd79c76ca32ba3d481193b6f55c55c0e7d5d0e062"
+  }
+}

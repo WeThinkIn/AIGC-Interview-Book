@@ -1,0 +1,21 @@
+{
+  "question_id": "2400",
+  "internal_id": "2477",
+  "slug": "number-of-ways-to-reach-a-position-after-exactly-k-steps",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/",
+  "language": "python3",
+  "source_sha256": "a874ab66331d0a1aa57547e43acb8600621fb6c354ed5b6c41a5929d89d87926",
+  "snapshot_sha256": "b76b530c8ede3dbad0d1492d3673eb1d56f3f90fca262965b74f2312e04a7f3f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c0c9f5b1ed55eb31f5a18968fb0cd91ef1578130e1054f08dc1a0b2418605c57"
+  }
+}

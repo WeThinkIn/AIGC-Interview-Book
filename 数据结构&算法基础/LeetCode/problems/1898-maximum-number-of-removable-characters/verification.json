@@ -1,0 +1,21 @@
+{
+  "question_id": "1898",
+  "internal_id": "2027",
+  "slug": "maximum-number-of-removable-characters",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-removable-characters/",
+  "language": "python3",
+  "source_sha256": "14cb201c8e31adab547e2c1692b121776e93fac935885593936466299389dbab",
+  "snapshot_sha256": "987594a6e4ca9a7ae538159216b59fe13890ea7a49a7d679f7725a3cf02014b3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "937818c4aea2d39004cc9cc83aacd02e411f8c70ce3df82421c3743deb3ed7ee"
+  }
+}

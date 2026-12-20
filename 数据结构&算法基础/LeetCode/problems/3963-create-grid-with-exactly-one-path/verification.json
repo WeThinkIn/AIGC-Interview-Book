@@ -1,0 +1,21 @@
+{
+  "question_id": "3963",
+  "internal_id": "4342",
+  "slug": "create-grid-with-exactly-one-path",
+  "source_url": "https://leetcode.cn/problems/create-grid-with-exactly-one-path/",
+  "language": "python3",
+  "source_sha256": "df99bc0a8853b3458e47c33fe4339b2555f649c072a65d1ec0419ab31d84d73c",
+  "snapshot_sha256": "ed692b13f43906acb5743a1e7915e304ef2ef5a28119f3df7fb581985dbfe88b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "69db7a39a856836ab72ebc91b24fd33c1ae201885e404fe65fa8cd544709beed"
+  }
+}

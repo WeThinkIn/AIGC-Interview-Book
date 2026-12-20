@@ -1,0 +1,50 @@
+{
+  "question_id": "583",
+  "internal_id": "583",
+  "slug": "delete-operation-for-two-strings",
+  "source_url": "https://leetcode.cn/problems/delete-operation-for-two-strings/",
+  "language": "python3",
+  "source_sha256": "836726fbb8ced4b1ecc09a265e7301dcb3755b77849af5f13ba2478123600015",
+  "snapshot_sha256": "36b837272cc30f202648ba285556272e45b78fd02fd56383dded9ae8034ea712",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148573,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 91.4718000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:29:19.117282+00:00",
+  "submission_url": "https://leetcode.cn/problems/delete-operation-for-two-strings/submissions/764148573/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 1306,
+  "totalTestCaseCnt": 1306,
+  "timestamp": 1797492555,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "6de68206647d9bff409a3fb26663bf50965f4061e5d7386b87aa209445addc35"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "836726fbb8ced4b1ecc09a265e7301dcb3755b77849af5f13ba2478123600015",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148573"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/delete-operation-for-two-strings/submissions/764148573/",
+    "testCases": 1306,
+    "runtime": 100.0,
+    "memory": 91.4718000000001,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:29:19.117282+00:00"
+  }
+}

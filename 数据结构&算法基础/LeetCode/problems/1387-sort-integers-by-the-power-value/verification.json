@@ -1,0 +1,21 @@
+{
+  "question_id": "1387",
+  "internal_id": "1488",
+  "slug": "sort-integers-by-the-power-value",
+  "source_url": "https://leetcode.cn/problems/sort-integers-by-the-power-value/",
+  "language": "python3",
+  "source_sha256": "9e66a7d44e377952002c4374d22cbd0ccc229d1cfb45bd1b2d78b9b922ce8b21",
+  "snapshot_sha256": "b382a92d9d99c66c7f168314b77fb758725318b9a6ad42de257aa476beea19ce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "dae12a20565418dc74077651c4f73b0c26eb5dbb5dcffe781562859ad8417ada"
+  }
+}

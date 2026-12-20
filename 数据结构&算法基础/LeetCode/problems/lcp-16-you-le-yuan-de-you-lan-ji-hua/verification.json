@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 16",
+  "internal_id": "1000085",
+  "slug": "you-le-yuan-de-you-lan-ji-hua",
+  "source_url": "https://leetcode.cn/problems/you-le-yuan-de-you-lan-ji-hua/",
+  "language": "python3",
+  "source_sha256": "265cc40c13840e6d2a1173731afc5d51acd104579e28c487a52e1142bfaeaf09",
+  "snapshot_sha256": "4f65218974d179519e8ac4aacf15bcd6115dbcf1a8f364d929d657c630f5f810",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 1263,
+    "examples_sha256": "1fb737fcc38e59992b8a388d05723b94d391a6f2e34b3068ea5afcba501cdd8d"
+  }
+}

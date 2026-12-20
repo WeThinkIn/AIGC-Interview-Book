@@ -1,0 +1,21 @@
+{
+  "question_id": "2071",
+  "internal_id": "2180",
+  "slug": "maximum-number-of-tasks-you-can-assign",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-tasks-you-can-assign/",
+  "language": "python3",
+  "source_sha256": "d2c4bc2ff47e60dbaaa3bd877258d4e18fd905c3a4d3d4cd509a47432321d3a5",
+  "snapshot_sha256": "d5ae068a8b1625460e0575b5b44ed23ddacb3ab0eec52b4a5395454b26c567e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3b58bf4f416856e0b1eadc69c89dda890966a02588c16ad79e29c1447510a5c5"
+  }
+}

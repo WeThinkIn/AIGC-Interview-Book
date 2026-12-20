@@ -1,0 +1,11 @@
+{
+  "number": 174,
+  "title": "地下城游戏",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "e086a889750ccb72eb4c81cde29e242faf44b4b29c9e79954cd2198456ff75a1",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

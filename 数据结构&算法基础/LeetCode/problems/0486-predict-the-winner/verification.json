@@ -1,0 +1,50 @@
+{
+  "question_id": "486",
+  "internal_id": "486",
+  "slug": "predict-the-winner",
+  "source_url": "https://leetcode.cn/problems/predict-the-winner/",
+  "language": "python3",
+  "source_sha256": "32f4a6ec7b0bf7c27d0ebd0304c7fa42dc2d7cbe86bb1758fb89cfa668bac349",
+  "snapshot_sha256": "b58808d4d108c42aec37433efc3fcd17e8f5c41adf87ed6a161490be1f3f5038",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051995,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 89.9658,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:02:49.737881+00:00",
+  "submission_url": "https://leetcode.cn/problems/predict-the-winner/submissions/764051995/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 67,
+  "totalTestCaseCnt": 67,
+  "timestamp": 1797411767,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "530ce6596c776e9bd962314b5960b1d5d68b61237f2fc7709fa96143879c9c40"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "32f4a6ec7b0bf7c27d0ebd0304c7fa42dc2d7cbe86bb1758fb89cfa668bac349",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051995"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/predict-the-winner/submissions/764051995/",
+    "testCases": 67,
+    "runtime": 100.0,
+    "memory": 89.9658,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:02:49.737881+00:00"
+  }
+}

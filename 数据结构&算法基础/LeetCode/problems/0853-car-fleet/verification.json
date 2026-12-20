@@ -1,0 +1,21 @@
+{
+  "question_id": "853",
+  "internal_id": "883",
+  "slug": "car-fleet",
+  "source_url": "https://leetcode.cn/problems/car-fleet/",
+  "language": "python3",
+  "source_sha256": "0a8624b429c03f72c444bb2a6be31183351e7385f260efc68df52b0a0c734175",
+  "snapshot_sha256": "df3c3484e3fcf82179cd491781d4aca222719f3dd44577515fe281a7483d2cb5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d0829cea12224ffae3e6c9515401055626a9fb977ed97ba78b485d620973bed9"
+  }
+}

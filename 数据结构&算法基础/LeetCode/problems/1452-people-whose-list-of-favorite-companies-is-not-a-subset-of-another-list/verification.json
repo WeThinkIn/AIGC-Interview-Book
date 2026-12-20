@@ -1,0 +1,21 @@
+{
+  "question_id": "1452",
+  "internal_id": "1562",
+  "slug": "people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list",
+  "source_url": "https://leetcode.cn/problems/people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/",
+  "language": "python3",
+  "source_sha256": "786604426585f5bfd197ffeff3a4998f3919b026e806d804a7d85fc2b7ba65a5",
+  "snapshot_sha256": "d886cd26673ef4a141a75a5c798e86a0deae1b59a155d612c5ab8db63a5f6f26",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "08148dded9043f7a5a917ea8f73b9528f1909ca8bab9789b9275a598749ce497"
+  }
+}

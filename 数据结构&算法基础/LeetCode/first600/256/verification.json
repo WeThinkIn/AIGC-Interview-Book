@@ -1,0 +1,62 @@
+{
+  "number": 256,
+  "title": "粉刷房子",
+  "slug": "paint-house",
+  "url": "https://leetcode.cn/problems/paint-house/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "256",
+      "internal_id": "256",
+      "slug": "paint-house",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house/",
+      "file": "solution.py",
+      "source_sha256": "36c770c5d72aad41a4363bb2f0336cfb3df5ad9d850367387db50779b126ca14",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 60,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "256",
+      "internal_id": "256",
+      "slug": "paint-house",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house/",
+      "file": "solution.cpp",
+      "source_sha256": "144bf07054709e03257a0af4797ffa71b3decb789ea2eb37a748a1967aebd00d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7f5da4478f1e1cede96dec4b6923b750cc544357da4ee549f12def2b848e97f8"
+    },
+    {
+      "question_id": "256",
+      "internal_id": "256",
+      "slug": "paint-house",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house/",
+      "file": "Solution.java",
+      "source_sha256": "af9ae27cf4f087e226ae85ecbeefb0ac8e1be990aade1e50b6b7c5faef767205",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7f5da4478f1e1cede96dec4b6923b750cc544357da4ee549f12def2b848e97f8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0256.Paint%20House/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

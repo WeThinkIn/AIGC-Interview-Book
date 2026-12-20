@@ -1,0 +1,21 @@
+{
+  "question_id": "1221",
+  "internal_id": "1341",
+  "slug": "split-a-string-in-balanced-strings",
+  "source_url": "https://leetcode.cn/problems/split-a-string-in-balanced-strings/",
+  "language": "python3",
+  "source_sha256": "4354d5cc82a3e60e1ded307d37e14150c1a652f57c6643bd6290633303c41119",
+  "snapshot_sha256": "fd97d7c03acd60beac185f685afe0b4d38f540a7b91b36fac73cec9fd19a8a5c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "7bb06a474b7d6041a3665394adfe61062e6f800cb5ee8627ac45baea89bc17d4"
+  }
+}

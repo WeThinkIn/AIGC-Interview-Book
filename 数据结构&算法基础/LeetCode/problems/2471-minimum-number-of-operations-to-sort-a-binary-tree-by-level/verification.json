@@ -1,0 +1,21 @@
+{
+  "question_id": "2471",
+  "internal_id": "2558",
+  "slug": "minimum-number-of-operations-to-sort-a-binary-tree-by-level",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level/",
+  "language": "python3",
+  "source_sha256": "38a1ff90ed59d1fc2823048bb173de7a0c908a843fc2aa54a5e75bed8930415f",
+  "snapshot_sha256": "f17364b71ffbe27683bc28796a817cd3c43094cdd6408caac5a2f2423c4b7ea4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "388faa1667ff0ecc1046fdaa85145daba788d39d99356ddb1781c1b2c2e8eb95"
+  }
+}

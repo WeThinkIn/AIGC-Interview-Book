@@ -1,0 +1,21 @@
+{
+  "question_id": "2000",
+  "internal_id": "2128",
+  "slug": "reverse-prefix-of-word",
+  "source_url": "https://leetcode.cn/problems/reverse-prefix-of-word/",
+  "language": "python3",
+  "source_sha256": "93a29b738e7a7cc34ee96a91e0173ef1586eac66d25dda996115c67d259f5b56",
+  "snapshot_sha256": "8b9b492e385d2ef9ab7377e441646185fd8f18a1cceee6185a8c5a5e7f904153",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "3f59a51956ca671a661f9a09632992b6c7d8f54f4275e073e5abdb5d9e69472a"
+  }
+}

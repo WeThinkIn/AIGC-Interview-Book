@@ -1,0 +1,50 @@
+{
+  "question_id": "214",
+  "internal_id": "214",
+  "slug": "shortest-palindrome",
+  "source_url": "https://leetcode.cn/problems/shortest-palindrome/",
+  "language": "python3",
+  "source_sha256": "b4b8cd316037592ec2cc57bd8b64c4b9fd1f08cb75b5497bf3de026ae7b2dc3b",
+  "snapshot_sha256": "82bccdd66b9b23fce3eb837ae569e92eb94ed187304a12b1b91b5e7433625229",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764042338,
+  "runtimePercentile": 86.78420000000001,
+  "memoryPercentile": 24.671099999999907,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:06:21.485490+00:00",
+  "submission_url": "https://leetcode.cn/problems/shortest-palindrome/submissions/764042338/",
+  "runtimeDisplay": "40 ms",
+  "memoryDisplay": "23.2 MB",
+  "passedTestCaseCnt": 128,
+  "totalTestCaseCnt": 128,
+  "timestamp": 1797408382,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 101,
+    "examples_sha256": "594b091b2dc3c2bb00b0b7fd86ba5741c5e0f157e34881cf188ede63e36e260d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b4b8cd316037592ec2cc57bd8b64c4b9fd1f08cb75b5497bf3de026ae7b2dc3b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764042338"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/shortest-palindrome/submissions/764042338/",
+    "testCases": 128,
+    "runtime": 86.78420000000001,
+    "memory": 24.671099999999907,
+    "runtimeDisplay": "40 ms",
+    "memoryDisplay": "23.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:06:21.485490+00:00"
+  }
+}

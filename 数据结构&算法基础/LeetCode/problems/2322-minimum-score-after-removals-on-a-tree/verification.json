@@ -1,0 +1,21 @@
+{
+  "question_id": "2322",
+  "internal_id": "2400",
+  "slug": "minimum-score-after-removals-on-a-tree",
+  "source_url": "https://leetcode.cn/problems/minimum-score-after-removals-on-a-tree/",
+  "language": "python3",
+  "source_sha256": "18520e57c7afe389693d91dff55ffbbbf09b9fb10bdaa4fa607fb25124915a11",
+  "snapshot_sha256": "5ae83e0be0bb75215ebb6bf4fd2e086710720b18654195fa3790c3bc4227f2ce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6f3c4849073b02e19e06c66ad57b71d72c7d5256c1e34addc6d13f5c32e57857"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 067",
+  "internal_id": "1000331",
+  "slug": "ms70jA",
+  "source_url": "https://leetcode.cn/problems/ms70jA/",
+  "language": "python3",
+  "source_sha256": "592459a3f35b6652a2d534a86f2e673107daa16d1ebcdfbdc3de0657b921e61f",
+  "snapshot_sha256": "a00f6af7449c4ef4b3efc1856e2f6dfbaf97dd1a8b672d56757684a67a9dd238",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 90,
+    "examples_sha256": "aaa9cde51a8f12a5981f1dc9bdc7d9264c40a695634eaf03dc2e7e8ff5e81874"
+  }
+}

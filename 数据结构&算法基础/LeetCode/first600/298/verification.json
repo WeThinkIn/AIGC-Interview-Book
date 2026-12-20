@@ -1,0 +1,62 @@
+{
+  "number": 298,
+  "title": "二叉树最长连续序列",
+  "slug": "binary-tree-longest-consecutive-sequence",
+  "url": "https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "298",
+      "internal_id": "298",
+      "slug": "binary-tree-longest-consecutive-sequence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence/",
+      "file": "solution.py",
+      "source_sha256": "758af023912ba40069a04d74519e2d055d28b29ae3b50a5eef15bc0d2f0efac1",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 150,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "298",
+      "internal_id": "298",
+      "slug": "binary-tree-longest-consecutive-sequence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence/",
+      "file": "solution.cpp",
+      "source_sha256": "879f5642fe9213ce49620d67d88d8dded79d71f6afad661631a470d065e00d07",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6765b6e281e3372c5f41b38d5353d1e55d8e04d4ef6474a21fd4dc5f40fa5903"
+    },
+    {
+      "question_id": "298",
+      "internal_id": "298",
+      "slug": "binary-tree-longest-consecutive-sequence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence/",
+      "file": "Solution.java",
+      "source_sha256": "999f590685c8db99b27dde55a4a6394725713017c853300396af0c70fb3c3797",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6765b6e281e3372c5f41b38d5353d1e55d8e04d4ef6474a21fd4dc5f40fa5903"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0298.Binary%20Tree%20Longest%20Consecutive%20Sequence/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

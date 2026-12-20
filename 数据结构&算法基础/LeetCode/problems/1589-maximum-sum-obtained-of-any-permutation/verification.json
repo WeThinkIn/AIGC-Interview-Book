@@ -1,0 +1,21 @@
+{
+  "question_id": "1589",
+  "internal_id": "1695",
+  "slug": "maximum-sum-obtained-of-any-permutation",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-obtained-of-any-permutation/",
+  "language": "python3",
+  "source_sha256": "43c6ba9cd84b77490659cb6dfff4cee88bde737732e15b7b78885c2f95110727",
+  "snapshot_sha256": "518019a63010770ff9df2ffa65b9e899f72234a6373ed34a640af7720710804a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "67a7a12698c9ca139d0248a19dafcd12fae36d3c35fff9e010efecd3c24ecba0"
+  }
+}

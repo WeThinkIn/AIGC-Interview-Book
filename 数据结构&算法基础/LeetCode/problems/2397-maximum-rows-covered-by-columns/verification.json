@@ -1,0 +1,21 @@
+{
+  "question_id": "2397",
+  "internal_id": "2482",
+  "slug": "maximum-rows-covered-by-columns",
+  "source_url": "https://leetcode.cn/problems/maximum-rows-covered-by-columns/",
+  "language": "python3",
+  "source_sha256": "69aa48a55fb359c83007cedf5fb8100a6ce6730e975492ff645edbf7ec898028",
+  "snapshot_sha256": "586b6e3a2ff346f97a703274c7877e9fbc07268423a967313a94b4853d0f0045",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3fa443d6ec8f6073e8e05c7909ccb5d7090c25df707bf3aeffaf0c884e8ea75f"
+  }
+}

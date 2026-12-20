@@ -1,0 +1,21 @@
+{
+  "question_id": "997",
+  "internal_id": "1039",
+  "slug": "find-the-town-judge",
+  "source_url": "https://leetcode.cn/problems/find-the-town-judge/",
+  "language": "python3",
+  "source_sha256": "35cb87cb935a14f591b10481857d5fa020662dff730ad7bb20ef7bf920d04380",
+  "snapshot_sha256": "ee7a026ea92c151564134b56905a9db4aa93e12e7e8c21613e4ed1366662ee8c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "9574c5b9b6178963ba6189f02343eec26cb912d0ef42c87bbe2439b6bc8a1afb"
+  }
+}

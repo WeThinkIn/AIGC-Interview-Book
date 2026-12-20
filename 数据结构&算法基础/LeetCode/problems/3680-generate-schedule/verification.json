@@ -1,0 +1,21 @@
+{
+  "question_id": "3680",
+  "internal_id": "3991",
+  "slug": "generate-schedule",
+  "source_url": "https://leetcode.cn/problems/generate-schedule/",
+  "language": "python3",
+  "source_sha256": "54297f99c78b041a9eabf0dc5d094b089f7dc3aea36ff98bd077d6da06eeb950",
+  "snapshot_sha256": "ebc0bb6e7c21e1116e9869c03479c4162b9c65fdd1c6fc154603ca9e9f9ac9e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 49,
+    "examples_sha256": "b84f6ace416208fca3e5cb2f46d1db68255b4531057fbd0e2e151d6e67a437a7"
+  }
+}

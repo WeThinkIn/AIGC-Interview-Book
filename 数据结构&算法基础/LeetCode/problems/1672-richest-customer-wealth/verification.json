@@ -1,0 +1,21 @@
+{
+  "question_id": "1672",
+  "internal_id": "1791",
+  "slug": "richest-customer-wealth",
+  "source_url": "https://leetcode.cn/problems/richest-customer-wealth/",
+  "language": "python3",
+  "source_sha256": "5a4f66756219633847f850dc47bdabdf131c0941d6c88d136e3c6278e06a29ee",
+  "snapshot_sha256": "dcbcdc62acbd0cd5dec449d04343cc044fe2ba00bb2e09b697ebcd1c7629aed8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "24dfa8058ed4beb20a3cde8408cc8adad4eca3448f53b428c50cb172754de26b"
+  }
+}

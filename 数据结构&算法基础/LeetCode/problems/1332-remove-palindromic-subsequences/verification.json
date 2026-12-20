@@ -1,0 +1,21 @@
+{
+  "question_id": "1332",
+  "internal_id": "1454",
+  "slug": "remove-palindromic-subsequences",
+  "source_url": "https://leetcode.cn/problems/remove-palindromic-subsequences/",
+  "language": "python3",
+  "source_sha256": "de448fd2f43bda2cc3e379c49fbf5164dfcd25e884a907917a3206ffafd3e1cf",
+  "snapshot_sha256": "e7bd31c9fd3305b7105892e2f856881dfdca2ac6e686f1c948519076f7e9553f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "9fb2130728993545907fca9358af74090f52ac139b62bf19fa22dd0d0d17ea1f"
+  }
+}

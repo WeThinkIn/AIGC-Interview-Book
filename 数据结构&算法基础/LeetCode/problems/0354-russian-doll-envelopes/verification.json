@@ -1,0 +1,50 @@
+{
+  "question_id": "354",
+  "internal_id": "354",
+  "slug": "russian-doll-envelopes",
+  "source_url": "https://leetcode.cn/problems/russian-doll-envelopes/",
+  "language": "python3",
+  "source_sha256": "c4cd490cd2ffef73e011bcd93e75350008e93a067e027c4d12de9bc0e174264e",
+  "snapshot_sha256": "a5cc7181aab3326a44478695b864a8779d183a8c0e9bd3a96dc750c489498299",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045690,
+  "runtimePercentile": 87.36989999999996,
+  "memoryPercentile": 33.430599999999785,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:26:28.815318+00:00",
+  "submission_url": "https://leetcode.cn/problems/russian-doll-envelopes/submissions/764045690/",
+  "runtimeDisplay": "122 ms",
+  "memoryDisplay": "54 MB",
+  "passedTestCaseCnt": 87,
+  "totalTestCaseCnt": 87,
+  "timestamp": 1797409589,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "adb341149a7cd16a00752f414efd03151d7004dae7e11a2eebace1865d4d631c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c4cd490cd2ffef73e011bcd93e75350008e93a067e027c4d12de9bc0e174264e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045690"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/russian-doll-envelopes/submissions/764045690/",
+    "testCases": 87,
+    "runtime": 87.36989999999996,
+    "memory": 33.430599999999785,
+    "runtimeDisplay": "122 ms",
+    "memoryDisplay": "54 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:26:28.815318+00:00"
+  }
+}

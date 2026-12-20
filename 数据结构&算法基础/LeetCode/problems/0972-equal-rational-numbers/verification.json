@@ -1,0 +1,21 @@
+{
+  "question_id": "972",
+  "internal_id": "1012",
+  "slug": "equal-rational-numbers",
+  "source_url": "https://leetcode.cn/problems/equal-rational-numbers/",
+  "language": "python3",
+  "source_sha256": "f9b40ac03511ace2c6031d10a1f7db7e446c3f052d04b1d9fae5cb9cd67a2299",
+  "snapshot_sha256": "7606745de736f57fa16b9a4924dd544bb5d92c638d28d43cff3edb5f5fc8fd40",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f7d31429ba606af6b7f1895d41633b73fd0b0e8340507fcf64eb8e2b75ab2833"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1546",
+  "internal_id": "1649",
+  "slug": "maximum-number-of-non-overlapping-subarrays-with-sum-equals-target",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/",
+  "language": "python3",
+  "source_sha256": "af48eaf37a5ca5ce2c169fd21ce55478879a5d8c69d38cb985fccb3ad67bb813",
+  "snapshot_sha256": "7d38aab6415bf3f48f8b947b3abf390f2fcd76c5eddb6be8071d394300392787",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d3d65d9e1b740d5cb6c20bd05b59f80cd3116b3188c164087ac8aab4f42bc031"
+  }
+}

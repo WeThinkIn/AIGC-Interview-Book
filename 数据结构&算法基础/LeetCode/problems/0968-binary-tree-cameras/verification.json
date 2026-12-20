@@ -1,0 +1,21 @@
+{
+  "question_id": "968",
+  "internal_id": "1008",
+  "slug": "binary-tree-cameras",
+  "source_url": "https://leetcode.cn/problems/binary-tree-cameras/",
+  "language": "python3",
+  "source_sha256": "03d9636762ff45adfad4ae395aedefb9fd4d552e9e8d9d6dbedbc501b1844d3a",
+  "snapshot_sha256": "f6fcc1410e1e2c354c61955f0c046a3e2b0c2499ca43be739db75d9e11b49906",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "3b3478ecfafd0315c2a39400e175a1e24a1745e14591e8f821a90d30a697cd4c"
+  }
+}

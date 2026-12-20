@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 137",
+  "internal_id": "100297",
+  "slug": "zheng-ze-biao-da-shi-pi-pei-lcof",
+  "source_url": "https://leetcode.cn/problems/zheng-ze-biao-da-shi-pi-pei-lcof/",
+  "language": "python3",
+  "source_sha256": "e0bb9e4da0af3cef570c8a44421038e512742352c81a63e9bde35471dc732e1d",
+  "snapshot_sha256": "e65db34dac482801df5fc8c22815ce57c6c462d8101d57191013642712097911",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "4c4ea0253eb1b5b294dda8aa268e0d3b7f1491a0d0218d6848fd8eb733545d85"
+  }
+}

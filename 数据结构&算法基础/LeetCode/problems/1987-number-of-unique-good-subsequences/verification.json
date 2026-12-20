@@ -1,0 +1,21 @@
+{
+  "question_id": "1987",
+  "internal_id": "2115",
+  "slug": "number-of-unique-good-subsequences",
+  "source_url": "https://leetcode.cn/problems/number-of-unique-good-subsequences/",
+  "language": "python3",
+  "source_sha256": "b5242e1fc97142ad1b69023e0163377ac1cf36e0c7a93837c62553fc73040886",
+  "snapshot_sha256": "eb1d1634e3c02267e1341947f789658dc50bf0e7e2200c1134c0fcb13396da40",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3d1a7c881f1dbeb9a69b0e7e8e85c7885562feb245d022ec3399be85936a1d83"
+  }
+}

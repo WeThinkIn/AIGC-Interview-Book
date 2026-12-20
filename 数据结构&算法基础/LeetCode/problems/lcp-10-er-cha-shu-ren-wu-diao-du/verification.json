@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 10",
+  "internal_id": "1000062",
+  "slug": "er-cha-shu-ren-wu-diao-du",
+  "source_url": "https://leetcode.cn/problems/er-cha-shu-ren-wu-diao-du/",
+  "language": "python3",
+  "source_sha256": "bf8d30b1ed1e01cb9d5b4b97e0f88fcee9304d76fb1d09e494b6701f89539408",
+  "snapshot_sha256": "1f11814d7ac341512cb4c069616c05b45cb4a740b18c36291d6853aaa61f7a88",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 150,
+    "examples_sha256": "0d2eff2686529433e7de0975d3d9d6e35ae19897f4e37803dca1c27baf247efd"
+  }
+}

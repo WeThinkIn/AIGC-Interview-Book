@@ -1,0 +1,49 @@
+{
+  "question_id": "279",
+  "internal_id": "279",
+  "slug": "perfect-squares",
+  "source_url": "https://leetcode.cn/problems/perfect-squares/",
+  "language": "python3",
+  "source_sha256": "e58777404d913a936732bc2c824f2887cb40138ef9c6db8fb87f55919866f129",
+  "snapshot_sha256": "ef8e56ef693ec65477a18363513ec2d96c487abbaca9ed04b2e525173a823119",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030502,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 52.91419999999985,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:54:08.704535+00:00",
+  "submission_url": "https://leetcode.cn/problems/perfect-squares/submissions/764030502/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 589,
+  "totalTestCaseCnt": 589,
+  "timestamp": 1797404047,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 202
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e58777404d913a936732bc2c824f2887cb40138ef9c6db8fb87f55919866f129",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030502"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/perfect-squares/submissions/764030502/",
+    "testCases": 589,
+    "runtime": 100.0,
+    "memory": 52.91419999999985,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:54:08.704535+00:00"
+  }
+}

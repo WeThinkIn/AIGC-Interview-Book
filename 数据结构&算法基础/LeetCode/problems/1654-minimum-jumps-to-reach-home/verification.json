@@ -1,0 +1,21 @@
+{
+  "question_id": "1654",
+  "internal_id": "1757",
+  "slug": "minimum-jumps-to-reach-home",
+  "source_url": "https://leetcode.cn/problems/minimum-jumps-to-reach-home/",
+  "language": "python3",
+  "source_sha256": "95f3ad968b62e19787445fceb59319b823d9ade3c9806af53420b75a8108722a",
+  "snapshot_sha256": "8d7faaf737c3495fa295e50a2b6e196e4b37a39a0ca2f3fdfd8b768f5615792b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "391d5063c1facca9140442284fc3ba5a9ad45a74a0c6fedfca2f60bd2e6df03e"
+  }
+}

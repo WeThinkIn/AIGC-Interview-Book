@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 190",
+  "internal_id": "100335",
+  "slug": "bu-yong-jia-jian-cheng-chu-zuo-jia-fa-lcof",
+  "source_url": "https://leetcode.cn/problems/bu-yong-jia-jian-cheng-chu-zuo-jia-fa-lcof/",
+  "language": "python3",
+  "source_sha256": "50db66fcdd3f3170eb25165bd6ceedf7c7df0a535cede3968f10925b128b0a9e",
+  "snapshot_sha256": "d465099c10a278aae48d3a7be1884f8f95b90657118de804568a6a3c5742cd57",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 72,
+    "examples_sha256": "9eec0ad94d17d882a22af75bdbfa3b75fad2e0b5c12e90967ed642b62140ca3f"
+  }
+}

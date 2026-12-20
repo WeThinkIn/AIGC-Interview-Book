@@ -1,0 +1,21 @@
+{
+  "question_id": "1028",
+  "internal_id": "1093",
+  "slug": "recover-a-tree-from-preorder-traversal",
+  "source_url": "https://leetcode.cn/problems/recover-a-tree-from-preorder-traversal/",
+  "language": "python3",
+  "source_sha256": "3824729b9d9318283948d13e6e188e54bc84e581fed5a71033c921684ab2acb9",
+  "snapshot_sha256": "1d7c8e0ce707839e75b52a5486056644fe7d3b1b3c82f085f984c7268b14b379",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "dba64cc9b0fcc7b6aea923ef948cb7c1df7becbf238dd3588fe5c9fca04f8dff"
+  }
+}

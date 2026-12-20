@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 180",
+  "internal_id": "100324",
+  "slug": "he-wei-sde-lian-xu-zheng-shu-xu-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/he-wei-sde-lian-xu-zheng-shu-xu-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "c176dff80ddedc7e8dca8c58a467e403525e89ffe4e86d39414bda26c3b7682c",
+  "snapshot_sha256": "b74fc3ed1ff53522692e2d550c9168cdbc742184d11c4d648bdb9e88b06e3a25",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "e295994175a19b4d79b8ac63b8a84de2618c7e92b51c779ebd29cbb13db92728"
+  }
+}

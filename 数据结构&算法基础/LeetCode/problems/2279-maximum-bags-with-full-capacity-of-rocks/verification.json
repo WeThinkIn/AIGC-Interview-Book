@@ -1,0 +1,21 @@
+{
+  "question_id": "2279",
+  "internal_id": "2366",
+  "slug": "maximum-bags-with-full-capacity-of-rocks",
+  "source_url": "https://leetcode.cn/problems/maximum-bags-with-full-capacity-of-rocks/",
+  "language": "python3",
+  "source_sha256": "c6679fa01a5494fb32acbf4083bc044f0c43be7adb701c84e43bab39a5fadd82",
+  "snapshot_sha256": "155793a4e73d16fef90b457d24403408fba671e99f513c3b3484b0692377f472",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "62f68b7ce4efb778dfef492dd6a3ea58882d0e64e205ec183809aeaf6f7679d9"
+  }
+}

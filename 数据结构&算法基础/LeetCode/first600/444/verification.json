@@ -1,0 +1,62 @@
+{
+  "number": 444,
+  "title": "序列重建",
+  "slug": "sequence-reconstruction",
+  "url": "https://leetcode.cn/problems/sequence-reconstruction/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "444",
+      "internal_id": "444",
+      "slug": "sequence-reconstruction",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sequence-reconstruction/",
+      "file": "solution.py",
+      "source_sha256": "23c41af385039d1f8a3d42186e29b34a8ae47104e9a2743be08290c419766851",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "444",
+      "internal_id": "444",
+      "slug": "sequence-reconstruction",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sequence-reconstruction/",
+      "file": "solution.cpp",
+      "source_sha256": "9da3de95a4fabf965d54c09c0c2d53ebe22865bd6471418d701ce055e6e09c4a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b75f5a6150561ad1a86c7f044795e4de2193e5d2ddbdac9e72904e0920e7ee76"
+    },
+    {
+      "question_id": "444",
+      "internal_id": "444",
+      "slug": "sequence-reconstruction",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sequence-reconstruction/",
+      "file": "Solution.java",
+      "source_sha256": "a7cc36d35152f7f0f6b47ab5c262b2afb03893ab5d8fe5219b1849068484391d",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b75f5a6150561ad1a86c7f044795e4de2193e5d2ddbdac9e72904e0920e7ee76"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0444.Sequence%20Reconstruction/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

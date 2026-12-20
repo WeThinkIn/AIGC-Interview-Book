@@ -1,0 +1,21 @@
+{
+  "question_id": "981",
+  "internal_id": "1023",
+  "slug": "time-based-key-value-store",
+  "source_url": "https://leetcode.cn/problems/time-based-key-value-store/",
+  "language": "python3",
+  "source_sha256": "35278002d4bb60af533f8ca057fe5b51d2b4db84535649960c2648db47f6c6c4",
+  "snapshot_sha256": "94a6c1e67494bcf5ef12c3b7d15b49e219f873b7d8667fdeae1e88b608a870f9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "8a51e098db1ac0bc7a575e510bd4d3ed57dfbb68807fd60d877b2ccee48d45e4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1686",
+  "internal_id": "1788",
+  "slug": "stone-game-vi",
+  "source_url": "https://leetcode.cn/problems/stone-game-vi/",
+  "language": "python3",
+  "source_sha256": "3087088c5312689020ec49722f0e37cb635af81d1a4d3e51c8f8c4fa285e74c0",
+  "snapshot_sha256": "32fc052fd488aa00a7bfa34071707d6d5303c06a4d1b7e0e4531de99da91db21",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "5f7d54653dc24509c7840ad533e0071fc0f30dd26e890dc1e535fd83019b7d18"
+  }
+}

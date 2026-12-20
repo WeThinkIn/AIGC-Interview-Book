@@ -1,0 +1,21 @@
+{
+  "question_id": "983",
+  "internal_id": "1025",
+  "slug": "minimum-cost-for-tickets",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-for-tickets/",
+  "language": "python3",
+  "source_sha256": "dfac4f2fd0c55364b951b152c0a297a987a2e2f8be0bfd95444ee9f35c784db9",
+  "snapshot_sha256": "756a177157a3f415cdef1e438adb95202db16b9515cd67e1a2e6da22a1207c8b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "ff9c9c33523e0560836120bea73dbe728ac8c4686253848c60ea1855941892c0"
+  }
+}

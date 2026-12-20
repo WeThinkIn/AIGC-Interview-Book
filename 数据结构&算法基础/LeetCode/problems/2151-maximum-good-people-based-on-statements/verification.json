@@ -1,0 +1,21 @@
+{
+  "question_id": "2151",
+  "internal_id": "2272",
+  "slug": "maximum-good-people-based-on-statements",
+  "source_url": "https://leetcode.cn/problems/maximum-good-people-based-on-statements/",
+  "language": "python3",
+  "source_sha256": "e1810a7d989d089b6ff0bdceb7a9faafe0941524def4c52df75e4328f67cbb52",
+  "snapshot_sha256": "b66a89c35c7c5732523aa949c0818ad6a33a9902d75ae35b2f4d3ff9b2ad442a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fe8ee80a46522cf28afb7b27b64fa4376e4e29d680fe2cc9d00fe91b0665824f"
+  }
+}

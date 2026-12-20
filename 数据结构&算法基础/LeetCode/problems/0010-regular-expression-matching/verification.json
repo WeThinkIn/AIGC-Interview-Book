@@ -1,0 +1,50 @@
+{
+  "question_id": "10",
+  "internal_id": "10",
+  "slug": "regular-expression-matching",
+  "source_url": "https://leetcode.cn/problems/regular-expression-matching/",
+  "language": "python3",
+  "source_sha256": "ecba306fb30dac04df88fd46b3c40479601d557ad694ea04c36846de2042c69a",
+  "snapshot_sha256": "2efdd9a8a3d8fa176cbfb550543c551807f786881e88cd8e11bd5990eb31ad8c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764033176,
+  "runtimePercentile": 86.3061,
+  "memoryPercentile": 37.16989999999993,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:11:18.723352+00:00",
+  "submission_url": "https://leetcode.cn/problems/regular-expression-matching/submissions/764033176/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 354,
+  "totalTestCaseCnt": 354,
+  "timestamp": 1797405078,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "51a0563b148d82d4e0ac3ebd9ce44e44ecbf3f0587e870c33f09c7a4734eeb58"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ecba306fb30dac04df88fd46b3c40479601d557ad694ea04c36846de2042c69a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764033176"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/regular-expression-matching/submissions/764033176/",
+    "testCases": 354,
+    "runtime": 86.3061,
+    "memory": 37.16989999999993,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:11:18.723352+00:00"
+  }
+}

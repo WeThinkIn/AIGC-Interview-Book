@@ -1,0 +1,21 @@
+{
+  "question_id": "1348",
+  "internal_id": "1470",
+  "slug": "tweet-counts-per-frequency",
+  "source_url": "https://leetcode.cn/problems/tweet-counts-per-frequency/",
+  "language": "python3",
+  "source_sha256": "c044a948bc1546bc9fa14f4f77b4d940981411fbae6f7175f46f50430e06b7db",
+  "snapshot_sha256": "d9abc3b4e0c24751c601e13e35ad31eed1da870ca1368a12ca14db43b9872c2f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 84,
+    "examples_sha256": "5f3114a8c94a1bced028f5c76216049ad9352eb9b7d9e33235b92bda73a0cb01"
+  }
+}

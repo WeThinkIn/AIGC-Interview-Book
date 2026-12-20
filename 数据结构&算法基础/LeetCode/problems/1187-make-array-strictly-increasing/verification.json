@@ -1,0 +1,21 @@
+{
+  "question_id": "1187",
+  "internal_id": "1290",
+  "slug": "make-array-strictly-increasing",
+  "source_url": "https://leetcode.cn/problems/make-array-strictly-increasing/",
+  "language": "python3",
+  "source_sha256": "9b2333d2420e8f22a1d1dd54a8f1059bef6fac7815954061ecd74ef371ffa517",
+  "snapshot_sha256": "30d8e3e9bc96f7ab6023919c5804ed5992de452fc36c914eb9bc414f0ccb56fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "bc038d64ad516533a6dc6f7324583059cd7203388f0c8b5b51abaa37c383ab96"
+  }
+}

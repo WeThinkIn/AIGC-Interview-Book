@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 101",
+  "internal_id": "1000287",
+  "slug": "NUPfPr",
+  "source_url": "https://leetcode.cn/problems/NUPfPr/",
+  "language": "python3",
+  "source_sha256": "35656827fed3cd2db8bb84ec8d4ce2651363ae702d5be7f59c5209b14a7e0154",
+  "snapshot_sha256": "577332573d559da914ab61bd4c09d4d323962fa9f8f58c5557bad23172af30aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "8d4c5969a3f6ead0a4204a75e837ed2ec5718aa9c3f5e84bf326ee9492cb18a2"
+  }
+}

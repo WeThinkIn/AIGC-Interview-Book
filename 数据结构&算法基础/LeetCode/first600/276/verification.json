@@ -1,0 +1,62 @@
+{
+  "number": 276,
+  "title": "栅栏涂色",
+  "slug": "paint-fence",
+  "url": "https://leetcode.cn/problems/paint-fence/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "276",
+      "internal_id": "276",
+      "slug": "paint-fence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-fence/",
+      "file": "solution.py",
+      "source_sha256": "e1aa6afd30897e1e4652d7b5db55eab2c2bd5124c7b0521b37f4408ce88c7b76",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 28,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "276",
+      "internal_id": "276",
+      "slug": "paint-fence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-fence/",
+      "file": "solution.cpp",
+      "source_sha256": "ae05a78357593c92f92512604e3864e47da2d388bd2482826dfd15fb613131b6",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b47b5dc3097f6318332e33f3e501c30e90503f028f34bfcc725503fb75c9a1fc"
+    },
+    {
+      "question_id": "276",
+      "internal_id": "276",
+      "slug": "paint-fence",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-fence/",
+      "file": "Solution.java",
+      "source_sha256": "bbd4041a55815e8babf93bb3ab044a8998ba0751b034bd29cded4550d03454cd",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b47b5dc3097f6318332e33f3e501c30e90503f028f34bfcc725503fb75c9a1fc"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0276.Paint%20Fence/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

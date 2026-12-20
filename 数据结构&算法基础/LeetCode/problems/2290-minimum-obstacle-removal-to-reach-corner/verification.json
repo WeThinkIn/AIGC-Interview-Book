@@ -1,0 +1,21 @@
+{
+  "question_id": "2290",
+  "internal_id": "2375",
+  "slug": "minimum-obstacle-removal-to-reach-corner",
+  "source_url": "https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/",
+  "language": "python3",
+  "source_sha256": "da889e9632d63b2df85b77e2331f55b2ef722e1a2d3ead5a68aa76f374f83404",
+  "snapshot_sha256": "ef6d5fd737520f0dd930b46f25f281eec058e1c4e1a9a5c89c6fb38a301eb6dd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b4491b171e93d556f107305c88b412778cde435979e0a0907ce965273a268aab"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 370,
+  "title": "区间加法",
+  "slug": "range-addition",
+  "url": "https://leetcode.cn/problems/range-addition/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "370",
+      "internal_id": "370",
+      "slug": "range-addition",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-addition/",
+      "file": "solution.py",
+      "source_sha256": "82bbfb4fb1b16186f88ae5943808318a10d975814accce24c2665c1c4cb7ef5e",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 180,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "370",
+      "internal_id": "370",
+      "slug": "range-addition",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-addition/",
+      "file": "solution.cpp",
+      "source_sha256": "2fea8eeaa2740886661586021562bdda8e1a2e3d00ecf93fdc94d4e770fb6d26",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f0881e877243cd6c8fc24968e8a69b10fc3c40bef7f29ba08a996fa9a5c2bb73"
+    },
+    {
+      "question_id": "370",
+      "internal_id": "370",
+      "slug": "range-addition",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/range-addition/",
+      "file": "Solution.java",
+      "source_sha256": "093a0ea42c1c0eea7e7daab45fe893cd977f8cf0d7a54c3595e54c954fed4d68",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f0881e877243cd6c8fc24968e8a69b10fc3c40bef7f29ba08a996fa9a5c2bb73"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0370.Range%20Addition/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

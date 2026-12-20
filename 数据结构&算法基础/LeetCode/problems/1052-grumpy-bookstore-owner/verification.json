@@ -1,0 +1,21 @@
+{
+  "question_id": "1052",
+  "internal_id": "1138",
+  "slug": "grumpy-bookstore-owner",
+  "source_url": "https://leetcode.cn/problems/grumpy-bookstore-owner/",
+  "language": "python3",
+  "source_sha256": "bb8ca85b4e5156cc496ced8e2d69dca0aa52c9bcdde4aed6faf3022f391d772a",
+  "snapshot_sha256": "0b10b3c67d4b33f646c8e2d8f3ec93894ce35b6e090f94e7ac9637f2d99be50b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "1312df1d43e9a8c1b589deac31558916d3147aecc8eb227d1959dbb546ee9200"
+  }
+}

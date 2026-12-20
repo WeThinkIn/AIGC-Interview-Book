@@ -1,0 +1,62 @@
+{
+  "number": 305,
+  "title": "岛屿数量 II",
+  "slug": "number-of-islands-ii",
+  "url": "https://leetcode.cn/problems/number-of-islands-ii/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "305",
+      "internal_id": "305",
+      "slug": "number-of-islands-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-islands-ii/",
+      "file": "solution.py",
+      "source_sha256": "dfce6280bf99daf48d2e110983ab1816f7b412c874d80e60554e47306601aef3",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 120,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "305",
+      "internal_id": "305",
+      "slug": "number-of-islands-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-islands-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "f4a899c7b9fa3e2a0a1478961fa53519871ff0e257c0c5c1353d6bc43a959f34",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "09daff548ec616a4fd8c4e57e74b5feb3bf1d88830bdfd66b6dade36c03e5033"
+    },
+    {
+      "question_id": "305",
+      "internal_id": "305",
+      "slug": "number-of-islands-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/number-of-islands-ii/",
+      "file": "Solution.java",
+      "source_sha256": "133039cc3f1237e587201fbb29ea0f7ffd942973693edf6cea779734b1616557",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "09daff548ec616a4fd8c4e57e74b5feb3bf1d88830bdfd66b6dade36c03e5033"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0305.Number%20of%20Islands%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "819",
+  "internal_id": "837",
+  "slug": "most-common-word",
+  "source_url": "https://leetcode.cn/problems/most-common-word/",
+  "language": "python3",
+  "source_sha256": "def909e82e93aea669fef85d4018faa1ceda4c54af1d4a2fad1b6a13d13326e7",
+  "snapshot_sha256": "ba63c12efd8f8480b9a724f810b49ccbc1f18f4ab4293343bbfae043e8f072ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "78eded460bc9b70405a2ec9d84f12922a025f7fa740d98d7831e62f8f9d9d29e"
+  }
+}

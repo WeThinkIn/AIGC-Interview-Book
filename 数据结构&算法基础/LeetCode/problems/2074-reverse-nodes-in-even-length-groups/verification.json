@@ -1,0 +1,21 @@
+{
+  "question_id": "2074",
+  "internal_id": "2196",
+  "slug": "reverse-nodes-in-even-length-groups",
+  "source_url": "https://leetcode.cn/problems/reverse-nodes-in-even-length-groups/",
+  "language": "python3",
+  "source_sha256": "473aa26d57fd9db826125b8dbbcfee99bb714c5da028c11aa241a633056bf9d6",
+  "snapshot_sha256": "146a2b89582a24f9d0f74e7836f7a3085b0058c4a61bfa82f9d3f5807419d370",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "579bd361aa0026f9bedbcdafd75796be4aa3012fcdd8ca19463b74ce8dbb01ef"
+  }
+}

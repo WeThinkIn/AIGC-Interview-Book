@@ -1,0 +1,21 @@
+{
+  "question_id": "821",
+  "internal_id": "841",
+  "slug": "shortest-distance-to-a-character",
+  "source_url": "https://leetcode.cn/problems/shortest-distance-to-a-character/",
+  "language": "python3",
+  "source_sha256": "2d570df6d5b033b2aacd3d255b5f3bfbd8fa6af0f13a117a5ea3c27993546fb7",
+  "snapshot_sha256": "17fff0aa563c6a97f0d6a4767440ca4e621544118deefb93e093135fd13c8ecc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4e6c46583a12f8f56eab826512fa76cb38250d95e58220cc4d2233571fe14009"
+  }
+}

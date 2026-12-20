@@ -1,0 +1,11 @@
+{
+  "number": 355,
+  "title": "设计推特",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "2109bf815f5df33c75ae5cbb90f103b2881a50d9f6922b46a48d40928ecdd372",
+  "local_status": "passed",
+  "public": 1,
+  "extra": 75,
+  "official_status": "not_submitted"
+}

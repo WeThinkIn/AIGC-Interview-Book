@@ -1,0 +1,21 @@
+{
+  "question_id": "2484",
+  "internal_id": "2577",
+  "slug": "count-palindromic-subsequences",
+  "source_url": "https://leetcode.cn/problems/count-palindromic-subsequences/",
+  "language": "python3",
+  "source_sha256": "617f93c1d3eb273efd02a2e6b83aea6f300e1c45eb785f66cb374ad6decf211b",
+  "snapshot_sha256": "88d619d129660676bf97b73e956dc2a8cdff0b4efde276a97c8631cdead00663",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1a2d0d1a28f7acef292c7aa4ee4ae21c8e8ca442ecbee597825cf022a8503ef6"
+  }
+}

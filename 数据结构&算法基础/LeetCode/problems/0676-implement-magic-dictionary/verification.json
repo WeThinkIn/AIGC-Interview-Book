@@ -1,0 +1,50 @@
+{
+  "question_id": "676",
+  "internal_id": "676",
+  "slug": "implement-magic-dictionary",
+  "source_url": "https://leetcode.cn/problems/implement-magic-dictionary/",
+  "language": "python3",
+  "source_sha256": "de786e6dfee747905368f8d3c1d38303ddfddb67ab4ba534206c4d7996c9619d",
+  "snapshot_sha256": "a371388378fa056a87f56020a1eb40ed00ce3ddf9d6dbba925806370b932285d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152620,
+  "runtimePercentile": 27.77680000000001,
+  "memoryPercentile": 42.5916,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:52:35.734489+00:00",
+  "submission_url": "https://leetcode.cn/problems/implement-magic-dictionary/submissions/764152620/",
+  "runtimeDisplay": "132 ms",
+  "memoryDisplay": "21.2 MB",
+  "passedTestCaseCnt": 83,
+  "totalTestCaseCnt": 83,
+  "timestamp": 1797493951,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "7a648b783151e9d1cc5345a2e8edffa6c2801c583a25cb0e178fd461c644b58a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "de786e6dfee747905368f8d3c1d38303ddfddb67ab4ba534206c4d7996c9619d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152620"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/implement-magic-dictionary/submissions/764152620/",
+    "testCases": 83,
+    "runtime": 27.77680000000001,
+    "memory": 42.5916,
+    "runtimeDisplay": "132 ms",
+    "memoryDisplay": "21.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:52:35.734489+00:00"
+  }
+}

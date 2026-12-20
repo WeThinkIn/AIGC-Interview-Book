@@ -1,0 +1,21 @@
+{
+  "question_id": "2554",
+  "internal_id": "2640",
+  "slug": "maximum-number-of-integers-to-choose-from-a-range-i",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-integers-to-choose-from-a-range-i/",
+  "language": "python3",
+  "source_sha256": "2566fef08ab2771567a256387e6f217f263b23b33ef494555b0c209047486deb",
+  "snapshot_sha256": "ca1af9eae45886d3b10a3c867f6aa9710bdb010a8117e4fb0efddcc407c7ada2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "58378f0d0ecad2829797d870ebb43e9ea82d9a3f95163e5c8a8c15e164d97166"
+  }
+}

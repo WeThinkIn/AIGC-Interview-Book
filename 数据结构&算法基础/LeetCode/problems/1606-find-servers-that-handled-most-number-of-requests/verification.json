@@ -1,0 +1,21 @@
+{
+  "question_id": "1606",
+  "internal_id": "1710",
+  "slug": "find-servers-that-handled-most-number-of-requests",
+  "source_url": "https://leetcode.cn/problems/find-servers-that-handled-most-number-of-requests/",
+  "language": "python3",
+  "source_sha256": "d6a2d95cbd1846a9df3835133244510ec0cae3f95747a9ce8bcb8ffa38d8f103",
+  "snapshot_sha256": "bac8981291c7b9d6bdf3148e63a560968cb6b392d166330cfaf11927b55b226e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "10df300847a649546216dfcc653b8750f3f992881c02a0b0ac3603cbab512cdc"
+  }
+}

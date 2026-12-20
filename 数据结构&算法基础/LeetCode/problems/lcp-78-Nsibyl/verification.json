@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 78",
+  "internal_id": "1000566",
+  "slug": "Nsibyl",
+  "source_url": "https://leetcode.cn/problems/Nsibyl/",
+  "language": "python3",
+  "source_sha256": "ff3a36ef9109de542e5512923c503a5b4431ba1bdaa1c25dfcb517086b9eb227",
+  "snapshot_sha256": "499a69be2131d065dee24c77e8ee38f39595c64a2deb7f3654402a78ef8cbf19",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "554d66ef245d068e9bb760eaf5aca2df0125a48b7e59b627227e6622716ff28b"
+  }
+}

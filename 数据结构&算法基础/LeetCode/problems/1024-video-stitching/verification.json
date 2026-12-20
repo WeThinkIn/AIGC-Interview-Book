@@ -1,0 +1,21 @@
+{
+  "question_id": "1024",
+  "internal_id": "1081",
+  "slug": "video-stitching",
+  "source_url": "https://leetcode.cn/problems/video-stitching/",
+  "language": "python3",
+  "source_sha256": "c7164b81c723b76e558a92ff295bd88fe1292a2a2eb261d8ca8296375c24c9ff",
+  "snapshot_sha256": "5296bb4ce51a8703b738f780d1c350df61181146be81bfa399b869ae59f53483",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "534c970c916efed980ffebc9ba4b2d8cde50509183dabab2259847729badeb85"
+  }
+}

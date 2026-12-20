@@ -1,0 +1,21 @@
+{
+  "question_id": "2522",
+  "internal_id": "2511",
+  "slug": "partition-string-into-substrings-with-values-at-most-k",
+  "source_url": "https://leetcode.cn/problems/partition-string-into-substrings-with-values-at-most-k/",
+  "language": "python3",
+  "source_sha256": "b97c1cfcc0130153c431a4463b3a7649a60a11dc0fb265c13ed4e1a93a5d92a8",
+  "snapshot_sha256": "456a2aaa3c65e9a557ec54ef26d56a1a46754c50bae6f41cefac28c958af8b93",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "27220460e6034b2c37e4f82ec967e47ea418e4c12aadd660e059e976bcfa4248"
+  }
+}

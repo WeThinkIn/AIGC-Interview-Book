@@ -1,0 +1,21 @@
+{
+  "question_id": "2236",
+  "internal_id": "2384",
+  "slug": "root-equals-sum-of-children",
+  "source_url": "https://leetcode.cn/problems/root-equals-sum-of-children/",
+  "language": "python3",
+  "source_sha256": "9e2ef22d61d14dc7e3ed0992c1639387b3ce6fba675dba385a8d9595e65bc925",
+  "snapshot_sha256": "519c11d3f25885206a37a144a8eb5d77836b63e68dbea3dba10515c0a658b95c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3064e0ee8ad38bf6c4c81ba70b34583c79584ef635e3fd14e5fea6bf0274f4a5"
+  }
+}

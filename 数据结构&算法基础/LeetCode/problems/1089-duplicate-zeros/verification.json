@@ -1,0 +1,21 @@
+{
+  "question_id": "1089",
+  "internal_id": "1168",
+  "slug": "duplicate-zeros",
+  "source_url": "https://leetcode.cn/problems/duplicate-zeros/",
+  "language": "python3",
+  "source_sha256": "0cb21022d7ed15b7b7c3bbf765ca3cc3e6a0f4e2b162df6f62f614330d788a01",
+  "snapshot_sha256": "8263c86e94fefe22deecfef14400696a344f23b1e46d2a2e3023bd122fcca34d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "328663b6fbdc18ad8f09c66540948dff36de54851d366e63abad37c21d9dc8cd"
+  }
+}

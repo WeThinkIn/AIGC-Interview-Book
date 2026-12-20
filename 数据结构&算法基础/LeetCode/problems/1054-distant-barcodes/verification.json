@@ -1,0 +1,21 @@
+{
+  "question_id": "1054",
+  "internal_id": "1140",
+  "slug": "distant-barcodes",
+  "source_url": "https://leetcode.cn/problems/distant-barcodes/",
+  "language": "python3",
+  "source_sha256": "22cf7ae70e3a216d350f4a6549d1f0ddb05c00ae2963c9a3ee8ab27925bc6dc4",
+  "snapshot_sha256": "fcedd8557367386fb41a1a53359388ecd752a57ffd67d1b6a047143a2769125f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "e3c16a23f0a6ace58bbac989f5151e84112ee49374c573ca558e584864035c77"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 150",
+  "internal_id": "100312",
+  "slug": "cong-shang-dao-xia-da-yin-er-cha-shu-ii-lcof",
+  "source_url": "https://leetcode.cn/problems/cong-shang-dao-xia-da-yin-er-cha-shu-ii-lcof/",
+  "language": "python3",
+  "source_sha256": "e32dbc4566eeed69ff225fea38f606bba3ff79863feb5752996fd27e466d6d77",
+  "snapshot_sha256": "f6ab774897b416dea71c94f22584c96d87856e9f2e64b0f03fed29c90c83dca2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "7a6836fe65d68418fa7dd8bf5912a1ccbd0b4697a1738759599ec9f7d472ba45"
+  }
+}

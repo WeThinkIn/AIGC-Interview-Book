@@ -1,0 +1,21 @@
+{
+  "question_id": "1025",
+  "internal_id": "1086",
+  "slug": "divisor-game",
+  "source_url": "https://leetcode.cn/problems/divisor-game/",
+  "language": "python3",
+  "source_sha256": "53b2279325df11a5380ed9ee612f49717448aa8b83658e27a213a2996152ba40",
+  "snapshot_sha256": "769ec31040074bbd1398cb502e45a93e364c7c0e54ef304a44de5b715aa18ab4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "2a3bbc6ed57a8b883089026ee1ce7d76e579338a122861658736fc1328246a94"
+  }
+}

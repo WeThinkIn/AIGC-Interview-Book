@@ -1,0 +1,21 @@
+{
+  "question_id": "1844",
+  "internal_id": "1954",
+  "slug": "replace-all-digits-with-characters",
+  "source_url": "https://leetcode.cn/problems/replace-all-digits-with-characters/",
+  "language": "python3",
+  "source_sha256": "98589480a26f21f2cf7d5b97c83f94bec894cc8670117b64bedca3997662c2a8",
+  "snapshot_sha256": "58d9b9d8e5536971293b6f24c2a5d81c5009fc33b35610fcdece5950edbfefab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a959cdd105d2f378059217eb5638b4716e0175dbf122d90e003c5854fd021e8a"
+  }
+}

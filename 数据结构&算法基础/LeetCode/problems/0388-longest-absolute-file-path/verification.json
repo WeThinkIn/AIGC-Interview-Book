@@ -1,0 +1,50 @@
+{
+  "question_id": "388",
+  "internal_id": "388",
+  "slug": "longest-absolute-file-path",
+  "source_url": "https://leetcode.cn/problems/longest-absolute-file-path/",
+  "language": "python3",
+  "source_sha256": "07296cfff42e823faa890263dae6f89b63d8d7cfe643ffbb588a19da0258dbab",
+  "snapshot_sha256": "2c69695a46bf77b8a896926b6a32597ab2a4e3b7973a15ac025f87bd31950c31",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047097,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 31.73099999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:34:34.430381+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-absolute-file-path/submissions/764047097/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 26,
+  "totalTestCaseCnt": 26,
+  "timestamp": 1797410072,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 46,
+    "examples_sha256": "79d3b9739a53d186b24c5ba610e981b8b7b4b3057bf587e16c50d970e2e70d61"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "07296cfff42e823faa890263dae6f89b63d8d7cfe643ffbb588a19da0258dbab",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047097"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-absolute-file-path/submissions/764047097/",
+    "testCases": 26,
+    "runtime": 100.0,
+    "memory": 31.73099999999994,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:34:34.430381+00:00"
+  }
+}

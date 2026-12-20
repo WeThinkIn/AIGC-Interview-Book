@@ -1,0 +1,50 @@
+{
+  "question_id": "529",
+  "internal_id": "529",
+  "slug": "minesweeper",
+  "source_url": "https://leetcode.cn/problems/minesweeper/",
+  "language": "python3",
+  "source_sha256": "4d03afaad01fc15996edd207d82c2900fb3786ac8553ac75d476e88f932b7316",
+  "snapshot_sha256": "6355211e6bc225077a3f72f718d89a5ebfb22f1be9ac64c406c737c9d62f9418",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053926,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 79.6452999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:14:38.055415+00:00",
+  "submission_url": "https://leetcode.cn/problems/minesweeper/submissions/764053926/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.6 MB",
+  "passedTestCaseCnt": 54,
+  "totalTestCaseCnt": 54,
+  "timestamp": 1797412476,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "e4902baa6cdd95e9fa9264e9833fd173cd630dd5952723feab5bbb0b486e5580"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4d03afaad01fc15996edd207d82c2900fb3786ac8553ac75d476e88f932b7316",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053926"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minesweeper/submissions/764053926/",
+    "testCases": 54,
+    "runtime": 100.0,
+    "memory": 79.6452999999999,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:14:38.055415+00:00"
+  }
+}

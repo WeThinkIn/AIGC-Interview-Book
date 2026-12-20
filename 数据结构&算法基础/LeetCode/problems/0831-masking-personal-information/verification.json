@@ -1,0 +1,21 @@
+{
+  "question_id": "831",
+  "internal_id": "858",
+  "slug": "masking-personal-information",
+  "source_url": "https://leetcode.cn/problems/masking-personal-information/",
+  "language": "python3",
+  "source_sha256": "a81a1080be7b49a74d48a2a98759b4c4628b0669c4f0735d4ad0c9ebf84a72a2",
+  "snapshot_sha256": "a5abe1929c170b062fe1d0853dadf47eedc63925fce97cf579d14eefcb85f9d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a0922b9fe957825938f57791f32c69d4168caa183b679f0be306341aaa852ab0"
+  }
+}

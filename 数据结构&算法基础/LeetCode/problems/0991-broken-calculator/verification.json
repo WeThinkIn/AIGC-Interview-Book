@@ -1,0 +1,21 @@
+{
+  "question_id": "991",
+  "internal_id": "1033",
+  "slug": "broken-calculator",
+  "source_url": "https://leetcode.cn/problems/broken-calculator/",
+  "language": "python3",
+  "source_sha256": "e0e9b3a194951f93a0907fb050daffc2480cfd79acef914d286690f9dd091cfa",
+  "snapshot_sha256": "697b64604448a0a3676eafc54bace3ea4a875cbfdef9c81f66453eb6b46fa9ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "dcc7e949d3c6afe901f4f102bc419332b44a5891b0d304e3d8049fb2d6c13961"
+  }
+}

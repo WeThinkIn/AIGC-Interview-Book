@@ -1,0 +1,21 @@
+{
+  "question_id": "2157",
+  "internal_id": "2276",
+  "slug": "groups-of-strings",
+  "source_url": "https://leetcode.cn/problems/groups-of-strings/",
+  "language": "python3",
+  "source_sha256": "3169922d4f21cde4dc505c8f6b6b12f0e27f0c5fac53869779bddae7f5a6e7c2",
+  "snapshot_sha256": "31baef886af2e4bddb9e8e4253bcb133c70f2885062fb472522577f4b19147ba",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1af5ec03655cc2e2cd21d5a33f96ffc059a980fc85fb2b9437d241a7b0203367"
+  }
+}

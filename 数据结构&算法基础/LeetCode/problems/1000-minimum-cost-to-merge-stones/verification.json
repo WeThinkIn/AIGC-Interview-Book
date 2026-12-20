@@ -1,0 +1,21 @@
+{
+  "question_id": "1000",
+  "internal_id": "1042",
+  "slug": "minimum-cost-to-merge-stones",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-merge-stones/",
+  "language": "python3",
+  "source_sha256": "f07e2cb4d04030a90e832c5eb1ce20310966ce58e0d01670a616196fc39fab2f",
+  "snapshot_sha256": "96ba91eb300dfcafa2a61d75ac54ccf7aadf7d6bae9be2fad0ccbf7a2a7a33f5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "7d2be5f86ff339f8f5553d112927093687ed7246652d4001dc4b36373ecb8c59"
+  }
+}

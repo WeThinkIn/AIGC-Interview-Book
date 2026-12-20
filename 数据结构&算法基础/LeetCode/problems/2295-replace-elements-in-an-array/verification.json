@@ -1,0 +1,21 @@
+{
+  "question_id": "2295",
+  "internal_id": "2388",
+  "slug": "replace-elements-in-an-array",
+  "source_url": "https://leetcode.cn/problems/replace-elements-in-an-array/",
+  "language": "python3",
+  "source_sha256": "2689aa5e8991b7f299de908368a18a391ee98b76fcc46f8ed84912b17426938e",
+  "snapshot_sha256": "d2bae5d8ee98492d84a2a83cb1aaa9bfe2c87098edb0dd3860af2bda04e0d47f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "aa7501de172128ea88c240146cbf909f2cc535e31a95805db739460def2cd984"
+  }
+}

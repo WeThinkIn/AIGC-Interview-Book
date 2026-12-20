@@ -1,0 +1,21 @@
+{
+  "question_id": "2315",
+  "internal_id": "2401",
+  "slug": "count-asterisks",
+  "source_url": "https://leetcode.cn/problems/count-asterisks/",
+  "language": "python3",
+  "source_sha256": "3bd9c0b67de78235d46b64138b7e057156741ba266cfb0202dc153013891b0f6",
+  "snapshot_sha256": "a327ac01ebf8ce0d87390c18a512a004685ad21d3bb5abc30d0a7124fd8d2016",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f2f0647fc377593836f2e20787ce956112bbca051f7a806e0c5ce0f05dea91d5"
+  }
+}

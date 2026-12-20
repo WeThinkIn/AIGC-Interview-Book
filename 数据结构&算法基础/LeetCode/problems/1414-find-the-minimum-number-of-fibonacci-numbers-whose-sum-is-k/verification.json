@@ -1,0 +1,21 @@
+{
+  "question_id": "1414",
+  "internal_id": "1515",
+  "slug": "find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k",
+  "source_url": "https://leetcode.cn/problems/find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k/",
+  "language": "python3",
+  "source_sha256": "da2bac0162bb200259528726a4cad8ee5c96d74bcef331ca0b97e23401cf35c1",
+  "snapshot_sha256": "83fa4bd5d4a839aeb3c3b8e02e73cabeeb4f5ddc814c4eab77578f9106ed77bb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2a9e4736d59d7a8c9586b5cb7f2a8c54802c08105fec9b57804084b2c360d166"
+  }
+}

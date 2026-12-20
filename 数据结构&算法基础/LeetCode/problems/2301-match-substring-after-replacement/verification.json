@@ -1,0 +1,21 @@
+{
+  "question_id": "2301",
+  "internal_id": "2393",
+  "slug": "match-substring-after-replacement",
+  "source_url": "https://leetcode.cn/problems/match-substring-after-replacement/",
+  "language": "python3",
+  "source_sha256": "c3a6a96721d56717e47fca53f16b7d372a0881781e338993744f33f608e7cc2f",
+  "snapshot_sha256": "c0363b30c24cf52b27f802da7c9be5189cdbcd671c1967e5e75f6b8773fe4865",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "396f6c8d93f7cde3e70eb90def41f845fc630cf95413c0681fb6bfa4f0116ae6"
+  }
+}

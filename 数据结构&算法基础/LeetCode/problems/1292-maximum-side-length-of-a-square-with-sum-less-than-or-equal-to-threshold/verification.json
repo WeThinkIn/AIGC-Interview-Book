@@ -1,0 +1,21 @@
+{
+  "question_id": "1292",
+  "internal_id": "1413",
+  "slug": "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold",
+  "source_url": "https://leetcode.cn/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/",
+  "language": "python3",
+  "source_sha256": "4d60dde73e1e880cbf840b4da1844218a6a2908ec64bbbd0b0d4e630177efe3c",
+  "snapshot_sha256": "382165d37561dbba4fa460722c6eae0fef16e6f3c1df74197131ccc31c337c4c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "e6de856b4ac28c162de03ff02d6e1e1bb31d20aed985278d1f98d4a30c3cbabc"
+  }
+}

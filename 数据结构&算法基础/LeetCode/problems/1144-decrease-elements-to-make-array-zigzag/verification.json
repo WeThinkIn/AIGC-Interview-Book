@@ -1,0 +1,21 @@
+{
+  "question_id": "1144",
+  "internal_id": "1247",
+  "slug": "decrease-elements-to-make-array-zigzag",
+  "source_url": "https://leetcode.cn/problems/decrease-elements-to-make-array-zigzag/",
+  "language": "python3",
+  "source_sha256": "583ac9716b7ef5c05cf66021b6e99d2f56835cc9fe704af5935a435de40bca30",
+  "snapshot_sha256": "e3edb6cf8988a9811b915faf8564f680fc0cf7bcd5f9f22681c3cab9d9bb85fb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "425eff7e7875e7818281f066b52f344542374751cba0dcc192ec78f476a87e69"
+  }
+}

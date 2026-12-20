@@ -1,0 +1,21 @@
+{
+  "question_id": "1233",
+  "internal_id": "1350",
+  "slug": "remove-sub-folders-from-the-filesystem",
+  "source_url": "https://leetcode.cn/problems/remove-sub-folders-from-the-filesystem/",
+  "language": "python3",
+  "source_sha256": "d07c350c58f2c51978e79066bd9eef13e1930f7dd29574217ab1d028ba7d2a7b",
+  "snapshot_sha256": "3e8cae1f19c398d1cc1f54b149c0ab10f22ac45ec86fd651742f1ea3fafc9dbc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 69,
+    "examples_sha256": "33783480c9bb18b9918c3c036aebfc147654a2b15ba92d7b31a5a10bd98b86a7"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2039",
+  "internal_id": "2151",
+  "slug": "the-time-when-the-network-becomes-idle",
+  "source_url": "https://leetcode.cn/problems/the-time-when-the-network-becomes-idle/",
+  "language": "python3",
+  "source_sha256": "275b906b685995a9ab338446c33dd383ac40891d7d75a4fa6f99adc5198b6ec6",
+  "snapshot_sha256": "eaab87d81613487f7a5a7bd86dd2b2c751c9beb731df7b18735e8548d6ecd1ba",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ac7410f4a51d282512ee83024cee9f17f4951324144c7595d28b26540e35e7c2"
+  }
+}

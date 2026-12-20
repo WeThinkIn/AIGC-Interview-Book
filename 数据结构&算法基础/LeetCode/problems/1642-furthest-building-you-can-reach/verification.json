@@ -1,0 +1,21 @@
+{
+  "question_id": "1642",
+  "internal_id": "1762",
+  "slug": "furthest-building-you-can-reach",
+  "source_url": "https://leetcode.cn/problems/furthest-building-you-can-reach/",
+  "language": "python3",
+  "source_sha256": "9bb3d0bcbc87342f41d8158b8c868840e61c0d66f699b245bca1a4121e3e233b",
+  "snapshot_sha256": "4f059cc47a243aa98c7187d689989034bf0914f8e7af58b2cfbceedd8ba551c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "5694b1cfdc8098f90543c89a2a0e4bbcb8cf7c50029262139425bcc5bfc8095e"
+  }
+}

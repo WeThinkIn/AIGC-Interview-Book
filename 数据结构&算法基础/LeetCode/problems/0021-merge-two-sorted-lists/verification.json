@@ -1,0 +1,49 @@
+{
+  "question_id": "21",
+  "internal_id": "21",
+  "slug": "merge-two-sorted-lists",
+  "source_url": "https://leetcode.cn/problems/merge-two-sorted-lists/",
+  "language": "python3",
+  "source_sha256": "226c7146d404e33e6a1bfedb2d9fab84bf69ac0f0299573393374da042708d42",
+  "snapshot_sha256": "0f109e1b7046384db6d8801dd3bebc87fae47084df812ad9824593279028d422",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027971,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.48499999999987,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:36:58.780357+00:00",
+  "submission_url": "https://leetcode.cn/problems/merge-two-sorted-lists/submissions/764027971/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 208,
+  "totalTestCaseCnt": 208,
+  "timestamp": 1797403017,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "226c7146d404e33e6a1bfedb2d9fab84bf69ac0f0299573393374da042708d42",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027971"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/merge-two-sorted-lists/submissions/764027971/",
+    "testCases": 208,
+    "runtime": 100.0,
+    "memory": 85.48499999999987,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:36:58.780357+00:00"
+  }
+}

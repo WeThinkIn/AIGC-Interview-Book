@@ -1,0 +1,21 @@
+{
+  "question_id": "1657",
+  "internal_id": "1777",
+  "slug": "determine-if-two-strings-are-close",
+  "source_url": "https://leetcode.cn/problems/determine-if-two-strings-are-close/",
+  "language": "python3",
+  "source_sha256": "4bf785b85bbb4205cdcf733d9f3a082701f79e98c69157c6a7e44ce72ce85ee0",
+  "snapshot_sha256": "5d3c31680325883bb41ab07d7e8d826504ef4546497774ee7fa698c51adbc27a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "83884d1224213a1a48a0bfa469f64708d2ad82586267bb76690d0de0dfeef27c"
+  }
+}

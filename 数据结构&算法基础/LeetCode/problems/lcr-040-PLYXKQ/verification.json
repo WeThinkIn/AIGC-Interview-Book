@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 040",
+  "internal_id": "1000284",
+  "slug": "PLYXKQ",
+  "source_url": "https://leetcode.cn/problems/PLYXKQ/",
+  "language": "python3",
+  "source_sha256": "dc0bc77ad9b60c7963de74a7a1966c6c95c9ff4c9305ac6d13de1d75eef57fc2",
+  "snapshot_sha256": "622429e4fd0c3cd23276667c88e5ffbd529c46b72e6a9eb89283243b1fcf7eaa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 101,
+    "examples_sha256": "fdee1a1ad9b6c7420b4e941e0cbc2f1a4a4b3b6cbecd30b56586bc2ce3515848"
+  }
+}

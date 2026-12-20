@@ -1,0 +1,50 @@
+{
+  "question_id": "735",
+  "internal_id": "735",
+  "slug": "asteroid-collision",
+  "source_url": "https://leetcode.cn/problems/asteroid-collision/",
+  "language": "python3",
+  "source_sha256": "ab6d77c2e6c7de422e19332836e2d296cc5fc4494f2c162f396006c341ce41c9",
+  "snapshot_sha256": "c428794ed15e461d07a36a319523d884b6283c09f1ac839a47f07428da3695df",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155834,
+  "runtimePercentile": 84.13980000000001,
+  "memoryPercentile": 98.3872,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:12:22.207291+00:00",
+  "submission_url": "https://leetcode.cn/problems/asteroid-collision/submissions/764155834/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 276,
+  "totalTestCaseCnt": 276,
+  "timestamp": 1797495138,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 100,
+    "examples_sha256": "e419798065a6480cadf909bb2410263d1cd8452f049fd9bf5936e779c5bf36d3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ab6d77c2e6c7de422e19332836e2d296cc5fc4494f2c162f396006c341ce41c9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155834"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/asteroid-collision/submissions/764155834/",
+    "testCases": 276,
+    "runtime": 84.13980000000001,
+    "memory": 98.3872,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:12:22.207291+00:00"
+  }
+}

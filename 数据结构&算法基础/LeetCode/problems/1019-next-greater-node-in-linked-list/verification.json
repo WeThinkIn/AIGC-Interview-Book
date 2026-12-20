@@ -1,0 +1,21 @@
+{
+  "question_id": "1019",
+  "internal_id": "1072",
+  "slug": "next-greater-node-in-linked-list",
+  "source_url": "https://leetcode.cn/problems/next-greater-node-in-linked-list/",
+  "language": "python3",
+  "source_sha256": "b5ca1ad18c2bea1cd4402fb67943d85555e6fb30974c28d686d063774f0e19f7",
+  "snapshot_sha256": "e653e2045111bb9a99821e2aca48705f315f18930391f51ee3828241d6ddfa14",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "750fa0e2ee26c3d1956fb6e83b21874661c3a5cde049ad8f44fae5be6b2c13e4"
+  }
+}

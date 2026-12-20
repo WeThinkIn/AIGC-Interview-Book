@@ -1,0 +1,21 @@
+{
+  "question_id": "2437",
+  "internal_id": "2528",
+  "slug": "number-of-valid-clock-times",
+  "source_url": "https://leetcode.cn/problems/number-of-valid-clock-times/",
+  "language": "python3",
+  "source_sha256": "58c17fd1266277d76ee1bbc52925cdc4739986bbde1c7139648f30747682f1a4",
+  "snapshot_sha256": "33eef78b3b040fbff3f06517eb05b5c3f3d988305011d8e894ab7186955af9c4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9f8b5249e474811ca7552116019d9e7af41ca0fd73e302d4470400c39352cfbd"
+  }
+}

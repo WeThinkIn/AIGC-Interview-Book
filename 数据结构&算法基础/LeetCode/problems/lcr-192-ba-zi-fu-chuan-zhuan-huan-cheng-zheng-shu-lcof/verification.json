@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 192",
+  "internal_id": "100340",
+  "slug": "ba-zi-fu-chuan-zhuan-huan-cheng-zheng-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/ba-zi-fu-chuan-zhuan-huan-cheng-zheng-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "e09c40e0ddedf83d38026040d847963756daf929ecd6f93efa7da3500ff5ccb0",
+  "snapshot_sha256": "172e210daa74914b4d25afe794af6e2fb3ce09c8c58540ae7ca324082918a1f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 77,
+    "examples_sha256": "01cdd176ade78b47e38f87906307a5092583bb1f130c110737beb343fc5b4cd7"
+  }
+}

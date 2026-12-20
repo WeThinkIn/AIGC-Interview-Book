@@ -1,0 +1,21 @@
+{
+  "question_id": "798",
+  "internal_id": "814",
+  "slug": "smallest-rotation-with-highest-score",
+  "source_url": "https://leetcode.cn/problems/smallest-rotation-with-highest-score/",
+  "language": "python3",
+  "source_sha256": "bb51b2622f615fbd12456ab663588d0176ae1dc68446d420bcc06a52764dc5c3",
+  "snapshot_sha256": "bd95d886807c559671f5307878eff03f6f8e79bd8ee2ff3df5eb45d30e26c672",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "418f682d5e541219b474651bf923108eea12d7ce9a5663b335c6b4dc94951bb1"
+  }
+}

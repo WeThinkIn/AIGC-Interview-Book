@@ -1,0 +1,21 @@
+{
+  "question_id": "1883",
+  "internal_id": "2013",
+  "slug": "minimum-skips-to-arrive-at-meeting-on-time",
+  "source_url": "https://leetcode.cn/problems/minimum-skips-to-arrive-at-meeting-on-time/",
+  "language": "python3",
+  "source_sha256": "26c179317223e410881485da414609e58b153977259e1533b3dbf341d255f628",
+  "snapshot_sha256": "5c8fcc12fb6c7f9f49cd14202585756e63cfc06a03653fb45ea27870241bfcae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "88c87aae5dda84dfcb93406d83f75167067e871d261afdb7349dd44ca5029312"
+  }
+}

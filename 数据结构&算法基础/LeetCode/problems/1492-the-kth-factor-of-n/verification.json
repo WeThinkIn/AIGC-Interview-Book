@@ -1,0 +1,21 @@
+{
+  "question_id": "1492",
+  "internal_id": "1585",
+  "slug": "the-kth-factor-of-n",
+  "source_url": "https://leetcode.cn/problems/the-kth-factor-of-n/",
+  "language": "python3",
+  "source_sha256": "89cedb676d42bc054adad08f2df000b04d2aa8543ccfd6a8c7c7d326b9322357",
+  "snapshot_sha256": "fbd046c32039843f70808a3c7ded4d1c9c31371fbecf15f6df1061852823a0ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "d363e942a22500a3bf01a429d369ad67470e7d6c7ac11ea91c7c417b437ff90f"
+  }
+}

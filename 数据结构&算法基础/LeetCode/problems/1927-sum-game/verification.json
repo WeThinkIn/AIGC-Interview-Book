@@ -1,0 +1,21 @@
+{
+  "question_id": "1927",
+  "internal_id": "2039",
+  "slug": "sum-game",
+  "source_url": "https://leetcode.cn/problems/sum-game/",
+  "language": "python3",
+  "source_sha256": "95a9bd0389f262419e7335df70ef1dfac0895cf7ef606ec5c0dae0b3ac833af6",
+  "snapshot_sha256": "73579c20606fe2a9ec3eac2501d963a47aaade862103edb3c11a2f6969b8181d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c57b97534aa61836242fdf2c2b27056731663eff244e2b945133e2d4d267e5c6"
+  }
+}

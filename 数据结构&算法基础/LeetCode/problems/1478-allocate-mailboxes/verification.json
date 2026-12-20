@@ -1,0 +1,21 @@
+{
+  "question_id": "1478",
+  "internal_id": "1571",
+  "slug": "allocate-mailboxes",
+  "source_url": "https://leetcode.cn/problems/allocate-mailboxes/",
+  "language": "python3",
+  "source_sha256": "6f85bf07746e27ed08a25814860ca0afa217b4a377f0a4e53f7e7459358f93ce",
+  "snapshot_sha256": "82224983dd68ca513bd5ba4aeaab15e1bf99c663b81903ba7d8479b22fe2ce74",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "7ccc68832b6266d43bdc9beaef5ef1e77163106cedeaed4b287fb5f87eb23e9a"
+  }
+}

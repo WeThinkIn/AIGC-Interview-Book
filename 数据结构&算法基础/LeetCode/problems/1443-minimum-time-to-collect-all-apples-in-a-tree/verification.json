@@ -1,0 +1,21 @@
+{
+  "question_id": "1443",
+  "internal_id": "1554",
+  "slug": "minimum-time-to-collect-all-apples-in-a-tree",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-collect-all-apples-in-a-tree/",
+  "language": "python3",
+  "source_sha256": "1d2c93b31dbef66cb2ef06afb6a683909dac9f595f9942ccbf171a40e09abd25",
+  "snapshot_sha256": "ab21a6a98cce7baebb75dad99533f97b1b89a266a6466756272de7046d57c0ad",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "e7da2f6059569b9015f714132c7ab81e75b2b13cbc196c0430507c5b0b1ab856"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1462",
+  "internal_id": "1558",
+  "slug": "course-schedule-iv",
+  "source_url": "https://leetcode.cn/problems/course-schedule-iv/",
+  "language": "python3",
+  "source_sha256": "770a7a9af4e1124e2cbf9901de94e22cababe441decbf575ac6145f6759f6012",
+  "snapshot_sha256": "e24a3a6c7081bbf98f61757355ce6965d6129e93bbe32bde6d116f2f7663ff48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "4c587e99de72c2fbec8caa136dc8b74f7351784e50a1baa01fbc45e50c42e77d"
+  }
+}

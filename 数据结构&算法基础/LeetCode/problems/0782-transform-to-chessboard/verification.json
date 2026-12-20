@@ -1,0 +1,21 @@
+{
+  "question_id": "782",
+  "internal_id": "798",
+  "slug": "transform-to-chessboard",
+  "source_url": "https://leetcode.cn/problems/transform-to-chessboard/",
+  "language": "python3",
+  "source_sha256": "86bd649af2eb7d9b7d1e9ce6d8758358d8c0dc56ff84d8ae680452b898f2f7df",
+  "snapshot_sha256": "fd82d8f8d1e1d47480fb93faf0d25b00240f2aafc085e82d0377f20bf0d6dcb6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "f0523ff9a69338dbf4a3c904247c232e231fca2ddf93533ced856249142766f2"
+  }
+}

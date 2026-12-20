@@ -1,0 +1,21 @@
+{
+  "question_id": "1929",
+  "internal_id": "2058",
+  "slug": "concatenation-of-array",
+  "source_url": "https://leetcode.cn/problems/concatenation-of-array/",
+  "language": "python3",
+  "source_sha256": "86bdfaa1c7d54812316db4fcbe31cac58c5bc289a0d346cac92d1b77940fa51d",
+  "snapshot_sha256": "76acaaab72136c4437e0b08a629cdfbee8273dfcbbb7db6d2f7127bc423b708a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f9cadd240b23a8fd0d1a16182153dd4bc9082a801a8fa702b1e17379d1555745"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "213",
+  "internal_id": "213",
+  "slug": "house-robber-ii",
+  "source_url": "https://leetcode.cn/problems/house-robber-ii/",
+  "language": "python3",
+  "source_sha256": "f2f150461629bee1f7662abeffbca2c180bf7bdd97babf7c65f2684843a7126f",
+  "snapshot_sha256": "197449a0bf521f7440922b644a342aea28e6489d69bdebbac6630d3fa0289d3d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039816,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 54.41900000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:50:54.398105+00:00",
+  "submission_url": "https://leetcode.cn/problems/house-robber-ii/submissions/764039816/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 75,
+  "totalTestCaseCnt": 75,
+  "timestamp": 1797407455,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "b13d8aeffae68fc7cdac520a0d5c50a2e2fe02a0467e04c3107f5441cf28303d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f2f150461629bee1f7662abeffbca2c180bf7bdd97babf7c65f2684843a7126f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039816"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/house-robber-ii/submissions/764039816/",
+    "testCases": 75,
+    "runtime": 100.0,
+    "memory": 54.41900000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:50:54.398105+00:00"
+  }
+}

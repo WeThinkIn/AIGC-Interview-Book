@@ -1,0 +1,21 @@
+{
+  "question_id": "1356",
+  "internal_id": "1458",
+  "slug": "sort-integers-by-the-number-of-1-bits",
+  "source_url": "https://leetcode.cn/problems/sort-integers-by-the-number-of-1-bits/",
+  "language": "python3",
+  "source_sha256": "e08412e2b501d0a78ce9d6d2b62ed07df96382cd596c23da40b479c886e3d89c",
+  "snapshot_sha256": "03d2fb10ca283174aae79d70b51a5eab0c360f6f54ad3c81068e579ad0a81d9d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "f2d197d2de262bab8b68b19584d0f33fb6cc2c948bab26e61144daa9dd2740c2"
+  }
+}

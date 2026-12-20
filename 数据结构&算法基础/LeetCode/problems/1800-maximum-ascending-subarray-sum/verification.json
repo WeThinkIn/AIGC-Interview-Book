@@ -1,0 +1,21 @@
+{
+  "question_id": "1800",
+  "internal_id": "1927",
+  "slug": "maximum-ascending-subarray-sum",
+  "source_url": "https://leetcode.cn/problems/maximum-ascending-subarray-sum/",
+  "language": "python3",
+  "source_sha256": "2c50018351bbe5914824bdadb7fdd47c5945da04426423a283bc1dcc90262c7c",
+  "snapshot_sha256": "5c66dd64c4d0bc43b39d7c9c8e631a974e987703cfd6b193f47635e68bc37aa4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b08e23af828c4d5d5fc1fee12f8313feb71ba27fec0fa4a6b4ddb3d0f5d38221"
+  }
+}

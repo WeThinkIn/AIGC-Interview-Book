@@ -1,0 +1,21 @@
+{
+  "question_id": "2109",
+  "internal_id": "2232",
+  "slug": "adding-spaces-to-a-string",
+  "source_url": "https://leetcode.cn/problems/adding-spaces-to-a-string/",
+  "language": "python3",
+  "source_sha256": "0fa8cb3995dd4eeadf87ef375b819518a0d4fea02ba41d1b070142b7c5462404",
+  "snapshot_sha256": "7cf3b6f0ecc6629508c3ead96898106a9ae391791a4100863de68ef10d3a76c8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b778b35bf53eb6b2e5494a73a52fdfcb72473db20e5c7acc587fe7004c48d2d6"
+  }
+}

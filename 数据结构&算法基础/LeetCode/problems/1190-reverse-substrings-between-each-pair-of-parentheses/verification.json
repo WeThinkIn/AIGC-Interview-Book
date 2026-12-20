@@ -1,0 +1,21 @@
+{
+  "question_id": "1190",
+  "internal_id": "1298",
+  "slug": "reverse-substrings-between-each-pair-of-parentheses",
+  "source_url": "https://leetcode.cn/problems/reverse-substrings-between-each-pair-of-parentheses/",
+  "language": "python3",
+  "source_sha256": "4c6b8351933f328a0fe9ca87cb84b0136d109d8184ab820a609e00544e3b16e5",
+  "snapshot_sha256": "d1f86734b8df9b43533c630867c6bc0f0e29b30025779734c3fe673233a6465e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "954d72e0b22be2cd2b02a5fd7ad04dd6c8ec2c53dbf4de0fb75ba62d754b0f9b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1648",
+  "internal_id": "1771",
+  "slug": "sell-diminishing-valued-colored-balls",
+  "source_url": "https://leetcode.cn/problems/sell-diminishing-valued-colored-balls/",
+  "language": "python3",
+  "source_sha256": "d7bb65221cb1e6894acfb443967016f44f3fb1562fc593834a1a30ff93fad507",
+  "snapshot_sha256": "0f037aa79887f204e2a9add7aa280fea645918294a5b0cd81be877da92082ef8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "610b50dcea4052695ff60daad2b1e612a640f5947fbcbcf36b607a0aaf394e3c"
+  }
+}

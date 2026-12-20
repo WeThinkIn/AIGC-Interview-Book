@@ -1,0 +1,21 @@
+{
+  "question_id": "2029",
+  "internal_id": "2156",
+  "slug": "stone-game-ix",
+  "source_url": "https://leetcode.cn/problems/stone-game-ix/",
+  "language": "python3",
+  "source_sha256": "06d2efc4f1e5959f7ab70e8d1990d38e12a1e9c9594bab8b56c315f6f3b72337",
+  "snapshot_sha256": "393fd06fb09fcccc6e5e489bc823948771a4b4eb6b4aa772d7c45d1945ab1449",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "84a883910104253770895d9e96f4e6bdd7ef1db5234ae1560fc4087457c74266"
+  }
+}

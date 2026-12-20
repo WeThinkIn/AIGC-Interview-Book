@@ -1,0 +1,62 @@
+{
+  "number": 425,
+  "title": "单词方块",
+  "slug": "word-squares",
+  "url": "https://leetcode.cn/problems/word-squares/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "425",
+      "internal_id": "425",
+      "slug": "word-squares",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-squares/",
+      "file": "solution.py",
+      "source_sha256": "d0abf827368e56308616e94c2c2a0330142e97f13948d282405214cd2d009a0b",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "425",
+      "internal_id": "425",
+      "slug": "word-squares",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-squares/",
+      "file": "solution.cpp",
+      "source_sha256": "e8b7762eb6ebc72cff5f484ed623f1118d74adcbcb0c75d22d7d9eeeff37782c",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e2cd1984340fb583b3121787fa4549b9eac16b9b75c8ec6c8066e863b1489ce4"
+    },
+    {
+      "question_id": "425",
+      "internal_id": "425",
+      "slug": "word-squares",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-squares/",
+      "file": "Solution.java",
+      "source_sha256": "f21356141dd451cabe385df29bdac598f518c96009cde7947f250128217911ff",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e2cd1984340fb583b3121787fa4549b9eac16b9b75c8ec6c8066e863b1489ce4"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0425.Word%20Squares/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

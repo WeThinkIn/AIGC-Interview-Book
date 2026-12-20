@@ -1,0 +1,62 @@
+{
+  "number": 163,
+  "title": "缺失的区间",
+  "slug": "missing-ranges",
+  "url": "https://leetcode.cn/problems/missing-ranges/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "163",
+      "internal_id": "163",
+      "slug": "missing-ranges",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/missing-ranges/",
+      "file": "solution.py",
+      "source_sha256": "35a86b69ea59873fff9e3473d1bc23cfface6c8cccdd1de6afba500a61a865e2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 256,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "163",
+      "internal_id": "163",
+      "slug": "missing-ranges",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/missing-ranges/",
+      "file": "solution.cpp",
+      "source_sha256": "5a7feba7c4b795814457efb4626d43e973c9f46a52428f4d963a3cdbee87e3f4",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7c7b05ee727a41c3352397c1f44279005bcba421f3e058ce13dfe888e35d2ac8"
+    },
+    {
+      "question_id": "163",
+      "internal_id": "163",
+      "slug": "missing-ranges",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/missing-ranges/",
+      "file": "Solution.java",
+      "source_sha256": "fb3092956793114ab49ee6d3b924cce44bdee6727cb067114cd82f7aff353f1a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7c7b05ee727a41c3352397c1f44279005bcba421f3e058ce13dfe888e35d2ac8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0163.Missing%20Ranges/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

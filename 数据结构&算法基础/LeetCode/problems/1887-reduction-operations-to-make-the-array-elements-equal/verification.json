@@ -1,0 +1,21 @@
+{
+  "question_id": "1887",
+  "internal_id": "2016",
+  "slug": "reduction-operations-to-make-the-array-elements-equal",
+  "source_url": "https://leetcode.cn/problems/reduction-operations-to-make-the-array-elements-equal/",
+  "language": "python3",
+  "source_sha256": "229ac2c64abb001943adbec32134e9200703d03ec9a7dad1c85390c05bd91537",
+  "snapshot_sha256": "325db565968579979f736a8aaa7e7206026481105f35b3d4ee1358ae75e17f11",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e52e0ce6ddc71cb11c5751f17a476ad93f715335bb494e1041fc2c9933ef9674"
+  }
+}

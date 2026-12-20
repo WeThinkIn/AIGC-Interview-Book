@@ -1,0 +1,62 @@
+{
+  "number": 411,
+  "title": "最短独占单词缩写",
+  "slug": "minimum-unique-word-abbreviation",
+  "url": "https://leetcode.cn/problems/minimum-unique-word-abbreviation/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "411",
+      "internal_id": "411",
+      "slug": "minimum-unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/minimum-unique-word-abbreviation/",
+      "file": "solution.py",
+      "source_sha256": "15ef89fe13919ffa79f8484686b0c84e14309a84daeb0bc388d9b3f88ff3e477",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 91,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "411",
+      "internal_id": "411",
+      "slug": "minimum-unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/minimum-unique-word-abbreviation/",
+      "file": "solution.cpp",
+      "source_sha256": "8d2aa009b1d3c0961cb41a23636c5aabad384207ea674cdf8174c492e89132ba",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "565cdcb76fa561aea45a4da41dbc37201254d5ef1bb5b9bafe34c99023970257"
+    },
+    {
+      "question_id": "411",
+      "internal_id": "411",
+      "slug": "minimum-unique-word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/minimum-unique-word-abbreviation/",
+      "file": "Solution.java",
+      "source_sha256": "b9b14babe5cbe2ddb12ca4e20e2027adef2e189c7d0c596d5db240bd7c3e6670",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "565cdcb76fa561aea45a4da41dbc37201254d5ef1bb5b9bafe34c99023970257"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0411.Minimum%20Unique%20Word%20Abbreviation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1401",
+  "internal_id": "1501",
+  "slug": "circle-and-rectangle-overlapping",
+  "source_url": "https://leetcode.cn/problems/circle-and-rectangle-overlapping/",
+  "language": "python3",
+  "source_sha256": "e28cf9e9ea61e3670f9260f72e94ed5136ee4785900c5713d4672f4438ee4f3d",
+  "snapshot_sha256": "79e92bab3ba6f34eaad43c38d1979eb55fb2b878585025a053fbc7fecedcd76e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "0dad6525de0f35b3d262dc95419058955b2fd71e810ef7f6db0103f558fb3e9a"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 544,
+  "title": "输出比赛匹配对",
+  "slug": "output-contest-matches",
+  "url": "https://leetcode.cn/problems/output-contest-matches/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "544",
+      "internal_id": "544",
+      "slug": "output-contest-matches",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/output-contest-matches/",
+      "file": "solution.py",
+      "source_sha256": "7194d97f13b1c78fe64002542e738dd56f2210706cdde00cde86a433e9925ac2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 12,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "544",
+      "internal_id": "544",
+      "slug": "output-contest-matches",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/output-contest-matches/",
+      "file": "solution.cpp",
+      "source_sha256": "cc7c81aade04e37afd5ffe3428d0e087efc317469403b2590c54c5b1a9f5610c",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10,
+      "official_status": "premium_local_only",
+      "cases_sha256": "cfd0d35b7b70400a844091416523231379b03e25e65db1d65b7ec06abb4bf980"
+    },
+    {
+      "question_id": "544",
+      "internal_id": "544",
+      "slug": "output-contest-matches",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/output-contest-matches/",
+      "file": "Solution.java",
+      "source_sha256": "9df37a855e3c882d29f7103479663b5bc32cb77a070e02b536562b3236dd2ecf",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10,
+      "official_status": "premium_local_only",
+      "cases_sha256": "cfd0d35b7b70400a844091416523231379b03e25e65db1d65b7ec06abb4bf980"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0544.Output%20Contest%20Matches/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

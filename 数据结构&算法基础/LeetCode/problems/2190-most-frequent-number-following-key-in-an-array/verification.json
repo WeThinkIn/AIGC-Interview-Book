@@ -1,0 +1,21 @@
+{
+  "question_id": "2190",
+  "internal_id": "2312",
+  "slug": "most-frequent-number-following-key-in-an-array",
+  "source_url": "https://leetcode.cn/problems/most-frequent-number-following-key-in-an-array/",
+  "language": "python3",
+  "source_sha256": "251c5349cd5235c9db1c5b4a115d1be6e8d498a1b5fc5adfc1574d8015b2a948",
+  "snapshot_sha256": "5dc8fd252f51f0f234a013e60f52ac3c747ef5017b8c18fd07fa19a9e1e4f9d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c299bc6944eb63c9698ca93004ae77f0daf46cfd5f5a9e115c791ac9960a5eef"
+  }
+}

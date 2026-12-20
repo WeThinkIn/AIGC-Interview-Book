@@ -1,0 +1,21 @@
+{
+  "question_id": "2201",
+  "internal_id": "1312",
+  "slug": "count-artifacts-that-can-be-extracted",
+  "source_url": "https://leetcode.cn/problems/count-artifacts-that-can-be-extracted/",
+  "language": "python3",
+  "source_sha256": "fea71a5ca87cb503d6bf896284e2bd92d71e2fc0f4ea607e0cdb82b37ca41843",
+  "snapshot_sha256": "853f38acdcab8ab5830d725456b52e7c0718e01cc012156503b4ea756f722851",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ef78f958e11391425f58787523a7f36c81314eecb3172be7039b9a46f3aea3f9"
+  }
+}

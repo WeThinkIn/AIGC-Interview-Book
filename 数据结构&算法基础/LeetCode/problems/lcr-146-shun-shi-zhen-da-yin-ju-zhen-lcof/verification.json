@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 146",
+  "internal_id": "100293",
+  "slug": "shun-shi-zhen-da-yin-ju-zhen-lcof",
+  "source_url": "https://leetcode.cn/problems/shun-shi-zhen-da-yin-ju-zhen-lcof/",
+  "language": "python3",
+  "source_sha256": "f81110ca517e5ac20400ddf47e141dc4c6fb6b83f7bceea6eb5e2e57241e5dfa",
+  "snapshot_sha256": "15d33d75cbb5cd9cf556e452b4b31941a4295a9dc4d68e7118c667efa3e89657",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "bdaa3b26ee9bf2669509408e89bf0645d642d922168a63d69e4a23f833bab9d5"
+  }
+}

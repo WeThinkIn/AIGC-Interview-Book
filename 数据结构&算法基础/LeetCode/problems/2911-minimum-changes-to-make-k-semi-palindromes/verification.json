@@ -1,0 +1,21 @@
+{
+  "question_id": "2911",
+  "internal_id": "2879",
+  "slug": "minimum-changes-to-make-k-semi-palindromes",
+  "source_url": "https://leetcode.cn/problems/minimum-changes-to-make-k-semi-palindromes/",
+  "language": "python3",
+  "source_sha256": "6346a51ed0d71471b5589910229826a84e199f0be9d51a7cc008535b16c1126b",
+  "snapshot_sha256": "37e7a6a60910134e679e73a89896d6446e7866053f009e0488c8ab16fd4f9fe8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 145,
+    "examples_sha256": "4340555b1d414262b1ab54443ea47d231ba807d52c91e8aec3e2ed7b7a0d8f1a"
+  }
+}

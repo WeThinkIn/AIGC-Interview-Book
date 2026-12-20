@@ -1,0 +1,21 @@
+{
+  "question_id": "1234",
+  "internal_id": "1351",
+  "slug": "replace-the-substring-for-balanced-string",
+  "source_url": "https://leetcode.cn/problems/replace-the-substring-for-balanced-string/",
+  "language": "python3",
+  "source_sha256": "cc30411da7f25a4985416e55d93d7cb1fc2498578c2d0b425f53b83dbd7ddbe1",
+  "snapshot_sha256": "cc2c2dfa84b4c7e30ec9e0f4bd234b47f11f86046bdee58d72b29459d8494a8f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "598db667361d5f60a8b2f88952ddf4b6656beb8e4cb6408b16b0586b08c9732d"
+  }
+}

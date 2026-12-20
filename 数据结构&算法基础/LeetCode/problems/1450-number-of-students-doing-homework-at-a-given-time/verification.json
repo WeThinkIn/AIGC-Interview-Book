@@ -1,0 +1,21 @@
+{
+  "question_id": "1450",
+  "internal_id": "1560",
+  "slug": "number-of-students-doing-homework-at-a-given-time",
+  "source_url": "https://leetcode.cn/problems/number-of-students-doing-homework-at-a-given-time/",
+  "language": "python3",
+  "source_sha256": "4a398527a2a87cf2def0439226287423dc01ae02f7d896d68e089fc9622b6087",
+  "snapshot_sha256": "cba789240219d8e25025a6198119a8af0b0f8211d1ce08438f65f1962474d03e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "9c8cfa89f9a661b14adc306beb1d092fae71f78844c3b7b6a1e8a4e07230fc82"
+  }
+}

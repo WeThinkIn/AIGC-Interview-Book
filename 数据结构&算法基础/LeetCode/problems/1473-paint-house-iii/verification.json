@@ -1,0 +1,21 @@
+{
+  "question_id": "1473",
+  "internal_id": "1583",
+  "slug": "paint-house-iii",
+  "source_url": "https://leetcode.cn/problems/paint-house-iii/",
+  "language": "python3",
+  "source_sha256": "67f28377553f3cf464fc64e07a0bdcc1163a69ae6d44ea5b0f6540c45156cd72",
+  "snapshot_sha256": "f5bd49ba74f7afa07c98db19636c4a537ada416ea75c1807e6fdb2081fd8bc34",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "4da4a3b7779fe58a73b225baf77e21cf02ae2a6b77d00ff86e45a3df02377339"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 002",
+  "internal_id": "1000231",
+  "slug": "JFETK5",
+  "source_url": "https://leetcode.cn/problems/JFETK5/",
+  "language": "python3",
+  "source_sha256": "fc935316f8ec0bc1875db0e1287bfa032e87d21832509bdbe7101144f2b232ab",
+  "snapshot_sha256": "c4d34e770915ad0aa25c2db1c4d42a6361f6a70674c6cf605234605cd72d02c3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 101,
+    "examples_sha256": "33a439619dd30f9194ebaafe99d38bd8636da7f6cfb4c8dfabbeddd34035302d"
+  }
+}

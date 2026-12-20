@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 074",
+  "internal_id": "1000338",
+  "slug": "SsGoHC",
+  "source_url": "https://leetcode.cn/problems/SsGoHC/",
+  "language": "python3",
+  "source_sha256": "c8929e005b3947b7fd5cb1c85bb9030dc77b116cfc7433372c3e3ee3e34c69af",
+  "snapshot_sha256": "792c91b693f27f350d182fbd3a79b315d1b41f687a24afa44295b1642bb6c912",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "00b73ed24ed20c88f285571e4491a04b2eb8a98d84989d437a787bf808fa9a2a"
+  }
+}

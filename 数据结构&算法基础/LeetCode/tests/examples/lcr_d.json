@@ -1,0 +1,885 @@
+{
+  "LCR 008": {
+    "directory": "lcr-008-2VG8Kg",
+    "sha256": "e17635a210fefb0ed05f0d8bf11f910bdba021a7d3300665a2f811a137414acb",
+    "snapshot_sha256": "b047d7765b81e2a377f95eee3f41a9faf19ff131f2edb8f7c0211ddfe24658f9",
+    "method": "minSubArrayLen",
+    "examples": [
+      [
+        [
+          7,
+          [
+            2,
+            3,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        [
+          11,
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 035": {
+    "directory": "lcr-035-569nqc",
+    "sha256": "fbd04acd4b6d1a4294fb1556fbacf4c56bb145545ceef6bd465bbfe4d82cbf71",
+    "snapshot_sha256": "c421909c63fea087d8139cec0c4fab4a0c60875a3e1d473dcfe7ace3d958af2a",
+    "method": "findMinDifference",
+    "examples": [
+      [
+        [
+          [
+            "23:59",
+            "00:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "23:59",
+            "00:00"
+          ]
+        ]
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 036": {
+    "directory": "lcr-036-8Zf90G",
+    "sha256": "ee085f3c525347877931238d0cbfd48a404fc8f13000ca5d7a448a5f14d25335",
+    "snapshot_sha256": "6ca19e0793004377a01765765eac4494e5d5494ecfb50656b4ea8a99c60d826b",
+    "method": "evalRPN",
+    "examples": [
+      [
+        [
+          [
+            "2",
+            "1",
+            "+",
+            "3",
+            "*"
+          ]
+        ],
+        [
+          [
+            "4",
+            "13",
+            "5",
+            "/",
+            "+"
+          ]
+        ],
+        [
+          [
+            "10",
+            "6",
+            "9",
+            "3",
+            "+",
+            "-11",
+            "*",
+            "/",
+            "*",
+            "17",
+            "+",
+            "5",
+            "+"
+          ]
+        ]
+      ],
+      [
+        9,
+        6,
+        22
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 011": {
+    "directory": "lcr-011-A1NYOS",
+    "sha256": "5be43fb5dfb64ecb8987b325867f3da60c3d1fba1fa8534775034a97748eaf82",
+    "snapshot_sha256": "54420393cac2c690e0783d132880d3dad4985118882ee01f00a2b03a58cbf185",
+    "method": "findMaxLength",
+    "examples": [
+      [
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 042": {
+    "directory": "lcr-042-H8086Q",
+    "sha256": "34a81840bca22daa487c422c38adc52318e3c13ccd400211ead750a83feeb68d",
+    "snapshot_sha256": "8a89c596522a09f616c9c4f57f4675b8588de6b00461289633efed586b47ab81",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "RecentCounter",
+            "ping",
+            "ping",
+            "ping",
+            "ping"
+          ],
+          [
+            [],
+            [
+              1
+            ],
+            [
+              100
+            ],
+            [
+              3001
+            ],
+            [
+              3002
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          1,
+          2,
+          3,
+          3
+        ]
+      ]
+    ],
+    "class": "RecentCounter"
+  },
+  "LCR 026": {
+    "directory": "lcr-026-LGjMqU",
+    "sha256": "9cd792a4e839fdf1288ccf83ec2c87dc45d6928e8396d76fabf0dcb8c8f3822a",
+    "snapshot_sha256": "cf07fac0ac0eb58e4f979df8512057ecc37c3f214184cda83560e61f87e5b68c",
+    "method": "reorderList",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          5,
+          2,
+          4,
+          3
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 013": {
+    "directory": "lcr-013-O4NDxx",
+    "sha256": "462a07ebc86b7c2e013ae5a08b59e5e7606ed1d405e1a51e9bf7acada6bfb222",
+    "snapshot_sha256": "d20c39e3d742b9d41885526fa8926e783d4b2b009e41853b679d701491daa96a",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "NumMatrix",
+            "sumRegion",
+            "sumRegion",
+            "sumRegion"
+          ],
+          [
+            [
+              [
+                [
+                  3,
+                  0,
+                  1,
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  6,
+                  3,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  1,
+                  5
+                ],
+                [
+                  4,
+                  1,
+                  0,
+                  1,
+                  7
+                ],
+                [
+                  1,
+                  0,
+                  3,
+                  0,
+                  5
+                ]
+              ]
+            ],
+            [
+              2,
+              1,
+              4,
+              3
+            ],
+            [
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          8,
+          11,
+          12
+        ]
+      ]
+    ],
+    "class": "NumMatrix"
+  },
+  "LCR 019": {
+    "directory": "lcr-019-RQku0D",
+    "sha256": "03699920b15e43832ba2de467ee6505a72ff53bd68930e144d02f890d6249abc",
+    "snapshot_sha256": "c5553f0accaa10fa790d5abfef128ab4d0205a075a41cc195ecd59231908baa1",
+    "method": "validPalindrome",
+    "examples": [
+      [
+        [
+          "aba"
+        ],
+        [
+          "abca"
+        ],
+        [
+          "abc"
+        ]
+      ],
+      [
+        true,
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 037": {
+    "directory": "lcr-037-XagZNi",
+    "sha256": "ab6d77c2e6c7de422e19332836e2d296cc5fc4494f2c162f396006c341ce41c9",
+    "snapshot_sha256": "b3e60a8b7f222b0b005893d093523ee1fec06438b45159c182b4a16acf5579a6",
+    "method": "asteroidCollision",
+    "examples": [
+      [
+        [
+          [
+            5,
+            10,
+            -5
+          ]
+        ],
+        [
+          [
+            8,
+            -8
+          ]
+        ],
+        [
+          [
+            10,
+            2,
+            -5
+          ]
+        ],
+        [
+          [
+            -2,
+            -1,
+            1,
+            2
+          ]
+        ]
+      ],
+      [
+        [
+          5,
+          10
+        ],
+        [],
+        [
+          10
+        ],
+        [
+          -2,
+          -1,
+          1,
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 018": {
+    "directory": "lcr-018-XltzEq",
+    "sha256": "5f5fe16c953df0118681394c2fe038551982582daf9567c26173281f5518121a",
+    "snapshot_sha256": "77822abde09fc9b196389112e93a4bdce6deaa2e819cb00b46487a49361b467b",
+    "method": "isPalindrome",
+    "examples": [
+      [
+        [
+          "A man, a plan, a canal: Panama"
+        ],
+        [
+          "race a car"
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 009": {
+    "directory": "lcr-009-ZVAVXX",
+    "sha256": "53712c1d13fde88ea6c8711d82346d0fdef7638b6cfd057a5d757a771895abf4",
+    "snapshot_sha256": "5721182243f80bc0e43edf398b1a64272885944f806395dab4d0519995225c38",
+    "method": "numSubarrayProductLessThanK",
+    "examples": [
+      [
+        [
+          [
+            10,
+            5,
+            2,
+            6
+          ],
+          100
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ]
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 020": {
+    "directory": "lcr-020-a7VOhD",
+    "sha256": "97b2ec0d1a21b29549703d7844f76693293a46a909c0ef890458ef828ba2f6e8",
+    "snapshot_sha256": "3e070a7f8c04919f173b6e80c45694bd97d836b20e74f59df567655756ee0cbe",
+    "method": "countSubstrings",
+    "examples": [
+      [
+        [
+          "abc"
+        ],
+        [
+          "aaa"
+        ]
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 032": {
+    "directory": "lcr-032-dKk3P7",
+    "sha256": "d12ce72485d244d1d9fd8fd148ac6d496a6647627bd21a56627eeadfd59bf40c",
+    "snapshot_sha256": "aa8d899e6b6871e6c4dc7d81ba0ef78b30050d35bdb85606cd4d0dd26ebdfc3e",
+    "method": "isAnagram",
+    "examples": [
+      [
+        [
+          "anagram",
+          "nagaram"
+        ],
+        [
+          "rat",
+          "car"
+        ],
+        [
+          "a",
+          "a"
+        ]
+      ],
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 126": {
+    "directory": "lcr-126-fei-bo-na-qi-shu-lie-lcof",
+    "sha256": "095513a4366bcd0442e50c337aeba0b24693203f353d6edf6b0119e331c4cb4f",
+    "snapshot_sha256": "6a5063e4fb6d00c76104b1fae495eff7b728848077200d2c7d889de34c4520f3",
+    "method": "fib",
+    "examples": [
+      [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 179": {
+    "directory": "lcr-179-he-wei-sde-liang-ge-shu-zi-lcof",
+    "sha256": "528a1842d187e6bff421490038c50fe2e15d88e8211e366d07ac7b934ed785c7",
+    "snapshot_sha256": "1ae843a6127eb6c4a62c48b1e4c88ddeda36c768c1f46b2bb0390032a4650ee7",
+    "method": "twoSum",
+    "examples": [
+      [
+        [
+          [
+            3,
+            9,
+            12,
+            15
+          ],
+          18
+        ],
+        [
+          [
+            8,
+            21,
+            27,
+            34,
+            52,
+            66
+          ],
+          61
+        ]
+      ],
+      [
+        [
+          3,
+          15
+        ],
+        [
+          27,
+          34
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 006": {
+    "directory": "lcr-006-kLl5u1",
+    "sha256": "77b3a09ef01bbd6052f4487a6fcd63db7377752a65ccbf7e3750b5e50d2cc3ff",
+    "snapshot_sha256": "662af4b764ab6ef387af31e2c71a4f08ad6a55324198177f3ccee01c8f2b40ac",
+    "method": "twoSum",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            4,
+            6,
+            10
+          ],
+          8
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          6
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 025": {
+    "directory": "lcr-025-lMSNwu",
+    "sha256": "19d33103d505e7a3e46024394266da0b54925544060e1c24e88fc8af9442afc5",
+    "snapshot_sha256": "40821bb259f8c642b472b342599f847be4dde1c8e1be7c408ff8dd77bcb92fbf",
+    "method": "addTwoNumbers",
+    "examples": [
+      [
+        [
+          [
+            7,
+            2,
+            4,
+            3
+          ],
+          [
+            5,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            5,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          7,
+          8,
+          0,
+          7
+        ],
+        [
+          8,
+          0,
+          7
+        ],
+        [
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 034": {
+    "directory": "lcr-034-lwyVBB",
+    "sha256": "e53f17f94a2ae8a0d7417ba50fa6ed13c88d9ea68c50427dc56a19454d18e8c4",
+    "snapshot_sha256": "3732cdd0279daf2c50aebb3cb98c7d68d39a03204827e4454a5bc8b2473307d6",
+    "method": "isAlienSorted",
+    "examples": [
+      [
+        [
+          [
+            "hello",
+            "leetcode"
+          ],
+          "hlabcdefgijkmnopqrstuvwxyz"
+        ],
+        [
+          [
+            "word",
+            "world",
+            "row"
+          ],
+          "worldabcefghijkmnpqstuvxyz"
+        ],
+        [
+          [
+            "apple",
+            "app"
+          ],
+          "abcdefghijklmnopqrstuvwxyz"
+        ]
+      ],
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 041": {
+    "directory": "lcr-041-qIsx9U",
+    "sha256": "d1cb789e09959bf9a40f1d7bdc11886082a1a6bae50ea650a14c4cf1c3dee11e",
+    "snapshot_sha256": "6a6220fcf0ec7d8ea52ed8fe0274df8a7fef38f4f39c871f248a101eba918db6",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "MovingAverage",
+            "next",
+            "next",
+            "next",
+            "next"
+          ],
+          [
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              10
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          1.0,
+          5.5,
+          4.66667,
+          6.0
+        ]
+      ]
+    ],
+    "class": "MovingAverage"
+  },
+  "LCR 136": {
+    "directory": "lcr-136-shan-chu-lian-biao-de-jie-dian-lcof",
+    "sha256": "041643633c3e8ca30607bf83bcb20e5d41c62bc1b395dc52c85da1a5a8f31a74",
+    "snapshot_sha256": "be323c399dbc3195a36493ed14383f5a0d561a88c3f469a6e0e13dc45c55105f",
+    "method": "deleteNode",
+    "examples": [
+      [
+        [
+          [
+            4,
+            5,
+            1,
+            9
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            5,
+            1,
+            9
+          ],
+          1
+        ]
+      ],
+      [
+        [
+          4,
+          1,
+          9
+        ],
+        [
+          4,
+          5,
+          9
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 012": {
+    "directory": "lcr-012-tvdfij",
+    "sha256": "190e058067684656b772bbdb2e02ee8c261b9a911597b1c2b97ffc20c277757e",
+    "snapshot_sha256": "9683ee19816b402113d8c9bb4c2e699d461d44b73c8c91b3c1efcae621a4e29f",
+    "method": "pivotIndex",
+    "examples": [
+      [
+        [
+          [
+            1,
+            7,
+            3,
+            6,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ]
+        ]
+      ],
+      [
+        3,
+        -1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 003": {
+    "directory": "lcr-003-w3tCBm",
+    "sha256": "4f173c4218b184dd9fddcd913d7872131029979020ad37a27f9e328f6f3fbdfe",
+    "snapshot_sha256": "fc10d6031d08b0fdf4df2fbdd499efbcd630024595dbb8fcc67617989ae94d88",
+    "method": "countBits",
+    "examples": [
+      [
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  }
+}

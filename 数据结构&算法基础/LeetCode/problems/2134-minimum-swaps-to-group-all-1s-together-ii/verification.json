@@ -1,0 +1,21 @@
+{
+  "question_id": "2134",
+  "internal_id": "2255",
+  "slug": "minimum-swaps-to-group-all-1s-together-ii",
+  "source_url": "https://leetcode.cn/problems/minimum-swaps-to-group-all-1s-together-ii/",
+  "language": "python3",
+  "source_sha256": "4ff2e482483040c7364bdb91ae0b63f03b7ed2d3843cdc172614c0024aed29f3",
+  "snapshot_sha256": "5d6c6addb14384a4b80800e2efcc612e56e39e847274dcd47cdd3d63aba0e1d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3bdb2032451f283e978a96ab86ab559ee1482eeecd6719cb680bd2404ceb6243"
+  }
+}

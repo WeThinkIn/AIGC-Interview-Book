@@ -1,0 +1,21 @@
+{
+  "question_id": "1267",
+  "internal_id": "1396",
+  "slug": "count-servers-that-communicate",
+  "source_url": "https://leetcode.cn/problems/count-servers-that-communicate/",
+  "language": "python3",
+  "source_sha256": "4335542d5f20ecf836428cbba23a348690df660e9f04c827b75878f823cfc20e",
+  "snapshot_sha256": "eacc1c76f4f29aaed36cab37eace62e7e0e94d75dd81bd306e4749590ab4a10a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "b0eed71bc0e8d6510e3f4a5bc49e19c1115a3400792ef166140ec9eb87d8b45a"
+  }
+}

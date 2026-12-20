@@ -1,0 +1,21 @@
+{
+  "question_id": "2349",
+  "internal_id": "2434",
+  "slug": "design-a-number-container-system",
+  "source_url": "https://leetcode.cn/problems/design-a-number-container-system/",
+  "language": "python3",
+  "source_sha256": "01fe34265c294e0ef6d263cfc7fa5cb3d1092a89d5f56691fc964e71ce0a1c98",
+  "snapshot_sha256": "68972811cdc3f02afe8c51e634dc977ec3d05a7f8a8e5fc098a22153d709569b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "edde939a5423cd1b07b68c521cb3524f2a3b183be4175d4b76e4978d45093f4a"
+  }
+}

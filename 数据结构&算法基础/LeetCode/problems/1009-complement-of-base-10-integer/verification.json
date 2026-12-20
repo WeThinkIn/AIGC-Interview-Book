@@ -1,0 +1,21 @@
+{
+  "question_id": "1009",
+  "internal_id": "1054",
+  "slug": "complement-of-base-10-integer",
+  "source_url": "https://leetcode.cn/problems/complement-of-base-10-integer/",
+  "language": "python3",
+  "source_sha256": "72d4ca0172fdc096c06dfe227b8c31c3ea28d1574aab853514681d88902240cb",
+  "snapshot_sha256": "b0c490bd62c3b01f391efec7f5c3c64691a18af2baea17da301a73328cbde6eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "1d69d07563a8c9480991c9f6dcc7a654db91bff7aaec4f10e155137e5286ca21"
+  }
+}

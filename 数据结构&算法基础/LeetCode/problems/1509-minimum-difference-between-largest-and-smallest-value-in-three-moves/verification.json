@@ -1,0 +1,21 @@
+{
+  "question_id": "1509",
+  "internal_id": "1616",
+  "slug": "minimum-difference-between-largest-and-smallest-value-in-three-moves",
+  "source_url": "https://leetcode.cn/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/",
+  "language": "python3",
+  "source_sha256": "c5790c40d2b6351b59bacf3dafbb2b2c3cfea4e9f5cbc8f73c734b27534a4a6f",
+  "snapshot_sha256": "e4d015f749ea5f54cb2794c55965af2c039a7164edae3fc1d56463d7eb105e4c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c1a3c45a2533a621fc0c2427e2d6a1b9d34a9084555b5b227f71658ce5d77567"
+  }
+}

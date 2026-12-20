@@ -1,0 +1,40 @@
+class Solution {
+public:
+    string findShortestWay(vector<vector<int>>& maze, vector<int>& ball, vector<int>& hole) {
+        int m = maze.size(), n = maze[0].size(), source = ball[0] * n + ball[1],
+            goal = hole[0] * n + hole[1];
+        int dr[] = {1, 0, 0, -1}, dc[] = {0, -1, 1, 0};
+        vector<int> dist(m * n, INT_MAX);
+        vector<string> best(m * n);
+        using State = tuple<int, string, int>;
+        priority_queue<State, vector<State>, greater<State>> pq;
+        dist[source] = 0;
+        pq.emplace(0, "", source);
+        while (!pq.empty()) {
+            auto [d, path, id] = pq.top();
+            pq.pop();
+            if (dist[id] != d || best[id] != path) continue;
+            if (id == goal) return path;
+            for (int k = 0; k < 4; k++) {
+                int r = id / n, c = id % n;
+                while (r + dr[k] >= 0 && r + dr[k] < m && c + dc[k] >= 0 && c + dc[k] < n &&
+                       maze[r + dr[k]][c + dc[k]] == 0) {
+                    r += dr[k];
+                    c += dc[k];
+                    if (r * n + c == goal) break;
+                }
+                int v = r * n + c;
+                if (v == id) continue;
+                int nd = d + abs(r - id / n) + abs(c - id % n);
+                if (nd > dist[v]) continue;
+                string next = path + "dlru"[k];
+                if (nd < dist[v] || next < best[v]) {
+                    dist[v] = nd;
+                    best[v] = next;
+                    pq.emplace(nd, next, v);
+                }
+            }
+        }
+        return "impossible";
+    }
+};

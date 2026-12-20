@@ -1,0 +1,21 @@
+{
+  "question_id": "2564",
+  "internal_id": "2700",
+  "slug": "substring-xor-queries",
+  "source_url": "https://leetcode.cn/problems/substring-xor-queries/",
+  "language": "python3",
+  "source_sha256": "be34c59bd3596864b2c8f7f6c476798800c6a0e6fe6c362f8b3a0a6ece0bcb48",
+  "snapshot_sha256": "4932566ba8917b508bfbc387da5a0abc5b27b282d1ce1a6fd28709c3c8099218",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "bfd8b90a30f074e360dc314440f5d5ade6d4f8cf842d095f6da8e88443582504"
+  }
+}

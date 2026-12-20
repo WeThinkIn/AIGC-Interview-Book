@@ -1,0 +1,21 @@
+{
+  "question_id": "1446",
+  "internal_id": "1542",
+  "slug": "consecutive-characters",
+  "source_url": "https://leetcode.cn/problems/consecutive-characters/",
+  "language": "python3",
+  "source_sha256": "d0e86edf4e84030963b644256ad04cd053adc456e10c025416b67acbf277aeeb",
+  "snapshot_sha256": "e86d205a95e48ec1a4d6e61c029b7654a84ee990321488941d9bb2daba0b9ff4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "64e30a6c75d7d58de5eb4e77f3d342eb19c8290a59f0285b3ad17ff4060c987a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1053",
+  "internal_id": "1139",
+  "slug": "previous-permutation-with-one-swap",
+  "source_url": "https://leetcode.cn/problems/previous-permutation-with-one-swap/",
+  "language": "python3",
+  "source_sha256": "7c7e8c02b189b96e0254c37569cab8ad9723c623daded2684395c4b02634ed71",
+  "snapshot_sha256": "0f9948665d9fdb6448ec807c84b000e6e4f017a60fa9ca6f2bab6794e2da7e5a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "cef72238800667b8eb9c1fda049d2da480d0eec64949884de69100242793f8df"
+  }
+}

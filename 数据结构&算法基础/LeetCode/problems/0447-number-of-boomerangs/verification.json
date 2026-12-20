@@ -1,0 +1,50 @@
+{
+  "question_id": "447",
+  "internal_id": "447",
+  "slug": "number-of-boomerangs",
+  "source_url": "https://leetcode.cn/problems/number-of-boomerangs/",
+  "language": "python3",
+  "source_sha256": "bc1b023781298ade19e0b0ab3d420b2df459978ad22bd0b30d162e51e2aad274",
+  "snapshot_sha256": "78100afd3964f877261f82d229f5d79002578ec517707ec576ee9bb8bee036d8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049847,
+  "runtimePercentile": 91.6667,
+  "memoryPercentile": 48.148000000000025,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:50:26.667175+00:00",
+  "submission_url": "https://leetcode.cn/problems/number-of-boomerangs/submissions/764049847/",
+  "runtimeDisplay": "370 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 32,
+  "totalTestCaseCnt": 32,
+  "timestamp": 1797411024,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "10110507c954bc50551cab40ebd44fb6a8dc5589d6aa15a1c2ecb8a5c19a756c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bc1b023781298ade19e0b0ab3d420b2df459978ad22bd0b30d162e51e2aad274",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049847"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/number-of-boomerangs/submissions/764049847/",
+    "testCases": 32,
+    "runtime": 91.6667,
+    "memory": 48.148000000000025,
+    "runtimeDisplay": "370 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:50:26.667175+00:00"
+  }
+}

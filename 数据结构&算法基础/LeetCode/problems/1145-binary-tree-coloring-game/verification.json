@@ -1,0 +1,21 @@
+{
+  "question_id": "1145",
+  "internal_id": "1248",
+  "slug": "binary-tree-coloring-game",
+  "source_url": "https://leetcode.cn/problems/binary-tree-coloring-game/",
+  "language": "python3",
+  "source_sha256": "2f3d5a178b75d96ff0d76e7340e7c83d0a7390cd04331badb74ba9bb6ed487c0",
+  "snapshot_sha256": "fdf85153ace760b533702e9d8624982f33eeb50727238d1286e43832cb650b10",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "0edb968a76e1e0030d4c758379546e47b3db8eba0712b8327aa0bd944d486b70"
+  }
+}

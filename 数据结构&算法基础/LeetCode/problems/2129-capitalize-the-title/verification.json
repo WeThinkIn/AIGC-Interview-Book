@@ -1,0 +1,21 @@
+{
+  "question_id": "2129",
+  "internal_id": "2235",
+  "slug": "capitalize-the-title",
+  "source_url": "https://leetcode.cn/problems/capitalize-the-title/",
+  "language": "python3",
+  "source_sha256": "b255e7d56766b1147a35b9902738e99ed3baffe06882d218a7350520a8b9466f",
+  "snapshot_sha256": "58f98967ca0771448cf3b8ade416b96ff493added31bd2f4d629cb9f393da496",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e6f31b4d162eaf10416ff7c803b8bbfc3a52bce7b428fc99077c62edab434450"
+  }
+}

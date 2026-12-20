@@ -1,0 +1,49 @@
+{
+  "question_id": "394",
+  "internal_id": "394",
+  "slug": "decode-string",
+  "source_url": "https://leetcode.cn/problems/decode-string/",
+  "language": "python3",
+  "source_sha256": "ce16fb1fab5a39f61a2fe022351ed29097a576391d990312679cb49da8d12dd4",
+  "snapshot_sha256": "7069316431a9bbb52f7acce57a5a99d20f729e116123a36556860f1875dc50e2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029927,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 32.89489999999988,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:50:21.746635+00:00",
+  "submission_url": "https://leetcode.cn/problems/decode-string/submissions/764029927/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 36,
+  "totalTestCaseCnt": 36,
+  "timestamp": 1797403820,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ce16fb1fab5a39f61a2fe022351ed29097a576391d990312679cb49da8d12dd4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029927"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/decode-string/submissions/764029927/",
+    "testCases": 36,
+    "runtime": 100.0,
+    "memory": 32.89489999999988,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:50:21.746635+00:00"
+  }
+}

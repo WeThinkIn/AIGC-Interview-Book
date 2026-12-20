@@ -1,0 +1,62 @@
+{
+  "number": 422,
+  "title": "有效的单词方块",
+  "slug": "valid-word-square",
+  "url": "https://leetcode.cn/problems/valid-word-square/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "422",
+      "internal_id": "422",
+      "slug": "valid-word-square",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-square/",
+      "file": "solution.py",
+      "source_sha256": "dd058e0c3da482106c8e73075e786ea0b9b440a42f96ebbee3ddd939f28e985c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "422",
+      "internal_id": "422",
+      "slug": "valid-word-square",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-square/",
+      "file": "solution.cpp",
+      "source_sha256": "44529ce971298fe98b392073128378b2a94b161667dfdabe84f8a77ee1627899",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8044f9c795db484b90f5b2b60a4f61e64c626399f1d9668ee3eae192a509f83a"
+    },
+    {
+      "question_id": "422",
+      "internal_id": "422",
+      "slug": "valid-word-square",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/valid-word-square/",
+      "file": "Solution.java",
+      "source_sha256": "6c3988ceea057c4c4798048e32b0a517ae6ea722cff9677d31dd115a343dbd75",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8044f9c795db484b90f5b2b60a4f61e64c626399f1d9668ee3eae192a509f83a"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0422.Valid%20Word%20Square/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

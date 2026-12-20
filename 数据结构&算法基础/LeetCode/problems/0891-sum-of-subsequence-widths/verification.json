@@ -1,0 +1,21 @@
+{
+  "question_id": "891",
+  "internal_id": "927",
+  "slug": "sum-of-subsequence-widths",
+  "source_url": "https://leetcode.cn/problems/sum-of-subsequence-widths/",
+  "language": "python3",
+  "source_sha256": "d18f26c0f121b0e24c77b3b422274acdb0caaab1858804731d9ef910414de242",
+  "snapshot_sha256": "cb020bc55338a5be9aeadb0e4e57a90d6487c6d53c1238d41dc5f64e19208b8d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ae34c18ea5fe3bf565fa813c5ea1ccb0b591b8b54110e0b62853ca8d2fc798b7"
+  }
+}

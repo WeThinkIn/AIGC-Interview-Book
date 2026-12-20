@@ -1,0 +1,21 @@
+{
+  "question_id": "2560",
+  "internal_id": "2690",
+  "slug": "house-robber-iv",
+  "source_url": "https://leetcode.cn/problems/house-robber-iv/",
+  "language": "python3",
+  "source_sha256": "f877ffe8bdc8159291c508c95770fe1c743929fc7527fb76062ae6a47dd85df5",
+  "snapshot_sha256": "ee5e8ca6050b28ab07a4c69287dcdb53065f1b69ce154b3756fef01e3f3079f0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c74c42cdc3ccfd752e695eda1bd0c7a822ca7a22551c200dca902e81515fe441"
+  }
+}

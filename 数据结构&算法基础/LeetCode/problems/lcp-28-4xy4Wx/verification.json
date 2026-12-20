@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 28",
+  "internal_id": "1000215",
+  "slug": "4xy4Wx",
+  "source_url": "https://leetcode.cn/problems/4xy4Wx/",
+  "language": "python3",
+  "source_sha256": "bb936a722efaadc62a30b548fa8dfd2a477be936cb7e9c888265091e1fbc776b",
+  "snapshot_sha256": "b667ee3d48d9c081e51dbf9a8937f8360c2db4d09e3fc827b6379603ae6ce47d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "84331d3024531047103daa3c58cd2668df48c07eecc47f44d23ef7a280663152"
+  }
+}

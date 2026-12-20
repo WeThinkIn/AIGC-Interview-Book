@@ -1,0 +1,21 @@
+{
+  "question_id": "3887",
+  "internal_id": "4114",
+  "slug": "incremental-even-weighted-cycle-queries",
+  "source_url": "https://leetcode.cn/problems/incremental-even-weighted-cycle-queries/",
+  "language": "python3",
+  "source_sha256": "207b27033c97879db82eddfe9a8f3eacdf9cfb59382c160dbf5cf819d219bfea",
+  "snapshot_sha256": "ce634e8b6e57916191b4d20091c33056c4209a67735b34f42841b662d2b8c9ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "d4c8d3816c224373ab1c86b97e5e0bd2de53839cad4b0f08bb74cd268954eed2"
+  }
+}

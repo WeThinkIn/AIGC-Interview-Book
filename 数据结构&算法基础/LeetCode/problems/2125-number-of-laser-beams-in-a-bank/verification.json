@@ -1,0 +1,21 @@
+{
+  "question_id": "2125",
+  "internal_id": "2244",
+  "slug": "number-of-laser-beams-in-a-bank",
+  "source_url": "https://leetcode.cn/problems/number-of-laser-beams-in-a-bank/",
+  "language": "python3",
+  "source_sha256": "9d23fb6aebc169ed0d198e76c4cfe6e4194171a210197ea00ea0bc1399bd433d",
+  "snapshot_sha256": "c62ece987d1054e624dd515ba9bd07e3ba8e584e064952d8eca4dd0aef976f44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "63e9f9eac924a38727216a71d23921a8ef4053b0e3838d76b19633f3b4ac6f71"
+  }
+}

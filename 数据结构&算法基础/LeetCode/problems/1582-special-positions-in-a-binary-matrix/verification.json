@@ -1,0 +1,21 @@
+{
+  "question_id": "1582",
+  "internal_id": "1704",
+  "slug": "special-positions-in-a-binary-matrix",
+  "source_url": "https://leetcode.cn/problems/special-positions-in-a-binary-matrix/",
+  "language": "python3",
+  "source_sha256": "4314423f789218f84b26e8612904b936d455311ddc738ac440077a5a1a406f52",
+  "snapshot_sha256": "478675269fa60106baaddcb78b05f0e7897603d18b0f2b0ea409e4dc37d532c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "099bbcf4aec08862ca31e21e68ab5058c110656d46b3c82496dce546779818a3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2099",
+  "internal_id": "2204",
+  "slug": "find-subsequence-of-length-k-with-the-largest-sum",
+  "source_url": "https://leetcode.cn/problems/find-subsequence-of-length-k-with-the-largest-sum/",
+  "language": "python3",
+  "source_sha256": "50c57ba2250c9a52290730af0b8f2ab4e2bf088dffef41090bb8fb71e8e1ef7d",
+  "snapshot_sha256": "7d30049c5121ffabfe1e73c9b6dab5051a7d464b3b5dcbdc813858ad170270e5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7fea9844eb159d89ca76060af09352bc5144fcffdbd7e46707c57b7716437d77"
+  }
+}

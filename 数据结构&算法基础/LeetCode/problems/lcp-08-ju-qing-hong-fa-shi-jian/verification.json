@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 08",
+  "internal_id": "1000057",
+  "slug": "ju-qing-hong-fa-shi-jian",
+  "source_url": "https://leetcode.cn/problems/ju-qing-hong-fa-shi-jian/",
+  "language": "python3",
+  "source_sha256": "4d6c230f4b37f917c7220674e9fde35631ac456ed11713a2936629b19fd550fb",
+  "snapshot_sha256": "84e520b010a4943c6c0b3f3ad8420d607919c96c3c7f0092e9751759336a6e78",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 150,
+    "examples_sha256": "c356b5b21024154e80987304a5e9ad9db2f923d2b5c9d05dd56baa5d51b66b4d"
+  }
+}

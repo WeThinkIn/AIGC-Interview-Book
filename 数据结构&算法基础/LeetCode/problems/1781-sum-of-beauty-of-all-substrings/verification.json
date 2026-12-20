@@ -1,0 +1,21 @@
+{
+  "question_id": "1781",
+  "internal_id": "1890",
+  "slug": "sum-of-beauty-of-all-substrings",
+  "source_url": "https://leetcode.cn/problems/sum-of-beauty-of-all-substrings/",
+  "language": "python3",
+  "source_sha256": "cad654347a3f174f1aeacfa3d64714f047087da878236821dac1ad3767f2e532",
+  "snapshot_sha256": "640517deb664dd09273c45a9803a2c45edd255e07846fe093c8853ffafce386d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "459838ffc0638d3624a4bab2631002f6e02ba5761b0fc1fb8d3a2cbde939ef8b"
+  }
+}

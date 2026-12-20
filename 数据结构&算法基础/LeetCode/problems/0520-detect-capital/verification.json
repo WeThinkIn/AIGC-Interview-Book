@@ -1,0 +1,50 @@
+{
+  "question_id": "520",
+  "internal_id": "520",
+  "slug": "detect-capital",
+  "source_url": "https://leetcode.cn/problems/detect-capital/",
+  "language": "python3",
+  "source_sha256": "bda11881d465e7c66fe458e6f306e61ad9c3813e3cf1a0a315b3135e5e0164ba",
+  "snapshot_sha256": "6fdf9e9f1f6bdedae937056d8aa874caa5bc5bf53d5c838022f4787ab109c492",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053498,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 12.146100000000057,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:11:49.381287+00:00",
+  "submission_url": "https://leetcode.cn/problems/detect-capital/submissions/764053498/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 553,
+  "totalTestCaseCnt": 553,
+  "timestamp": 1797412308,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "533a25a420f0142bd883ec08a16771de649ffee4ae75cf7d508f9a299abdd791"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bda11881d465e7c66fe458e6f306e61ad9c3813e3cf1a0a315b3135e5e0164ba",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053498"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/detect-capital/submissions/764053498/",
+    "testCases": 553,
+    "runtime": 100.0,
+    "memory": 12.146100000000057,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:11:49.381287+00:00"
+  }
+}

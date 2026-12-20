@@ -1,0 +1,21 @@
+{
+  "question_id": "1859",
+  "internal_id": "1970",
+  "slug": "sorting-the-sentence",
+  "source_url": "https://leetcode.cn/problems/sorting-the-sentence/",
+  "language": "python3",
+  "source_sha256": "8b75f578f99f3d30ad0c12f197363f8e8d681a1deed6c02b03950e5e4501ae9c",
+  "snapshot_sha256": "64443acd814806cab89b3930368c924b6d7d7c05a3fafe1ffe87df1697215ff9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d0cd8b7010622f9181558e460fb9e83fc9e095fd4f929729741ffaeb33b67642"
+  }
+}

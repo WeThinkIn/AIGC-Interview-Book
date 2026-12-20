@@ -1,0 +1,50 @@
+{
+  "question_id": "433",
+  "internal_id": "433",
+  "slug": "minimum-genetic-mutation",
+  "source_url": "https://leetcode.cn/problems/minimum-genetic-mutation/",
+  "language": "python3",
+  "source_sha256": "aa4882dfdbc0116ecdd1fe68b741594636c3bb66c841caaca626a01220171231",
+  "snapshot_sha256": "84a19d68f328d730a6fefc4d40991ee313ae002a740d7fe1cf78e9d2a0afc356",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049247,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 44.11719999999991,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:46:57.940284+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-genetic-mutation/submissions/764049247/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 20,
+  "totalTestCaseCnt": 20,
+  "timestamp": 1797410816,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "ff1e8f881207c9c255f1b8f039065f39928ff0d10f3045b0ef09bd4072450135"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "aa4882dfdbc0116ecdd1fe68b741594636c3bb66c841caaca626a01220171231",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049247"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-genetic-mutation/submissions/764049247/",
+    "testCases": 20,
+    "runtime": 100.0,
+    "memory": 44.11719999999991,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:46:57.940284+00:00"
+  }
+}

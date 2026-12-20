@@ -1,0 +1,21 @@
+{
+  "question_id": "1386",
+  "internal_id": "1487",
+  "slug": "cinema-seat-allocation",
+  "source_url": "https://leetcode.cn/problems/cinema-seat-allocation/",
+  "language": "python3",
+  "source_sha256": "2a560cce35402cf0cf4472ad8879fd2808f8382da4ba96ba3b8e1d64e1d6ca37",
+  "snapshot_sha256": "1d2e472aeceaa88ceb04090c8e5816c3793f49cf14e9ffb94903f61d2006862b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "1a94fd5d46de0e22134fd983942771c09e95864dac1ee08804827808b4268e08"
+  }
+}

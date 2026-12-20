@@ -1,0 +1,11 @@
+{
+  "number": 591,
+  "title": "标签验证器",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "cae7522fc3be35acd619fef5c1a8ce4b1e960778667b5dea85e04697f11239d7",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 98,
+  "official_status": "not_submitted"
+}

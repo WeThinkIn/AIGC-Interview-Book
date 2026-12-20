@@ -1,0 +1,45 @@
+{
+  "number": 534,
+  "title": "游戏玩法分析 III",
+  "slug": "game-play-analysis-iii",
+  "url": "https://leetcode.cn/problems/game-play-analysis-iii/",
+  "category": "数据库",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "534",
+      "internal_id": "1181",
+      "slug": "game-play-analysis-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/game-play-analysis-iii/",
+      "file": "solution.sql",
+      "source_sha256": "13ff41f4b5cd9870a18040e4fe14d2b0f1616e049ad69018911a9326efef6738",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "534",
+      "internal_id": "1181",
+      "slug": "game-play-analysis-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/game-play-analysis-iii/",
+      "file": "pandas_answer.py",
+      "source_sha256": "86710f10a92d8b4d973187858d5cf34662010056c212c559a242f8170520e7d4",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0534.Game%20Play%20Analysis%20III/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

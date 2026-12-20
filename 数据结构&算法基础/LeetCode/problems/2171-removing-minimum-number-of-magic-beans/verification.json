@@ -1,0 +1,21 @@
+{
+  "question_id": "2171",
+  "internal_id": "2290",
+  "slug": "removing-minimum-number-of-magic-beans",
+  "source_url": "https://leetcode.cn/problems/removing-minimum-number-of-magic-beans/",
+  "language": "python3",
+  "source_sha256": "5b2471f94b7701dd034a05619aab95bc05ddf24a4fe378907a07b6bec7816e7e",
+  "snapshot_sha256": "cef1c4d7e2d0c330820b5f52b068bd5ae18edbb947c45194274e54dc48bf0c4e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7e6d65b0a24ff2f2badb46717b20fde245836eaf208b256d12d60995dd150140"
+  }
+}

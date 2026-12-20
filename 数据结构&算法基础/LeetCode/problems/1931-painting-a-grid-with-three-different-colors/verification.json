@@ -1,0 +1,21 @@
+{
+  "question_id": "1931",
+  "internal_id": "2061",
+  "slug": "painting-a-grid-with-three-different-colors",
+  "source_url": "https://leetcode.cn/problems/painting-a-grid-with-three-different-colors/",
+  "language": "python3",
+  "source_sha256": "2a7b752c85e5a4dc4061febaa863096b8fc8a5134da9f2ac629b329b468f1274",
+  "snapshot_sha256": "e97c66325dc5cbb4ebc95c513fc1dc500904104f5946b09bb992d48fece0444e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "60facfbbbb908b83fad346a7ae417aa6fed4dbfea6e93e235216dac48cf5e4f5"
+  }
+}

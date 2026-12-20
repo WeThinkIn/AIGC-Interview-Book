@@ -1,0 +1,21 @@
+{
+  "question_id": "2598",
+  "internal_id": "2661",
+  "slug": "smallest-missing-non-negative-integer-after-operations",
+  "source_url": "https://leetcode.cn/problems/smallest-missing-non-negative-integer-after-operations/",
+  "language": "python3",
+  "source_sha256": "53a03d35d8d78f6c87be45a2e097eba27910a118d2ed883490a5a22c9fe70374",
+  "snapshot_sha256": "f2d0c9506c27f4eb7a935b6bdec7e013c73e2053a16032c01025b52d920a7a09",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a3255c3a92fedbe5d71a0869791647b06effafcc574dc28f1a09fd14f97591e4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1476",
+  "internal_id": "1572",
+  "slug": "subrectangle-queries",
+  "source_url": "https://leetcode.cn/problems/subrectangle-queries/",
+  "language": "python3",
+  "source_sha256": "69b6f38a03b5ef1ef8a5710ab3e2d6e271afde4be9771428149c89ee469957d5",
+  "snapshot_sha256": "5be9705d807f355678c4fcb2a8bbf6335e26a4b76aabf6a69da292ad913897b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "e16e9f12d05667f36267a25bda23dfe91cca0a6df4c111b7dbe5aee243823941"
+  }
+}

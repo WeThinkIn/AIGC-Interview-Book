@@ -1,0 +1,21 @@
+{
+  "question_id": "2060",
+  "internal_id": "2184",
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+  "source_url": "https://leetcode.cn/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+  "language": "python3",
+  "source_sha256": "0f292afe5ca4e5c49c1fe77c15800316b533b9612c4cd48bd944e0d64f44c09c",
+  "snapshot_sha256": "342c0ed280800226aa68551298ab9fd1650aff6b61b981c75291d6ceb93b1bf7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0423a50d800c1c24bde2e48fe5357c4f4f9d04b7fa2e75b3ae263bfe6e13bc0b"
+  }
+}

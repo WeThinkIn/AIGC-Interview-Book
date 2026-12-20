@@ -1,0 +1,50 @@
+{
+  "question_id": "736",
+  "internal_id": "736",
+  "slug": "parse-lisp-expression",
+  "source_url": "https://leetcode.cn/problems/parse-lisp-expression/",
+  "language": "python3",
+  "source_sha256": "4dd0cde6345675c053c4559902424357c9712d1f05a961644048142adb1f0b66",
+  "snapshot_sha256": "719211f166782a4d7f89ef26c1e14933bbb127281f06afba0da94f0cf2ae3e07",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155905,
+  "runtimePercentile": 60.000000000000014,
+  "memoryPercentile": 6.667300000000031,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:12:46.580587+00:00",
+  "submission_url": "https://leetcode.cn/problems/parse-lisp-expression/submissions/764155905/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.7 MB",
+  "passedTestCaseCnt": 66,
+  "totalTestCaseCnt": 66,
+  "timestamp": 1797495162,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "d0c0114732e825e8f6a3fd56c1d2e39c1991ca20c6de1b86d54e5abfe245501e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4dd0cde6345675c053c4559902424357c9712d1f05a961644048142adb1f0b66",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155905"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/parse-lisp-expression/submissions/764155905/",
+    "testCases": 66,
+    "runtime": 60.000000000000014,
+    "memory": 6.667300000000031,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:12:46.580587+00:00"
+  }
+}

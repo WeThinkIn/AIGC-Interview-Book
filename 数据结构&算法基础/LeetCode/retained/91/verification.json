@@ -1,0 +1,11 @@
+{
+  "number": 91,
+  "title": "解码方法",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "f38ea95f32cd8eab5545bfe3a6299d870d6b9418fdceb1106eb0364aceddc32c",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 110,
+  "official_status": "not_submitted"
+}

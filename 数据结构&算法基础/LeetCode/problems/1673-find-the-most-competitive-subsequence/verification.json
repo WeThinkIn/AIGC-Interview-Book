@@ -1,0 +1,21 @@
+{
+  "question_id": "1673",
+  "internal_id": "1792",
+  "slug": "find-the-most-competitive-subsequence",
+  "source_url": "https://leetcode.cn/problems/find-the-most-competitive-subsequence/",
+  "language": "python3",
+  "source_sha256": "c566ae1137f6bc03826314a4f4006e6b23c29c7051e532c408c817aaa04d9454",
+  "snapshot_sha256": "564903b248e2ce5345c61030e16c94b6a39121abc809953477fdca08f57a02d8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "e48aaa56e63e7f406003d83085e1cff0c7136658e9a487183733e680d9e7a018"
+  }
+}

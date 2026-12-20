@@ -1,0 +1,62 @@
+{
+  "number": 320,
+  "title": "列举单词的全部缩写",
+  "slug": "generalized-abbreviation",
+  "url": "https://leetcode.cn/problems/generalized-abbreviation/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "320",
+      "internal_id": "320",
+      "slug": "generalized-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/generalized-abbreviation/",
+      "file": "solution.py",
+      "source_sha256": "e37fef2ecdda8c45b9e60a8570d1aed6008ccf48659e0020ab45a1e84ad488ba",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "320",
+      "internal_id": "320",
+      "slug": "generalized-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/generalized-abbreviation/",
+      "file": "solution.cpp",
+      "source_sha256": "e47338341a53c769e713a79851be3fb3220a677714880274ea2e1cd050217730",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7c282696fc63e2bfa6feae0e18a2e9a398610ff127022a3376f32405626b1b66"
+    },
+    {
+      "question_id": "320",
+      "internal_id": "320",
+      "slug": "generalized-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/generalized-abbreviation/",
+      "file": "Solution.java",
+      "source_sha256": "c3e45441282552a4f35b9d22a19894e26f16f06bd430752b7130890b2d0d3dfe",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7c282696fc63e2bfa6feae0e18a2e9a398610ff127022a3376f32405626b1b66"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0320.Generalized%20Abbreviation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

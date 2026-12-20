@@ -1,0 +1,50 @@
+{
+  "question_id": "371",
+  "internal_id": "371",
+  "slug": "sum-of-two-integers",
+  "source_url": "https://leetcode.cn/problems/sum-of-two-integers/",
+  "language": "python3",
+  "source_sha256": "c192fb7535436f601d20754b97648e92d19ec68989e3bfa413a01b1242f2d576",
+  "snapshot_sha256": "4f493507d1117bf3cf543fc5ad10e1523e166c9c9d8afa2b410b07f760e1235d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046086,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 14.894600000000008,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:28:55.914979+00:00",
+  "submission_url": "https://leetcode.cn/problems/sum-of-two-integers/submissions/764046086/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 31,
+  "totalTestCaseCnt": 31,
+  "timestamp": 1797409736,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "55e9a83b46a2efc5217e455993f105e5c0ab4c041c5eea8ae3e9691c70af84a9"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c192fb7535436f601d20754b97648e92d19ec68989e3bfa413a01b1242f2d576",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046086"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sum-of-two-integers/submissions/764046086/",
+    "testCases": 31,
+    "runtime": 100.0,
+    "memory": 14.894600000000008,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:28:55.914979+00:00"
+  }
+}

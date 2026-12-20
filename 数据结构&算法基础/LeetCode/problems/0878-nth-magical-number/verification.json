@@ -1,0 +1,21 @@
+{
+  "question_id": "878",
+  "internal_id": "910",
+  "slug": "nth-magical-number",
+  "source_url": "https://leetcode.cn/problems/nth-magical-number/",
+  "language": "python3",
+  "source_sha256": "f41666661d32010b286daca12dea52fb8097e32097d4a2d0bb8101332dd6061e",
+  "snapshot_sha256": "60f9d406f82410c877473a99fdc5f94587b9d962b6dc2d14e6843d19da527d6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4eef45b167bbf38304d54de99f2bf8f872a2542e767b3b88958f930c192be134"
+  }
+}

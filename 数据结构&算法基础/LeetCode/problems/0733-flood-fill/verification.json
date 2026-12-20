@@ -1,0 +1,50 @@
+{
+  "question_id": "733",
+  "internal_id": "733",
+  "slug": "flood-fill",
+  "source_url": "https://leetcode.cn/problems/flood-fill/",
+  "language": "python3",
+  "source_sha256": "729c1261b0140cbfdae4eb1b16bf9558eead46a1a95263024b9a46b79d945f1f",
+  "snapshot_sha256": "b2c4dc59b7f0ade94e6f2a5e1aa8311d33bd09534330ab3bcf5e8dd892bea055",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155758,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 98.748,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:11:57.970992+00:00",
+  "submission_url": "https://leetcode.cn/problems/flood-fill/submissions/764155758/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 279,
+  "totalTestCaseCnt": 279,
+  "timestamp": 1797495114,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "1a7f7c7698eca42c98fba95f3ba71711192d24a0d9a8b5a237d9fcf54d7bace3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "729c1261b0140cbfdae4eb1b16bf9558eead46a1a95263024b9a46b79d945f1f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155758"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/flood-fill/submissions/764155758/",
+    "testCases": 279,
+    "runtime": 100.0,
+    "memory": 98.748,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:11:57.970992+00:00"
+  }
+}

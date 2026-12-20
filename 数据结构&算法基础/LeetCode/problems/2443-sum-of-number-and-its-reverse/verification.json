@@ -1,0 +1,21 @@
+{
+  "question_id": "2443",
+  "internal_id": "2541",
+  "slug": "sum-of-number-and-its-reverse",
+  "source_url": "https://leetcode.cn/problems/sum-of-number-and-its-reverse/",
+  "language": "python3",
+  "source_sha256": "53999602c0b7cea2a862e114bd2b63330fc8f7af6ce8352262697dacafa93693",
+  "snapshot_sha256": "5811983bd899c6eaf2d7b849598e53ac1d0a31449fbbd6ff42a15edfe02e90fe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "75d7eda56c5e99767b9f9ff49c597a23b85a6d2b4f679ef768ebfdc52f8ead9a"
+  }
+}

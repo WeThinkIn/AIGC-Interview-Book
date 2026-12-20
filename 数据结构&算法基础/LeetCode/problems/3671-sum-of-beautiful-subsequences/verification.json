@@ -1,0 +1,21 @@
+{
+  "question_id": "3671",
+  "internal_id": "3989",
+  "slug": "sum-of-beautiful-subsequences",
+  "source_url": "https://leetcode.cn/problems/sum-of-beautiful-subsequences/",
+  "language": "python3",
+  "source_sha256": "9de9ec89a2b10daa14e01b1a72ca5b03dff588cd4d0486cc29ec4d6348acb961",
+  "snapshot_sha256": "bbf483479dd15c35f2eb419f9a2e147d44ac65a57ff15e6690ad09a6fc38804f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "6278b506a49f0fb45b3ddbea7793d516d625ee7bc0b21051374eea04cdf7bcd1"
+  }
+}

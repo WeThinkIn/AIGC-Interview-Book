@@ -1,0 +1,21 @@
+{
+  "question_id": "988",
+  "internal_id": "1030",
+  "slug": "smallest-string-starting-from-leaf",
+  "source_url": "https://leetcode.cn/problems/smallest-string-starting-from-leaf/",
+  "language": "python3",
+  "source_sha256": "b324a00384d15b2fda7bd8ea420d1d41af514699a1f20fa4079cf95e7016459e",
+  "snapshot_sha256": "96afe119704cf52907ede21c6017478cb41a7dea30f441d788d9af6949696333",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "3cf17c9ba7adfa6a68a07bed1074ae6faec761a5f3b7c77b38ce0a9c2ead546a"
+  }
+}

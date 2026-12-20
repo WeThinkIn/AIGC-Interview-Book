@@ -1,0 +1,21 @@
+{
+  "question_id": "2503",
+  "internal_id": "2588",
+  "slug": "maximum-number-of-points-from-grid-queries",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-points-from-grid-queries/",
+  "language": "python3",
+  "source_sha256": "984c8daf21fff3f2e58f82f10c48859fa2f31423af2ba86211dcf7cf0bb689c6",
+  "snapshot_sha256": "0a3bd194f0c9b58e070e406c3236d8b1ca65dbb2ffeeb3f88190ccbc23ad9e3a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c20cb6bf625b84e2b9f3dc5b796b7fd2f2693182bc2b92a490ab665b01348ab0"
+  }
+}

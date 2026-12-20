@@ -1,0 +1,21 @@
+{
+  "question_id": "1662",
+  "internal_id": "1781",
+  "slug": "check-if-two-string-arrays-are-equivalent",
+  "source_url": "https://leetcode.cn/problems/check-if-two-string-arrays-are-equivalent/",
+  "language": "python3",
+  "source_sha256": "9858d7a9f16f32b1131f037ff400e92b6a9524d59d9186b638d4b1674e4b4ac9",
+  "snapshot_sha256": "6d1d4ad81b130fbcfd6d3248000e1942c5cf34bfc5519b15239d05c6c0faaae2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "34fa3f4a816d392ae40b3d42f00e7941c2a12cc88eccecef384351ef21f29d06"
+  }
+}

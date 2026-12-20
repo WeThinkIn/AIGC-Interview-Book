@@ -1,0 +1,21 @@
+{
+  "question_id": "998",
+  "internal_id": "1040",
+  "slug": "maximum-binary-tree-ii",
+  "source_url": "https://leetcode.cn/problems/maximum-binary-tree-ii/",
+  "language": "python3",
+  "source_sha256": "6f2dfa6bfd8e1e0768caab1cbb29ba3530cf4adbccfd82ee4c54041f425c1cb6",
+  "snapshot_sha256": "a7423e6d76f79318d3b6f4608447c55efae38ae1c5ea088a738d73cce76aec68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "37ac4c8a36155384a3b396d7acd2fc149e32d19527ce57bbb9b47bc346ccd861"
+  }
+}

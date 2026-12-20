@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 109",
+  "internal_id": "1000302",
+  "slug": "zlDJc7",
+  "source_url": "https://leetcode.cn/problems/zlDJc7/",
+  "language": "python3",
+  "source_sha256": "dd86945078cda72f1fbf456f4bb30d0616c14600907ce5fbc18f44366ae91e31",
+  "snapshot_sha256": "a34b662624e7c3de414116155a3bee0158d6b274c8d0eddd46655774bc533e3d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 25,
+    "examples_sha256": "c0c1975cdceb17ff6ccaaf1aa1fa3cc6d93c887347f6f7a4f86da59e1ab1e297"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1670",
+  "internal_id": "1767",
+  "slug": "design-front-middle-back-queue",
+  "source_url": "https://leetcode.cn/problems/design-front-middle-back-queue/",
+  "language": "python3",
+  "source_sha256": "a234298708559cc3e832529d7a18fed285c083d81eec88acfb0205a892765b9e",
+  "snapshot_sha256": "8556e4c24520915a00bd7d1fbee71e2d5f187d5651684f4e4ba234558672b146",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 66,
+    "examples_sha256": "6dca8693de6d73d45bebd36b4c43e3092e395f371b22461ca8b8ac39c414039d"
+  }
+}

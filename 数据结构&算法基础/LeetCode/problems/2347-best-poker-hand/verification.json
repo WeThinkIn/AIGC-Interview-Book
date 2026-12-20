@@ -1,0 +1,21 @@
+{
+  "question_id": "2347",
+  "internal_id": "2433",
+  "slug": "best-poker-hand",
+  "source_url": "https://leetcode.cn/problems/best-poker-hand/",
+  "language": "python3",
+  "source_sha256": "c37aec43cef95b4738a6d7ae748275bb32072153bccfeff62307ed3007b4dc73",
+  "snapshot_sha256": "5aad3bc2c64c860d796fd8925ff0006dda086308a16bdee85a2c5a88427b9c63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "dc66caf04d0f41bf5f6799fc8956cb80042ea5f1d1d79151a806ab42811ebca3"
+  }
+}

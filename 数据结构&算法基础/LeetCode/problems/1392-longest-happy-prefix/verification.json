@@ -1,0 +1,21 @@
+{
+  "question_id": "1392",
+  "internal_id": "1508",
+  "slug": "longest-happy-prefix",
+  "source_url": "https://leetcode.cn/problems/longest-happy-prefix/",
+  "language": "python3",
+  "source_sha256": "8711d44179c0481027c562a2c4194e12c999eb44958d1f4608b0295c35b77b83",
+  "snapshot_sha256": "7449767416697b7371b08d65506b06972afb71e80d4cc3b9a8f2e7f7f4c62b5b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "54af1144b42d37c492a90f134064463fb446ac0bb045772085cf34bd990ad89b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2383",
+  "internal_id": "2459",
+  "slug": "minimum-hours-of-training-to-win-a-competition",
+  "source_url": "https://leetcode.cn/problems/minimum-hours-of-training-to-win-a-competition/",
+  "language": "python3",
+  "source_sha256": "615175aab6c388181829c162afdb5eacb49f928b0e028a87ab1e2684b43caa76",
+  "snapshot_sha256": "fa92bb56a9acc6615828282f34b59c9290b9f7ebc3fda25aea9ae091be3757ce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c46417c9d2cd2b0da313feac09d8f1c7756420b97a0666e6d361b8a82b448239"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2197",
+  "internal_id": "2307",
+  "slug": "replace-non-coprime-numbers-in-array",
+  "source_url": "https://leetcode.cn/problems/replace-non-coprime-numbers-in-array/",
+  "language": "python3",
+  "source_sha256": "b281d96d0960758913cbf2ec0822d571c781272c790a5d9e8cba4f57af2b2e8c",
+  "snapshot_sha256": "2c47521b3692971c858ebc50f9880396beddba2c0116fd69ef7c981e47b70859",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "37069fd15c81c7c1d6624c08db3178a689e88c889989de0f2900aa386c40c1b8"
+  }
+}

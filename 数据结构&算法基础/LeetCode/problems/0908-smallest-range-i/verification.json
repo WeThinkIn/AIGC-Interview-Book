@@ -1,0 +1,21 @@
+{
+  "question_id": "908",
+  "internal_id": "944",
+  "slug": "smallest-range-i",
+  "source_url": "https://leetcode.cn/problems/smallest-range-i/",
+  "language": "python3",
+  "source_sha256": "3ca630af8bf2863d017209be632dc581489937673e6be7cb636b25828f2330c2",
+  "snapshot_sha256": "6360b15283365ca2b0d3f6e56ec66c3f55b8f32f8a56346140b9c5d32a2cfdc5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "bbea361edd614d0749079fefd18ab1ec9ab73576a62885278996d6b1091883d0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 499,
+  "title": "迷宫 III",
+  "slug": "the-maze-iii",
+  "url": "https://leetcode.cn/problems/the-maze-iii/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "499",
+      "internal_id": "499",
+      "slug": "the-maze-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-iii/",
+      "file": "solution.py",
+      "source_sha256": "3c2221ffc27543f206894c0c128aa933b3ee87985a0f0f281f7e82897f560442",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 130,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "499",
+      "internal_id": "499",
+      "slug": "the-maze-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-iii/",
+      "file": "solution.cpp",
+      "source_sha256": "96833ce56b10af4146fbf5df920d59baa0e8dff25b1ff89ee379e77b055a571d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7db9e25ed3df58acc7ac364c4f489ba0f9d16118454647a9d3913b6152d1a187"
+    },
+    {
+      "question_id": "499",
+      "internal_id": "499",
+      "slug": "the-maze-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze-iii/",
+      "file": "Solution.java",
+      "source_sha256": "57060869cdbd0ae042b4df95cd45f71491486c9e79ce2ff22d079e345d59de12",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7db9e25ed3df58acc7ac364c4f489ba0f9d16118454647a9d3913b6152d1a187"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0499.The%20Maze%20III/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

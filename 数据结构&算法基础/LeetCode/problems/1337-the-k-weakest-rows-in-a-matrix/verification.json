@@ -1,0 +1,21 @@
+{
+  "question_id": "1337",
+  "internal_id": "1463",
+  "slug": "the-k-weakest-rows-in-a-matrix",
+  "source_url": "https://leetcode.cn/problems/the-k-weakest-rows-in-a-matrix/",
+  "language": "python3",
+  "source_sha256": "08e24a6ccf8aaf79008325c27ccef7c5e317fa990337a1a93bf92e9528a61f71",
+  "snapshot_sha256": "21d7ad918110c36e8e33820635cc1d961b23ce54106df411b7fde12097f5fded",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "1b48c69bef8d75d4ce8be2a51da917266a88a76697fbfb61a62ae1dd7400c730"
+  }
+}

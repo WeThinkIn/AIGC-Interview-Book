@@ -1,0 +1,21 @@
+{
+  "question_id": "2416",
+  "internal_id": "2494",
+  "slug": "sum-of-prefix-scores-of-strings",
+  "source_url": "https://leetcode.cn/problems/sum-of-prefix-scores-of-strings/",
+  "language": "python3",
+  "source_sha256": "4837db6e1869453ce6b66b656ee0f48553fee00faefaf88764e91883fc1761ab",
+  "snapshot_sha256": "e6824869e6948e399204f70a839a253e041f7a45638047fd2adcebcf4638eb0d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0cd1c2f5e10940949bfa7a14d27dc0b82a6a845d37e88bad832c88974989a4c4"
+  }
+}

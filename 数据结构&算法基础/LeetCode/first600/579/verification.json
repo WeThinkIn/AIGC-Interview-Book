@@ -1,0 +1,45 @@
+{
+  "number": 579,
+  "title": "查询员工的累计薪水",
+  "slug": "find-cumulative-salary-of-an-employee",
+  "url": "https://leetcode.cn/problems/find-cumulative-salary-of-an-employee/",
+  "category": "数据库",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "579",
+      "internal_id": "579",
+      "slug": "find-cumulative-salary-of-an-employee",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-cumulative-salary-of-an-employee/",
+      "file": "solution.sql",
+      "source_sha256": "165e047fdec5f8f24692793ec1d403393140ea3d7ba53a032c57ca011b5f0c6b",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "579",
+      "internal_id": "579",
+      "slug": "find-cumulative-salary-of-an-employee",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-cumulative-salary-of-an-employee/",
+      "file": "pandas_answer.py",
+      "source_sha256": "37a5995763f9784235f4fa2d8ed83cb3f1a7dc453c20b954ae46ddfa11ff0678",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0579.Find%20Cumulative%20Salary%20of%20an%20Employee/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

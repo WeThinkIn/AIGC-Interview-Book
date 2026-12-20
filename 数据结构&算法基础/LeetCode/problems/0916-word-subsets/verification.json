@@ -1,0 +1,21 @@
+{
+  "question_id": "916",
+  "internal_id": "952",
+  "slug": "word-subsets",
+  "source_url": "https://leetcode.cn/problems/word-subsets/",
+  "language": "python3",
+  "source_sha256": "ad10c3783e138b948bf907f7b8e4cfcd0586db2f6945765c63121fb64ecf2c5b",
+  "snapshot_sha256": "c54d2bb883f7fd7c76a176d01a11e4a99c20113c4d5998a8e3a8ee04a1d992ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "0fef24d727f84ee650205384ae1dd30014dbe256f98ac8589b15558bcac5baf0"
+  }
+}

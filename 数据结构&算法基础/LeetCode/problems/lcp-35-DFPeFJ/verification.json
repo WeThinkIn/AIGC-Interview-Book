@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 35",
+  "internal_id": "1000220",
+  "slug": "DFPeFJ",
+  "source_url": "https://leetcode.cn/problems/DFPeFJ/",
+  "language": "python3",
+  "source_sha256": "4c97e883c4e36442d12b09bfddcffde4622be909ba069c358fea4c2d99901521",
+  "snapshot_sha256": "eb0e199ed6b402442d7004904e9bca04b2d832414253030752b2d155da752298",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "672170f61d67632aa56de766b138f94814398a2f3ea74a0e5bf96881377076a8"
+  }
+}

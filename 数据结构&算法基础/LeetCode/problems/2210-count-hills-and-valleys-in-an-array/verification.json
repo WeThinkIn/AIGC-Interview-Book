@@ -1,0 +1,21 @@
+{
+  "question_id": "2210",
+  "internal_id": "2316",
+  "slug": "count-hills-and-valleys-in-an-array",
+  "source_url": "https://leetcode.cn/problems/count-hills-and-valleys-in-an-array/",
+  "language": "python3",
+  "source_sha256": "beec62fe8c611257616239cb8986bdd71f331e3ac1c71893ed610a23ff548ca3",
+  "snapshot_sha256": "9f48a49fb3368b03634f7cc56c6aebeadbdf380bf9f61940491ccec4d698ef8b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "39881eef2ddffa82f44c9fe2b19e9fc559db7af8bf59d5e6a541c5e302cdcfd4"
+  }
+}

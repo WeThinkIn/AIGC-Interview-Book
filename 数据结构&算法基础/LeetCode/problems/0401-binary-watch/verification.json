@@ -1,0 +1,50 @@
+{
+  "question_id": "401",
+  "internal_id": "401",
+  "slug": "binary-watch",
+  "source_url": "https://leetcode.cn/problems/binary-watch/",
+  "language": "python3",
+  "source_sha256": "c3f91117bc203e7d2fb54c0da1a00a1ca4c0c726e3cfdde88f73c10b5bf2a961",
+  "snapshot_sha256": "2cb3943371bf036ca8c2575650866765db992108a4313946012f94664fd321f0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047811,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 10.919899999999942,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:38:46.277129+00:00",
+  "submission_url": "https://leetcode.cn/problems/binary-watch/submissions/764047811/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 11,
+  "totalTestCaseCnt": 11,
+  "timestamp": 1797410324,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 11,
+    "examples_sha256": "af2a43b09bfda585d49d9efdabe047630e1915e2b0206b429aa3d75493d7c5ab"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c3f91117bc203e7d2fb54c0da1a00a1ca4c0c726e3cfdde88f73c10b5bf2a961",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047811"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/binary-watch/submissions/764047811/",
+    "testCases": 11,
+    "runtime": 100.0,
+    "memory": 10.919899999999942,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:38:46.277129+00:00"
+  }
+}

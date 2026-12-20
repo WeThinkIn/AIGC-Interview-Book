@@ -1,0 +1,21 @@
+{
+  "question_id": "2233",
+  "internal_id": "2329",
+  "slug": "maximum-product-after-k-increments",
+  "source_url": "https://leetcode.cn/problems/maximum-product-after-k-increments/",
+  "language": "python3",
+  "source_sha256": "b6275dff2627710ce57e6cb87a6896588a39fe7f3771d88173077840172c7316",
+  "snapshot_sha256": "58317dd9dcb5ac47b7318d6ef6bc2e2ed26758477cbe39ad32257a2bb0f2036f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5fa4b7349fdff08958c9e603278f62eca16c519e084face9ae1cb7ad165a78a4"
+  }
+}

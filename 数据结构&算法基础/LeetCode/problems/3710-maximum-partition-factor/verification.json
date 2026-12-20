@@ -1,0 +1,21 @@
+{
+  "question_id": "3710",
+  "internal_id": "4035",
+  "slug": "maximum-partition-factor",
+  "source_url": "https://leetcode.cn/problems/maximum-partition-factor/",
+  "language": "python3",
+  "source_sha256": "ed1edc42de9e30cae43a5204a418c9730cca3c67ad3b0b6a12a9cc97b1417f67",
+  "snapshot_sha256": "7e6c0e7651464c6cc923f958626022ad973eb906c96b2dfa06f453d6fc4328c7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "8444ac5c51784f5bc925f25360302ec9d6f2eec6346a1eeaa8177f9a95783eaa"
+  }
+}

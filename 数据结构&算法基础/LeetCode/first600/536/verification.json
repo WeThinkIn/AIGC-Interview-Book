@@ -1,0 +1,62 @@
+{
+  "number": 536,
+  "title": "从字符串生成二叉树",
+  "slug": "construct-binary-tree-from-string",
+  "url": "https://leetcode.cn/problems/construct-binary-tree-from-string/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "536",
+      "internal_id": "536",
+      "slug": "construct-binary-tree-from-string",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/construct-binary-tree-from-string/",
+      "file": "solution.py",
+      "source_sha256": "99ef477458a1c0ad9cc03af70378e69614e6d513fb1c16d479a816a31aa2231a",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 5,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "536",
+      "internal_id": "536",
+      "slug": "construct-binary-tree-from-string",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/construct-binary-tree-from-string/",
+      "file": "solution.cpp",
+      "source_sha256": "09970673e49e8fc0f91a6d23c337dd3bbe3bb00ac0d8ec461c50046847e339b0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "eb564a6ab2b77e3bfd15d2d19030975720438c10742aacdd675b73a28b13400e"
+    },
+    {
+      "question_id": "536",
+      "internal_id": "536",
+      "slug": "construct-binary-tree-from-string",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/construct-binary-tree-from-string/",
+      "file": "Solution.java",
+      "source_sha256": "2723f0b271393be79828c53621c4bd5a73175b3a5df12a97f6681016aa7a3bea",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "eb564a6ab2b77e3bfd15d2d19030975720438c10742aacdd675b73a28b13400e"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0536.Construct%20Binary%20Tree%20from%20String/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,62 @@
+{
+  "number": 527,
+  "title": "单词缩写",
+  "slug": "word-abbreviation",
+  "url": "https://leetcode.cn/problems/word-abbreviation/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "527",
+      "internal_id": "527",
+      "slug": "word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-abbreviation/",
+      "file": "solution.py",
+      "source_sha256": "6e1922a7bfbf1410b0d8e4e3f5db89ce09dd1e622df1fe2b4c107845f698d11f",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 101,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "527",
+      "internal_id": "527",
+      "slug": "word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-abbreviation/",
+      "file": "solution.cpp",
+      "source_sha256": "d459aa4f4ccd57e8cc32af1e3dd97d5ded96df8a0e9a0db742337c077aff3ec3",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "dd220cc9f9d69dfbb28a72c6835328d10f0ae62b58c73377397c71a0955feda1"
+    },
+    {
+      "question_id": "527",
+      "internal_id": "527",
+      "slug": "word-abbreviation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-abbreviation/",
+      "file": "Solution.java",
+      "source_sha256": "07d2240b8576978928ea52bbf5e7569ad972db98a0c069738634c2e2784c5c1a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "dd220cc9f9d69dfbb28a72c6835328d10f0ae62b58c73377397c71a0955feda1"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0527.Word%20Abbreviation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

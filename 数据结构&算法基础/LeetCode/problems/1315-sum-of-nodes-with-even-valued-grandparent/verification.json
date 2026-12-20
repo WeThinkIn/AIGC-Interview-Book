@@ -1,0 +1,21 @@
+{
+  "question_id": "1315",
+  "internal_id": "1243",
+  "slug": "sum-of-nodes-with-even-valued-grandparent",
+  "source_url": "https://leetcode.cn/problems/sum-of-nodes-with-even-valued-grandparent/",
+  "language": "python3",
+  "source_sha256": "7bd506355a00eaf26edacfb24de038437a4c41c5a97952cd6cb0753678b2bc71",
+  "snapshot_sha256": "814ba242cf454b01160cade1def3fed485323887e0f382aea871b61d76768408",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "04eb5d8a3c9dff93f3a96ed143db70e19474ed1236ff299ec83462997babacc9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1535",
+  "internal_id": "1657",
+  "slug": "find-the-winner-of-an-array-game",
+  "source_url": "https://leetcode.cn/problems/find-the-winner-of-an-array-game/",
+  "language": "python3",
+  "source_sha256": "884e9f1acb094721366637140b2c3ee97e1df0008b5a751342044efbd33d8756",
+  "snapshot_sha256": "579a2903cfe88444b4f210f08ff5d6e22d0b90cb047377eb6b2bb954afea9ec5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "82ea6377bd7344b0a8cb9800cc8bb9afce546ca38f707dcbe01d20ddf7cfefea"
+  }
+}

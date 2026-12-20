@@ -1,0 +1,21 @@
+{
+  "question_id": "1460",
+  "internal_id": "1556",
+  "slug": "make-two-arrays-equal-by-reversing-subarrays",
+  "source_url": "https://leetcode.cn/problems/make-two-arrays-equal-by-reversing-subarrays/",
+  "language": "python3",
+  "source_sha256": "218736d84f3a5614be5cc6b148a892ccf1e96bb879ee3d96d4efca2b516a5de8",
+  "snapshot_sha256": "c8c59c0977115cc0967a25c39ae03c4a51f8fe715f5e912b574b805d876dcf99",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "17bedc8a8930655776a3c29e6d579d4050249c30d8740ee82971eb605860f8d9"
+  }
+}

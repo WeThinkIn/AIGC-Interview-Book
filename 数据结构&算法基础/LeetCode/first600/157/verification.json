@@ -1,0 +1,62 @@
+{
+  "number": 157,
+  "title": "用 Read4 读取 N 个字符",
+  "slug": "read-n-characters-given-read4",
+  "url": "https://leetcode.cn/problems/read-n-characters-given-read4/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "157",
+      "internal_id": "157",
+      "slug": "read-n-characters-given-read4",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4/",
+      "file": "solution.py",
+      "source_sha256": "0ed6801109f39b4eb87ea408a42cf6a20b88d1b5d7fb8e7b522ecea51921c60a",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 210,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "157",
+      "internal_id": "157",
+      "slug": "read-n-characters-given-read4",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4/",
+      "file": "solution.cpp",
+      "source_sha256": "659be47e3a3066b86f14a8133d6a459544c74e52adc35e84b0d6f4a05d388995",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b522d8f62746d369ceed49ffefe123882f47776df3a52767f4f0dcbbb20071fa"
+    },
+    {
+      "question_id": "157",
+      "internal_id": "157",
+      "slug": "read-n-characters-given-read4",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4/",
+      "file": "Solution.java",
+      "source_sha256": "09073aa799d10b52166fa11b6886ccb406b9e4b58295b35921e3ca5bc8ee3900",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b522d8f62746d369ceed49ffefe123882f47776df3a52767f4f0dcbbb20071fa"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0157.Read%20N%20Characters%20Given%20Read4/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

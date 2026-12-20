@@ -1,0 +1,21 @@
+{
+  "question_id": "2579",
+  "internal_id": "2649",
+  "slug": "count-total-number-of-colored-cells",
+  "source_url": "https://leetcode.cn/problems/count-total-number-of-colored-cells/",
+  "language": "python3",
+  "source_sha256": "43e0231be9be29c6be880e0ad78118e3036a92b8e62591486a4ba56a3bcc8cb6",
+  "snapshot_sha256": "69f0d809e92f1b584acd30a238ef9d2439901f65a019c1d8ad5db4dd8973f3aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "84e6f5e4bfcbe61e580606768baedb73aab7800d2c0d8ee9ca39c133067a2dae"
+  }
+}

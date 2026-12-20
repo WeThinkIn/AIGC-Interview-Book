@@ -1,0 +1,21 @@
+{
+  "question_id": "1849",
+  "internal_id": "1976",
+  "slug": "splitting-a-string-into-descending-consecutive-values",
+  "source_url": "https://leetcode.cn/problems/splitting-a-string-into-descending-consecutive-values/",
+  "language": "python3",
+  "source_sha256": "a65c775d37b42c5fbc4d93f57fbadc4431fb46270fd699a58f221f04514cdd18",
+  "snapshot_sha256": "771c2e2ecc03936baab6b38fe64487cdb5387e0af0315322a1598284532bfd22",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9d966b02af6a79e43fd0285eecc4966c8330e5a8915de76655a5afcf47aeabec"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1366",
+  "internal_id": "1483",
+  "slug": "rank-teams-by-votes",
+  "source_url": "https://leetcode.cn/problems/rank-teams-by-votes/",
+  "language": "python3",
+  "source_sha256": "c2f868320b3b7c848efa4bdc123a36b2ca751c8dd1ba02d3b20d126c85cde538",
+  "snapshot_sha256": "aa6929168fc61f29e532417be3286eb55566c552ae2a70b8279ee9ceea99e09e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "6c8fa6d2f54ece86031ace5da4366f88063ce71f893fe867b173d128bae36fa3"
+  }
+}

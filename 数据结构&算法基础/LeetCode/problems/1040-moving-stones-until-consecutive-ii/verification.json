@@ -1,0 +1,21 @@
+{
+  "question_id": "1040",
+  "internal_id": "1113",
+  "slug": "moving-stones-until-consecutive-ii",
+  "source_url": "https://leetcode.cn/problems/moving-stones-until-consecutive-ii/",
+  "language": "python3",
+  "source_sha256": "39143421deccba6f02a8d0f2694004224cb2599db0ca3e1a7aea52039c53e11e",
+  "snapshot_sha256": "3ffcea9a39b5c752245adc68857a0069d479f5266694e8924529dcb6b1325d08",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 198,
+    "examples_sha256": "80d953c7f12d389abf6b160134b5c110835b251a18cac0a12e168fa7fe64d8a9"
+  }
+}

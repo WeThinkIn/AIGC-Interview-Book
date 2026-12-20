@@ -1,0 +1,21 @@
+{
+  "question_id": "4073",
+  "internal_id": "4327",
+  "slug": "count-good-strings",
+  "source_url": "https://leetcode.cn/problems/count-good-strings/",
+  "language": "python3",
+  "source_sha256": "4822304691f99f492ec082a09c976cd2c76a782b57661f6406b7de0d55f7f822",
+  "snapshot_sha256": "f4f7ec098ba07deda6dc284667c722373625c1fcd1fd5885bd036586fba045e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 16,
+    "examples_sha256": "137f5e7e65831476a6e984d26f3099fcdb95a61b82831ca285c9dabc4822580c"
+  }
+}

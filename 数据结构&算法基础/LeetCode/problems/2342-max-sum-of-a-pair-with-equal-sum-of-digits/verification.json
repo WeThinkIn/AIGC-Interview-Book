@@ -1,0 +1,21 @@
+{
+  "question_id": "2342",
+  "internal_id": "2473",
+  "slug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+  "source_url": "https://leetcode.cn/problems/max-sum-of-a-pair-with-equal-sum-of-digits/",
+  "language": "python3",
+  "source_sha256": "32dd625d05e8886429b54500286de38dfb89e0d4b65fb592cc5558e1e5c42c21",
+  "snapshot_sha256": "99d89d56de227799f92c7102fdea98c79c919f0997eefc6b470d8eab69c8e51a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9389a57854dff9b6742ca5dd9426dd208cf51a24180d26129b9044dbac4a4c5f"
+  }
+}

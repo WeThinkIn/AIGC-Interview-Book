@@ -1,0 +1,21 @@
+{
+  "question_id": "1937",
+  "internal_id": "2067",
+  "slug": "maximum-number-of-points-with-cost",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-points-with-cost/",
+  "language": "python3",
+  "source_sha256": "947566e811581e3ef142642bcf8c260f8eb0b76b479a6b82f79e29455cd11ab2",
+  "snapshot_sha256": "4ceba0c25ce2e3d5cbaa887c1aa1890b9b9e76cbdfc2ce6e8d683172a0834592",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7d7c89f0122537cc70b88c1a6d25d5899b68fc6c62ec145654096c0565dbfaa4"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 362,
+  "title": "敲击计数器",
+  "slug": "design-hit-counter",
+  "url": "https://leetcode.cn/problems/design-hit-counter/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "362",
+      "internal_id": "362",
+      "slug": "design-hit-counter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-hit-counter/",
+      "file": "solution.py",
+      "source_sha256": "cf1458b43e0f21983cf83b29a12db5c71adbdf3e352ee0a1e484379cc9636b52",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 500,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "362",
+      "internal_id": "362",
+      "slug": "design-hit-counter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-hit-counter/",
+      "file": "solution.cpp",
+      "source_sha256": "21da2925815252ed4af1b39472080eeac1c9323a60ceff38af57fe557d435eea",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ae8f0d47d17a8fe362b9789fceb804aa8366f32d79a3fd6f5ad1a2bf3655ca65"
+    },
+    {
+      "question_id": "362",
+      "internal_id": "362",
+      "slug": "design-hit-counter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-hit-counter/",
+      "file": "Solution.java",
+      "source_sha256": "8e8e2212fd9c0887537ef0fd575b74ffa7a4c643207537f02df3f324f21b43aa",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ae8f0d47d17a8fe362b9789fceb804aa8366f32d79a3fd6f5ad1a2bf3655ca65"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0362.Design%20Hit%20Counter/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

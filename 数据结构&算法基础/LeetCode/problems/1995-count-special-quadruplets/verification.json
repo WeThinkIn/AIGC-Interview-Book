@@ -1,0 +1,21 @@
+{
+  "question_id": "1995",
+  "internal_id": "2122",
+  "slug": "count-special-quadruplets",
+  "source_url": "https://leetcode.cn/problems/count-special-quadruplets/",
+  "language": "python3",
+  "source_sha256": "f4eda8c0a6292a7828e05fc0f6e80d59f5ed48b4b5969942271622daa7999173",
+  "snapshot_sha256": "2a1a43a955b63016fdbb658aa1fd57ef1d45bec5e6b8ac6265f332d74c2ef5fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a7bf8906820766a13664ebc99df597d6b6ee26cd84a40155fd79b0af1661bc1b"
+  }
+}

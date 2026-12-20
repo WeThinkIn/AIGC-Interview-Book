@@ -1,0 +1,21 @@
+{
+  "question_id": "1822",
+  "internal_id": "1950",
+  "slug": "sign-of-the-product-of-an-array",
+  "source_url": "https://leetcode.cn/problems/sign-of-the-product-of-an-array/",
+  "language": "python3",
+  "source_sha256": "65a344cdf23f200d4fc89aab257f30d89c87acb85aceccbf1b199096490624e7",
+  "snapshot_sha256": "6486ca64932fb1f997bef5e1063643405dd3373cede54b43e78fe91c62e870be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "07a64d0b24090aa3bf35c9448dbf704b5d21b89fd905eb8e425ee40750d304d8"
+  }
+}

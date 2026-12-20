@@ -1,0 +1,21 @@
+{
+  "question_id": "3636",
+  "internal_id": "3955",
+  "slug": "threshold-majority-queries",
+  "source_url": "https://leetcode.cn/problems/threshold-majority-queries/",
+  "language": "python3",
+  "source_sha256": "f7b43337ec0ca3706e6803838c27959887c2f7f0cf3b6ce589505e3e72b400b9",
+  "snapshot_sha256": "e243ef8dfe139f8d29b25ecd9e8ee4ee8f5570d3b67c8e2c59fd0836f275637c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 180,
+    "examples_sha256": "a3f0e87c4602436ef06253c279748c3ac30ddd3e3c76df8f8135478dcf8606f3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "898",
+  "internal_id": "934",
+  "slug": "bitwise-ors-of-subarrays",
+  "source_url": "https://leetcode.cn/problems/bitwise-ors-of-subarrays/",
+  "language": "python3",
+  "source_sha256": "65f04c09837997e305bc62f4f2b58b45bff0f6248d31d6828f4f4f8e07aec66b",
+  "snapshot_sha256": "8dc01fe9884748bc765771618b26b1baf02cee0df85a3959d74f68086b893e3c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f282c1142209d981d899903626d60eb30668d08c33d6c7e47f49d83084a10518"
+  }
+}

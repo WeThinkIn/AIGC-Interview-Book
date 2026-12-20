@@ -1,0 +1,21 @@
+{
+  "question_id": "2203",
+  "internal_id": "2321",
+  "slug": "minimum-weighted-subgraph-with-the-required-paths",
+  "source_url": "https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/",
+  "language": "python3",
+  "source_sha256": "57b0dbe9e19f524ba56cf6af38668a75beb4dbed92cb941baa564fdce1e98388",
+  "snapshot_sha256": "c8f24df8388c8283a71c35b2a813d80bc3470521eff02f19a880632d21d62866",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3e13b60b95e3190d2740dcb7a68a83b6f392fe0ce5889f402594c697f99556d2"
+  }
+}

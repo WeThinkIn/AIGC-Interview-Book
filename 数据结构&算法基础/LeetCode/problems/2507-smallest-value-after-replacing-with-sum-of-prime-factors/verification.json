@@ -1,0 +1,21 @@
+{
+  "question_id": "2507",
+  "internal_id": "2595",
+  "slug": "smallest-value-after-replacing-with-sum-of-prime-factors",
+  "source_url": "https://leetcode.cn/problems/smallest-value-after-replacing-with-sum-of-prime-factors/",
+  "language": "python3",
+  "source_sha256": "d386510050a7587504a21e0d5a41a3895ec6661d87e80f209a8d7646b802bb17",
+  "snapshot_sha256": "5cf643f899bddb7c1362c6a7a286c655c624be4ce165b76183c72acdf96356d6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fb706a7b65f94005da44accec4843afc7138a333712cc83ba50f1b5e75064971"
+  }
+}

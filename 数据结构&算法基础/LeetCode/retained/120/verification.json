@@ -1,0 +1,11 @@
+{
+  "number": 120,
+  "title": "三角形最小路径和",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "cbfe0798c0ab5b9673b5c867228202061f63920f0115e4719b6fcbefd69d0016",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 85,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "817",
+  "internal_id": "835",
+  "slug": "linked-list-components",
+  "source_url": "https://leetcode.cn/problems/linked-list-components/",
+  "language": "python3",
+  "source_sha256": "b109f05aaf7c78cf332a057a700a075190adbe1e755f450d95f273075b98d789",
+  "snapshot_sha256": "6acbe556cbdf0a4f2cdf014a88d9820367667590babb69b5f2433df79854a4e6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a513d4128e0c0c4b242d8e0ccf4e49630ef12aa281c025555d78b8a8023dd31e"
+  }
+}

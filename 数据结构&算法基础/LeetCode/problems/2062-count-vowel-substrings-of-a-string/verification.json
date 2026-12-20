@@ -1,0 +1,21 @@
+{
+  "question_id": "2062",
+  "internal_id": "2186",
+  "slug": "count-vowel-substrings-of-a-string",
+  "source_url": "https://leetcode.cn/problems/count-vowel-substrings-of-a-string/",
+  "language": "python3",
+  "source_sha256": "698eb7670b47eccfb6a70cfbeca783616e3cd3b34ba1a2c32af9646c033c7dc6",
+  "snapshot_sha256": "2a2803ea15c3f3e4db5dd2a4c9f89461cc67d40aee788a1a0000604ec22d0957",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9bce602c215ccd8ae9a8ba321f5d43cf0f2613f0a9e3aaf1e4e484767ac2a5a1"
+  }
+}

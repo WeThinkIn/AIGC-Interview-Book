@@ -1,0 +1,21 @@
+{
+  "question_id": "2223",
+  "internal_id": "2326",
+  "slug": "sum-of-scores-of-built-strings",
+  "source_url": "https://leetcode.cn/problems/sum-of-scores-of-built-strings/",
+  "language": "python3",
+  "source_sha256": "24b32722f07fb5651bceabb5ca1fe2f1c51da7ee333624a07aea8121b621defe",
+  "snapshot_sha256": "fc6fd0aa6b99640d0ea20fa29fa54bf2800ce63ebbc4b56da6d31fbbc91820ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b89531a784e205d458bb517a6ec94792d1a5bc4ab12b974935836e9e1d401044"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "967",
+  "internal_id": "1007",
+  "slug": "numbers-with-same-consecutive-differences",
+  "source_url": "https://leetcode.cn/problems/numbers-with-same-consecutive-differences/",
+  "language": "python3",
+  "source_sha256": "e2b5c0bad43072506941b6a36b0328d7145c53f81bc9b7c01eb86b3eb0b1b445",
+  "snapshot_sha256": "31a7c19e2b23509371774806197a1cb26d6a80416a3a01a2051cf6430bbfef3c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "adc5f2dd98b8effec735eb7619b48726d3a94146688019cf4451636c41d40413"
+  }
+}

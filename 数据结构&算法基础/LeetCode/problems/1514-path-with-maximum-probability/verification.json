@@ -1,0 +1,21 @@
+{
+  "question_id": "1514",
+  "internal_id": "1325",
+  "slug": "path-with-maximum-probability",
+  "source_url": "https://leetcode.cn/problems/path-with-maximum-probability/",
+  "language": "python3",
+  "source_sha256": "3dc44a5790973afdd1f8284057d10006e272537525427a3a54fdd748cc8a3b6d",
+  "snapshot_sha256": "7f69475ea335246d32c0b3a9c9f24531a4fbc316c82567c7ffff467905613a85",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "de5e51163b64d36917206915e3f563e5fc83e9b5c9893b626f4a6f146ccd16d2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 59",
+  "internal_id": "1000441",
+  "slug": "NfY1m5",
+  "source_url": "https://leetcode.cn/problems/NfY1m5/",
+  "language": "python3",
+  "source_sha256": "5a8c8574f92d0c07704b9b22d170ee2036ee8c0632dc2af35e7ad0dde79300b6",
+  "snapshot_sha256": "4aefe852b88d774284e8a7fd99a30cd63f78394e0015d75cb34bf9eb703f5d6f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 120,
+    "examples_sha256": "17137e133d5dcfc2b0eee6db1fb4074418fae600a9b1dbe3c69e4d1e805eb6fe"
+  }
+}

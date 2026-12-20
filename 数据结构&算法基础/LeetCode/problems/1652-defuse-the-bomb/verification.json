@@ -1,0 +1,21 @@
+{
+  "question_id": "1652",
+  "internal_id": "1755",
+  "slug": "defuse-the-bomb",
+  "source_url": "https://leetcode.cn/problems/defuse-the-bomb/",
+  "language": "python3",
+  "source_sha256": "79491d1edcff6e19bef6b66501c55446b8b72c7ad3a85b4159f7de36a75d96b4",
+  "snapshot_sha256": "9007e43ed7e2a1ea78a09d46155119fc5219b2a735adbc385f308a9b25f107ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "d0e83610d26833229e9163e3d12bea10143ebaaa0c16d8f36747f6f8c7bbed0e"
+  }
+}

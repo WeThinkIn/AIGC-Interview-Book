@@ -1,0 +1,50 @@
+{
+  "question_id": "107",
+  "internal_id": "107",
+  "slug": "binary-tree-level-order-traversal-ii",
+  "source_url": "https://leetcode.cn/problems/binary-tree-level-order-traversal-ii/",
+  "language": "python3",
+  "source_sha256": "1069961a3644329b2c477a67d700ae16985e34c17b8dface9d8ea6cbeae4c4aa",
+  "snapshot_sha256": "8346522dd4130c8ab55eed759fc9e3704911d2ded557400c36efafce36ca5536",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764036650,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 48.37909999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:32:48.356603+00:00",
+  "submission_url": "https://leetcode.cn/problems/binary-tree-level-order-traversal-ii/submissions/764036650/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 34,
+  "totalTestCaseCnt": 34,
+  "timestamp": 1797406369,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 101,
+    "examples_sha256": "c001c20e064b9943c712b05ea1e28d7ebc6b1a598bc2af9a0f337488cb2e4ec5"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1069961a3644329b2c477a67d700ae16985e34c17b8dface9d8ea6cbeae4c4aa",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764036650"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/binary-tree-level-order-traversal-ii/submissions/764036650/",
+    "testCases": 34,
+    "runtime": 100.0,
+    "memory": 48.37909999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:32:48.356603+00:00"
+  }
+}

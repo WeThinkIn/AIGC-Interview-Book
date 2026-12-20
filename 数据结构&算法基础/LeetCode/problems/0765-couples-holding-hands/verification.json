@@ -1,0 +1,21 @@
+{
+  "question_id": "765",
+  "internal_id": "770",
+  "slug": "couples-holding-hands",
+  "source_url": "https://leetcode.cn/problems/couples-holding-hands/",
+  "language": "python3",
+  "source_sha256": "43dfd152daa08033d523693ff3dce7fcc6bfb4552dd4d3aeb766ac41d71ad08d",
+  "snapshot_sha256": "af64682f9855829781ecc1167579ba4753cde127650d619ad3fb5b1bbd1f6622",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "f95ac958a1d56b4a361b25e2095d7536d3cde12f97bfdd7fc64477c0e4fd5d95"
+  }
+}

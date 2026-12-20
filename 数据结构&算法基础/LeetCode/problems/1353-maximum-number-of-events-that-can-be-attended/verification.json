@@ -1,0 +1,21 @@
+{
+  "question_id": "1353",
+  "internal_id": "1478",
+  "slug": "maximum-number-of-events-that-can-be-attended",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended/",
+  "language": "python3",
+  "source_sha256": "5dcce60aee2a404ecb7236fff166049b05247a8697908766886b2f9412f21c86",
+  "snapshot_sha256": "e49cf4247d5af7f9769701d535ec04a0752b969cd6c3ebb6fe4552738921a172",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "63830422326ba30610523c41f9444859bb90a718da675f0cd3db6aca65b6e57d"
+  }
+}

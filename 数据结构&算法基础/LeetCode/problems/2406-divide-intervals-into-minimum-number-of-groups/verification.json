@@ -1,0 +1,21 @@
+{
+  "question_id": "2406",
+  "internal_id": "2488",
+  "slug": "divide-intervals-into-minimum-number-of-groups",
+  "source_url": "https://leetcode.cn/problems/divide-intervals-into-minimum-number-of-groups/",
+  "language": "python3",
+  "source_sha256": "2f779379438bf103ca758665893443f535885f282268fa13fdde414cc3cef803",
+  "snapshot_sha256": "2bc72a03d0644a55995be837db8c4c7218db192e1e17a1c4fffec6aa4a72bc64",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "59790ac26029c02afb837d17803672f95f6dd98b364fbdbaef517b83420faa4a"
+  }
+}

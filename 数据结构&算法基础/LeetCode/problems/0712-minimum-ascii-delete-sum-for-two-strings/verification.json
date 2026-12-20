@@ -1,0 +1,50 @@
+{
+  "question_id": "712",
+  "internal_id": "712",
+  "slug": "minimum-ascii-delete-sum-for-two-strings",
+  "source_url": "https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/",
+  "language": "python3",
+  "source_sha256": "53866459b6852918f88906704023f561e90dc1d9dcf688fbd1ef509c72bf0690",
+  "snapshot_sha256": "43fd6d62df72a73d3bbb338497c17c27ef7f517cdc033db6ce7071ca7e269bea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154565,
+  "runtimePercentile": 99.49239999999999,
+  "memoryPercentile": 81.38800000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:04:50.037660+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/submissions/764154565/",
+  "runtimeDisplay": "107 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 94,
+  "totalTestCaseCnt": 94,
+  "timestamp": 1797494686,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "04e38a4cdbfc5b0b199453146e35098c4d9c9988179ff3cbd17c482ef44c6499"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "53866459b6852918f88906704023f561e90dc1d9dcf688fbd1ef509c72bf0690",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154565"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/submissions/764154565/",
+    "testCases": 94,
+    "runtime": 99.49239999999999,
+    "memory": 81.38800000000006,
+    "runtimeDisplay": "107 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:04:50.037660+00:00"
+  }
+}

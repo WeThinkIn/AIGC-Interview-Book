@@ -1,0 +1,21 @@
+{
+  "question_id": "2227",
+  "internal_id": "1433",
+  "slug": "encrypt-and-decrypt-strings",
+  "source_url": "https://leetcode.cn/problems/encrypt-and-decrypt-strings/",
+  "language": "python3",
+  "source_sha256": "9b77e11d5cdc19b974cc23e05c6ed070c61cceaaadaf0c70c5f2123a528e604f",
+  "snapshot_sha256": "57720348a1931bae4f4d9a0cec87ab00d25a89fc813d2cf48ce8e760fcc446b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 65,
+    "examples_sha256": "33d4624bc6e3d3790f816bcf2457d909292d3279f5d7e850cdd1063e84112296"
+  }
+}

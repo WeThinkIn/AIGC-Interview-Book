@@ -1,0 +1,21 @@
+{
+  "question_id": "2127",
+  "internal_id": "2246",
+  "slug": "maximum-employees-to-be-invited-to-a-meeting",
+  "source_url": "https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/",
+  "language": "python3",
+  "source_sha256": "efb61d883082e42f2ecbdb6227ea2a31ff8342bed680fb95a0aa9700647557bc",
+  "snapshot_sha256": "bf17dec97efb70451952c73ba366885cd18e0a37196e49bcb40b54869b6c2bb4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8ff00f32d9b2a5f5d806ed26d44374469e399a75e39f51cf1946cef411f3e23a"
+  }
+}

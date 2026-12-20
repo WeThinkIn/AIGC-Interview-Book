@@ -1,0 +1,21 @@
+{
+  "question_id": "2090",
+  "internal_id": "2211",
+  "slug": "k-radius-subarray-averages",
+  "source_url": "https://leetcode.cn/problems/k-radius-subarray-averages/",
+  "language": "python3",
+  "source_sha256": "68ee9ac8eab178cea9d569869e68f17cd8f263ffe9bf5a08c9685bc376c1168a",
+  "snapshot_sha256": "d8e7714966c0864c1b924b7bc8c63144d269c68abed0e2f60028738778278169",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6da37bc9575f13f91013334f4d0270e11f059026d2bda119c36c04af4153b91d"
+  }
+}

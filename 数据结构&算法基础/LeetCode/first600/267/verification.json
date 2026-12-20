@@ -1,0 +1,62 @@
+{
+  "number": 267,
+  "title": "回文排列 II",
+  "slug": "palindrome-permutation-ii",
+  "url": "https://leetcode.cn/problems/palindrome-permutation-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "267",
+      "internal_id": "267",
+      "slug": "palindrome-permutation-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/palindrome-permutation-ii/",
+      "file": "solution.py",
+      "source_sha256": "78c5241be026d592b6728598bf2ebdcf1edd93568c9aa3b0a62fb9af58f48eda",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 363,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "267",
+      "internal_id": "267",
+      "slug": "palindrome-permutation-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/palindrome-permutation-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "42e1a8ef89955c8d527e569ff315724f9e50e56952c893ee6bf31e66d601ddb0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9a85612e609ae7d300de27713ac18a99d59e0003366e074efa0ffecd043193ce"
+    },
+    {
+      "question_id": "267",
+      "internal_id": "267",
+      "slug": "palindrome-permutation-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/palindrome-permutation-ii/",
+      "file": "Solution.java",
+      "source_sha256": "b35fe1871fa09386b29517318617b71372d43058c2a3805f442c5c64c563c7cb",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9a85612e609ae7d300de27713ac18a99d59e0003366e074efa0ffecd043193ce"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0267.Palindrome%20Permutation%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

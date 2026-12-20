@@ -1,0 +1,21 @@
+{
+  "question_id": "2594",
+  "internal_id": "2665",
+  "slug": "minimum-time-to-repair-cars",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-repair-cars/",
+  "language": "python3",
+  "source_sha256": "377e99304e63cc7c7278b706f72e27fd992d9550c850b6c0e2ea568fdc03f3cc",
+  "snapshot_sha256": "1842f8c840fb5221af9e1b9355949ae413d0ae25b9141eac5745dfbd5bc6c59c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "821e2e58fdb108c2582c699115eb6212ae14b3d4b6c5f919e6dc83ae2c11fe08"
+  }
+}

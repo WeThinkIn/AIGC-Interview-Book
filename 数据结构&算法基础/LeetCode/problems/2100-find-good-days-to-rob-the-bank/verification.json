@@ -1,0 +1,21 @@
+{
+  "question_id": "2100",
+  "internal_id": "2205",
+  "slug": "find-good-days-to-rob-the-bank",
+  "source_url": "https://leetcode.cn/problems/find-good-days-to-rob-the-bank/",
+  "language": "python3",
+  "source_sha256": "bd1177a9c51a95396f1cbefe45167505ea6f4bdf454ed7a61730fc76b5856eb4",
+  "snapshot_sha256": "7c9ea48ae20a4cf2c2b1a09aa843facbe7d2aea2940b7bfc5efd15d9b1f7c00f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a00d34d3012ec85bb73d6288f690e225448013a5859b37f69e38fb947d6c96d1"
+  }
+}

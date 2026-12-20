@@ -1,0 +1,21 @@
+{
+  "question_id": "2284",
+  "internal_id": "2378",
+  "slug": "sender-with-largest-word-count",
+  "source_url": "https://leetcode.cn/problems/sender-with-largest-word-count/",
+  "language": "python3",
+  "source_sha256": "31f2732871d541ee186f46e074472ebcf719889f04e8fc87da8925217aad1885",
+  "snapshot_sha256": "427688d3dd4fd5ba7064d554918662b5c94cf06b321b70df548f721fe6b7225f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "af22b4b9106943143271b90929ea35a83e215c1bd050db606eb090ea2b3d0d95"
+  }
+}

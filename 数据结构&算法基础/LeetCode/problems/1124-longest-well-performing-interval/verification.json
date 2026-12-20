@@ -1,0 +1,21 @@
+{
+  "question_id": "1124",
+  "internal_id": "1219",
+  "slug": "longest-well-performing-interval",
+  "source_url": "https://leetcode.cn/problems/longest-well-performing-interval/",
+  "language": "python3",
+  "source_sha256": "fc24fbe31184867fd31ce7a72065cc6a731d438c62088fa28e39602642e83bff",
+  "snapshot_sha256": "2f617e1cd8285650e746d848887676f6fd1a09e03f3520ae0d07d3e4542d3ae3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "9c9cde31bca19484b732459ce5fd6566ab10fa308faa10e24b8d3a24bba16748"
+  }
+}

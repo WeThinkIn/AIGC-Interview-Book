@@ -1,0 +1,21 @@
+{
+  "question_id": "2221",
+  "internal_id": "2324",
+  "slug": "find-triangular-sum-of-an-array",
+  "source_url": "https://leetcode.cn/problems/find-triangular-sum-of-an-array/",
+  "language": "python3",
+  "source_sha256": "6809722baf47c6eddbad9b3ca21313a5e1a3b89653bba89e3f1ce36340ffc157",
+  "snapshot_sha256": "8b486b771d9272cd84a51360043b7ccf901c04c96b87cd9a4c45fa25fb15824f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d00b497d4996b5405acb2dac34a36ce0bb913faf7e9455abb80ee575d881776d"
+  }
+}

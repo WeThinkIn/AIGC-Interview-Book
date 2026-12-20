@@ -1,0 +1,11 @@
+{
+  "number": 229,
+  "title": "多数元素 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "cb162e8c969161714426194a193ee476895b0bbe7b7c733dbb82465c7777c1d5",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

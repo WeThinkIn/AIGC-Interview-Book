@@ -1,0 +1,11 @@
+{
+  "number": 147,
+  "title": "对链表进行插入排序",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "ac7356f3260683261ffd8cb56faab581bcc11c52945c9aac8d4577afba6ed45b",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

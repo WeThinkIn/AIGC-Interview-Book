@@ -1,0 +1,50 @@
+{
+  "question_id": "30",
+  "internal_id": "30",
+  "slug": "substring-with-concatenation-of-all-words",
+  "source_url": "https://leetcode.cn/problems/substring-with-concatenation-of-all-words/",
+  "language": "python3",
+  "source_sha256": "f630063ee7b4f91cb82e5727f3ee0cfa1ba3fa894483d67e4f3d2fb3881e7134",
+  "snapshot_sha256": "75dfdb271fde7cd4bfe8404855d0c72340166e914e02525261e691fc0f877e69",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764033741,
+  "runtimePercentile": 96.20720000000003,
+  "memoryPercentile": 11.679300000000136,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:14:47.349734+00:00",
+  "submission_url": "https://leetcode.cn/problems/substring-with-concatenation-of-all-words/submissions/764033741/",
+  "runtimeDisplay": "22 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 183,
+  "totalTestCaseCnt": 183,
+  "timestamp": 1797405288,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "28dfa5eebe1568f9fe43e66008e20c362d345a362975a9aba0aff1144497053a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f630063ee7b4f91cb82e5727f3ee0cfa1ba3fa894483d67e4f3d2fb3881e7134",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764033741"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/substring-with-concatenation-of-all-words/submissions/764033741/",
+    "testCases": 183,
+    "runtime": 96.20720000000003,
+    "memory": 11.679300000000136,
+    "runtimeDisplay": "22 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:14:47.349734+00:00"
+  }
+}

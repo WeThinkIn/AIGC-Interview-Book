@@ -1,0 +1,21 @@
+{
+  "question_id": "841",
+  "internal_id": "871",
+  "slug": "keys-and-rooms",
+  "source_url": "https://leetcode.cn/problems/keys-and-rooms/",
+  "language": "python3",
+  "source_sha256": "2eb574f2f3d988f5537f810400bff7698570c49ddea40ae7e65cf5b9b5aca1b8",
+  "snapshot_sha256": "a0f8275a54ceacf1dce3f09bbb74a1ab14e5319d86199d9ee41afed3509da69f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2e3068387c98c70551b504ead9783259f0fb521fd4a1d75785764e5ef9cbf988"
+  }
+}

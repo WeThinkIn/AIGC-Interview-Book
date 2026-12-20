@@ -1,0 +1,50 @@
+{
+  "question_id": "674",
+  "internal_id": "674",
+  "slug": "longest-continuous-increasing-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-continuous-increasing-subsequence/",
+  "language": "python3",
+  "source_sha256": "b4d1787541b085042bcd9d8c00ef25e283a8846a96fe870c41e30c63f570b9f6",
+  "snapshot_sha256": "99ea1c0689be9fe98cd74eb502e978f2e1f54022630cde1d8411b43d0dad977c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152459,
+  "runtimePercentile": 58.0018,
+  "memoryPercentile": 99.16749999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:51:47.199664+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-continuous-increasing-subsequence/submissions/764152459/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "20 MB",
+  "passedTestCaseCnt": 35,
+  "totalTestCaseCnt": 35,
+  "timestamp": 1797493902,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "03f07c0aa76d53b496d35eb3d435468db55b238a78f53365f273168da2b36d42"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b4d1787541b085042bcd9d8c00ef25e283a8846a96fe870c41e30c63f570b9f6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152459"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-continuous-increasing-subsequence/submissions/764152459/",
+    "testCases": 35,
+    "runtime": 58.0018,
+    "memory": 99.16749999999999,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "20 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:51:47.199664+00:00"
+  }
+}

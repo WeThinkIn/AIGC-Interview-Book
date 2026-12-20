@@ -1,0 +1,45 @@
+{
+  "number": 571,
+  "title": "给定数字的频率查询中位数",
+  "slug": "find-median-given-frequency-of-numbers",
+  "url": "https://leetcode.cn/problems/find-median-given-frequency-of-numbers/",
+  "category": "数据库",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "571",
+      "internal_id": "571",
+      "slug": "find-median-given-frequency-of-numbers",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-median-given-frequency-of-numbers/",
+      "file": "solution.sql",
+      "source_sha256": "9a2e8ef7a99bad69507d075c41fc14abbf24595ef83bef2c23017f28ddbc0c86",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "571",
+      "internal_id": "571",
+      "slug": "find-median-given-frequency-of-numbers",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-median-given-frequency-of-numbers/",
+      "file": "pandas_answer.py",
+      "source_sha256": "a165d0217317c185a263380454388c8bece15276b5238a15cd8b967d35f09e57",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0571.Find%20Median%20Given%20Frequency%20of%20Numbers/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

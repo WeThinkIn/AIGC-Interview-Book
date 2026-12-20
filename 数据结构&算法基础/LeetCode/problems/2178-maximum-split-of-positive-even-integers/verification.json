@@ -1,0 +1,21 @@
+{
+  "question_id": "2178",
+  "internal_id": "2279",
+  "slug": "maximum-split-of-positive-even-integers",
+  "source_url": "https://leetcode.cn/problems/maximum-split-of-positive-even-integers/",
+  "language": "python3",
+  "source_sha256": "3964a82eee3f662f1dc7aa72978586a46a030ef2a59a088424c30655459dc7a2",
+  "snapshot_sha256": "c0d47dcdbbade5970da24b9a9c732c78a36bd44f09caa66afe0b5670a2b3681f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "31c1ea5da4b1d85bbce55e54b636decad1a3891e0cd0d50347348b11d627a598"
+  }
+}

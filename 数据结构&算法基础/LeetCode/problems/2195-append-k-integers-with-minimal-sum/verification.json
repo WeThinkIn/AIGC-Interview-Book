@@ -1,0 +1,21 @@
+{
+  "question_id": "2195",
+  "internal_id": "2305",
+  "slug": "append-k-integers-with-minimal-sum",
+  "source_url": "https://leetcode.cn/problems/append-k-integers-with-minimal-sum/",
+  "language": "python3",
+  "source_sha256": "4074c4f7d528420dbffdbef7bd36f77c06a59299e2f0edcbfe739a531521a27d",
+  "snapshot_sha256": "a7670be81eaf471193cd5c11fade69b1e4559bdc0eccffc5552a7d6f9fec04a3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7e4006f93a39f250d035666803f80dd1ce58a600da1321db835600e9626a0ffa"
+  }
+}

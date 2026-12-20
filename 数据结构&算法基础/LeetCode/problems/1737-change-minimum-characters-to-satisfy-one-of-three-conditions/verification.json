@@ -1,0 +1,21 @@
+{
+  "question_id": "1737",
+  "internal_id": "1859",
+  "slug": "change-minimum-characters-to-satisfy-one-of-three-conditions",
+  "source_url": "https://leetcode.cn/problems/change-minimum-characters-to-satisfy-one-of-three-conditions/",
+  "language": "python3",
+  "source_sha256": "b23a9eedb2870aea4a6f66b941b325fa261b9f797787511f0e852f9ed07ed824",
+  "snapshot_sha256": "ccba5ddb8f46db44716c44407057ee744c7355ea71154c9be0596d313cd09eae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "22df7c92d1fa2a8abf5e54102d8f599035f0be8f650d0605ce36188767a3698b"
+  }
+}

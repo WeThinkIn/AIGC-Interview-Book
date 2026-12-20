@@ -1,0 +1,50 @@
+{
+  "question_id": "477",
+  "internal_id": "477",
+  "slug": "total-hamming-distance",
+  "source_url": "https://leetcode.cn/problems/total-hamming-distance/",
+  "language": "python3",
+  "source_sha256": "d689a8b4b74daf46a59f846d38d26b6dec95832d85db3943c3fd28b8665a572e",
+  "snapshot_sha256": "e30f0a5057c256a7d5ecb6710f35fce5505d0f41f934f7e0912b3336e9369257",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051522,
+  "runtimePercentile": 73.98389999999998,
+  "memoryPercentile": 82.92699999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:00:02.584669+00:00",
+  "submission_url": "https://leetcode.cn/problems/total-hamming-distance/submissions/764051522/",
+  "runtimeDisplay": "145 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 46,
+  "totalTestCaseCnt": 46,
+  "timestamp": 1797411600,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "b1c8a1bb82023a047f4577084b271c0828c07760d1f7baac941564e06db10f60"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d689a8b4b74daf46a59f846d38d26b6dec95832d85db3943c3fd28b8665a572e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051522"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/total-hamming-distance/submissions/764051522/",
+    "testCases": 46,
+    "runtime": 73.98389999999998,
+    "memory": 82.92699999999995,
+    "runtimeDisplay": "145 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:00:02.584669+00:00"
+  }
+}

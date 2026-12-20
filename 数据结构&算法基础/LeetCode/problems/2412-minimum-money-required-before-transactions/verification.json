@@ -1,0 +1,21 @@
+{
+  "question_id": "2412",
+  "internal_id": "2499",
+  "slug": "minimum-money-required-before-transactions",
+  "source_url": "https://leetcode.cn/problems/minimum-money-required-before-transactions/",
+  "language": "python3",
+  "source_sha256": "ee95b4453610eb6bb9b27c5960f8a17dd2032902f2a45aedc25187d1362d89ee",
+  "snapshot_sha256": "27188d318af77d1f31281de54fa2fbe1d7e7cccdd4f58649ff18a0a0a90993ed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6d6f7d200f5760ff9d2e71df00f41277b1551d549171acd018696deef0d032b5"
+  }
+}

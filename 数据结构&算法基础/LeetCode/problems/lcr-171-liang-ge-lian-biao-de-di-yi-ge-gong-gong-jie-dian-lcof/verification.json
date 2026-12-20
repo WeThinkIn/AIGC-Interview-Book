@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 171",
+  "internal_id": "100326",
+  "slug": "liang-ge-lian-biao-de-di-yi-ge-gong-gong-jie-dian-lcof",
+  "source_url": "https://leetcode.cn/problems/liang-ge-lian-biao-de-di-yi-ge-gong-gong-jie-dian-lcof/",
+  "language": "python3",
+  "source_sha256": "1e30584cd3a8afc59e73e561c1cbdd025b09bdbb65eaaefb158b11e854f74c1e",
+  "snapshot_sha256": "4e83550b19123dd55bb4d8793aabedf66334b3fb7e5f6f35d9d15165cf86c66b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "4fbd8702fa4d519bd368bae40023807dc8f1412650fa4a662ccac17e94f9fe2b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2413",
+  "internal_id": "2491",
+  "slug": "smallest-even-multiple",
+  "source_url": "https://leetcode.cn/problems/smallest-even-multiple/",
+  "language": "python3",
+  "source_sha256": "32a5cf94779e7276cac85797fb093bf5df74cf1bebfa466371d206597a6a7f14",
+  "snapshot_sha256": "fc80216b3a07fad223f410506327635d7afbb2637fa2f3b39dc7aa9da3e6689a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d37c955a892c194853b5749de7b4f000a2ba6f64c0ed5a81dfea2b355c2779cc"
+  }
+}

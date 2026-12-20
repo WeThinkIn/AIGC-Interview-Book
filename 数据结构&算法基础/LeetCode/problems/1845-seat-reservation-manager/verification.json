@@ -1,0 +1,21 @@
+{
+  "question_id": "1845",
+  "internal_id": "1955",
+  "slug": "seat-reservation-manager",
+  "source_url": "https://leetcode.cn/problems/seat-reservation-manager/",
+  "language": "python3",
+  "source_sha256": "f4f84b384b9e53c83e7cb8bc77bd7d9bc52905a6c95e94223fef24331ac80897",
+  "snapshot_sha256": "896de9f4c7cabedb188962209df5a0937af96937c37877f293280582d1eb20ba",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "320ae20f7c356fdd391b2956adbebe60c5d42eb706cfb348f8bc9a09763a8d52"
+  }
+}

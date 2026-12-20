@@ -1,0 +1,50 @@
+{
+  "question_id": "386",
+  "internal_id": "386",
+  "slug": "lexicographical-numbers",
+  "source_url": "https://leetcode.cn/problems/lexicographical-numbers/",
+  "language": "python3",
+  "source_sha256": "d6c62a3b58804cd358fd1958aea67c2f5c18d912fca589eb8826a525549018c3",
+  "snapshot_sha256": "1b706eb75590f93a35c7e5dffd2553e98dbf1a141eeb1ddbff7f7c37c1b8a848",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046976,
+  "runtimePercentile": 77.16050000000001,
+  "memoryPercentile": 88.2713,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:33:50.509814+00:00",
+  "submission_url": "https://leetcode.cn/problems/lexicographical-numbers/submissions/764046976/",
+  "runtimeDisplay": "11 ms",
+  "memoryDisplay": "22.4 MB",
+  "passedTestCaseCnt": 27,
+  "totalTestCaseCnt": 27,
+  "timestamp": 1797410031,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "cf4727a05cfe6b55afcf4959829fa2aa5415c942adf43d339200e65cbcf2a721"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d6c62a3b58804cd358fd1958aea67c2f5c18d912fca589eb8826a525549018c3",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046976"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/lexicographical-numbers/submissions/764046976/",
+    "testCases": 27,
+    "runtime": 77.16050000000001,
+    "memory": 88.2713,
+    "runtimeDisplay": "11 ms",
+    "memoryDisplay": "22.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:33:50.509814+00:00"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 291,
+  "title": "单词规律 II",
+  "slug": "word-pattern-ii",
+  "url": "https://leetcode.cn/problems/word-pattern-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "291",
+      "internal_id": "291",
+      "slug": "word-pattern-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-pattern-ii/",
+      "file": "solution.py",
+      "source_sha256": "f76bd1f47a8851f67afcaeec01061b79cb6a75ff6e05cf2342352551ae2a4622",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1860,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "291",
+      "internal_id": "291",
+      "slug": "word-pattern-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-pattern-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "3c69c0a5acca87772b1fe5b53eaac5054cfff55456f10833e22e02ed7ad8843a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8721fe539ce7f5f9d7f22b6fd9f979c627703925d9d327df30d0c173aa2c278b"
+    },
+    {
+      "question_id": "291",
+      "internal_id": "291",
+      "slug": "word-pattern-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/word-pattern-ii/",
+      "file": "Solution.java",
+      "source_sha256": "71bdbd26cff2942aecdfcd28a7bb9bc0cb7f75751e7d0bb26add513bafb67aa7",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8721fe539ce7f5f9d7f22b6fd9f979c627703925d9d327df30d0c173aa2c278b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0291.Word%20Pattern%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

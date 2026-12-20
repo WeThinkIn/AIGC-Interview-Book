@@ -1,0 +1,21 @@
+{
+  "question_id": "2336",
+  "internal_id": "2413",
+  "slug": "smallest-number-in-infinite-set",
+  "source_url": "https://leetcode.cn/problems/smallest-number-in-infinite-set/",
+  "language": "python3",
+  "source_sha256": "5fd9c1ae3900536f4055dd811601e51eaf16da1056ad4fe07715544443bd5c8e",
+  "snapshot_sha256": "1988a48253b26188165f0414d7d357e77e9250eda00a56ce35c413f0f670db02",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "2930a9d740e6a778ae2b40c33bfa12f9b5c8497c08408cb94860b38ac9a91af8"
+  }
+}

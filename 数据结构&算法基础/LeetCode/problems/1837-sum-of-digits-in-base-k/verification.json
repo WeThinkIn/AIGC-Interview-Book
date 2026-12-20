@@ -1,0 +1,21 @@
+{
+  "question_id": "1837",
+  "internal_id": "1965",
+  "slug": "sum-of-digits-in-base-k",
+  "source_url": "https://leetcode.cn/problems/sum-of-digits-in-base-k/",
+  "language": "python3",
+  "source_sha256": "e9599a5ac8d8a115b0231ebe5285857c92574daf8532be9b9e07744bbc6f7d98",
+  "snapshot_sha256": "44d306a9e1217bb3a0fc68c98db4240ba89f6a8e56fa40e1b030d004f51ce2b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "658b8eecace03fd635227c9e3b2837ef0f3ef00fbe286c43dc328d0da1877aa9"
+  }
+}

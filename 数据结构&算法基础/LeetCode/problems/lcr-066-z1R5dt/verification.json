@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 066",
+  "internal_id": "1000330",
+  "slug": "z1R5dt",
+  "source_url": "https://leetcode.cn/problems/z1R5dt/",
+  "language": "python3",
+  "source_sha256": "1664ebe903cb65de6b042eedc91643454c069a306818c43d83480ae5082f16de",
+  "snapshot_sha256": "ae529b19cbf1a5a6f2ba93a61a49506ecf82ba2f20cd9d56d748893395df6095",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "767dcb1a7034170a990a793a49ea1f9159d4cc3e43b4c6293a8d15a4d11fbaf0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2192",
+  "internal_id": "1431",
+  "slug": "all-ancestors-of-a-node-in-a-directed-acyclic-graph",
+  "source_url": "https://leetcode.cn/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph/",
+  "language": "python3",
+  "source_sha256": "aa0b7a06f4e37a1cd341bbfaf851b5157aa81288ecc7e19b16a1b8d6784face1",
+  "snapshot_sha256": "79ce811f9d98eb744034d23b551b00179d388ec77f6ec87b36ac2eb1e98b46af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "554595b24fd24aaefcc5abd5c30012f1abb85f1eb0e8d84fb61214c1011e649c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2435",
+  "internal_id": "2521",
+  "slug": "paths-in-matrix-whose-sum-is-divisible-by-k",
+  "source_url": "https://leetcode.cn/problems/paths-in-matrix-whose-sum-is-divisible-by-k/",
+  "language": "python3",
+  "source_sha256": "20133ec11a5600761af20416db5c17ec937fd66e5aa866fcecfe2db8ea68196b",
+  "snapshot_sha256": "7afb6d115552465fbbb1b8f2a8a6b13e82b885fb4dc1a9657a086aab55e42331",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b49e536f88e9e6ed9f3fcb9f7e60d642b4418c085a4be039f67b761596bdf4d0"
+  }
+}

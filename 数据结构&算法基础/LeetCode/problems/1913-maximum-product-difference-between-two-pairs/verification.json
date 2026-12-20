@@ -1,0 +1,21 @@
+{
+  "question_id": "1913",
+  "internal_id": "2042",
+  "slug": "maximum-product-difference-between-two-pairs",
+  "source_url": "https://leetcode.cn/problems/maximum-product-difference-between-two-pairs/",
+  "language": "python3",
+  "source_sha256": "4b73a9c986f99f0840fda7cb3c72d0f180d6a85e9323267c4141cfa7af509e04",
+  "snapshot_sha256": "212b836696382135a93cf34679f680403b183e42557d622c28710240548455e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d35ea61e8425daa7b1fc1a3b5d7ca87d755827aa90fd30e71bdaa8b7f98117f0"
+  }
+}

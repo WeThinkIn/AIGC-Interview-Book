@@ -1,0 +1,21 @@
+{
+  "question_id": "2451",
+  "internal_id": "2547",
+  "slug": "odd-string-difference",
+  "source_url": "https://leetcode.cn/problems/odd-string-difference/",
+  "language": "python3",
+  "source_sha256": "4a4d27b73ef30a3ee60153ace8e772e0301bcd73983154e68c045e923fa2f7d7",
+  "snapshot_sha256": "aac4a67ab3110513b98daa91c1830cd2ccc6aa74676041f958a7a2a7dc0b8b9e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ea0779b494b7ef6e73a9f1b178f954201b53679e675eb6f011bbaf49c87b1f19"
+  }
+}

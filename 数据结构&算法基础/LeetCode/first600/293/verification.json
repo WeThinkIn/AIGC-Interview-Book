@@ -1,0 +1,62 @@
+{
+  "number": 293,
+  "title": "翻转游戏",
+  "slug": "flip-game",
+  "url": "https://leetcode.cn/problems/flip-game/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "293",
+      "internal_id": "293",
+      "slug": "flip-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game/",
+      "file": "solution.py",
+      "source_sha256": "1da4c1f44f63cba87719d03b897969d7d4de3a8a62b84d508a68150d3f792094",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2047,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "293",
+      "internal_id": "293",
+      "slug": "flip-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game/",
+      "file": "solution.cpp",
+      "source_sha256": "6bd3baf813e3aec94abf8c4acc23a08ea194a0ea2eaa091fa4641273bb1dafd0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ef024423fa052bee7d31d3e5659054cb24ccbbb9370df10c55580b717d42cf2c"
+    },
+    {
+      "question_id": "293",
+      "internal_id": "293",
+      "slug": "flip-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game/",
+      "file": "Solution.java",
+      "source_sha256": "02b0905ff9f78b5f16955c01e647098fc1ac7fbc241b68cefd5c44533f2d90d2",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ef024423fa052bee7d31d3e5659054cb24ccbbb9370df10c55580b717d42cf2c"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0293.Flip%20Game/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

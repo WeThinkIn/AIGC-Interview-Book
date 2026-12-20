@@ -1,0 +1,11 @@
+{
+  "number": 16,
+  "title": "最接近的三数之和",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "316cf7290370c6a9c174412998a9c4003c80b26390c35cdae59e075c09a7bc4e",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1631",
+  "internal_id": "1753",
+  "slug": "path-with-minimum-effort",
+  "source_url": "https://leetcode.cn/problems/path-with-minimum-effort/",
+  "language": "python3",
+  "source_sha256": "9f2028b5a237ddf9b434c6322874361bb0b5b5d350826c3136976553f96a73fd",
+  "snapshot_sha256": "013f61a6bc5ffd5a4c18e8ac6c3ecdf38293da4737ad5bd9017935159fbdbc45",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "9113c24305ccd88d61f9cde8871fa38e4f192678304c94c2469cbb8b7c91945b"
+  }
+}

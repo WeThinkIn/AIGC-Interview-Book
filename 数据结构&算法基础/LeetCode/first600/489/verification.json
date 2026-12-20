@@ -1,0 +1,62 @@
+{
+  "number": 489,
+  "title": "扫地机器人",
+  "slug": "robot-room-cleaner",
+  "url": "https://leetcode.cn/problems/robot-room-cleaner/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "489",
+      "internal_id": "865",
+      "slug": "robot-room-cleaner",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/robot-room-cleaner/",
+      "file": "solution.py",
+      "source_sha256": "4f9bd04d49c9e6de164fa718dfa150fce402e7806b90d99993d6d1e9d77ee017",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "489",
+      "internal_id": "865",
+      "slug": "robot-room-cleaner",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/robot-room-cleaner/",
+      "file": "solution.cpp",
+      "source_sha256": "957ee5d79e98bff5b24a556cb971f319bef84727d46269af4a7b1e1176cbcb02",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7ebee4f84007d27c0b1fc77c75bd3d169c1b814f8bb8328e802b1c1b483d8179"
+    },
+    {
+      "question_id": "489",
+      "internal_id": "865",
+      "slug": "robot-room-cleaner",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/robot-room-cleaner/",
+      "file": "Solution.java",
+      "source_sha256": "c30a193cbbe37d5d2a0459cbe128464fbf041d79208ff3306434fb616553ac6d",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "7ebee4f84007d27c0b1fc77c75bd3d169c1b814f8bb8328e802b1c1b483d8179"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0489.Robot%20Room%20Cleaner/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

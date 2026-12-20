@@ -1,0 +1,21 @@
+{
+  "question_id": "943",
+  "internal_id": "980",
+  "slug": "find-the-shortest-superstring",
+  "source_url": "https://leetcode.cn/problems/find-the-shortest-superstring/",
+  "language": "python3",
+  "source_sha256": "1e4b7e7279b18e258d9efa2cba7717b342406804d618d53610543061a83a2e6d",
+  "snapshot_sha256": "0b864dec74010a73412ccfa04049c8886aead5eb581ffd450a0d7d14cb52f997",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 77,
+    "examples_sha256": "3052a89d2ffc2e0d3f9976f4008de54dbf903fb4d1a00259a7b91344f369ade0"
+  }
+}

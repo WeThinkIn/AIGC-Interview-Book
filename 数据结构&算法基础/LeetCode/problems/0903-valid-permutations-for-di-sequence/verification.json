@@ -1,0 +1,21 @@
+{
+  "question_id": "903",
+  "internal_id": "939",
+  "slug": "valid-permutations-for-di-sequence",
+  "source_url": "https://leetcode.cn/problems/valid-permutations-for-di-sequence/",
+  "language": "python3",
+  "source_sha256": "56eca483bf600600ef0feab3710a220af227fd9a9e60d4e1c38f3e127b22fe37",
+  "snapshot_sha256": "e425eefcb861a3007629317f068563d5d54c4d8048094fced0995b4fa9ba6601",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "b10bbc674f5fab478c9fb7cab3591dce35e173f1c706eb4e6c0b84c347ce515e"
+  }
+}

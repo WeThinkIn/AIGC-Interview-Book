@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 76",
+  "internal_id": "1000564",
+  "slug": "1ybDKD",
+  "source_url": "https://leetcode.cn/problems/1ybDKD/",
+  "language": "python3",
+  "source_sha256": "6d78b965a122b35acd4770a0362b21c3617a50a8968d925bff8eab54a3cedb12",
+  "snapshot_sha256": "e0c1d48388c161c22c8ef49e394857d45766f1d28e9bd8e9786eb38909c2341a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "ecca919bda8a3d6bde885cbd9346f2684997f3879fc70867fa7ecfd2743a450e"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1742",
+  "internal_id": "1844",
+  "slug": "maximum-number-of-balls-in-a-box",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-balls-in-a-box/",
+  "language": "python3",
+  "source_sha256": "b829f0e99a7c48a103f4ffa8c38d36f0602ac02499e0178a2907f3d049ef2e56",
+  "snapshot_sha256": "e18ac40b5f19cf1a37a4a1175bd2dfb864daabe1b51a0692fb1dc3b8857bf665",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e91dbc5ac507675d874f9bb96494e15dad066d6f2fe89a2d906986cd9a94b3ea"
+  }
+}

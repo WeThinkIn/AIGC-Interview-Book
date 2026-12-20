@@ -1,0 +1,3555 @@
+{
+  "2486": {
+    "directory": "2486-append-characters-to-string-to-make-subsequence",
+    "sha256": "565fbace15b8aeb78bc78a7bc92213dd28cf3bbe934fecd1d07d0a7923e90f9f",
+    "snapshot_sha256": "da66e91e6e372677696c336f8f3ac894a948226882645c0b1937103f3d39f95a",
+    "method": "appendCharacters",
+    "examples": [
+      [
+        [
+          "coaching",
+          "coding"
+        ],
+        [
+          "abcde",
+          "a"
+        ],
+        [
+          "z",
+          "abcde"
+        ]
+      ],
+      [
+        4,
+        0,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2460": {
+    "directory": "2460-apply-operations-to-an-array",
+    "sha256": "2588fa48f03fa2d775932d09ea317bf30595f87fe93f4fde47d458c571b6f362",
+    "snapshot_sha256": "f0b57eef17ae9f28bff3d33bb8b7a47313482db1e639668174586af615a37172",
+    "method": "applyOperations",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          4,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2455": {
+    "directory": "2455-average-value-of-even-numbers-that-are-divisible-by-three",
+    "sha256": "012c7687a33583dc6de5b785ccc615d7f34e471e4b6ff6f64497de41e66b475c",
+    "snapshot_sha256": "5b7fe4cac30d168746fb446933a6af96fb4eadd129a77fbece95cd1be2ecff93",
+    "method": "averageValue",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            6,
+            10,
+            12,
+            15
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            7,
+            10
+          ]
+        ]
+      ],
+      [
+        9,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2425": {
+    "directory": "2425-bitwise-xor-of-all-pairings",
+    "sha256": "ae7fd6c60198174604650a59e5fc8914b1a42c76a051d91a1a8fa4e6c0236bbd",
+    "snapshot_sha256": "70acd95e3cded6eb31729887480342d9870267b32e8d88f2d395f3fe4e6d4e3c",
+    "method": "xorAllNums",
+    "examples": [
+      [
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            10,
+            2,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        13,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2490": {
+    "directory": "2490-circular-sentence",
+    "sha256": "abefc0d37879093f7bf5ba73a6acbaf9609f350be0c746c80093a5c874ef4703",
+    "snapshot_sha256": "3a557a00668617242ea7a5e00f23869e50929ac75eba9fa3fa06a6d608157db7",
+    "method": "isCircularSentence",
+    "examples": [
+      [
+        [
+          "leetcode exercises sound delightful"
+        ],
+        [
+          "eetcode"
+        ],
+        [
+          "Leetcode is cool"
+        ]
+      ],
+      [
+        true,
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2476": {
+    "directory": "2476-closest-nodes-queries-in-a-binary-search-tree",
+    "sha256": "ce023b1b37ae61dc6bab0f5da99d25f0e44a9d69ba057e305bb824c66731ad44",
+    "snapshot_sha256": "3f5e1ee17fde74d38516e6797d4b3de1533eecf7bc230cc92423091b3344b09f",
+    "method": "closestNodes",
+    "examples": [
+      [
+        [
+          [
+            6,
+            2,
+            13,
+            1,
+            4,
+            9,
+            15,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            14
+          ],
+          [
+            2,
+            5,
+            16
+          ]
+        ],
+        [
+          [
+            4,
+            null,
+            9
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            15,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            4
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2469": {
+    "directory": "2469-convert-the-temperature",
+    "sha256": "e8e1f1c5063d8744ef3316e4a2f84e2254791740828ec4753ae3e02b0a0f4e8a",
+    "snapshot_sha256": "499bbd64e5d13d12c4120aba1f2e79468431188ebcdc8ba8e98d4e06383f1aab",
+    "method": "convertTemperature",
+    "examples": [
+      [
+        [
+          36.5
+        ],
+        [
+          122.11
+        ]
+      ],
+      [
+        [
+          309.65,
+          97.7
+        ],
+        [
+          395.26,
+          251.798
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2409": {
+    "directory": "2409-count-days-spent-together",
+    "sha256": "524f3c903b81a1bc91f83125713490d7c2afe19c514318d3b4d8ecd5092c4714",
+    "snapshot_sha256": "26fc9f57cde87340e0333b72d3065aa68d76d081ad6a58245372e2b71a11a47e",
+    "method": "countDaysTogether",
+    "examples": [
+      [
+        [
+          "08-15",
+          "08-18",
+          "08-16",
+          "08-19"
+        ],
+        [
+          "10-01",
+          "10-31",
+          "11-01",
+          "12-31"
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2442": {
+    "directory": "2442-count-number-of-distinct-integers-after-reverse-operations",
+    "sha256": "3e8e52ff7838c611210c59a8ee69fb5d262cf2dc00380ac74d5697941d82f23c",
+    "snapshot_sha256": "edbf4bc8eb82dbd520c3f7032f87bcfbffa1bbfd6604baa51f11bc363e87424e",
+    "method": "countDistinctIntegers",
+    "examples": [
+      [
+        [
+          [
+            1,
+            13,
+            10,
+            12,
+            31
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2484": {
+    "directory": "2484-count-palindromic-subsequences",
+    "sha256": "617f93c1d3eb273efd02a2e6b83aea6f300e1c45eb785f66cb374ad6decf211b",
+    "snapshot_sha256": "88d619d129660676bf97b73e956dc2a8cdff0b4efde276a97c8631cdead00663",
+    "method": "countPalindromes",
+    "examples": [
+      [
+        [
+          "103301"
+        ],
+        [
+          "0000000"
+        ],
+        [
+          "9999900000"
+        ]
+      ],
+      [
+        2,
+        21,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2444": {
+    "directory": "2444-count-subarrays-with-fixed-bounds",
+    "sha256": "d0ecc7ceadb1f10e4b1c72336e14c7694613ad14aaf74ae4d064e5e02c0e7665",
+    "snapshot_sha256": "fb9f0306f33203148ac45f9dcb2cad18622d97cf59a095d03e3418657c9c41a2",
+    "method": "countSubarrays",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            5,
+            2,
+            7,
+            5
+          ],
+          1,
+          5
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          1,
+          1
+        ]
+      ],
+      [
+        2,
+        10
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2488": {
+    "directory": "2488-count-subarrays-with-median-k",
+    "sha256": "d19a64a8bb95da66f9fa00ca209e9468b1a87a897bf0c87d94d698d37a6e30af",
+    "snapshot_sha256": "601916d4a24cdc030c2c88ae552ef6631ce72fbbdc86137a1721c06e4040574c",
+    "method": "countSubarrays",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            3,
+            1
+          ],
+          3
+        ]
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2466": {
+    "directory": "2466-count-ways-to-build-good-strings",
+    "sha256": "7d6063e36e369099e243e92c64be4312294d4ecae5b0609a198c57f5611db24c",
+    "snapshot_sha256": "eeefca2ea6f9011fcac5434bb311364c33a349104abce2c5d1063161019b8922",
+    "method": "countGoodStrings",
+    "examples": [
+      [
+        [
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ]
+      ],
+      [
+        8,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2440": {
+    "directory": "2440-create-components-with-same-value",
+    "sha256": "5a4f862c0cff464d945025de0b1b79f5ecdbeae56fc7d0b6121b4dfac0f9a17d",
+    "snapshot_sha256": "8836afba66a1a95b31f4a4c76ce9c649cea11e0b731e36f943f646d76e8964b9",
+    "method": "componentValue",
+    "examples": [
+      [
+        [
+          [
+            6,
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          []
+        ]
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2500": {
+    "directory": "2500-delete-greatest-value-in-each-row",
+    "sha256": "6d2ae63c1b87bf8ea746267864a02cf1a092a3a6d5c8db722b2eda00996577fb",
+    "snapshot_sha256": "329a01a71dfb6d5a62ec2286a4eb623249581af3e18340e5cf21d8471971c713",
+    "method": "deleteGreatestValue",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              3,
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              10
+            ]
+          ]
+        ]
+      ],
+      [
+        8,
+        10
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2408": {
+    "directory": "2408-design-sql",
+    "sha256": "8c87e59eedcc93e00f3f4186acf33c9bf62fc7303a4dc695f2baa9d38bc9c3bc",
+    "snapshot_sha256": "dd5d8c2986d08d44126020bd0a4e7609feea8b3d5e6feda559cb6eacae1a5f43",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "SQL",
+            "ins",
+            "sel",
+            "ins",
+            "exp",
+            "rmv",
+            "sel",
+            "exp"
+          ],
+          [
+            [
+              [
+                "one",
+                "two",
+                "three"
+              ],
+              [
+                2,
+                3,
+                1
+              ]
+            ],
+            [
+              "two",
+              [
+                "first",
+                "second",
+                "third"
+              ]
+            ],
+            [
+              "two",
+              1,
+              3
+            ],
+            [
+              "two",
+              [
+                "fourth",
+                "fifth",
+                "sixth"
+              ]
+            ],
+            [
+              "two"
+            ],
+            [
+              "two",
+              1
+            ],
+            [
+              "two",
+              2,
+              2
+            ],
+            [
+              "two"
+            ]
+          ]
+        ],
+        [
+          [
+            "SQL",
+            "ins",
+            "sel",
+            "rmv",
+            "sel",
+            "ins",
+            "ins"
+          ],
+          [
+            [
+              [
+                "one",
+                "two",
+                "three"
+              ],
+              [
+                2,
+                3,
+                1
+              ]
+            ],
+            [
+              "two",
+              [
+                "first",
+                "second",
+                "third"
+              ]
+            ],
+            [
+              "two",
+              1,
+              3
+            ],
+            [
+              "two",
+              1
+            ],
+            [
+              "two",
+              1,
+              2
+            ],
+            [
+              "two",
+              [
+                "fourth",
+                "fifth"
+              ]
+            ],
+            [
+              "two",
+              [
+                "fourth",
+                "fifth",
+                "sixth"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          true,
+          "third",
+          true,
+          [
+            "1,first,second,third",
+            "2,fourth,fifth,sixth"
+          ],
+          null,
+          "fifth",
+          [
+            "2,fourth,fifth,sixth"
+          ]
+        ],
+        [
+          null,
+          true,
+          "third",
+          null,
+          "<null>",
+          false,
+          true
+        ]
+      ]
+    ],
+    "class": "SQL"
+  },
+  "2453": {
+    "directory": "2453-destroy-sequential-targets",
+    "sha256": "4b598481cf87e97ae3169b44016d09eaffb6742f37cfd00804e07b8f6d6f8211",
+    "snapshot_sha256": "cb2138680c7a6b63b870c6ef40d3ab47141d5466988dcae8bac6d44bc3c81ac7",
+    "method": "destroyTargets",
+    "examples": [
+      [
+        [
+          [
+            3,
+            7,
+            8,
+            1,
+            1,
+            5
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            3,
+            5,
+            2,
+            4,
+            6
+          ],
+          2
+        ],
+        [
+          [
+            6,
+            2,
+            5
+          ],
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2446": {
+    "directory": "2446-determine-if-two-events-have-conflict",
+    "sha256": "e7a404d33d4e25be14c698684fc446862fa3ed6bd445d2830cfb3354cd78f0ac",
+    "snapshot_sha256": "8a1d097c1b38b3c4f0156c47fc1458efeec93efccae56c1b64ef8078facc4928",
+    "method": "haveConflict",
+    "examples": [
+      [
+        [
+          [
+            "01:15",
+            "02:00"
+          ],
+          [
+            "02:00",
+            "03:00"
+          ]
+        ],
+        [
+          [
+            "01:00",
+            "02:00"
+          ],
+          [
+            "01:20",
+            "03:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:00"
+          ],
+          [
+            "14:00",
+            "15:00"
+          ]
+        ]
+      ],
+      [
+        true,
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2482": {
+    "directory": "2482-difference-between-ones-and-zeros-in-row-and-column",
+    "sha256": "7154fa0da3fd5b2efb12e50ed35b0ef28e05ea436dcecffe7d4008666da19147",
+    "snapshot_sha256": "ac42b4dc044932e2188b08cc9c55d0f64d082bb92a8f3af86958fcbf9ecb7a69",
+    "method": "onesMinusZeros",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            -2,
+            -2,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2406": {
+    "directory": "2406-divide-intervals-into-minimum-number-of-groups",
+    "sha256": "2f779379438bf103ca758665893443f535885f282268fa13fdde414cc3cef803",
+    "snapshot_sha256": "2bc72a03d0644a55995be837db8c4c7218db192e1e17a1c4fffec6aa4a72bc64",
+    "method": "minGroups",
+    "examples": [
+      [
+        [
+          [
+            [
+              5,
+              10
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              10
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        ]
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2493": {
+    "directory": "2493-divide-nodes-into-the-maximum-number-of-groups",
+    "sha256": "26de90e8f3712308592258d253208c05fc912b552d3119d39895a6356aea504c",
+    "snapshot_sha256": "dbc4eca2b5d4f6437b16964f50802e08feb36943acfc3a4795f3af2a5321b672",
+    "method": "magnificentSets",
+    "examples": [
+      [
+        [
+          6,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        ],
+        [
+          3,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2491": {
+    "directory": "2491-divide-players-into-teams-of-equal-skill",
+    "sha256": "f60277c74e3f5b78b326eb1121a60dcf8b021130aa3f6230dea558b6568fba30",
+    "snapshot_sha256": "d55b7310c5e4a283caa2f15401d8cd63c29160c9dd79d75f380379bcffab0e63",
+    "method": "dividePlayers",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            5,
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      [
+        22,
+        12,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2420": {
+    "directory": "2420-find-all-good-indices",
+    "sha256": "7eac22a1122c11919bc917005516029ce76396b3beecd47b8f06d8ff802410a1",
+    "snapshot_sha256": "d73d8c8676d293ad3b25ec3a3b5fbdd8126e8af32e14735d9da39183ea17e4c0",
+    "method": "goodIndices",
+    "examples": [
+      [
+        [
+          [
+            2,
+            1,
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            1,
+            2
+          ],
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2433": {
+    "directory": "2433-find-the-original-array-of-prefix-xor",
+    "sha256": "2735835c0a200ae47ca7b823a31eb207f414a839860deab07d961c628dafce70",
+    "snapshot_sha256": "30dde3e705e0a5dc95e7990f8de7599aeea8ade59cfec6528390fa1c93837bc7",
+    "method": "findArray",
+    "examples": [
+      [
+        [
+          [
+            5,
+            2,
+            0,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            13
+          ]
+        ]
+      ],
+      [
+        [
+          5,
+          7,
+          2,
+          3,
+          2
+        ],
+        [
+          13
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2485": {
+    "directory": "2485-find-the-pivot-integer",
+    "sha256": "3cfeb7b6d34579939a384d2d0f48999c458e90e0147489d1f6202552df64b6b7",
+    "snapshot_sha256": "b3b3b4039ed5496af87d770a496937565a5d0e88ca076de89f425a0fb7ea9006",
+    "method": "pivotInteger",
+    "examples": [
+      [
+        [
+          8
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        6,
+        1,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2498": {
+    "directory": "2498-frog-jump-ii",
+    "sha256": "f01f9eb0baad6b4b0a2848ee0df195655b7858311662f5785f624bc87123df25",
+    "snapshot_sha256": "569f9f0b005e6e1a77e8d877ba21e8d48ba4c0692de5ec7d120ae4663a87819d",
+    "method": "maxJump",
+    "examples": [
+      [
+        [
+          [
+            0,
+            2,
+            5,
+            6,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            9
+          ]
+        ]
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2458": {
+    "directory": "2458-height-of-binary-tree-after-subtree-removal-queries",
+    "sha256": "be5259c050401f7ea98ef2d6f258f55d9f21d803744c4b56fafbb19c31d614ec",
+    "snapshot_sha256": "725f5daa09fea0649064da6d4cbdd28dad71d863bea74088245e7a251323f901",
+    "method": "treeQueries",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            4,
+            2,
+            null,
+            6,
+            5,
+            null,
+            null,
+            null,
+            null,
+            null,
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            8,
+            9,
+            2,
+            1,
+            3,
+            7,
+            4,
+            6
+          ],
+          [
+            3,
+            2,
+            4,
+            8
+          ]
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2441": {
+    "directory": "2441-largest-positive-integer-that-exists-with-its-negative",
+    "sha256": "16651cc3e97823e3f8bd33189b7d8bea13f0a4cd67fda35a3140915bc032fb18",
+    "snapshot_sha256": "11742ab2a26def3e7e8e6aaab06267d1501a838787e1e180c4b9f90aac27ae79",
+    "method": "findMaxK",
+    "examples": [
+      [
+        [
+          [
+            -1,
+            2,
+            -3,
+            3
+          ]
+        ],
+        [
+          [
+            -1,
+            10,
+            6,
+            7,
+            -7,
+            1
+          ]
+        ],
+        [
+          [
+            -10,
+            8,
+            6,
+            7,
+            -2,
+            -3
+          ]
+        ]
+      ],
+      [
+        3,
+        7,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2414": {
+    "directory": "2414-length-of-the-longest-alphabetical-continuous-substring",
+    "sha256": "9a5f4dbf1a499391f81ac5bdca35fc6431163c126f333d24b34e41965319f1b3",
+    "snapshot_sha256": "b34cc77ce89ee60d15f663509adea476c19ac7111069ed7c0d805debd15266b0",
+    "method": "longestContinuousSubstring",
+    "examples": [
+      [
+        [
+          "abacaba"
+        ],
+        [
+          "abcde"
+        ]
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2407": {
+    "directory": "2407-longest-increasing-subsequence-ii",
+    "sha256": "7b92abee6b79207af067c66b5726391b01b95ff1339ad4d980398317bff33c9c",
+    "snapshot_sha256": "2a9d23aeed6adbd1a7586509e6762999901131457e15a43fc52f6fcdfb2982a5",
+    "method": "lengthOfLIS",
+    "examples": [
+      [
+        [
+          [
+            4,
+            2,
+            1,
+            4,
+            3,
+            4,
+            5,
+            8,
+            15
+          ],
+          3
+        ],
+        [
+          [
+            7,
+            4,
+            5,
+            1,
+            8,
+            12,
+            4,
+            7
+          ],
+          5
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          1
+        ]
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2401": {
+    "directory": "2401-longest-nice-subarray",
+    "sha256": "0ff8f8ffb97ace046f7b3fe1e47b2b0e932ff82abf792305aae9071b7bc4b9a1",
+    "snapshot_sha256": "5c7882d5ef2c519658c5161dbef8bd50e2ce1a4f9e5ea3c8939c3f8c7e04fc06",
+    "method": "longestNiceSubarray",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            8,
+            48,
+            10
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            5,
+            11,
+            13
+          ]
+        ]
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2419": {
+    "directory": "2419-longest-subarray-with-maximum-bitwise-and",
+    "sha256": "b4dd56011ea24172a3a05c5ac63f88ff79d1c0fe2fb5d3adfa3cfc44a3c87fe2",
+    "snapshot_sha256": "d787cf2b59d86ee4ffd46c7beb2f16eeda24f456409fa21a55f28c0700f770dc",
+    "method": "longestSubarray",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            3,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2424": {
+    "directory": "2424-longest-uploaded-prefix",
+    "sha256": "b64748891033c389d91be65a9c357453c1b8a955776913d40e2a8225d969aa18",
+    "snapshot_sha256": "d1c818e881c286fc498de1c711187c149dcb066f14698612193e4bb6fffb247d",
+    "method": null,
+    "examples": [
+      [
+        [
+          [
+            "LUPrefix",
+            "upload",
+            "longest",
+            "upload",
+            "longest",
+            "upload",
+            "longest"
+          ],
+          [
+            [
+              4
+            ],
+            [
+              3
+            ],
+            [],
+            [
+              1
+            ],
+            [],
+            [
+              2
+            ],
+            []
+          ]
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          0,
+          null,
+          1,
+          null,
+          3
+        ]
+      ]
+    ],
+    "class": "LUPrefix"
+  },
+  "2430": {
+    "directory": "2430-maximum-deletions-on-a-string",
+    "sha256": "c8424448ac10c6a003f988f9036a3803b3d97ded582d86012ac187dab61052d0",
+    "snapshot_sha256": "3b486cba76bf5b90df1f35fde2f9a110e53ef59e45a0513071664d8d93370d7b",
+    "method": "deleteString",
+    "examples": [
+      [
+        [
+          "abcabcdabc"
+        ],
+        [
+          "aaabaab"
+        ],
+        [
+          "aaaaa"
+        ]
+      ],
+      [
+        2,
+        4,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2410": {
+    "directory": "2410-maximum-matching-of-players-with-trainers",
+    "sha256": "0bf94b1d66c625b8f75a78bd936f7928688d31ea5e038bae5a8eca35138bb71f",
+    "snapshot_sha256": "82891812949c3c0a31b92d227b5b7a87d6f64180b9a0a30dd10ce7a9286f7a24",
+    "method": "matchPlayersAndTrainers",
+    "examples": [
+      [
+        [
+          [
+            4,
+            7,
+            9
+          ],
+          [
+            8,
+            2,
+            5,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            10
+          ]
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2472": {
+    "directory": "2472-maximum-number-of-non-overlapping-palindrome-substrings",
+    "sha256": "4990f9462583f3c5016d7166ea419b7caad56ee6a9282e1758877d2e8616d2c1",
+    "snapshot_sha256": "49eca979ce13af8c1d06a58e3dcb4c72144fc6c10bde5d4e3be8fa6a5f49b184",
+    "method": "maxPalindromes",
+    "examples": [
+      [
+        [
+          "abaccdbbd",
+          3
+        ],
+        [
+          "adbcda",
+          2
+        ]
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2497": {
+    "directory": "2497-maximum-star-sum-of-a-graph",
+    "sha256": "69baa204376d6d34a89e52d814bd3e046aee37da423577bfd98c1da762150192",
+    "snapshot_sha256": "72f14f3e5958978f670db1b486b652be1a79db24d16fdd503c71cc440f0c6a9b",
+    "method": "maxStarSum",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            10,
+            -10,
+            -20
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          2
+        ],
+        [
+          [
+            -5
+          ],
+          [],
+          0
+        ]
+      ],
+      [
+        16,
+        -5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2428": {
+    "directory": "2428-maximum-sum-of-an-hourglass",
+    "sha256": "1fe4b2002f8e8dc9d9d254c00198db14a92ef323cbf2800f1b00f8e9e3d6eeda",
+    "snapshot_sha256": "4818ef373c648326e1c5e911db48939bd3d19b8e1e65ddcebcb3b1b03ebedb8b",
+    "method": "maxSum",
+    "examples": [
+      [
+        [
+          [
+            [
+              6,
+              2,
+              1,
+              3
+            ],
+            [
+              4,
+              2,
+              1,
+              5
+            ],
+            [
+              9,
+              2,
+              8,
+              7
+            ],
+            [
+              4,
+              1,
+              2,
+              9
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ]
+        ]
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2461": {
+    "directory": "2461-maximum-sum-of-distinct-subarrays-with-length-k",
+    "sha256": "2e8cb0652b175a1f68db46d861acccda1c8478fd10647d48c9982a49b86dc4cc",
+    "snapshot_sha256": "a987dbf7d2c646aaa0cdd179beaf1b01a6f80159c1bb259430a595b469ef0aed",
+    "method": "maximumSubarraySum",
+    "examples": [
+      [
+        [
+          [
+            1,
+            5,
+            4,
+            2,
+            9,
+            9,
+            9
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            4,
+            4
+          ],
+          3
+        ]
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2496": {
+    "directory": "2496-maximum-value-of-a-string-in-an-array",
+    "sha256": "9844d3f701f3633c476e108f0316818313f3da1aefcfaa16e3e4ce90fe8878f7",
+    "snapshot_sha256": "0c4c4cdac0f6c9c80f5e6ed362304b7d5855f52f17ad6228ede218bdc0e66329",
+    "method": "maximumValue",
+    "examples": [
+      [
+        [
+          [
+            "alic3",
+            "bob",
+            "3",
+            "4",
+            "00000"
+          ]
+        ],
+        [
+          [
+            "1",
+            "01",
+            "001",
+            "0001"
+          ]
+        ]
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2402": {
+    "directory": "2402-meeting-rooms-iii",
+    "sha256": "2dbf4895cfc52eb4460cdf186da32a3a81f8c3fc4317a4783f3f7163fb1b4799",
+    "snapshot_sha256": "ae582863e634a7126a9c3629f52270189a6fa4994e29eec47f5ed2c507883636",
+    "method": "mostBooked",
+    "examples": [
+      [
+        [
+          2,
+          [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        [
+          3,
+          [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              6,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2439": {
+    "directory": "2439-minimize-maximum-of-array",
+    "sha256": "6f366e625d919f31aa36c28d673ad29296f0f922b870b35de180e9a95d390212",
+    "snapshot_sha256": "ec34af6d9802d222a20a1a5f011d4bd13d2453dbac6bbcf14e466eca0e954c36",
+    "method": "minimizeArrayValue",
+    "examples": [
+      [
+        [
+          [
+            3,
+            7,
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ]
+        ]
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2429": {
+    "directory": "2429-minimize-xor",
+    "sha256": "916f989827a1f8ca9cf97b61d7dfcb6320706da4cdd97aad5482592c8fe87555",
+    "snapshot_sha256": "2589fce1f12216083102e6496d1d123ad703ec0de80f00ccf106b0179fd1f7c6",
+    "method": "minimizeXor",
+    "examples": [
+      [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2457": {
+    "directory": "2457-minimum-addition-to-make-integer-beautiful",
+    "sha256": "43b5f92e20699739abc4a49007bd28d09b6376ffae57b8209cfe11a3a1243745",
+    "snapshot_sha256": "2d1e2f4c47bb22f9bab0be7ebbb045d95a5e58bb980ae50241485c690dc78c9f",
+    "method": "makeIntegerBeautiful",
+    "examples": [
+      [
+        [
+          16,
+          6
+        ],
+        [
+          467,
+          6
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        4,
+        33,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2448": {
+    "directory": "2448-minimum-cost-to-make-array-equal",
+    "sha256": "3534f4a40350320c32461931a15ac7572db9af3b706a03c94b306225944b5fef",
+    "snapshot_sha256": "6d038a9c1b0c7c40fc7a0d0d1624d16ac78156629f26155d1be03aba01c7cf14",
+    "method": "minCost",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            5,
+            2
+          ],
+          [
+            2,
+            3,
+            1,
+            14
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            2,
+            8,
+            1,
+            3
+          ]
+        ]
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2481": {
+    "directory": "2481-minimum-cuts-to-divide-a-circle",
+    "sha256": "fce3e9b049449c8427a1561b92fa28ee73f03bdcc7246258bc4557523698575e",
+    "snapshot_sha256": "c23434a05131384065ee147e958243efb7f5cfdbe11703f78574166d88dfe8c3",
+    "method": "numberOfCuts",
+    "examples": [
+      [
+        [
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2477": {
+    "directory": "2477-minimum-fuel-cost-to-report-to-the-capital",
+    "sha256": "75afaab1136e670e663db5d2b1c0e76f76967c9e561d813ba742218f1841cab6",
+    "snapshot_sha256": "e897accf447996b2cebbdc8ad6c75221a8f14388a46d5840085cbe7faab2b1c0",
+    "method": "minimumFuelCost",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          5
+        ],
+        [
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          2
+        ],
+        [
+          [],
+          1
+        ]
+      ],
+      [
+        3,
+        7,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2412": {
+    "directory": "2412-minimum-money-required-before-transactions",
+    "sha256": "ee95b4453610eb6bb9b27c5960f8a17dd2032902f2a45aedc25187d1362d89ee",
+    "snapshot_sha256": "27188d318af77d1f31281de54fa2fbe1d7e7cccdd4f58649ff18a0a0a90993ed",
+    "method": "minimumMoney",
+    "examples": [
+      [
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2449": {
+    "directory": "2449-minimum-number-of-operations-to-make-arrays-similar",
+    "sha256": "f5edbad164e0bb80e5bc937ab2059149bdff3f4ec1e484495dc8b86ea0e28153",
+    "snapshot_sha256": "8e63f99451d4cc0036932c1b886a70c267361479e7d6a76b49be4811987aa77c",
+    "method": "makeSimilar",
+    "examples": [
+      [
+        [
+          [
+            8,
+            12,
+            6
+          ],
+          [
+            2,
+            14,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2471": {
+    "directory": "2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level",
+    "sha256": "38a1ff90ed59d1fc2823048bb173de7a0c908a843fc2aa54a5e75bed8930415f",
+    "snapshot_sha256": "f17364b71ffbe27683bc28796a817cd3c43094cdd6408caac5a2f2423c4b7ea4",
+    "method": "minimumOperations",
+    "examples": [
+      [
+        [
+          [
+            1,
+            4,
+            3,
+            7,
+            6,
+            8,
+            5,
+            null,
+            null,
+            null,
+            null,
+            9,
+            null,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2,
+            7,
+            6,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      [
+        3,
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2483": {
+    "directory": "2483-minimum-penalty-for-a-shop",
+    "sha256": "68d4ae149f5ebaf451e38aa606bb882c35da12eef58469cf2ef8f62c7f76f52c",
+    "snapshot_sha256": "80aa74dc0108b2ca1241babbb19a3c5a5ee803443c9a5677d93b7c00397b3533",
+    "method": "bestClosingTime",
+    "examples": [
+      [
+        [
+          "YYNY"
+        ],
+        [
+          "NNNNN"
+        ],
+        [
+          "YYYY"
+        ]
+      ],
+      [
+        2,
+        0,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2492": {
+    "directory": "2492-minimum-score-of-a-path-between-two-cities",
+    "sha256": "1a89825a4f619120986da68ffe7dee6cc3862678f14bd51aa2d1f929c7914de9",
+    "snapshot_sha256": "c7a718682fa56b58b1c63b63976d04e163717e39a69ce8a2bf178c6109060ad1",
+    "method": "minScore",
+    "examples": [
+      [
+        [
+          4,
+          [
+            [
+              1,
+              2,
+              9
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ]
+        ],
+        [
+          4,
+          [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2499": {
+    "directory": "2499-minimum-total-cost-to-make-arrays-unequal",
+    "sha256": "883f869cfb5717dfacc2deb532ec101de64bc024122d8070578ecdf1c725befd",
+    "snapshot_sha256": "238a9906e23d38a666afb6ca0ffdbb0f1d1486dcab6ca6d2eeb672b6a0eeef17",
+    "method": "minimumTotalCost",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            2,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        10,
+        10,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2463": {
+    "directory": "2463-minimum-total-distance-traveled",
+    "sha256": "10d5fe695310a5650c48a4b66beed9c4dd48cd28c2fc28a9e7548e37da90febb",
+    "snapshot_sha256": "c12cd5c538afd084233949c7d1e1a0924ba19efbfa1245d01bebb57f4f843925",
+    "method": "minimumTotalDistance",
+    "examples": [
+      [
+        [
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2404": {
+    "directory": "2404-most-frequent-even-element",
+    "sha256": "8cfa1eb4d36666359533324289cefc66941736982b5230df291bd7e45db540e2",
+    "snapshot_sha256": "bb831a27f0ef0bd7f3ac6128af7f5c6faa37d371d185a3410ecb2ada2379b1db",
+    "method": "mostFrequentEven",
+    "examples": [
+      [
+        [
+          [
+            0,
+            1,
+            2,
+            2,
+            4,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            9,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            29,
+            47,
+            21,
+            41,
+            13,
+            37,
+            25,
+            7
+          ]
+        ]
+      ],
+      [
+        2,
+        4,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2456": {
+    "directory": "2456-most-popular-video-creator",
+    "sha256": "a7df52a837eeee1671f4cc5a52fe509da5de6a060a3598b069243c5ca41ebdfd",
+    "snapshot_sha256": "7795c415ecff9c4049d6da62fb8e62ba6f0de7351621124e128ebabd6abc4c03",
+    "method": "mostPopularCreator",
+    "examples": [
+      [
+        [
+          [
+            "alice",
+            "bob",
+            "alice",
+            "chris"
+          ],
+          [
+            "one",
+            "two",
+            "three",
+            "four"
+          ],
+          [
+            5,
+            10,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            "alice",
+            "alice",
+            "alice"
+          ],
+          [
+            "a",
+            "b",
+            "c"
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "alice",
+            "one"
+          ],
+          [
+            "bob",
+            "two"
+          ]
+        ],
+        [
+          [
+            "alice",
+            "b"
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2467": {
+    "directory": "2467-most-profitable-path-in-a-tree",
+    "sha256": "da3a15a1ec940e758187ddf048e7398916d0bc1718d8178693203e0b0a7b1cad",
+    "snapshot_sha256": "12e4a085f6309ad1f8c629d0919e322a114de62312908f9695eba1fb5d23f866",
+    "method": "mostProfitablePath",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          3,
+          [
+            -2,
+            4,
+            2,
+            -4,
+            6
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          1,
+          [
+            -7280,
+            2350
+          ]
+        ]
+      ],
+      [
+        6,
+        -7280
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2454": {
+    "directory": "2454-next-greater-element-iv",
+    "sha256": "85bedc4130e36228445dc24ede7e9a513ae9c9765a80dcb388c1acefe1f2e8dd",
+    "snapshot_sha256": "e55d86c09e65edc7e8b2950b4a1d83f332cebf6cb864dcbb3acc4fb4e95a0105",
+    "method": "secondGreaterElement",
+    "examples": [
+      [
+        [
+          [
+            2,
+            4,
+            0,
+            9,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      [
+        [
+          9,
+          6,
+          6,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2478": {
+    "directory": "2478-number-of-beautiful-partitions",
+    "sha256": "3824dbb9f6cdb993ab5be6e98bc82aff6b3d0e5ce5e0dda805964d145a76a9b9",
+    "snapshot_sha256": "25551a14d0d78c0a538243a33911ecee60c8538b8bb5c89324970243d5b67610",
+    "method": "beautifulPartitions",
+    "examples": [
+      [
+        [
+          "23542185131",
+          3,
+          2
+        ],
+        [
+          "23542185131",
+          3,
+          3
+        ],
+        [
+          "3312958",
+          3,
+          1
+        ]
+      ],
+      [
+        3,
+        1,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2427": {
+    "directory": "2427-number-of-common-factors",
+    "sha256": "9ece1bd9f155a978ca193685e0b924c7aee85c22e46990486164c9d5aba05b0a",
+    "snapshot_sha256": "d26b1432ddf52d94a46c4cf0cca71ae25342bfcbead69a60e7fbeaa6eb8ac6af",
+    "method": "commonFactors",
+    "examples": [
+      [
+        [
+          12,
+          6
+        ],
+        [
+          25,
+          30
+        ]
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2465": {
+    "directory": "2465-number-of-distinct-averages",
+    "sha256": "a7c247c71f0a97a74b0616827236467c40ef177a234f6212c825334d4191cdf8",
+    "snapshot_sha256": "f5cafa3ecb0f28b243b706c70bfadc8306061c5f2bf3627f93e1a35453f4d934",
+    "method": "distinctAverages",
+    "examples": [
+      [
+        [
+          [
+            4,
+            1,
+            4,
+            0,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            100
+          ]
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2421": {
+    "directory": "2421-number-of-good-paths",
+    "sha256": "a88da47306a422dacb846dcb8e1191eae68d1bc77a231c22f6d711f7b2a3a13a",
+    "snapshot_sha256": "4ee86f3555328070fb7a813238d0dde025d30673b785916a2e9ec2545b09ea94",
+    "method": "numberOfGoodPaths",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            2,
+            1,
+            3
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          []
+        ]
+      ],
+      [
+        6,
+        7,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2426": {
+    "directory": "2426-number-of-pairs-satisfying-inequality",
+    "sha256": "e1556610eba83fc8f8b79af5a42a738e10bdaecf20569d67051437d27bb3608c",
+    "snapshot_sha256": "23a26d2502d208225eb85160a89642a10b65d5e0b62608c88346f5f853cd6688",
+    "method": "numberOfPairs",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            -1
+          ],
+          [
+            -2,
+            2
+          ],
+          -1
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2447": {
+    "directory": "2447-number-of-subarrays-with-gcd-equal-to-k",
+    "sha256": "4352ce7c6bcdf9a3b4d6f7ee89b8c3c1107e08ef812221aab9cbe0874fcd5bc9",
+    "snapshot_sha256": "2186c067baa42253f20a765d8a99f26d1afb3f5b50de4ec4e920b00e7129ae8b",
+    "method": "subarrayGCD",
+    "examples": [
+      [
+        [
+          [
+            9,
+            3,
+            1,
+            2,
+            6,
+            3
+          ],
+          3
+        ],
+        [
+          [
+            4
+          ],
+          7
+        ]
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2470": {
+    "directory": "2470-number-of-subarrays-with-lcm-equal-to-k",
+    "sha256": "ef5fb992196b6483953b557b7addb9bf528aa564d6fdd2affa3533c43318fbc3",
+    "snapshot_sha256": "1f9b90cc99e848f377e22a632a0ae0394c424ae3c3e2e247177a739283943ed0",
+    "method": "subarrayLCM",
+    "examples": [
+      [
+        [
+          [
+            3,
+            6,
+            2,
+            7,
+            1
+          ],
+          6
+        ],
+        [
+          [
+            3
+          ],
+          2
+        ]
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2475": {
+    "directory": "2475-number-of-unequal-triplets-in-array",
+    "sha256": "61c183bec7588bd714e0c5f221a5e30616d07f3da34288ff90fad00f956b3a62",
+    "snapshot_sha256": "b05c30bfedaf3486b2acd1ffacddff92a661433412a69961d8cf1e730ca63e06",
+    "method": "unequalTriplets",
+    "examples": [
+      [
+        [
+          [
+            4,
+            4,
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2437": {
+    "directory": "2437-number-of-valid-clock-times",
+    "sha256": "58c17fd1266277d76ee1bbc52925cdc4739986bbde1c7139648f30747682f1a4",
+    "snapshot_sha256": "33eef78b3b040fbff3f06517eb05b5c3f3d988305011d8e894ab7186955af9c4",
+    "method": "countTime",
+    "examples": [
+      [
+        [
+          "?5:00"
+        ],
+        [
+          "0?:0?"
+        ],
+        [
+          "??:??"
+        ]
+      ],
+      [
+        2,
+        100,
+        1440
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2451": {
+    "directory": "2451-odd-string-difference",
+    "sha256": "4a4d27b73ef30a3ee60153ace8e772e0301bcd73983154e68c045e923fa2f7d7",
+    "snapshot_sha256": "aac4a67ab3110513b98daa91c1830cd2ccc6aa74676041f958a7a2a7dc0b8b9e",
+    "method": "oddString",
+    "examples": [
+      [
+        [
+          [
+            "adc",
+            "wzy",
+            "abc"
+          ]
+        ],
+        [
+          [
+            "aaa",
+            "bob",
+            "ccc",
+            "ddd"
+          ]
+        ]
+      ],
+      [
+        "abc",
+        "bob"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2405": {
+    "directory": "2405-optimal-partition-of-string",
+    "sha256": "e128d4a7f84ffe40cac1ca4056c68614c755d9bf25990af5c71fff7367e20126",
+    "snapshot_sha256": "4ad0dd1327f27eb12257f0a0ca3be4d38ffd2bea97068ad05b6376fbf5138a63",
+    "method": "partitionString",
+    "examples": [
+      [
+        [
+          "abacaba"
+        ],
+        [
+          "ssssss"
+        ]
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2435": {
+    "directory": "2435-paths-in-matrix-whose-sum-is-divisible-by-k",
+    "sha256": "20133ec11a5600761af20416db5c17ec937fd66e5aa866fcecfe2db8ea68196b",
+    "snapshot_sha256": "7afb6d115552465fbbb1b8f2a8a6b13e82b885fb4dc1a9657a086aab55e42331",
+    "method": "numberOfPaths",
+    "examples": [
+      [
+        [
+          [
+            [
+              5,
+              2,
+              4
+            ],
+            [
+              3,
+              0,
+              5
+            ],
+            [
+              0,
+              7,
+              2
+            ]
+          ],
+          3
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          5
+        ],
+        [
+          [
+            [
+              7,
+              3,
+              4,
+              9
+            ],
+            [
+              2,
+              3,
+              6,
+              2
+            ],
+            [
+              2,
+              3,
+              7,
+              0
+            ]
+          ],
+          1
+        ]
+      ],
+      [
+        2,
+        1,
+        10
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2438": {
+    "directory": "2438-range-product-queries-of-powers",
+    "sha256": "f2d028330e095fa3c71c40d86b5f88fe043040bd5ccecec076c77026b56bdcd3",
+    "snapshot_sha256": "58a9b2abbe6b2c0d6e87436cfc259d518dc12031c9c90099ca532fb2b89887ec",
+    "method": "productQueries",
+    "examples": [
+      [
+        [
+          15,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          2,
+          4,
+          64
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2423": {
+    "directory": "2423-remove-letter-to-equalize-frequency",
+    "sha256": "a38aa16205a13165571a40de61df54fbfbc97c79532daaba681540722c5fa4af",
+    "snapshot_sha256": "2303fa04df2eb54a46a441a27427c0aad9a16039eeb1bc93767510b210128172",
+    "method": "equalFrequency",
+    "examples": [
+      [
+        [
+          "abcc"
+        ],
+        [
+          "aazz"
+        ]
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2487": {
+    "directory": "2487-remove-nodes-from-linked-list",
+    "sha256": "d5d8bda7186a8e7d0558a115620074c6d34686e9a3c5ead1e94ac33831570fe3",
+    "snapshot_sha256": "1f41d1f1a504c1769ae2f91948325e5569bee529ee000335090ee6fcfb1e603e",
+    "method": "removeNodes",
+    "examples": [
+      [
+        [
+          [
+            5,
+            2,
+            13,
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          13,
+          8
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2415": {
+    "directory": "2415-reverse-odd-levels-of-binary-tree",
+    "sha256": "f3b574d33e86f934907ca1bb404c3ff8930053e5b216daea76984db97530ef31",
+    "snapshot_sha256": "51415a17943405d4ca7cc09f2724edf266a7fa2a59ca288cbb53fa91979735af",
+    "method": "reverseOddLevels",
+    "examples": [
+      [
+        [
+          [
+            2,
+            3,
+            5,
+            8,
+            13,
+            21,
+            34
+          ]
+        ],
+        [
+          [
+            7,
+            13,
+            11
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        [
+          2,
+          5,
+          3,
+          8,
+          13,
+          21,
+          34
+        ],
+        [
+          7,
+          11,
+          13
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2413": {
+    "directory": "2413-smallest-even-multiple",
+    "sha256": "32a5cf94779e7276cac85797fb093bf5df74cf1bebfa466371d206597a6a7f14",
+    "snapshot_sha256": "fc80216b3a07fad223f410506327635d7afbb2637fa2f3b39dc7aa9da3e6689a",
+    "method": "smallestEvenMultiple",
+    "examples": [
+      [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2411": {
+    "directory": "2411-smallest-subarrays-with-maximum-bitwise-or",
+    "sha256": "cd793ee895c991f2cb7a011cf9bc2578144c8606af6850ab94a619fa220b62a1",
+    "snapshot_sha256": "cb5fabc8101e30696948001d5eac26bc7cf17de9d8ebf7b6016ac7cd93625f54",
+    "method": "smallestSubarrays",
+    "examples": [
+      [
+        [
+          [
+            1,
+            0,
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      [
+        [
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2418": {
+    "directory": "2418-sort-the-people",
+    "sha256": "b71866ab8e7d8a81409fc6542bed00f5f0f51c75dcf277ec11def71f25842e01",
+    "snapshot_sha256": "91c45a00f60aa389baa1713e6d6a0f5de9c6f1a92247a32887f4ad9ab42574e3",
+    "method": "sortPeople",
+    "examples": [
+      [
+        [
+          [
+            "Mary",
+            "John",
+            "Emma"
+          ],
+          [
+            180,
+            165,
+            170
+          ]
+        ],
+        [
+          [
+            "Alice",
+            "Bob",
+            "Bob"
+          ],
+          [
+            155,
+            185,
+            150
+          ]
+        ]
+      ],
+      [
+        [
+          "Mary",
+          "Emma",
+          "John"
+        ],
+        [
+          "Bob",
+          "Alice",
+          "Bob"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2468": {
+    "directory": "2468-split-message-based-on-limit",
+    "sha256": "b65698b12e32512e8bbc22b4e47af198e17dec77df9f46cd8a31682039531449",
+    "snapshot_sha256": "a27173e3ca0c95759134128cbd48a789ef2786b6e71a0a2e3f47b7ce45780475",
+    "method": "splitMessage",
+    "examples": [
+      [
+        [
+          "this is really a very awesome message",
+          9
+        ],
+        [
+          "short message",
+          15
+        ]
+      ],
+      [
+        [
+          "thi<1/14>",
+          "s i<2/14>",
+          "s r<3/14>",
+          "eal<4/14>",
+          "ly <5/14>",
+          "a v<6/14>",
+          "ery<7/14>",
+          " aw<8/14>",
+          "eso<9/14>",
+          "me<10/14>",
+          " m<11/14>",
+          "es<12/14>",
+          "sa<13/14>",
+          "ge<14/14>"
+        ],
+        [
+          "short mess<1/2>",
+          "age<2/2>"
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2443": {
+    "directory": "2443-sum-of-number-and-its-reverse",
+    "sha256": "53999602c0b7cea2a862e114bd2b63330fc8f7af6ce8352262697dacafa93693",
+    "snapshot_sha256": "5811983bd899c6eaf2d7b849598e53ac1d0a31449fbbd6ff42a15edfe02e90fe",
+    "method": "sumOfNumberAndReverse",
+    "examples": [
+      [
+        [
+          443
+        ],
+        [
+          63
+        ],
+        [
+          181
+        ]
+      ],
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2416": {
+    "directory": "2416-sum-of-prefix-scores-of-strings",
+    "sha256": "4837db6e1869453ce6b66b656ee0f48553fee00faefaf88764e91883fc1761ab",
+    "snapshot_sha256": "e6824869e6948e399204f70a839a253e041f7a45638047fd2adcebcf4638eb0d",
+    "method": "sumPrefixScores",
+    "examples": [
+      [
+        [
+          [
+            "abc",
+            "ab",
+            "bc",
+            "b"
+          ]
+        ],
+        [
+          [
+            "abcd"
+          ]
+        ]
+      ],
+      [
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2432": {
+    "directory": "2432-the-employee-that-worked-on-the-longest-task",
+    "sha256": "acc76091a564e7ebf6a507f9a59fcf221d966227eba4c62bfc9c3ca166c6bf6d",
+    "snapshot_sha256": "0d996620fa0f7b69fdcae09b185f115193c5ea5bec7599a00bbece5acea9db68",
+    "method": "hardestWorker",
+    "examples": [
+      [
+        [
+          10,
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              15
+            ]
+          ]
+        ],
+        [
+          26,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              7,
+              17
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2462": {
+    "directory": "2462-total-cost-to-hire-k-workers",
+    "sha256": "b8168e6b71513ef61fe414ddb56f89875d64966fe95e215b0b2f8770c7693a78",
+    "snapshot_sha256": "94704cd6cc15471e13e87b9dc67e1fdcb190bfd65f6f9a2ea09f1cebed954f5d",
+    "method": "totalCost",
+    "examples": [
+      [
+        [
+          [
+            17,
+            12,
+            10,
+            2,
+            7,
+            2,
+            11,
+            20,
+            8
+          ],
+          3,
+          4
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          3,
+          3
+        ]
+      ],
+      [
+        11,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2434": {
+    "directory": "2434-using-a-robot-to-print-the-lexicographically-smallest-string",
+    "sha256": "63ed6df968d3867d2bcea818de66cc406e6a934c1a7418090723310d7e6bf0b4",
+    "snapshot_sha256": "24e8d5b6cd2568a4ec13ec5298816f4887a1e43958ef6d77d937f114d15b2803",
+    "method": "robotWithString",
+    "examples": [
+      [
+        [
+          "zza"
+        ],
+        [
+          "bac"
+        ],
+        [
+          "bdda"
+        ]
+      ],
+      [
+        "azz",
+        "abc",
+        "addb"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "2452": {
+    "directory": "2452-words-within-two-edits-of-dictionary",
+    "sha256": "1aae6d9fba708edb547af375d7b2031f316b11f1da40fd4b587208d8b2d0d919",
+    "snapshot_sha256": "6304fc80ee5c984aca01b4279899413951616708e5797f57ff9b673f5f2b92e4",
+    "method": "twoEditWords",
+    "examples": [
+      [
+        [
+          [
+            "word",
+            "note",
+            "ants",
+            "wood"
+          ],
+          [
+            "wood",
+            "joke",
+            "moat"
+          ]
+        ],
+        [
+          [
+            "yes"
+          ],
+          [
+            "not"
+          ]
+        ]
+      ],
+      [
+        [
+          "word",
+          "note",
+          "wood"
+        ],
+        []
+      ]
+    ],
+    "class": "Solution"
+  }
+}

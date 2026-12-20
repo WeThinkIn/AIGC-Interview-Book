@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 189",
+  "internal_id": "100345",
+  "slug": "qiu-12n-lcof",
+  "source_url": "https://leetcode.cn/problems/qiu-12n-lcof/",
+  "language": "python3",
+  "source_sha256": "e37901e4dc86269fb4a6fa21a27c18bd7043b06d2dfd828b6c2e09f377164678",
+  "snapshot_sha256": "8b587764ca8c9be0bdb388ab84f516f9f04595dffd2ac0a1ce1a3fe8e591472d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "39ded37c66d13554510b01bdcddda4f2c3b304d41840508548e26d88bc3ec806"
+  }
+}

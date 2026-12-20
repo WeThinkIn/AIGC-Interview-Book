@@ -1,0 +1,21 @@
+{
+  "question_id": "1371",
+  "internal_id": "1473",
+  "slug": "find-the-longest-substring-containing-vowels-in-even-counts",
+  "source_url": "https://leetcode.cn/problems/find-the-longest-substring-containing-vowels-in-even-counts/",
+  "language": "python3",
+  "source_sha256": "18debaaffc99e54327eb7136e0b0ac2a51158e1c335da9f3c047c215facb9594",
+  "snapshot_sha256": "08156d32fcc9a274393690e6c76d5a1e9ac6a78b421a4313690bf6fda32d6242",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "6b516f0fee5ba027825c4a44db9fd003b9a130d9488850071a8782cd476abbb9"
+  }
+}

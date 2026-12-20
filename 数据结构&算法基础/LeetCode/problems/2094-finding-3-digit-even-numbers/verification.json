@@ -1,0 +1,21 @@
+{
+  "question_id": "2094",
+  "internal_id": "2215",
+  "slug": "finding-3-digit-even-numbers",
+  "source_url": "https://leetcode.cn/problems/finding-3-digit-even-numbers/",
+  "language": "python3",
+  "source_sha256": "158c31ac859b2db4f32c9517c72ac250d5a2fdbc1c38a13d2ab5ae6cfc726ebd",
+  "snapshot_sha256": "5b13030126b597028f0b63ecffdd5996d0c88fbd3357af3f45ce16fa8c686726",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5f1f7c836c343e0f70a730f05727d6f93eb51114210e6b82b035c00d2444290b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2053",
+  "internal_id": "2163",
+  "slug": "kth-distinct-string-in-an-array",
+  "source_url": "https://leetcode.cn/problems/kth-distinct-string-in-an-array/",
+  "language": "python3",
+  "source_sha256": "3257191390b30a04af47913edb0365f6641878957367140cb74f3301cd73a067",
+  "snapshot_sha256": "117a0f7c42bdd4eb9d51e1006d5246b30b422d5f99126d99022f617604cf05e2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "607604774a9bc55ec070582164e0ad43f0716c834a5e56f598a57094765c3af4"
+  }
+}

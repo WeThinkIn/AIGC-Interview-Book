@@ -1,0 +1,21 @@
+{
+  "question_id": "3311",
+  "internal_id": "3578",
+  "slug": "construct-2d-grid-matching-graph-layout",
+  "source_url": "https://leetcode.cn/problems/construct-2d-grid-matching-graph-layout/",
+  "language": "python3",
+  "source_sha256": "1962f7a60f1849e1dac3408ba8c5a2d385484a572dde904d1430ebc1ce60fec5",
+  "snapshot_sha256": "15eab173a308f4f2238fdd79aaed8dd9b165a0a7b11003b3c5495bd4a2cff667",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "11345ffc23c966ea39feafa33496b78497c86a1496291fe1f91d7dc9031d8925"
+  }
+}

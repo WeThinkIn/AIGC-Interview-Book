@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 58",
+  "internal_id": "1000448",
+  "slug": "De4qBB",
+  "source_url": "https://leetcode.cn/problems/De4qBB/",
+  "language": "python3",
+  "source_sha256": "35d706863e8acd624fa0704f6bf4027e69e96b3169e7496438309f2cd6f11041",
+  "snapshot_sha256": "37e08f8fda0f92c687f9ebf070bafd2ae368ced358eadb987d7682c580299505",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "d1c1dd53eade6d595449b915cdd6c781397be40fd3eaf7bd0fa01a1e866eb340"
+  }
+}

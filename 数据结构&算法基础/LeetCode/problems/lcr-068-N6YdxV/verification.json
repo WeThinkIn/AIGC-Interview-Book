@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 068",
+  "internal_id": "1000332",
+  "slug": "N6YdxV",
+  "source_url": "https://leetcode.cn/problems/N6YdxV/",
+  "language": "python3",
+  "source_sha256": "3cb362655a512c1c70ddde0c63429450302a6fae7e3a0e1b558e6bcb1adfc17b",
+  "snapshot_sha256": "194526eda389880bdffbf559e3b834ff88322dfb03eb3414a47329b023ec3011",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 45,
+    "examples_sha256": "ccf9d5df2d2147491e3ddf94fe630af28f25ce9b45ec27158c79781462487b14"
+  }
+}

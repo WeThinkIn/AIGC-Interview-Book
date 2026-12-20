@@ -1,0 +1,49 @@
+{
+  "question_id": "994",
+  "internal_id": "1036",
+  "slug": "rotting-oranges",
+  "source_url": "https://leetcode.cn/problems/rotting-oranges/",
+  "language": "python3",
+  "source_sha256": "5a0e58ebcc093e9cdc61f5fc970db30e6bb543718cd625f33e1c8af87a508724",
+  "snapshot_sha256": "9cb3f5dc01ce94d8bff4046fc9aff4b59167af01674ef870451ad6b61e150664",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029075,
+  "runtimePercentile": 80.4105,
+  "memoryPercentile": 85.42350000000013,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:44:28.427135+00:00",
+  "submission_url": "https://leetcode.cn/problems/rotting-oranges/submissions/764029075/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 307,
+  "totalTestCaseCnt": 307,
+  "timestamp": 1797403466,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5a0e58ebcc093e9cdc61f5fc970db30e6bb543718cd625f33e1c8af87a508724",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029075"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/rotting-oranges/submissions/764029075/",
+    "testCases": 307,
+    "runtime": 80.4105,
+    "memory": 85.42350000000013,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:44:28.427135+00:00"
+  }
+}

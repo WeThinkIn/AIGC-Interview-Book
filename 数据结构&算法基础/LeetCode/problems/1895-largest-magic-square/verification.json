@@ -1,0 +1,21 @@
+{
+  "question_id": "1895",
+  "internal_id": "1311",
+  "slug": "largest-magic-square",
+  "source_url": "https://leetcode.cn/problems/largest-magic-square/",
+  "language": "python3",
+  "source_sha256": "35829838fa23558ec32daa2aa761265921e9b17c77ccdbb70c993b288aae8a17",
+  "snapshot_sha256": "c965f46cce5a470cf4b6dcfda6647d75f0d9adb411c7e299042fa52e744ddc00",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e03feacb8fdad9c780a2abbf9b811b5fc4817b24463a361c48426f7834441144"
+  }
+}

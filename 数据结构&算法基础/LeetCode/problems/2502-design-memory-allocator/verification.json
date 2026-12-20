@@ -1,0 +1,21 @@
+{
+  "question_id": "2502",
+  "internal_id": "2587",
+  "slug": "design-memory-allocator",
+  "source_url": "https://leetcode.cn/problems/design-memory-allocator/",
+  "language": "python3",
+  "source_sha256": "16f836e2d91edcb0542017587ed3e60a70a32f4fb1fcf40adbce08ab16ff36d3",
+  "snapshot_sha256": "b64f577d7ef14e0f70b723cedfe32619b23bc3d75e4cfcd93f82e9520ec283ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "f44f833b62c7b91d74ec002b93f11d80f8f3b50b8675ff56d9d9522b7c5bae28"
+  }
+}

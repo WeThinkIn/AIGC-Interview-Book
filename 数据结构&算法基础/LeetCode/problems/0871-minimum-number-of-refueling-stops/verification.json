@@ -1,0 +1,21 @@
+{
+  "question_id": "871",
+  "internal_id": "902",
+  "slug": "minimum-number-of-refueling-stops",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-refueling-stops/",
+  "language": "python3",
+  "source_sha256": "241601da5d297d50f7235381dc2e6a6927b8592d6985943b50b56639965b2d5e",
+  "snapshot_sha256": "f368f79ab707d6960163375ba838f757e3f7fab4d514e274244617cb72a874bc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e1450fd8700fb7d28733ce2bfe6c5212d8ee05beab90404777869f7c8beba9c7"
+  }
+}

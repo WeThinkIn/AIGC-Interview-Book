@@ -1,0 +1,21 @@
+{
+  "question_id": "2933",
+  "internal_id": "3202",
+  "slug": "high-access-employees",
+  "source_url": "https://leetcode.cn/problems/high-access-employees/",
+  "language": "python3",
+  "source_sha256": "71aae7a016969f430b07855a7003d035dbffbfa0e1f54fe707b1af4a027a612a",
+  "snapshot_sha256": "511438ca5fa246848ff4e2b7dbed2277cafd0cea05b1b17519e4cfb8d02a8fef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 87,
+    "examples_sha256": "01b5b790dba374f3b29564756659dff77d5eeaa7a48b2af8d3c69b06d95dbe7f"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "438",
+  "internal_id": "438",
+  "slug": "find-all-anagrams-in-a-string",
+  "source_url": "https://leetcode.cn/problems/find-all-anagrams-in-a-string/",
+  "language": "python3",
+  "source_sha256": "79e46425304b40188ee46a30897cfaad2e1de96ea155c4c0304070b10792a8ed",
+  "snapshot_sha256": "24d9f1fa3b2ccb03f8d5f3a10129ccd34656384d05d784755c8f7edc2d95369b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027206,
+  "runtimePercentile": 94.3914,
+  "memoryPercentile": 70.98910000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:31:13.144422+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-all-anagrams-in-a-string/submissions/764027206/",
+  "runtimeDisplay": "22 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 66,
+  "totalTestCaseCnt": 66,
+  "timestamp": 1797402671,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "79e46425304b40188ee46a30897cfaad2e1de96ea155c4c0304070b10792a8ed",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027206"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-all-anagrams-in-a-string/submissions/764027206/",
+    "testCases": 66,
+    "runtime": 94.3914,
+    "memory": 70.98910000000002,
+    "runtimeDisplay": "22 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:31:13.144422+00:00"
+  }
+}

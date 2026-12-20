@@ -1,0 +1,21 @@
+{
+  "question_id": "1754",
+  "internal_id": "1880",
+  "slug": "largest-merge-of-two-strings",
+  "source_url": "https://leetcode.cn/problems/largest-merge-of-two-strings/",
+  "language": "python3",
+  "source_sha256": "161e4f51f168cf2c4a7704f784836b42c7dcd489e577c536ccace326090afe24",
+  "snapshot_sha256": "d3a01e6503958f891386ca682828a3162606b106b89b77ce6f543896974e438f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "591fa46fd65b1e4d0710c18fa1d88155c0faf7c175efe38fa46827f2ccec7b28"
+  }
+}

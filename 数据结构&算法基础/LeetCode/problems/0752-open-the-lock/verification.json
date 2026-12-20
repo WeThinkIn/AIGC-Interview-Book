@@ -1,0 +1,50 @@
+{
+  "question_id": "752",
+  "internal_id": "753",
+  "slug": "open-the-lock",
+  "source_url": "https://leetcode.cn/problems/open-the-lock/",
+  "language": "python3",
+  "source_sha256": "dd86945078cda72f1fbf456f4bb30d0616c14600907ce5fbc18f44366ae91e31",
+  "snapshot_sha256": "b2ceaea10249948e19aecca03932dc7b805fe4d1f16804608e29707dc8b85676",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156674,
+  "runtimePercentile": 99.7368,
+  "memoryPercentile": 98.94720000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:17:15.179876+00:00",
+  "submission_url": "https://leetcode.cn/problems/open-the-lock/submissions/764156674/",
+  "runtimeDisplay": "39 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 49,
+  "totalTestCaseCnt": 49,
+  "timestamp": 1797495430,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 25,
+    "examples_sha256": "7beea5a0e8a30a009e6441527f5666df5ed728a3f633c6b2a30c64191ed65409"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "dd86945078cda72f1fbf456f4bb30d0616c14600907ce5fbc18f44366ae91e31",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156674"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/open-the-lock/submissions/764156674/",
+    "testCases": 49,
+    "runtime": 99.7368,
+    "memory": 98.94720000000001,
+    "runtimeDisplay": "39 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:17:15.179876+00:00"
+  }
+}

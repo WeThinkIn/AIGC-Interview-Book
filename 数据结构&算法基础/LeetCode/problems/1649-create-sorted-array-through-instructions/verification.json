@@ -1,0 +1,21 @@
+{
+  "question_id": "1649",
+  "internal_id": "1772",
+  "slug": "create-sorted-array-through-instructions",
+  "source_url": "https://leetcode.cn/problems/create-sorted-array-through-instructions/",
+  "language": "python3",
+  "source_sha256": "92e8d2099ba7e52ffdc820f528dfb5310d4e6fe8633936a5a91bbc608abb3718",
+  "snapshot_sha256": "26757553cb7a71fedbff7b7060e7393d7a371380a650a9863b81a87d9d6917f4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "42f85b3dc9907e460ecafcd363256e712b1ed1ac6c6b9651e9040c2f25c33c20"
+  }
+}

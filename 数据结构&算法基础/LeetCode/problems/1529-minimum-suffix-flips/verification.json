@@ -1,0 +1,21 @@
+{
+  "question_id": "1529",
+  "internal_id": "1652",
+  "slug": "minimum-suffix-flips",
+  "source_url": "https://leetcode.cn/problems/minimum-suffix-flips/",
+  "language": "python3",
+  "source_sha256": "169d7dad502ec89994fdf1a88e47c0c444e8799511c8250569805ebf698203f3",
+  "snapshot_sha256": "26731c7ebfe7d46717af9ba9e474527b6d774ab7d3e37b8c90e6dcd89c79cbaf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "76fb665117ba74b46e1fa7cbfb7a116f01d65cc3968044b9267fac1c8f94d2cf"
+  }
+}

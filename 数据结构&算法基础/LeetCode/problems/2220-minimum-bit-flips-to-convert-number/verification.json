@@ -1,0 +1,21 @@
+{
+  "question_id": "2220",
+  "internal_id": "2323",
+  "slug": "minimum-bit-flips-to-convert-number",
+  "source_url": "https://leetcode.cn/problems/minimum-bit-flips-to-convert-number/",
+  "language": "python3",
+  "source_sha256": "18990bfadf9fab91c49d9ded667558281cc82b7cd62a417536cc8fbb23714adf",
+  "snapshot_sha256": "cbafa993f260a7aa128e395d25ba56c074eb0ec6b82ad52cacfbbb12d34e6c5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cc88d6ad8d483b675d23b6368bc051d5073ac7ea9421c97340e43ac235ad24bd"
+  }
+}

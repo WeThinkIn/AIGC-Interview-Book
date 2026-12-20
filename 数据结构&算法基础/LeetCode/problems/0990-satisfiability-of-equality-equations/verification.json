@@ -1,0 +1,21 @@
+{
+  "question_id": "990",
+  "internal_id": "1032",
+  "slug": "satisfiability-of-equality-equations",
+  "source_url": "https://leetcode.cn/problems/satisfiability-of-equality-equations/",
+  "language": "python3",
+  "source_sha256": "8b9ee8d7120a03ee268e78938bfec592786e3ba87cdd23a92c358b59941f006a",
+  "snapshot_sha256": "da81430515de8d7d8d0cd89f7f18ed62ffca54c6c47d28a1cc71094889c460d3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "2d631a17936e2ead650d5dbf14ca7ed2921bf266824d81993ae741080c6377cd"
+  }
+}

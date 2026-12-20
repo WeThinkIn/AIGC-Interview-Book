@@ -1,0 +1,21 @@
+{
+  "question_id": "2030",
+  "internal_id": "2157",
+  "slug": "smallest-k-length-subsequence-with-occurrences-of-a-letter",
+  "source_url": "https://leetcode.cn/problems/smallest-k-length-subsequence-with-occurrences-of-a-letter/",
+  "language": "python3",
+  "source_sha256": "fecbf3e5d6b302eb836d957136a590e9b0c958783cc40df1eead3fa8a2c9fa01",
+  "snapshot_sha256": "09be6a5c150b8b6b966e3d5dbadd84db284553e04552d09da9b0487c6bda114f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6963b871437e2bb6a0c7a07c14803f2c1f71d77d4691fa734715c509e7931657"
+  }
+}

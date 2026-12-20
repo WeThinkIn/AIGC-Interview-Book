@@ -1,0 +1,21 @@
+{
+  "question_id": "1480",
+  "internal_id": "1603",
+  "slug": "running-sum-of-1d-array",
+  "source_url": "https://leetcode.cn/problems/running-sum-of-1d-array/",
+  "language": "python3",
+  "source_sha256": "e4b957512463b846d4233e91955dff66c74078eb013d6809c18411c55a2edf26",
+  "snapshot_sha256": "b05651419de58a160350d7b897499d54bbdaf653729dcf0af4829215e44865c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "b0b6b9db64ca70a6a22f96d56c1da15f4d9bb2e3ebc9ac2bc97f5ed446bae57d"
+  }
+}

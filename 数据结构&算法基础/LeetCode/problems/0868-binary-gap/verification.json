@@ -1,0 +1,21 @@
+{
+  "question_id": "868",
+  "internal_id": "899",
+  "slug": "binary-gap",
+  "source_url": "https://leetcode.cn/problems/binary-gap/",
+  "language": "python3",
+  "source_sha256": "8e5b1bffba61b5d203ce6c69ea8eec79d7eccdf40bc8a9321c14eb052b2b72d7",
+  "snapshot_sha256": "52f906bf9643b79d95194086e02ce6a27701612d84279a861d22f170bbb70286",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8c94fe476bf575350cd164b8ef1f556b519b5aa31c1ad3b99acda18ee6b81816"
+  }
+}

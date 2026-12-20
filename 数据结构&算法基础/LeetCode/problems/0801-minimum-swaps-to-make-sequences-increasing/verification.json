@@ -1,0 +1,21 @@
+{
+  "question_id": "801",
+  "internal_id": "819",
+  "slug": "minimum-swaps-to-make-sequences-increasing",
+  "source_url": "https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/",
+  "language": "python3",
+  "source_sha256": "63b33f27fc334df29e021a5c124f023e9a74b6edade94bae234b9d493846052e",
+  "snapshot_sha256": "eb264ce7ecd124fb92d067f2550c74dd006ac7c1b12aa6ff28e544d0e16d71ef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "269adc20bc7488c2ac81feda3ed13674398e0a16bbca1e00f283f69d87794b9d"
+  }
+}

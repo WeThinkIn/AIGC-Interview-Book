@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 106",
+  "internal_id": "1000294",
+  "slug": "vEAB3K",
+  "source_url": "https://leetcode.cn/problems/vEAB3K/",
+  "language": "python3",
+  "source_sha256": "c0d0ff55ee66b89ef3bfa0c6636d1a357f7becd641b832aa0c973589b25e7796",
+  "snapshot_sha256": "84da56395b5e7c7ce0f2524a53cc87e8e3a23ade0c13943575e177d734a53027",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "ab227d05fd8948585a6155c7c654ef3616b4b7f0f4f7e5f00b6952c8155c3591"
+  }
+}

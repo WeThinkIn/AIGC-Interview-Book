@@ -1,0 +1,21 @@
+{
+  "question_id": "1329",
+  "internal_id": "1253",
+  "slug": "sort-the-matrix-diagonally",
+  "source_url": "https://leetcode.cn/problems/sort-the-matrix-diagonally/",
+  "language": "python3",
+  "source_sha256": "272f7dc9607b0c571c4ff4907a6a259358f2100764147b71dae041aeb2596b04",
+  "snapshot_sha256": "53f1622d6320f38928d06a1366020dcc00e5e0e174d020f5d934904cda094f88",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "4beb7926a9e651c56d38393d81825ac4a2aaa3bad83bbe2f7e56e363e6a69fb3"
+  }
+}

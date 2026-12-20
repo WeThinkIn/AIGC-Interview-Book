@@ -1,0 +1,21 @@
+{
+  "question_id": "904",
+  "internal_id": "940",
+  "slug": "fruit-into-baskets",
+  "source_url": "https://leetcode.cn/problems/fruit-into-baskets/",
+  "language": "python3",
+  "source_sha256": "85575cb9aa4aecc78b2d6c7ae1153bd78aa2737de6a032bbdfde3c357834a894",
+  "snapshot_sha256": "99a784443410131d2f5a768a7da176a430706396003361d64d7a7ecb1ea8c3e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "82d8af4117d4fa24757b5363bd11f19750ef762d5cf31d994e8e024e5cce7d15"
+  }
+}

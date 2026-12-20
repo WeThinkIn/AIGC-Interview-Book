@@ -1,0 +1,11 @@
+{
+  "number": 227,
+  "title": "基本计算器 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "28c351973431142ce2ccb573c62e4faccbe772abff5b8a331d30cad2b2bc23d3",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 104,
+  "official_status": "not_submitted"
+}

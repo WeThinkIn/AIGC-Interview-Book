@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 027",
+  "internal_id": "1000263",
+  "slug": "aMhZSa",
+  "source_url": "https://leetcode.cn/problems/aMhZSa/",
+  "language": "python3",
+  "source_sha256": "b81e75c6d04c72ffece6fa0b80011d1a50d749d1c7fb4718f78b1cecdff08160",
+  "snapshot_sha256": "d2d49cc8eaf69234b9824523956573a976a5bdb55d7ecefd315e0a1357fb12cd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "09695424e879ada33bd09949c4612d8cb0ef89074e6e01c0c4337fd795281d3b"
+  }
+}

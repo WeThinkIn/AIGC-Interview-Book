@@ -1,0 +1,21 @@
+{
+  "question_id": "2251",
+  "internal_id": "2334",
+  "slug": "number-of-flowers-in-full-bloom",
+  "source_url": "https://leetcode.cn/problems/number-of-flowers-in-full-bloom/",
+  "language": "python3",
+  "source_sha256": "6754d7b436e3917f03dd6371050879d3e82d9d1137aeb57c328c81eee93817e7",
+  "snapshot_sha256": "5a014af746123a5db2cab94b06fdb444ec1115167a60150b3cf98e07ecfb8e62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "78759bf80ade02568f9d98bcd471d7621ad1aeba34bf845ca6eb6fe1d9c806f4"
+  }
+}

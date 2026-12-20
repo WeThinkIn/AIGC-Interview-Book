@@ -1,0 +1,21 @@
+{
+  "question_id": "773",
+  "internal_id": "787",
+  "slug": "sliding-puzzle",
+  "source_url": "https://leetcode.cn/problems/sliding-puzzle/",
+  "language": "python3",
+  "source_sha256": "ccc897b52f79c0493080c40066d7d8abe6bf010198e2f4cf2be68544f23ba684",
+  "snapshot_sha256": "a2310167a1beecb2b7a7bac5173053a12567e9d438a894334af335462bb85f07",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "dc736ad36283f15930e6e9902b5d29192b6fc840678157906170e8fcb11a4e30"
+  }
+}

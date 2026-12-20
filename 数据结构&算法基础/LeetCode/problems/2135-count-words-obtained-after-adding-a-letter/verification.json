@@ -1,0 +1,21 @@
+{
+  "question_id": "2135",
+  "internal_id": "2256",
+  "slug": "count-words-obtained-after-adding-a-letter",
+  "source_url": "https://leetcode.cn/problems/count-words-obtained-after-adding-a-letter/",
+  "language": "python3",
+  "source_sha256": "51fd63c953c226689902d62ff6800ae712692aa982100723b90758189b0cee96",
+  "snapshot_sha256": "41c99578991bf0f022c2e9a25c8324aa2d25205dd0418f49ceabfa2d8ed541c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "986e1835b35c3d037c7295ca75447aff5209390c03cba2d12ab664562eedc074"
+  }
+}

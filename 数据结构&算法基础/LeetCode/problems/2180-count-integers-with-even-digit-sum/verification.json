@@ -1,0 +1,21 @@
+{
+  "question_id": "2180",
+  "internal_id": "2298",
+  "slug": "count-integers-with-even-digit-sum",
+  "source_url": "https://leetcode.cn/problems/count-integers-with-even-digit-sum/",
+  "language": "python3",
+  "source_sha256": "c4f34a0624613e3bc7f1eea65db02500d341fc23cca4ebcf9603bb4db76a1cce",
+  "snapshot_sha256": "5aad637dbda24ad18c83e095e8bec834e3b4392295d61f8c26eef440270be2c2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a2d13c394c4d91f7b118d02021dc3883a841a7999606358977e9b16be84d6732"
+  }
+}

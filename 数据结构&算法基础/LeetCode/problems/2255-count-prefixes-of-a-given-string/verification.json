@@ -1,0 +1,21 @@
+{
+  "question_id": "2255",
+  "internal_id": "2341",
+  "slug": "count-prefixes-of-a-given-string",
+  "source_url": "https://leetcode.cn/problems/count-prefixes-of-a-given-string/",
+  "language": "python3",
+  "source_sha256": "90edef526a950d1379c39f282d2913e2d1329b2b58d048b38e612f9580a2ec20",
+  "snapshot_sha256": "49b28dd7976965ef086b34b2e95f44ce76c8589bf7395b30e535196220a922ac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e9023dd36f806155e1a410696cb3c3ce353ed26b7d3b4f2d26b35384ad0f6a49"
+  }
+}

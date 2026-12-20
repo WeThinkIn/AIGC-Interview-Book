@@ -1,0 +1,21 @@
+{
+  "question_id": "1254",
+  "internal_id": "1380",
+  "slug": "number-of-closed-islands",
+  "source_url": "https://leetcode.cn/problems/number-of-closed-islands/",
+  "language": "python3",
+  "source_sha256": "6b993dc51ce264fcb0c6ee1b3f69638ed5b743c130d0558f50a3aad4eb5bd7a3",
+  "snapshot_sha256": "9d23dddc0d3e5eb1280a43331b7b78ff706d2a4093e3b041da541b8909ea13fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "cbd86909b844a47d808a1f2990189407cdedf9968bc9c1140fee62bf999087dd"
+  }
+}

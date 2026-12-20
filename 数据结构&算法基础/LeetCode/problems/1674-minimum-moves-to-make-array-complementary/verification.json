@@ -1,0 +1,21 @@
+{
+  "question_id": "1674",
+  "internal_id": "1793",
+  "slug": "minimum-moves-to-make-array-complementary",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-make-array-complementary/",
+  "language": "python3",
+  "source_sha256": "18a7c7da9e5d6c67e9841b5505536eef66b624f58f4878f3cc729d7a726251c0",
+  "snapshot_sha256": "a0973e5f2c04d6fb211cfee5b536ec37ec897076fc47221f0ef3c10462c46f5f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "066bf5ecf3dd46d359babf61bcbd8c19b59ac0018e55198970cbc1fb93f845bf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2078",
+  "internal_id": "2199",
+  "slug": "two-furthest-houses-with-different-colors",
+  "source_url": "https://leetcode.cn/problems/two-furthest-houses-with-different-colors/",
+  "language": "python3",
+  "source_sha256": "982f2f73de490e17791f998b756c4099cd118b3660ecd4cca076dae28458d128",
+  "snapshot_sha256": "41cd6a688e742757877aa68045e425fe7ef12f0a9a91039b94ed5e91429602c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "70667f52817a4a20e50adc06d78fb917bfca07556575c078b93b3de0b5e82d34"
+  }
+}

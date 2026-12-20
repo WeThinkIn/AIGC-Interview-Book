@@ -1,0 +1,21 @@
+{
+  "question_id": "1707",
+  "internal_id": "1826",
+  "slug": "maximum-xor-with-an-element-from-array",
+  "source_url": "https://leetcode.cn/problems/maximum-xor-with-an-element-from-array/",
+  "language": "python3",
+  "source_sha256": "16fa0c436c052ff69f409302a26f940b6e7036d4c8f02252de12638912864037",
+  "snapshot_sha256": "d1923a236dfb9ae872718361e5df3ad9243187e8a097643654bf34fe34260367",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "63bdd5c8006b0c217f4d44363ae70af76dff1107d2faf12eebcd5980eba29aee"
+  }
+}

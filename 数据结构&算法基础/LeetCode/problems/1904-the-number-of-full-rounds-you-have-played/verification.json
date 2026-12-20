@@ -1,0 +1,21 @@
+{
+  "question_id": "1904",
+  "internal_id": "2033",
+  "slug": "the-number-of-full-rounds-you-have-played",
+  "source_url": "https://leetcode.cn/problems/the-number-of-full-rounds-you-have-played/",
+  "language": "python3",
+  "source_sha256": "b6c23fa092e09a8969adf6c342e314ac58ef4c43572ecb6c7d1f681e370fe6e9",
+  "snapshot_sha256": "09f6ac4a0342d4419c94cb87fe3e16139f5d56ce88c0aa2dd68f20589d8de578",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5332b2ddc54a3f7f3c5d2597839fdb52dd76538cfb102b8450ba984aa930f978"
+  }
+}

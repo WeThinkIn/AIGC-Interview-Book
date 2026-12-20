@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 028",
+  "internal_id": "1000264",
+  "slug": "Qv1Da2",
+  "source_url": "https://leetcode.cn/problems/Qv1Da2/",
+  "language": "python3",
+  "source_sha256": "6f3e08be3f2dc50f5919e6c8cb3a15d65e4e45783586ba408f641c7396f4ee93",
+  "snapshot_sha256": "55aead0a33c6e09450e66fde6d771308b30d0c4e299905f505fb3c1139e42282",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "1011e63bca12b5548da24e650e48c02f4adc299eaf87847de8f1087734f5a5dd"
+  }
+}

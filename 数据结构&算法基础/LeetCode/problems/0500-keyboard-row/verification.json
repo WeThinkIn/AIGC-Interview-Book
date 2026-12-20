@@ -1,0 +1,50 @@
+{
+  "question_id": "500",
+  "internal_id": "500",
+  "slug": "keyboard-row",
+  "source_url": "https://leetcode.cn/problems/keyboard-row/",
+  "language": "python3",
+  "source_sha256": "d609ebab5f17f1706895fb87380b2a18df5fa77aa3a11e92c2bf9d4a66dabeb6",
+  "snapshot_sha256": "3f621ed6d33785e0d755b95fbc356e26fa382ab279b9a7021adf93243fc7549e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052562,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 98.1043,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:06:18.708068+00:00",
+  "submission_url": "https://leetcode.cn/problems/keyboard-row/submissions/764052562/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 28,
+  "totalTestCaseCnt": 28,
+  "timestamp": 1797411976,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "233f178df9ed76c16c06dee2c70be6f7d28865bd26723d94421598a022941e00"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d609ebab5f17f1706895fb87380b2a18df5fa77aa3a11e92c2bf9d4a66dabeb6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052562"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/keyboard-row/submissions/764052562/",
+    "testCases": 28,
+    "runtime": 100.0,
+    "memory": 98.1043,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:06:18.708068+00:00"
+  }
+}

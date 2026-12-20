@@ -1,0 +1,50 @@
+{
+  "question_id": "622",
+  "internal_id": "860",
+  "slug": "design-circular-queue",
+  "source_url": "https://leetcode.cn/problems/design-circular-queue/",
+  "language": "python3",
+  "source_sha256": "70d6edd0c16876e51cd8714daa5e376cc87efd07e6529672be29bbed3d8b451d",
+  "snapshot_sha256": "ca7179ad8b7f7ed04958516d7a8355a81d2dd20774dae0a31e0ea7496951aa62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149729,
+  "runtimePercentile": 9.8925,
+  "memoryPercentile": 98.06419999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:36:04.945397+00:00",
+  "submission_url": "https://leetcode.cn/problems/design-circular-queue/submissions/764149729/",
+  "runtimeDisplay": "15 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797492961,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 52,
+    "examples_sha256": "3901e683117c06e9a62980ea97d3c4db8283baa17a81eb03824fbcfba84bfd68"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "70d6edd0c16876e51cd8714daa5e376cc87efd07e6529672be29bbed3d8b451d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149729"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/design-circular-queue/submissions/764149729/",
+    "testCases": 59,
+    "runtime": 9.8925,
+    "memory": 98.06419999999996,
+    "runtimeDisplay": "15 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:36:04.945397+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2191",
+  "internal_id": "1333",
+  "slug": "sort-the-jumbled-numbers",
+  "source_url": "https://leetcode.cn/problems/sort-the-jumbled-numbers/",
+  "language": "python3",
+  "source_sha256": "0075ad01ef254642713f382278cc183d975978949c9b8a3f524a06d316009092",
+  "snapshot_sha256": "9c1fe8473cca38bd86fc846ab62bab4e6da3db01176dd67e733a390a4db1fb35",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "608848b8d566d636e0cb46119803d38feab99b82336c9066ba0862c6b132eb43"
+  }
+}

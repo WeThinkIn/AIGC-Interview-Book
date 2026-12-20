@@ -1,0 +1,21 @@
+{
+  "question_id": "1960",
+  "internal_id": "1336",
+  "slug": "maximum-product-of-the-length-of-two-palindromic-substrings",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-substrings/",
+  "language": "python3",
+  "source_sha256": "8ad203c6499a02592b4efd3ae59c4163734b8d87c846fd665f842288e709e07c",
+  "snapshot_sha256": "d396a32f2cb575066e58aa39a62cbd0631d70ca74e45e32b89c7049f110aea47",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4adf6b31328fe067ae325565656813a8c57313abd4f17939a1b93179b7da4980"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "675",
+  "internal_id": "675",
+  "slug": "cut-off-trees-for-golf-event",
+  "source_url": "https://leetcode.cn/problems/cut-off-trees-for-golf-event/",
+  "language": "python3",
+  "source_sha256": "66bf3e81ce8f093d5fddff1ea3a40caa9d2cf1298f9fdb3262bc2052dbfb7f1c",
+  "snapshot_sha256": "d8b8899e105d9d65978f4aa9ab4319c952090f916646b76795d603638e00cf82",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152537,
+  "runtimePercentile": 98.0392,
+  "memoryPercentile": 5.881599999999933,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:52:11.437493+00:00",
+  "submission_url": "https://leetcode.cn/problems/cut-off-trees-for-golf-event/submissions/764152537/",
+  "runtimeDisplay": "1547 ms",
+  "memoryDisplay": "20 MB",
+  "passedTestCaseCnt": 55,
+  "totalTestCaseCnt": 55,
+  "timestamp": 1797493927,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 20,
+    "examples_sha256": "602a258a8f09e9b3bcd7ad05d08f7e50f40b3681e1ea5d19b5506174cb845357"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "66bf3e81ce8f093d5fddff1ea3a40caa9d2cf1298f9fdb3262bc2052dbfb7f1c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152537"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/cut-off-trees-for-golf-event/submissions/764152537/",
+    "testCases": 55,
+    "runtime": 98.0392,
+    "memory": 5.881599999999933,
+    "runtimeDisplay": "1547 ms",
+    "memoryDisplay": "20 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:52:11.437493+00:00"
+  }
+}

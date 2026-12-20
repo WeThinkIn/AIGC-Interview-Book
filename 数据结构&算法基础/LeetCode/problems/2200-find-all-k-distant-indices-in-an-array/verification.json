@@ -1,0 +1,21 @@
+{
+  "question_id": "2200",
+  "internal_id": "2320",
+  "slug": "find-all-k-distant-indices-in-an-array",
+  "source_url": "https://leetcode.cn/problems/find-all-k-distant-indices-in-an-array/",
+  "language": "python3",
+  "source_sha256": "3d37a2438054fc13cef1d40e6b6fad482a0761a97b66c87c96a44d1b1bcd0f93",
+  "snapshot_sha256": "8e446b182b0851363d7ff44adbb55a6b5e369b8581c3e09d666b32bba08ab6c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bb43c5e32e86be1ca8ebc24c52a5dcd9be31559a6970f3b880ba401553250ed3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1770",
+  "internal_id": "1896",
+  "slug": "maximum-score-from-performing-multiplication-operations",
+  "source_url": "https://leetcode.cn/problems/maximum-score-from-performing-multiplication-operations/",
+  "language": "python3",
+  "source_sha256": "162dad7bf59ca8efe9fb8cb71f57bd096ec923543125d3d126c5a3d92ec86570",
+  "snapshot_sha256": "3dc3973aebc37516f5426c9bf53d2069dd60dc66b9a27c5d7ca910330e75c711",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3e80f0ce08ee7f29ef83309fefbffb5196ab3d4c2474675050ed220d572dda62"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 09",
+  "internal_id": "1000090",
+  "slug": "zui-xiao-tiao-yue-ci-shu",
+  "source_url": "https://leetcode.cn/problems/zui-xiao-tiao-yue-ci-shu/",
+  "language": "python3",
+  "source_sha256": "dd3c377e433d54af6c719cb943fc3dbe0c309a9929f173410d73f3ebaf1e2ea3",
+  "snapshot_sha256": "89caeb531f2ec35a8f79bb4a725e576e6ac859d25eb216e78ae987e312090819",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "eb5aef3b29fd97e81eb976a5bbbd991f09740753ab07f137b8980b8a7feb712c"
+  }
+}

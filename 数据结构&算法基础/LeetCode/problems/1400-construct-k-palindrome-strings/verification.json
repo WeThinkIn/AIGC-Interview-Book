@@ -1,0 +1,21 @@
+{
+  "question_id": "1400",
+  "internal_id": "1502",
+  "slug": "construct-k-palindrome-strings",
+  "source_url": "https://leetcode.cn/problems/construct-k-palindrome-strings/",
+  "language": "python3",
+  "source_sha256": "a21a43c5935603c71c6948599f6cd34319d2c5f66a4353f284f62ee0e3426073",
+  "snapshot_sha256": "a24e2ded1b350233e473bf8cae5cd5137b8f02ac4112f00d90253d6ef33ad9b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "c0b66ebfdea4294be94fd14983d66f2e93e03b53fab22af7b9695c824394f476"
+  }
+}

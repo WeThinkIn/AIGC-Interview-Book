@@ -1,0 +1,21 @@
+{
+  "question_id": "2146",
+  "internal_id": "2250",
+  "slug": "k-highest-ranked-items-within-a-price-range",
+  "source_url": "https://leetcode.cn/problems/k-highest-ranked-items-within-a-price-range/",
+  "language": "python3",
+  "source_sha256": "b5694ba4ac92e24f2ba5f24e208bedd13dc676287f60204a31792e3520d26290",
+  "snapshot_sha256": "9bb2bc0a8b33b652a3c5cb345744fbdd99b73683ede124c6060f98477c91b3b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b88a33f59a77c86348d6ac4e324702326ea127deee78c7953e086b98047c6f1a"
+  }
+}

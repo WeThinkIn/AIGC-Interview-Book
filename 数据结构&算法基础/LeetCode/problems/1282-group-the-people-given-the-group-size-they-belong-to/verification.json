@@ -1,0 +1,21 @@
+{
+  "question_id": "1282",
+  "internal_id": "1407",
+  "slug": "group-the-people-given-the-group-size-they-belong-to",
+  "source_url": "https://leetcode.cn/problems/group-the-people-given-the-group-size-they-belong-to/",
+  "language": "python3",
+  "source_sha256": "0dcd993d4388c2ebf9e24244c5e1c2049e10cf1884322623e42f82cb83688c56",
+  "snapshot_sha256": "824b62dda0a1e4e38a288a309e87ce13c2618c9fe7365f622b21ec05c00a2ced",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "8babddd735cba13ef4a37cbb0080705bc4f38f86716d212cf6f0a65abdf49de1"
+  }
+}

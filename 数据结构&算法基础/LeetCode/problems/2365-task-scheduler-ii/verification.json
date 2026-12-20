@@ -1,0 +1,21 @@
+{
+  "question_id": "2365",
+  "internal_id": "2483",
+  "slug": "task-scheduler-ii",
+  "source_url": "https://leetcode.cn/problems/task-scheduler-ii/",
+  "language": "python3",
+  "source_sha256": "8db50ff7849c125a92d9d7df88472de1469e842cd4b34db8b3ea7286f15b0f94",
+  "snapshot_sha256": "4b6ddae9d188cf26bc0fad7f42cc78a20331126dd1b80b06b1a94dd5226e8207",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "83debaffe81fd3efb5bed975d1da878882be0e1db43f4912d513beec7d57554b"
+  }
+}

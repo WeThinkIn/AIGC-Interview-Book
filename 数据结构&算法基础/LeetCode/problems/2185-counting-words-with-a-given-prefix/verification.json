@@ -1,0 +1,21 @@
+{
+  "question_id": "2185",
+  "internal_id": "2292",
+  "slug": "counting-words-with-a-given-prefix",
+  "source_url": "https://leetcode.cn/problems/counting-words-with-a-given-prefix/",
+  "language": "python3",
+  "source_sha256": "9c10be5ae432af31d6e302d49642450180d0e8442af00f2c61fe03a38235697a",
+  "snapshot_sha256": "50aee61bb01e29da58b6aada28022fbc6a36cb21dc0002ec885d3aad566b00c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "350358fbe3b59535fbdb73d53fa3f2bd4ecb26e46b38c26481d668eab38624ee"
+  }
+}

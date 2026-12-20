@@ -1,0 +1,21 @@
+{
+  "question_id": "2532",
+  "internal_id": "2642",
+  "slug": "time-to-cross-a-bridge",
+  "source_url": "https://leetcode.cn/problems/time-to-cross-a-bridge/",
+  "language": "python3",
+  "source_sha256": "157e3b95a7cf9921f9b886d2b2d618807fdc3214807597487234146793da76fe",
+  "snapshot_sha256": "c32215a2ebb47d2cb186c2f01965b7b60064b8bfa3df081cc6b6734810613dd5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "2584f36af756dc596399eae68410a815fee3924cfd03409d2855973c0e2156ff"
+  }
+}

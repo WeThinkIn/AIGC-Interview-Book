@@ -1,0 +1,21 @@
+{
+  "question_id": "1073",
+  "internal_id": "1148",
+  "slug": "adding-two-negabinary-numbers",
+  "source_url": "https://leetcode.cn/problems/adding-two-negabinary-numbers/",
+  "language": "python3",
+  "source_sha256": "c89363a92cac002e42625fe1cc79559a925d5c12aafd3a77fd4cbeec2b1abb53",
+  "snapshot_sha256": "e4ad147eff8292cc29f4c0828c7c313232a5a0d639c7ea0c9e8f44de71e3da2a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "cee9d293274a5e7511348f1b32d5c89c36d94ac79815dd0a831db5b6c7f6dc42"
+  }
+}

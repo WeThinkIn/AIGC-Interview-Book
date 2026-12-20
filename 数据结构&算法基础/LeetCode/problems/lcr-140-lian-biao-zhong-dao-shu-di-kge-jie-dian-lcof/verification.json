@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 140",
+  "internal_id": "100294",
+  "slug": "lian-biao-zhong-dao-shu-di-kge-jie-dian-lcof",
+  "source_url": "https://leetcode.cn/problems/lian-biao-zhong-dao-shu-di-kge-jie-dian-lcof/",
+  "language": "python3",
+  "source_sha256": "856e3294876880341e44f21781905c5ad1e5ad30c588d9b74b1a9e67d5ac2540",
+  "snapshot_sha256": "3721af19b444eef216d15ca80043f3dbcb9976613c4e795ec10c312a76813173",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "326619aec6c86129db83ae0d7cab4767d77ece10fc8e8c13b52a3c9934636055"
+  }
+}

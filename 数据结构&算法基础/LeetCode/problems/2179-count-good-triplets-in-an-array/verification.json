@@ -1,0 +1,21 @@
+{
+  "question_id": "2179",
+  "internal_id": "2280",
+  "slug": "count-good-triplets-in-an-array",
+  "source_url": "https://leetcode.cn/problems/count-good-triplets-in-an-array/",
+  "language": "python3",
+  "source_sha256": "cd97a4a005839475319573f26499240a297a952ba6bbd86aae801c361249fa5a",
+  "snapshot_sha256": "aa94d2e4f141426bd912ebe129514fbf11553bf5b22daa675d7f2ce2407760a4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1e08ef5185b71682934bb12cd6da53a957d3bc6cefd3b9120ba477d3b71503da"
+  }
+}

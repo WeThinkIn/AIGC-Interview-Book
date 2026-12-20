@@ -1,0 +1,21 @@
+{
+  "question_id": "1290",
+  "internal_id": "1411",
+  "slug": "convert-binary-number-in-a-linked-list-to-integer",
+  "source_url": "https://leetcode.cn/problems/convert-binary-number-in-a-linked-list-to-integer/",
+  "language": "python3",
+  "source_sha256": "6eed48ccca09854f1fe3b4c05325cddb8d29e2ad29d8bde2716494824c2871b6",
+  "snapshot_sha256": "0c5c2189e673e07b9ab2b75d924c19b3bd93a1abe258d3387c367f57ed2afb7c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "55ffb67232afd4ba3617f84a7444a6dbdbcf3a53cb05c2e180fdec3e2a7c2a11"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2245",
+  "internal_id": "2363",
+  "slug": "maximum-trailing-zeros-in-a-cornered-path",
+  "source_url": "https://leetcode.cn/problems/maximum-trailing-zeros-in-a-cornered-path/",
+  "language": "python3",
+  "source_sha256": "dbeca9b39c687217824a36c16749557bb0582cc39fd3cf88dea90dd2d1e05af7",
+  "snapshot_sha256": "e11abfce735fa9cedf3e5786c868b2debe4d60436199f6a0e6b14902ab8ae2f0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3e14da1a8947ee8ac14a46162bb7069a5d5f0ca0191e3f2f6d54e3bc278a6c70"
+  }
+}

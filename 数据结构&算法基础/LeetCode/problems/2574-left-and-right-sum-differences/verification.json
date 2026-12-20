@@ -1,0 +1,21 @@
+{
+  "question_id": "2574",
+  "internal_id": "2714",
+  "slug": "left-and-right-sum-differences",
+  "source_url": "https://leetcode.cn/problems/left-and-right-sum-differences/",
+  "language": "python3",
+  "source_sha256": "4f18ed2f358be45a4dee62b6627e2bd51e16c4dbdd981c11781f18e1fc669122",
+  "snapshot_sha256": "41c4b2fae63d0979f864ee282150e88a97839b20ae60c5291e39459bf29a7cff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c1dda6c48ec99d7530f995e6645521dc712bfc6df4fe93b9c9b2c4ac9ec857be"
+  }
+}

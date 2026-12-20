@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 100",
+  "internal_id": "1000286",
+  "slug": "IlPe0q",
+  "source_url": "https://leetcode.cn/problems/IlPe0q/",
+  "language": "python3",
+  "source_sha256": "00270aba884e5dba9b59da1e8be235e84e52835808e72f253c8bf4079244b583",
+  "snapshot_sha256": "cc12d97e6a19a6e6aa313b2ee46622be829974dc3e45d7964466f173986f1955",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "e541296baf52f795e16f768fdc02fb5293c14daec060b732bb301677f11c7f12"
+  }
+}

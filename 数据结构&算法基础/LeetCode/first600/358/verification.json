@@ -1,0 +1,62 @@
+{
+  "number": 358,
+  "title": "K 距离间隔重排字符串",
+  "slug": "rearrange-string-k-distance-apart",
+  "url": "https://leetcode.cn/problems/rearrange-string-k-distance-apart/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "358",
+      "internal_id": "358",
+      "slug": "rearrange-string-k-distance-apart",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/rearrange-string-k-distance-apart/",
+      "file": "solution.py",
+      "source_sha256": "7a46eca2e6a1bedcc9e2951c54624c56ae122849397f527f8528443dc3b6dc83",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1249,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "358",
+      "internal_id": "358",
+      "slug": "rearrange-string-k-distance-apart",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/rearrange-string-k-distance-apart/",
+      "file": "solution.cpp",
+      "source_sha256": "41c849678e44e95ad12ce395295ab12ead543b5a297eec50cc926e084ccfdb86",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "17d58526c78a712b9f11a3e56f791d7006899f7ca06a0d59adcb761cf2ae2c89"
+    },
+    {
+      "question_id": "358",
+      "internal_id": "358",
+      "slug": "rearrange-string-k-distance-apart",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/rearrange-string-k-distance-apart/",
+      "file": "Solution.java",
+      "source_sha256": "5f8a671a06457758a4ec5a92abfb847ee603217e9194da6c248721aee5a16151",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "17d58526c78a712b9f11a3e56f791d7006899f7ca06a0d59adcb761cf2ae2c89"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0358.Rearrange%20String%20k%20Distance%20Apart/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

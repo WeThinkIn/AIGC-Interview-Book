@@ -1,0 +1,50 @@
+{
+  "question_id": "564",
+  "internal_id": "564",
+  "slug": "find-the-closest-palindrome",
+  "source_url": "https://leetcode.cn/problems/find-the-closest-palindrome/",
+  "language": "python3",
+  "source_sha256": "705c7adce9118431287bdf4c564f4aac1058d351bf07be948f8d1c080ae22ef2",
+  "snapshot_sha256": "c7cfd65c178abaeabe923b08f80058b8a2ad5e32f34d3f9f4e30afd5011b7948",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148021,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 91.66659999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:26:10.364100+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-the-closest-palindrome/submissions/764148021/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 232,
+  "totalTestCaseCnt": 232,
+  "timestamp": 1797492366,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "1854d056f3fe61f035afe071f61d84274837f39b4d2d4e684f62babc40b1a805"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "705c7adce9118431287bdf4c564f4aac1058d351bf07be948f8d1c080ae22ef2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148021"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-the-closest-palindrome/submissions/764148021/",
+    "testCases": 232,
+    "runtime": 100.0,
+    "memory": 91.66659999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:26:10.364100+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1346",
+  "internal_id": "1468",
+  "slug": "check-if-n-and-its-double-exist",
+  "source_url": "https://leetcode.cn/problems/check-if-n-and-its-double-exist/",
+  "language": "python3",
+  "source_sha256": "b4385ebdb4edde6833c5de03c5b2c505b0cf34efa33b24e410d22e45ddb8417e",
+  "snapshot_sha256": "43df5ca600c8b71c7ed6442ddf12155d94ba3617dab4d6c695788ecabee52bfb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "188867ef8aebaeef64ebf9c60691296ef9b50452ae1e48597ff11afb05452011"
+  }
+}

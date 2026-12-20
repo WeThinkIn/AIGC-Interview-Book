@@ -1,0 +1,11 @@
+{
+  "number": 130,
+  "title": "被围绕的区域",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "945cbb489f9e96214ee7228d7debba5fd9cefe1f1616694251d193b8777cc1a8",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

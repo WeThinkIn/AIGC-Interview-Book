@@ -1,0 +1,49 @@
+{
+  "question_id": "51",
+  "internal_id": "51",
+  "slug": "n-queens",
+  "source_url": "https://leetcode.cn/problems/n-queens/",
+  "language": "python3",
+  "source_sha256": "0fb1d10b00ab667b00bf8131f3b04705ff41334a47178000a394751c349b6114",
+  "snapshot_sha256": "c14943aae4792a966addb3dc98a33e2b7e2f9e83645bbf5abb2d88c3b9fab478",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029527,
+  "runtimePercentile": 99.9561,
+  "memoryPercentile": 99.81520000000009,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:47:38.880067+00:00",
+  "submission_url": "https://leetcode.cn/problems/n-queens/submissions/764029527/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 9,
+  "totalTestCaseCnt": 9,
+  "timestamp": 1797403657,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 9
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0fb1d10b00ab667b00bf8131f3b04705ff41334a47178000a394751c349b6114",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029527"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/n-queens/submissions/764029527/",
+    "testCases": 9,
+    "runtime": 99.9561,
+    "memory": 99.81520000000009,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:47:38.880067+00:00"
+  }
+}

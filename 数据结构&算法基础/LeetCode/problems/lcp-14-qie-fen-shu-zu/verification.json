@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 14",
+  "internal_id": "1000059",
+  "slug": "qie-fen-shu-zu",
+  "source_url": "https://leetcode.cn/problems/qie-fen-shu-zu/",
+  "language": "python3",
+  "source_sha256": "7ca657ca3aa885865a4d63e10012966f6bb7784b3890a866f1bc85c243104b98",
+  "snapshot_sha256": "206b282c67a5b6a1b9e33a23557c68caf0fd00a56f8d762a253d3d5ca3ca1763",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 241,
+    "examples_sha256": "76f43025fe00f282e8e5a1873b0f871f58693e37ad6a722006c188e97e8d190d"
+  }
+}

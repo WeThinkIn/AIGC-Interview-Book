@@ -1,0 +1,50 @@
+{
+  "question_id": "44",
+  "internal_id": "44",
+  "slug": "wildcard-matching",
+  "source_url": "https://leetcode.cn/problems/wildcard-matching/",
+  "language": "python3",
+  "source_sha256": "42ac75f4ab2741a8824c8298c181bb533730be0647d72c68ddf964edcb48f0ce",
+  "snapshot_sha256": "1eaa5650a5756f3e94af2b0335f6f08f5686325e89ef13b599a65aacc8ed85d1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764034047,
+  "runtimePercentile": 83.46430000000001,
+  "memoryPercentile": 89.36930000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:16:51.051331+00:00",
+  "submission_url": "https://leetcode.cn/problems/wildcard-matching/submissions/764034047/",
+  "runtimeDisplay": "9 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 1812,
+  "totalTestCaseCnt": 1812,
+  "timestamp": 1797405411,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "a6a5fc0af08f5e7d1b0957777532279df228cccc38dc47c537e5cbc2d7ee4d2e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "42ac75f4ab2741a8824c8298c181bb533730be0647d72c68ddf964edcb48f0ce",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764034047"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/wildcard-matching/submissions/764034047/",
+    "testCases": 1812,
+    "runtime": 83.46430000000001,
+    "memory": 89.36930000000004,
+    "runtimeDisplay": "9 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:16:51.051331+00:00"
+  }
+}

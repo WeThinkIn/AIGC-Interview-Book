@@ -1,0 +1,21 @@
+{
+  "question_id": "829",
+  "internal_id": "856",
+  "slug": "consecutive-numbers-sum",
+  "source_url": "https://leetcode.cn/problems/consecutive-numbers-sum/",
+  "language": "python3",
+  "source_sha256": "7c6e60ff24f24cd00d74a6db9db87898cda232bd876a29eb3421ffed20c95db9",
+  "snapshot_sha256": "5dcd2684c97bcf59d869ad1b72747d356f13c9f3f92d9c2fbe0e4842a582132f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 480,
+    "examples_sha256": "06c71474d0e12beea72eb47100b12102d67c734c5793dbfe0c137e16bc5e3ec4"
+  }
+}

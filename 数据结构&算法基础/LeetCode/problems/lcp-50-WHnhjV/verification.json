@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 50",
+  "internal_id": "1000433",
+  "slug": "WHnhjV",
+  "source_url": "https://leetcode.cn/problems/WHnhjV/",
+  "language": "python3",
+  "source_sha256": "082d397c2ed1e6454c2e972f7156d40251986a4c2a3913131aa0643b21f810f1",
+  "snapshot_sha256": "77095b70e782bac45a3bba8cd2952e9d37e5fb0dda92aceb5f9d33993d60f6d3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "34684bf3d88d3558485f40b76a34b291d9b64ce1be17b3df39474765bc87e11d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1354",
+  "internal_id": "1479",
+  "slug": "construct-target-array-with-multiple-sums",
+  "source_url": "https://leetcode.cn/problems/construct-target-array-with-multiple-sums/",
+  "language": "python3",
+  "source_sha256": "145d6b39e8abb7b09c6fc22519b855b4bb3fdb7eaf209452858e1c28cf1755e7",
+  "snapshot_sha256": "ced3ed4462d966af89a6d1535a9e086267af1f90a334594dc9a14b7c7da55348",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "7bb4294ffa2fcceac27011f0efbec955953021158046242ec4caaf6500b55cf0"
+  }
+}

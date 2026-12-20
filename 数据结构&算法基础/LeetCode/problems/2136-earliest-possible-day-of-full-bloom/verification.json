@@ -1,0 +1,21 @@
+{
+  "question_id": "2136",
+  "internal_id": "2257",
+  "slug": "earliest-possible-day-of-full-bloom",
+  "source_url": "https://leetcode.cn/problems/earliest-possible-day-of-full-bloom/",
+  "language": "python3",
+  "source_sha256": "2ce6d674ddad7a123b3a8934047199b83a5984b9fe5ec679d7feed688a62ebe7",
+  "snapshot_sha256": "1f449afd7a157905342912d4c3e035b2ad9c30992edd6ab739fb68851d6445ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "742dbc4a055d21ceb359a085d048e008c4d14179d75c315fdcddac4a1693cea1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2312",
+  "internal_id": "1376",
+  "slug": "selling-pieces-of-wood",
+  "source_url": "https://leetcode.cn/problems/selling-pieces-of-wood/",
+  "language": "python3",
+  "source_sha256": "406ba6f8cf3fc5375e2fd7c7372fc079778cf68edad78089e1c797dd1131d023",
+  "snapshot_sha256": "e49b5f83c4ae1cabf3af66520d69111a60a1b987989c4f10953ac49252ff1b75",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3b42e394868f135c3674152ba561b1439a7da6c0ae17d8dbec585b29dd847036"
+  }
+}

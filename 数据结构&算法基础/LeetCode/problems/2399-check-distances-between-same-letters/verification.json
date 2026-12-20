@@ -1,0 +1,21 @@
+{
+  "question_id": "2399",
+  "internal_id": "2476",
+  "slug": "check-distances-between-same-letters",
+  "source_url": "https://leetcode.cn/problems/check-distances-between-same-letters/",
+  "language": "python3",
+  "source_sha256": "b51b17c9f7f04448bc7d5ce3c0e84dfdc40e3e556f986fbb1eaad645ab1081a1",
+  "snapshot_sha256": "625f8b47dbbc537b3414fdfb4c357d608c4b7e88954238b698566f3f05044fc7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5546e126b3a083dc98d50d913d4869270a1ceec98c409000d439990c4fec7d33"
+  }
+}

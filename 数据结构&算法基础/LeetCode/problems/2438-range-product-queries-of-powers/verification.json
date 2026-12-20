@@ -1,0 +1,21 @@
+{
+  "question_id": "2438",
+  "internal_id": "2529",
+  "slug": "range-product-queries-of-powers",
+  "source_url": "https://leetcode.cn/problems/range-product-queries-of-powers/",
+  "language": "python3",
+  "source_sha256": "f2d028330e095fa3c71c40d86b5f88fe043040bd5ccecec076c77026b56bdcd3",
+  "snapshot_sha256": "58a9b2abbe6b2c0d6e87436cfc259d518dc12031c9c90099ca532fb2b89887ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a019a3d3b6a61edf153ede07035cc476dad2841afcb062d81619e0b104c140d3"
+  }
+}

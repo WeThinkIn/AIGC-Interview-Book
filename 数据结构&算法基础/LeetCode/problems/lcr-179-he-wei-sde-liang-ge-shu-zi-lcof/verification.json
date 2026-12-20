@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 179",
+  "internal_id": "100322",
+  "slug": "he-wei-sde-liang-ge-shu-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/he-wei-sde-liang-ge-shu-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "528a1842d187e6bff421490038c50fe2e15d88e8211e366d07ac7b934ed785c7",
+  "snapshot_sha256": "1ae843a6127eb6c4a62c48b1e4c88ddeda36c768c1f46b2bb0390032a4650ee7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "df2fe7fb89ca7fa3231d481af1c53ccf39af345f276e59ffe4c5174556f80ce0"
+  }
+}

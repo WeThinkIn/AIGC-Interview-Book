@@ -1,0 +1,21 @@
+{
+  "question_id": "989",
+  "internal_id": "1031",
+  "slug": "add-to-array-form-of-integer",
+  "source_url": "https://leetcode.cn/problems/add-to-array-form-of-integer/",
+  "language": "python3",
+  "source_sha256": "8a7a400d41a4ae964d2337f7d22b0212f37533c755a6dad6db2325b1a97ef1d1",
+  "snapshot_sha256": "04791b6e230d642ec9cdd56e01cffd08e732b0dc051ac64b444225ef9d777b37",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "29b2a7beb0925ee9148492663e971d39ea46175649e13d62c793bfa9ed6e56d9"
+  }
+}

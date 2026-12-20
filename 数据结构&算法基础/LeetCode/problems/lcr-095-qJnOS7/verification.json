@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 095",
+  "internal_id": "1000274",
+  "slug": "qJnOS7",
+  "source_url": "https://leetcode.cn/problems/qJnOS7/",
+  "language": "python3",
+  "source_sha256": "d1ccee94fcb4966cc7f9d6f6c3d4a638369e68741674003c204d187de05b800c",
+  "snapshot_sha256": "4f2f047b14b81af32c63d0ffcab3bedfeca41441db87e63e0ba15448aa834eda",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "436f92007f99b98b7dc169d26a58b06dab40d0cba5ab9bc4557c0989b1a4d567"
+  }
+}

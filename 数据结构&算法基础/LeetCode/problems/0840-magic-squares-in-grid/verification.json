@@ -1,0 +1,21 @@
+{
+  "question_id": "840",
+  "internal_id": "870",
+  "slug": "magic-squares-in-grid",
+  "source_url": "https://leetcode.cn/problems/magic-squares-in-grid/",
+  "language": "python3",
+  "source_sha256": "e933efb3ebbe13cef0c016088253790da660fb3e564d367f86d8a2d7317a63af",
+  "snapshot_sha256": "aa753bb2e7a28e15fec16489032a31f3507c0816164b49bcae847171e0ab98a7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "049b6ac43224e20954c7b6f36e07f562a65959e10687683db353aa3943e182ce"
+  }
+}

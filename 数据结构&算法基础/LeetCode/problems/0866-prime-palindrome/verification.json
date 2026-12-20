@@ -1,0 +1,21 @@
+{
+  "question_id": "866",
+  "internal_id": "897",
+  "slug": "prime-palindrome",
+  "source_url": "https://leetcode.cn/problems/prime-palindrome/",
+  "language": "python3",
+  "source_sha256": "57c48b39db0176570a98bbc547841aac6f7c528edd9991aefa89b23663d56185",
+  "snapshot_sha256": "e5635f19b92dc3e536dddcd24e9821df5c7d32bb57323267a6736194c5611e03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 97,
+    "examples_sha256": "916da52dc5acf4ffd9b26c6993700ccd3868ded21fdf633d40ee02a6c380651d"
+  }
+}

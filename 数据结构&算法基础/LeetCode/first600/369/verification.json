@@ -1,0 +1,62 @@
+{
+  "number": 369,
+  "title": "给单链表加一",
+  "slug": "plus-one-linked-list",
+  "url": "https://leetcode.cn/problems/plus-one-linked-list/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "369",
+      "internal_id": "369",
+      "slug": "plus-one-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/plus-one-linked-list/",
+      "file": "solution.py",
+      "source_sha256": "dcf9d93373c77997c3296fb0670290174c4394274dc408bc3a2c08783882e861",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 8,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "369",
+      "internal_id": "369",
+      "slug": "plus-one-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/plus-one-linked-list/",
+      "file": "solution.cpp",
+      "source_sha256": "2deaa92ba8c62052c78c019f65b490a56aa24fd1ed88d09fb43741990a985a5a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 8,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2800eb2e273e6445ecac8c9c3e62c2bb55b29601be2751fece91e290b65fe82e"
+    },
+    {
+      "question_id": "369",
+      "internal_id": "369",
+      "slug": "plus-one-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/plus-one-linked-list/",
+      "file": "Solution.java",
+      "source_sha256": "90dd6c64fa69c4acccd584855750dcbe0cbc66bdfd0d80f05f92772ffb227c98",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 8,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2800eb2e273e6445ecac8c9c3e62c2bb55b29601be2751fece91e290b65fe82e"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0369.Plus%20One%20Linked%20List/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

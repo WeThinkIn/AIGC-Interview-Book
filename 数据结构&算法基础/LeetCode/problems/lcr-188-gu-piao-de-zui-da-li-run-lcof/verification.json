@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 188",
+  "internal_id": "100344",
+  "slug": "gu-piao-de-zui-da-li-run-lcof",
+  "source_url": "https://leetcode.cn/problems/gu-piao-de-zui-da-li-run-lcof/",
+  "language": "python3",
+  "source_sha256": "2f4c1dfb84b851f4a8507fbb7dc5b7e067c3b2f6309bdabcc29f4f2af956607b",
+  "snapshot_sha256": "4fd419829a1b799c2878bf5d509ccd03f11b5c8913d58eea5c3d58be85de9062",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 71,
+    "examples_sha256": "bec3f79593686bce69d3513af461238135c2cc19ec2c3312e189f93f936de5bb"
+  }
+}

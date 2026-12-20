@@ -1,0 +1,21 @@
+{
+  "question_id": "2583",
+  "internal_id": "2646",
+  "slug": "kth-largest-sum-in-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/kth-largest-sum-in-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "25ec930c0af18684d04ec07fc8e3931a44c6fce8f6f479e0df4dd37087a78339",
+  "snapshot_sha256": "e491d4d69fc26e8409c2d7121c6f9f0e874af162680eb60459b442809f64d8c7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "95350ed64d870a12e850939abf21af15c9d5df9b2effb29fd568311bc1c0f803"
+  }
+}

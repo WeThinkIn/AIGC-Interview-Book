@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 119",
+  "internal_id": "1000320",
+  "slug": "WhsWhI",
+  "source_url": "https://leetcode.cn/problems/WhsWhI/",
+  "language": "python3",
+  "source_sha256": "5daaad4a0bf81a4814d241551335656830790c67b931f724c2d3f344318df176",
+  "snapshot_sha256": "7a6b11b1024db99481688355625884125a6eec032dcef5dbd928326b35693150",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "7769b60f5a4c1f1eb357df5c5c12ef7a4258fc211831168c13d1bf014a38172a"
+  }
+}

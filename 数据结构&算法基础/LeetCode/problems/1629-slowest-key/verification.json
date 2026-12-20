@@ -1,0 +1,21 @@
+{
+  "question_id": "1629",
+  "internal_id": "1751",
+  "slug": "slowest-key",
+  "source_url": "https://leetcode.cn/problems/slowest-key/",
+  "language": "python3",
+  "source_sha256": "2d0c681f245a8ffe117e9ac9720b45bb52d1140dbffe101b0c85572e4dee4af6",
+  "snapshot_sha256": "bc835bf2f435c298ba7b4b6c7a126f328ffaf623b49ac36b72af78e8b7e4196c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "75ffd68ca25702ac0a7f6be173c28d84204d8c884cdd0daa0eedd5ba6e19f321"
+  }
+}

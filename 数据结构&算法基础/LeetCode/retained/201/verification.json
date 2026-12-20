@@ -1,0 +1,11 @@
+{
+  "number": 201,
+  "title": "数字范围按位与",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "ad08f37a032a386bba46f848eccbb6fb21055109675304913aa885bc4d8f6ea5",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

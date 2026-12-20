@@ -1,0 +1,21 @@
+{
+  "question_id": "2102",
+  "internal_id": "2207",
+  "slug": "sequentially-ordinal-rank-tracker",
+  "source_url": "https://leetcode.cn/problems/sequentially-ordinal-rank-tracker/",
+  "language": "python3",
+  "source_sha256": "e73c0af6ab596acf9253974c4fd5b7b2fc3b4c5dbe80b8d94cc5495fa386971d",
+  "snapshot_sha256": "8d9b9877727a69f1a65d90f18b363ec0b143bed17456b3a9fd731e7b49060259",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "cbf3d7139c7c932016b74e716b62b4a8a7a39a4fbc0afca19361b8b4a75b477c"
+  }
+}

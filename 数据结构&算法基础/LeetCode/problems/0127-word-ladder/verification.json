@@ -1,0 +1,50 @@
+{
+  "question_id": "127",
+  "internal_id": "127",
+  "slug": "word-ladder",
+  "source_url": "https://leetcode.cn/problems/word-ladder/",
+  "language": "python3",
+  "source_sha256": "84d24c6dacdbca61f26c0e54b93f1e00f25445d7dd2fdbb4a1810bc085d3c77f",
+  "snapshot_sha256": "53c2b90c7325dcc7687000fff28bde7d6fd3222b60420c278bf0da4f8aed4ac1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764037601,
+  "runtimePercentile": 84.6992,
+  "memoryPercentile": 18.148499999999892,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:37:59.031420+00:00",
+  "submission_url": "https://leetcode.cn/problems/word-ladder/submissions/764037601/",
+  "runtimeDisplay": "60 ms",
+  "memoryDisplay": "22.3 MB",
+  "passedTestCaseCnt": 57,
+  "totalTestCaseCnt": 57,
+  "timestamp": 1797406679,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "75ca333d3ecf8bdb7c3ff727d8cfad7e45a2354398d177abcf327add238153f7"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "84d24c6dacdbca61f26c0e54b93f1e00f25445d7dd2fdbb4a1810bc085d3c77f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764037601"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/word-ladder/submissions/764037601/",
+    "testCases": 57,
+    "runtime": 84.6992,
+    "memory": 18.148499999999892,
+    "runtimeDisplay": "60 ms",
+    "memoryDisplay": "22.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:37:59.031420+00:00"
+  }
+}

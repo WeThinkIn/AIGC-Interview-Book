@@ -1,0 +1,21 @@
+{
+  "question_id": "2478",
+  "internal_id": "2569",
+  "slug": "number-of-beautiful-partitions",
+  "source_url": "https://leetcode.cn/problems/number-of-beautiful-partitions/",
+  "language": "python3",
+  "source_sha256": "3824dbb9f6cdb993ab5be6e98bc82aff6b3d0e5ce5e0dda805964d145a76a9b9",
+  "snapshot_sha256": "25551a14d0d78c0a538243a33911ecee60c8538b8bb5c89324970243d5b67610",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e00c1b24be13fb697b4ff9e04555ce180ea414dbdd993838862abf1371ffe867"
+  }
+}

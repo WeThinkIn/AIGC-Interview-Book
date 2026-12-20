@@ -1,0 +1,21 @@
+{
+  "question_id": "947",
+  "internal_id": "984",
+  "slug": "most-stones-removed-with-same-row-or-column",
+  "source_url": "https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column/",
+  "language": "python3",
+  "source_sha256": "e3711e69b112f4a931eaff63671958dcfaf27ea66b227323383b3761e02df437",
+  "snapshot_sha256": "24487a9dc6a1e26f71b9cb59f0dd023bdb764e56231320729349381c2c52c1f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "f9b41cef78e6842c443759ab25b1b96180b665acbe024fb5d079513f2b012183"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1694",
+  "internal_id": "1812",
+  "slug": "reformat-phone-number",
+  "source_url": "https://leetcode.cn/problems/reformat-phone-number/",
+  "language": "python3",
+  "source_sha256": "694f866614982d9769bb85ec48e7e52471be272f9a5a476d00f103de69224850",
+  "snapshot_sha256": "1af1d293e9b36e8ca49be6990437abf1cd8e840bca389103ab49041ec74376e2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "952ac8504b5356061473144b86a30be569d05558ce1c38d9f47bc00a36b7f6e3"
+  }
+}

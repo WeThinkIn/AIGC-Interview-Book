@@ -1,0 +1,21 @@
+{
+  "question_id": "1140",
+  "internal_id": "1240",
+  "slug": "stone-game-ii",
+  "source_url": "https://leetcode.cn/problems/stone-game-ii/",
+  "language": "python3",
+  "source_sha256": "1a05596e075c9241bbae3c96779b91b795679d05674f69f3b540500a45c3e680",
+  "snapshot_sha256": "f7f302de295394d0c245a259d7909ec76ebd4127dc74ccf3ae48adea07500747",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "a1469cbd401ca5eddd28de84a93a51e94669e28e3493d0171e0abc12e1e90abe"
+  }
+}

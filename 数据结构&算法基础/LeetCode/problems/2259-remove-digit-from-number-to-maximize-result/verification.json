@@ -1,0 +1,21 @@
+{
+  "question_id": "2259",
+  "internal_id": "2337",
+  "slug": "remove-digit-from-number-to-maximize-result",
+  "source_url": "https://leetcode.cn/problems/remove-digit-from-number-to-maximize-result/",
+  "language": "python3",
+  "source_sha256": "f34cf98e13eeac67b52bd443ad28b1c742845b1d0ff58836a15bd4886b40834f",
+  "snapshot_sha256": "51709050b7062324398316b2111d0571c5997e80abf0be25b4d4294d2b5d9b8f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "fd0c997fd1d210ca7b0921fef64a0418316deb329e80a8e4a500e5108744a248"
+  }
+}

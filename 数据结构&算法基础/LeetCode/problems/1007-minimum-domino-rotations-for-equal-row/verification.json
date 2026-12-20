@@ -1,0 +1,21 @@
+{
+  "question_id": "1007",
+  "internal_id": "1049",
+  "slug": "minimum-domino-rotations-for-equal-row",
+  "source_url": "https://leetcode.cn/problems/minimum-domino-rotations-for-equal-row/",
+  "language": "python3",
+  "source_sha256": "dc1455fa074757fb972e535ca671801ac40d1f911502621277547a3aaed824a6",
+  "snapshot_sha256": "89706de30835614cff1d9fd185ef970739bb172f8174eb5e56e599b20f22948a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "10ae7fa358ec0b920c2ce27e4ceee7fd26cbf66f4a8be7d1eec7acc3b0e8065f"
+  }
+}

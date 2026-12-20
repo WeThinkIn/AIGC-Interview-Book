@@ -1,0 +1,21 @@
+{
+  "question_id": "2585",
+  "internal_id": "2648",
+  "slug": "number-of-ways-to-earn-points",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-earn-points/",
+  "language": "python3",
+  "source_sha256": "cd9236f6fe50f436e6f846d93e712cdfbf333de5c8ddf9e0230c803ce4ef3826",
+  "snapshot_sha256": "9055539c57dee99e31cf2ec4e8d58c96f6ad203fc1ab92223abd907b2fd179c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3e9f88965d387cd867044e7ef42eba08a42b3c5650ab6c14c51655fcd97186c5"
+  }
+}

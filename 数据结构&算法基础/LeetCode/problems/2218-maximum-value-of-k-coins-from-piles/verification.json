@@ -1,0 +1,21 @@
+{
+  "question_id": "2218",
+  "internal_id": "1393",
+  "slug": "maximum-value-of-k-coins-from-piles",
+  "source_url": "https://leetcode.cn/problems/maximum-value-of-k-coins-from-piles/",
+  "language": "python3",
+  "source_sha256": "c1ba07966d3d9ce7c41954725fbb814adf64fcb007ca4f9ac142f63ae0387193",
+  "snapshot_sha256": "d9b1437b6108ccb490f5063b120438ece428302f2570a72969929ee6c94d779d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e3da8a79e82efedc1a35da53fc12fa7a19847fb7be070b0ca794ca06f435fcdb"
+  }
+}

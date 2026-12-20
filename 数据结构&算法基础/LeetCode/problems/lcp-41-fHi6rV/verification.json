@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 41",
+  "internal_id": "1000370",
+  "slug": "fHi6rV",
+  "source_url": "https://leetcode.cn/problems/fHi6rV/",
+  "language": "python3",
+  "source_sha256": "0de57fb30a02cb7a0fffd40cc666585a0084d6f8d5e39cfa8cfac2235d9a06c1",
+  "snapshot_sha256": "11b97848833d3693f6ca4e0dbebd018a562adae566835c14798cd8ccfa466032",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "edeb1632ea9a111bbe2fdc8316f668c2687bfeb461c141560beb98d4199627cc"
+  }
+}

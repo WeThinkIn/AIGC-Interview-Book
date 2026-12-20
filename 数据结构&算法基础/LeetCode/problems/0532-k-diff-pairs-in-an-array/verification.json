@@ -1,0 +1,50 @@
+{
+  "question_id": "532",
+  "internal_id": "532",
+  "slug": "k-diff-pairs-in-an-array",
+  "source_url": "https://leetcode.cn/problems/k-diff-pairs-in-an-array/",
+  "language": "python3",
+  "source_sha256": "9fd5d173ffb5452afbc29988a2f19ecdc1f239cbab02af35d27e5447255475b2",
+  "snapshot_sha256": "3071199043e8688a5cf7b6182c876a62209cd978ec9d5ed044f7fc261e07355d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764054047,
+  "runtimePercentile": 90.3847,
+  "memoryPercentile": 34.61649999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:15:19.941238+00:00",
+  "submission_url": "https://leetcode.cn/problems/k-diff-pairs-in-an-array/submissions/764054047/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "20.6 MB",
+  "passedTestCaseCnt": 60,
+  "totalTestCaseCnt": 60,
+  "timestamp": 1797412518,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "7f52835d16198c818b2f67312549d0a69b121b882f6865ce8fc6096edfc82078"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9fd5d173ffb5452afbc29988a2f19ecdc1f239cbab02af35d27e5447255475b2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764054047"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/k-diff-pairs-in-an-array/submissions/764054047/",
+    "testCases": 60,
+    "runtime": 90.3847,
+    "memory": 34.61649999999995,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "20.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:15:19.941238+00:00"
+  }
+}

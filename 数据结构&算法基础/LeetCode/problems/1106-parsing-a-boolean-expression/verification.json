@@ -1,0 +1,21 @@
+{
+  "question_id": "1106",
+  "internal_id": "1197",
+  "slug": "parsing-a-boolean-expression",
+  "source_url": "https://leetcode.cn/problems/parsing-a-boolean-expression/",
+  "language": "python3",
+  "source_sha256": "edf5b243cacf11977f07909e6a99c5fd055f6ed8d7b014c4d72c41e499c46d98",
+  "snapshot_sha256": "7c967f568372597a5283224ce6c4d194916fc48c8e038c96e02d14ee745024c1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "de9c2a0caef5930e8f585f793be55bd95276d7dd3dcfc1ec9fa32b4b38d72d59"
+  }
+}

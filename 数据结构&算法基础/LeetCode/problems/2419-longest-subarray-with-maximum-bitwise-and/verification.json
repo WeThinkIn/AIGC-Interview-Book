@@ -1,0 +1,21 @@
+{
+  "question_id": "2419",
+  "internal_id": "2503",
+  "slug": "longest-subarray-with-maximum-bitwise-and",
+  "source_url": "https://leetcode.cn/problems/longest-subarray-with-maximum-bitwise-and/",
+  "language": "python3",
+  "source_sha256": "b4dd56011ea24172a3a05c5ac63f88ff79d1c0fe2fb5d3adfa3cfc44a3c87fe2",
+  "snapshot_sha256": "d787cf2b59d86ee4ffd46c7beb2f16eeda24f456409fa21a55f28c0700f770dc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ed684850e4cc8c6bbe7a17cf44efc9b0e9d4092b21606c16f194906258b353d6"
+  }
+}

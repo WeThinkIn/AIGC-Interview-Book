@@ -1,0 +1,21 @@
+{
+  "question_id": "1561",
+  "internal_id": "1683",
+  "slug": "maximum-number-of-coins-you-can-get",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-coins-you-can-get/",
+  "language": "python3",
+  "source_sha256": "02cf0744a717c90d7d3a6e251ea1199b76ee07949bd1cea3f093807c273e9aeb",
+  "snapshot_sha256": "4120f290de36f3a9683ba620852830f6036bcd72a44e8a8aaea10ee75a1445ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "05da1660c786542d1d83c34a4d33b8e149fec9d14a91f4207b93b76f1c3c72ac"
+  }
+}

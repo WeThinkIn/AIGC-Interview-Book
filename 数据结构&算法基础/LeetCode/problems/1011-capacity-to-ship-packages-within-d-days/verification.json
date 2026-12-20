@@ -1,0 +1,21 @@
+{
+  "question_id": "1011",
+  "internal_id": "1056",
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "source_url": "https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/",
+  "language": "python3",
+  "source_sha256": "571bb8d8ef7e817b903b9e7baf9d6499701c72fb90b72152a8d8a885b7bfbc89",
+  "snapshot_sha256": "74f3d9c1db319b462b41d3264af20785df29f43bacd241577db444e7f6052585",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e77e80412568483081d032abead8c3bc6899d4f0db68ad61c08e0288e9666df4"
+  }
+}

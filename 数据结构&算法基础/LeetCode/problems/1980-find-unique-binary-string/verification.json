@@ -1,0 +1,21 @@
+{
+  "question_id": "1980",
+  "internal_id": "2107",
+  "slug": "find-unique-binary-string",
+  "source_url": "https://leetcode.cn/problems/find-unique-binary-string/",
+  "language": "python3",
+  "source_sha256": "6559286c3aea504cf276a14a5d1a79e5fe7b1e5cfb04d33eed50d8fe2d13a6bf",
+  "snapshot_sha256": "650a2aefeaa915bc7bbe989ea55ffefc1af85aa075efeeea6c73831fcd4fc87d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "35632f89e7c2409c26d72cc74909d4d41dd37fdc71d79ec53eae3f45045ad68e"
+  }
+}

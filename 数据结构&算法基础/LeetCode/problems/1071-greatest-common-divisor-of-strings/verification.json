@@ -1,0 +1,21 @@
+{
+  "question_id": "1071",
+  "internal_id": "1146",
+  "slug": "greatest-common-divisor-of-strings",
+  "source_url": "https://leetcode.cn/problems/greatest-common-divisor-of-strings/",
+  "language": "python3",
+  "source_sha256": "e06c9fa37e66eb305b6f4b793bb286f28cea8238eccc12f33e304532a53ee024",
+  "snapshot_sha256": "3c41a006d3e7b1c77fb7ef09edb35b8127969456164ee1deb72610c437e9fe5f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 72,
+    "examples_sha256": "57750af50ce918f3f098a6c2430cc6210e5e661419c24502e9a8d59c0cc39232"
+  }
+}

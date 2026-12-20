@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 75",
+  "internal_id": "1000563",
+  "slug": "rdmXM7",
+  "source_url": "https://leetcode.cn/problems/rdmXM7/",
+  "language": "python3",
+  "source_sha256": "614be2e5ec7b05279e9903e1c1dd88ca30efcccd09c17b5cb2393016d5142139",
+  "snapshot_sha256": "f64205b4ca21b7ebda2c9328f2824497d8e33f361e3ef82f82588b1516a104fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 120,
+    "examples_sha256": "a0e07396528033d56d1291ff0726e5570918cd79ee025b0adccef45cc09cd201"
+  }
+}

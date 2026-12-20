@@ -1,0 +1,21 @@
+{
+  "question_id": "2493",
+  "internal_id": "2583",
+  "slug": "divide-nodes-into-the-maximum-number-of-groups",
+  "source_url": "https://leetcode.cn/problems/divide-nodes-into-the-maximum-number-of-groups/",
+  "language": "python3",
+  "source_sha256": "26de90e8f3712308592258d253208c05fc912b552d3119d39895a6356aea504c",
+  "snapshot_sha256": "dbc4eca2b5d4f6437b16964f50802e08feb36943acfc3a4795f3af2a5321b672",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7f7d713564c9d982a413d673ac63a32889d6bccf50afbc53b430452473fe9054"
+  }
+}

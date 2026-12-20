@@ -1,0 +1,21 @@
+{
+  "question_id": "1552",
+  "internal_id": "1675",
+  "slug": "magnetic-force-between-two-balls",
+  "source_url": "https://leetcode.cn/problems/magnetic-force-between-two-balls/",
+  "language": "python3",
+  "source_sha256": "510e28c01a517c6bc1531a35a3e886e9523c97eb81b52bf93d90d3d0f6603394",
+  "snapshot_sha256": "c65faf2fea9b1a9c32cee341ccfabf3816d7470ef7be625df91b776bade52513",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2ad7417bdf4fa42e6de2368f5d5da516474b12f34226620b6f6b4060f92eb680"
+  }
+}

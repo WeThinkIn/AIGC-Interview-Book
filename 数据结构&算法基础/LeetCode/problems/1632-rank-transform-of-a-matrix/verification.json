@@ -1,0 +1,21 @@
+{
+  "question_id": "1632",
+  "internal_id": "1257",
+  "slug": "rank-transform-of-a-matrix",
+  "source_url": "https://leetcode.cn/problems/rank-transform-of-a-matrix/",
+  "language": "python3",
+  "source_sha256": "22cab7800af7761bac3930d912a58465755d6a5aad3a71ce20a92f0d6ac3db51",
+  "snapshot_sha256": "2a5bf7f9f7dbcfc05255993bf77fc9dc10dd334e5815f23afd319781f0140c73",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "6876854229c08a9ce9459e32401488779057cabc23a62b99717812a3b9eb341c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2466",
+  "internal_id": "2562",
+  "slug": "count-ways-to-build-good-strings",
+  "source_url": "https://leetcode.cn/problems/count-ways-to-build-good-strings/",
+  "language": "python3",
+  "source_sha256": "7d6063e36e369099e243e92c64be4312294d4ecae5b0609a198c57f5611db24c",
+  "snapshot_sha256": "eeefca2ea6f9011fcac5434bb311364c33a349104abce2c5d1063161019b8922",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "29bcd3512f4f9e6518c6d31061d3e5db5a06f86483ce3df2c883719db4ed069a"
+  }
+}

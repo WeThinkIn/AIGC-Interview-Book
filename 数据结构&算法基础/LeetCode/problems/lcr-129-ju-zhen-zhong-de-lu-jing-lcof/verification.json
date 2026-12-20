@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 129",
+  "internal_id": "100279",
+  "slug": "ju-zhen-zhong-de-lu-jing-lcof",
+  "source_url": "https://leetcode.cn/problems/ju-zhen-zhong-de-lu-jing-lcof/",
+  "language": "python3",
+  "source_sha256": "d6cc15a0af02e7f871bcf5e2aa30303be0fd660215a859b44a5a1e7ca3166d92",
+  "snapshot_sha256": "9a7a8785176bb0227167afd2b15c9fda2d9e8e38942fc4a2d152478314ef234f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "84e1a261368ac277290a08f4dfe70ad6737035b9fd1b5a91e3a8e14b89796c11"
+  }
+}

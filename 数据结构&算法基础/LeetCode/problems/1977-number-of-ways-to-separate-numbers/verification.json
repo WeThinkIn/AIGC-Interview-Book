@@ -1,0 +1,21 @@
+{
+  "question_id": "1977",
+  "internal_id": "2091",
+  "slug": "number-of-ways-to-separate-numbers",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-separate-numbers/",
+  "language": "python3",
+  "source_sha256": "43013a90c5a571c3c5d6fb1ea6cc8950a14eea7141337cf461aee5da1ccd1d09",
+  "snapshot_sha256": "8df78a15fa6049fe70cb90bc6ada07014fa08a0b4975905db2c7ace71d275661",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2492c61d5e994dc20013e7e62dfa6cd5033d15da5e5f07255088d7b39069b39e"
+  }
+}

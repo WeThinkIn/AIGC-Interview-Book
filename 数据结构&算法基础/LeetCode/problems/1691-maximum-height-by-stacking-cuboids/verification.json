@@ -1,0 +1,21 @@
+{
+  "question_id": "1691",
+  "internal_id": "1367",
+  "slug": "maximum-height-by-stacking-cuboids",
+  "source_url": "https://leetcode.cn/problems/maximum-height-by-stacking-cuboids/",
+  "language": "python3",
+  "source_sha256": "a2c7ce3528e04fc8f6090e7c11bda88b56d1c1f0baca7c2d4da275e9781fb665",
+  "snapshot_sha256": "acb6c1c6720662e15c3eec9079ba24ed8377ce0682801d76e7b638e45b580c34",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "a808d212b2c58186efcf60aeda234ec639156551789a10218a2e1b785d472c3d"
+  }
+}

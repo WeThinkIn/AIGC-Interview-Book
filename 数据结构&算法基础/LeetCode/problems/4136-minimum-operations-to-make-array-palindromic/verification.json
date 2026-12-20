@@ -1,0 +1,21 @@
+{
+  "question_id": "4136",
+  "internal_id": "4470",
+  "slug": "minimum-operations-to-make-array-palindromic",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-array-palindromic/",
+  "language": "python3",
+  "source_sha256": "04a67e84a3c0c6427f51c825f97b65e467d5e746f471a06c403b2fa4bdca3c55",
+  "snapshot_sha256": "9f4c1d59a64f09cb7c2b04334f698b3057d6c39fa16fc482697d1f4d30d3cb12",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 300,
+    "examples_sha256": "b4843eb2ff7fdb44ed1be2fc43a30537b94506302d6dfbfb22bb52935b184276"
+  }
+}

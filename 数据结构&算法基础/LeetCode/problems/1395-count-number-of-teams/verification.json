@@ -1,0 +1,21 @@
+{
+  "question_id": "1395",
+  "internal_id": "1511",
+  "slug": "count-number-of-teams",
+  "source_url": "https://leetcode.cn/problems/count-number-of-teams/",
+  "language": "python3",
+  "source_sha256": "1dde58fbb983f989ccd7cee3cded6ac36c8a09081414f0e604504f7ed3a61db6",
+  "snapshot_sha256": "f9e9250b43cf0905fc23598f8204a5abacb87185223ae728ab9550a6db305749",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "5f1cf1d47c7eaa346f9e2a3d2edd1a3e17fdb1981b67ea13492174174744b65a"
+  }
+}

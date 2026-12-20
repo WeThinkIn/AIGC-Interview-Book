@@ -1,0 +1,50 @@
+{
+  "question_id": "453",
+  "internal_id": "453",
+  "slug": "minimum-moves-to-equal-array-elements",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-equal-array-elements/",
+  "language": "python3",
+  "source_sha256": "5a94b397a7b65692db4c69cc5ddd23701b79802e0f947131f94a2c9515ccd970",
+  "snapshot_sha256": "d7ff27d2004d4546117526ecfb520707d34c9e6f6e22196b089aab64ada75673",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050224,
+  "runtimePercentile": 48.34870000000001,
+  "memoryPercentile": 16.098400000000055,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:52:32.481668+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-moves-to-equal-array-elements/submissions/764050224/",
+  "runtimeDisplay": "6 ms",
+  "memoryDisplay": "20.5 MB",
+  "passedTestCaseCnt": 87,
+  "totalTestCaseCnt": 87,
+  "timestamp": 1797411150,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "576e1eeb5d6ead90ba6a6298d6c6fb0a080196780f3dd54e350ef50749ffc1fb"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5a94b397a7b65692db4c69cc5ddd23701b79802e0f947131f94a2c9515ccd970",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050224"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-moves-to-equal-array-elements/submissions/764050224/",
+    "testCases": 87,
+    "runtime": 48.34870000000001,
+    "memory": 16.098400000000055,
+    "runtimeDisplay": "6 ms",
+    "memoryDisplay": "20.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:52:32.481668+00:00"
+  }
+}

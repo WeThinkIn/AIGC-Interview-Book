@@ -1,0 +1,21 @@
+{
+  "question_id": "892",
+  "internal_id": "928",
+  "slug": "surface-area-of-3d-shapes",
+  "source_url": "https://leetcode.cn/problems/surface-area-of-3d-shapes/",
+  "language": "python3",
+  "source_sha256": "c9dd485ce7c4ed1f0beced0f4233ae4c221c14c96f4dbea4844558a620777d1d",
+  "snapshot_sha256": "3c790a181473d5a61d8ce6f650309eb34adc3e5cc20a3051e420ef304a90e9b8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "991c368c8ecca87e10afc50c4ae632da9b02f0bb554f9b248b79e4d0f3ccd40a"
+  }
+}

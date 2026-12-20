@@ -1,0 +1,21 @@
+{
+  "question_id": "2213",
+  "internal_id": "2319",
+  "slug": "longest-substring-of-one-repeating-character",
+  "source_url": "https://leetcode.cn/problems/longest-substring-of-one-repeating-character/",
+  "language": "python3",
+  "source_sha256": "081427a9d0167586d48e07082be6015d174318215b27c7075bc06f909d6b7932",
+  "snapshot_sha256": "efe8796183ce5c8c088958d6344ebaf35fea4878921b6501ac1c133ede154d76",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "ffed1d89eac67bded0d5367d9ee13d11eac8e0d90449cc9911d6af1d9e22a281"
+  }
+}

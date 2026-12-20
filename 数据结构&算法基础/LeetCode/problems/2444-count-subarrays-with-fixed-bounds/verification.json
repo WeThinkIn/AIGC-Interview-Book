@@ -1,0 +1,21 @@
+{
+  "question_id": "2444",
+  "internal_id": "2527",
+  "slug": "count-subarrays-with-fixed-bounds",
+  "source_url": "https://leetcode.cn/problems/count-subarrays-with-fixed-bounds/",
+  "language": "python3",
+  "source_sha256": "d0ecc7ceadb1f10e4b1c72336e14c7694613ad14aaf74ae4d064e5e02c0e7665",
+  "snapshot_sha256": "fb9f0306f33203148ac45f9dcb2cad18622d97cf59a095d03e3418657c9c41a2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "77d30984f50995fc552e6d5bd44ddc6ceb5a742256b33ebd0697b98813889f9d"
+  }
+}

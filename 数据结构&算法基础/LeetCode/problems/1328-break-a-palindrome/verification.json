@@ -1,0 +1,21 @@
+{
+  "question_id": "1328",
+  "internal_id": "1252",
+  "slug": "break-a-palindrome",
+  "source_url": "https://leetcode.cn/problems/break-a-palindrome/",
+  "language": "python3",
+  "source_sha256": "2f6fb92194d88ddacd6582852fdd19390368ea04fd7b741d9c769bd618707bed",
+  "snapshot_sha256": "01e09aa07851c6af4a8eb85a764aa46b523b9bc7ef69eb54189a9b865c8ad7e6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "00d18d4f3a6debf647f0957639100f72a8e64a60a4e820582e2dd7eeb97d94c6"
+  }
+}

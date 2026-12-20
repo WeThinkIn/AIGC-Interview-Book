@@ -1,0 +1,11 @@
+{
+  "number": 126,
+  "title": "单词接龙 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "66f1145633483a664c28b28b4224b2473766db61390f6ce13c7001783100c8d3",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

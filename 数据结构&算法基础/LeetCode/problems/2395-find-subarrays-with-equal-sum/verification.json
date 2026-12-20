@@ -1,0 +1,21 @@
+{
+  "question_id": "2395",
+  "internal_id": "2480",
+  "slug": "find-subarrays-with-equal-sum",
+  "source_url": "https://leetcode.cn/problems/find-subarrays-with-equal-sum/",
+  "language": "python3",
+  "source_sha256": "c617cbc8ffddb4f205bd52acc6cac1a4ebd4b70a6fc53e440c32f354f006a9df",
+  "snapshot_sha256": "f3937704280cda0e2a2d856c9ade699635d3406da83d4aa6e6a24009561da54c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7595f1a8c930522dc8e5238ac15192390c4b3b57399049a0f7a9530f0ab47e00"
+  }
+}

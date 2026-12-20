@@ -1,0 +1,50 @@
+{
+  "question_id": "485",
+  "internal_id": "485",
+  "slug": "max-consecutive-ones",
+  "source_url": "https://leetcode.cn/problems/max-consecutive-ones/",
+  "language": "python3",
+  "source_sha256": "386b9bba1e5a58685d4d7a51d1564e6fbf05e6205d1120fcd7d675184854acd8",
+  "snapshot_sha256": "6e0a7f2e7920cf94b4d747d37758ee39b4a32a7ec19976d835da8cbbbbe150d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051944,
+  "runtimePercentile": 87.2251,
+  "memoryPercentile": 58.41560000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:02:28.820925+00:00",
+  "submission_url": "https://leetcode.cn/problems/max-consecutive-ones/submissions/764051944/",
+  "runtimeDisplay": "11 ms",
+  "memoryDisplay": "21.5 MB",
+  "passedTestCaseCnt": 45,
+  "totalTestCaseCnt": 45,
+  "timestamp": 1797411747,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "d627829782a2ac5b5f7576da75dd7080c2c73d54765acc68b5001d9e46d58390"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "386b9bba1e5a58685d4d7a51d1564e6fbf05e6205d1120fcd7d675184854acd8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051944"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/max-consecutive-ones/submissions/764051944/",
+    "testCases": 45,
+    "runtime": 87.2251,
+    "memory": 58.41560000000004,
+    "runtimeDisplay": "11 ms",
+    "memoryDisplay": "21.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:02:28.820925+00:00"
+  }
+}

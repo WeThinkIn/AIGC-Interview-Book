@@ -1,0 +1,62 @@
+{
+  "number": 510,
+  "title": "二叉搜索树中的中序后继 II",
+  "slug": "inorder-successor-in-bst-ii",
+  "url": "https://leetcode.cn/problems/inorder-successor-in-bst-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "510",
+      "internal_id": "509",
+      "slug": "inorder-successor-in-bst-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/inorder-successor-in-bst-ii/",
+      "file": "solution.py",
+      "source_sha256": "49631cbc5faff350c3c06e720f3ed68b75a7573e64224a8696c727fb54c00056",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 630,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "510",
+      "internal_id": "509",
+      "slug": "inorder-successor-in-bst-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/inorder-successor-in-bst-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "82e0fe97d0e8b919787f0219bf2c01b5f51bd1a6f2caa93c8d3a11d74ed3802e",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "a32d278fbc67402ceba093feddaf2f3b4b338f4cd5b0db6982b6383f4fd1a1c9"
+    },
+    {
+      "question_id": "510",
+      "internal_id": "509",
+      "slug": "inorder-successor-in-bst-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/inorder-successor-in-bst-ii/",
+      "file": "Solution.java",
+      "source_sha256": "a3fe94d5c61bdbbaf6310c6e82444776e14e40c8a35fe68ca94bea655a6a5f90",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "a32d278fbc67402ceba093feddaf2f3b4b338f4cd5b0db6982b6383f4fd1a1c9"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0510.Inorder%20Successor%20in%20BST%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

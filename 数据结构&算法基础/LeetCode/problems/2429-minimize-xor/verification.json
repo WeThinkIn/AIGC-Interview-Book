@@ -1,0 +1,21 @@
+{
+  "question_id": "2429",
+  "internal_id": "2509",
+  "slug": "minimize-xor",
+  "source_url": "https://leetcode.cn/problems/minimize-xor/",
+  "language": "python3",
+  "source_sha256": "916f989827a1f8ca9cf97b61d7dfcb6320706da4cdd97aad5482592c8fe87555",
+  "snapshot_sha256": "2589fce1f12216083102e6496d1d123ad703ec0de80f00ccf106b0179fd1f7c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e36adee518fd8c618b9db79bfc3f8fe0e92774e31334e0c8cea65aa942fc094d"
+  }
+}

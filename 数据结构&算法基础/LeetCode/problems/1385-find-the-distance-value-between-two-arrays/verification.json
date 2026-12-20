@@ -1,0 +1,21 @@
+{
+  "question_id": "1385",
+  "internal_id": "1486",
+  "slug": "find-the-distance-value-between-two-arrays",
+  "source_url": "https://leetcode.cn/problems/find-the-distance-value-between-two-arrays/",
+  "language": "python3",
+  "source_sha256": "ef8e844138a49f60af371ad5c7bd867c08cf684030acfd8a829b0bb61af8ff33",
+  "snapshot_sha256": "50714d871283f50d662883abb2bb0f3c10b8c88a64c24d8e459e5472e4cf4395",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "d145177eeb906f6d525c563b6c1ab3700679d1e32b0e87463cec504baa831b59"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "864",
+  "internal_id": "895",
+  "slug": "shortest-path-to-get-all-keys",
+  "source_url": "https://leetcode.cn/problems/shortest-path-to-get-all-keys/",
+  "language": "python3",
+  "source_sha256": "55c1ada8c69d4326c57ff43ae3e60d6679c7524b011c533fd6a23593828c0961",
+  "snapshot_sha256": "1361fe51acf2f7f24701858f48b211ac85237b5b7b855ab0cb8cc136a971322d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1fd90e75122a726e3a9c82cc3a58d619cbec06303960d50cded965bbafb44570"
+  }
+}

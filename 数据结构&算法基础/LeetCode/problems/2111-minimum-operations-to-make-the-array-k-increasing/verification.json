@@ -1,0 +1,21 @@
+{
+  "question_id": "2111",
+  "internal_id": "2234",
+  "slug": "minimum-operations-to-make-the-array-k-increasing",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-the-array-k-increasing/",
+  "language": "python3",
+  "source_sha256": "ba91a269fa9266a4e552ecac498718d07441e80303ef6631a9517268307ca439",
+  "snapshot_sha256": "1e617b63a41d05d8d51c0b569a6e0219c2bf3063318a5129d19eb0089445b6a0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "04e4e68f48f39d6ad4bc25e331d9375c1ccc1801f06f462cc654242be9b2de81"
+  }
+}

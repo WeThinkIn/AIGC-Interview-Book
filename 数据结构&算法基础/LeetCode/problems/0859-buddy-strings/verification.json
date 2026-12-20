@@ -1,0 +1,21 @@
+{
+  "question_id": "859",
+  "internal_id": "889",
+  "slug": "buddy-strings",
+  "source_url": "https://leetcode.cn/problems/buddy-strings/",
+  "language": "python3",
+  "source_sha256": "e96fcc1fbb784fadde6bc5395d4a68e998ee36a2d40a5f6b2f6b9629d261defd",
+  "snapshot_sha256": "f1ee5698b260b704cfb7b0ecaf77a8c08927fbea3e414e7a80e71200600e972d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a2d3387febfc4049661436129c8f6f18aed5928d2b1d9f015ac93a7800857b11"
+  }
+}

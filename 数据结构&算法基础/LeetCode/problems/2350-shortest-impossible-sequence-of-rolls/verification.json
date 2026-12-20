@@ -1,0 +1,21 @@
+{
+  "question_id": "2350",
+  "internal_id": "2435",
+  "slug": "shortest-impossible-sequence-of-rolls",
+  "source_url": "https://leetcode.cn/problems/shortest-impossible-sequence-of-rolls/",
+  "language": "python3",
+  "source_sha256": "f5225da69efc50bcbd1a3d2f99ff6aba033bbaacfc6c6f288bf6065eb37a2d29",
+  "snapshot_sha256": "14128b51ca8f70ac800997805c932121915dc9f3bb7865bd88847f26a7a806c3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a0bc155cba1ad3e068ad057735b6deb09752d80077e1619b5a42a6dbc952787b"
+  }
+}

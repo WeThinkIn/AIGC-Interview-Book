@@ -1,0 +1,50 @@
+{
+  "question_id": "343",
+  "internal_id": "343",
+  "slug": "integer-break",
+  "source_url": "https://leetcode.cn/problems/integer-break/",
+  "language": "python3",
+  "source_sha256": "82235506e91d29fdc17ecac3cad69ae314e6b6363788d20a5c6bf378dd21710d",
+  "snapshot_sha256": "5f30b5a47a01213524c166eba0a3f701bb0a0cdced03adaf38251a737138eba9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045335,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 41.81309999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:24:21.931573+00:00",
+  "submission_url": "https://leetcode.cn/problems/integer-break/submissions/764045335/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 50,
+  "totalTestCaseCnt": 50,
+  "timestamp": 1797409462,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "c4959bb70cd1a9a8b1fac24389ba54f35c71699973944378f50aeea4235ce4fc"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "82235506e91d29fdc17ecac3cad69ae314e6b6363788d20a5c6bf378dd21710d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045335"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/integer-break/submissions/764045335/",
+    "testCases": 50,
+    "runtime": 100.0,
+    "memory": 41.81309999999996,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:24:21.931573+00:00"
+  }
+}

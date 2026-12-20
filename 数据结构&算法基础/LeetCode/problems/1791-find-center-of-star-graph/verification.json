@@ -1,0 +1,21 @@
+{
+  "question_id": "1791",
+  "internal_id": "1916",
+  "slug": "find-center-of-star-graph",
+  "source_url": "https://leetcode.cn/problems/find-center-of-star-graph/",
+  "language": "python3",
+  "source_sha256": "3a6c47df3d78faeeb9de8193c7a366f9c16d5072a15f9a0c9d069237e7da3e59",
+  "snapshot_sha256": "2571c2c4ddbc522b5da92d3a96a802e8e906000dad826e72762c7ba88b1f41dd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "36c74ae131c5c430c99953ccf14b5993bceff41ac145e3df288b831ad2a44472"
+  }
+}

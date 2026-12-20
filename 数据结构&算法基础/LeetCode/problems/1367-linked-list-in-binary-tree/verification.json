@@ -1,0 +1,21 @@
+{
+  "question_id": "1367",
+  "internal_id": "1484",
+  "slug": "linked-list-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/linked-list-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "370e8c1af16cacf9852540afc80a24d26247761d0b77757deb520e39cfd83273",
+  "snapshot_sha256": "6a0969ed1d3849adf59f4e4bd0825d50a9419834f6c7cd0bca4e8e55c7adae5f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "2effc7f47c67ce7787d92b38dfb8e65c056af5546c0089e3030e1ffd2814f6e8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1307",
+  "internal_id": "1429",
+  "slug": "verbal-arithmetic-puzzle",
+  "source_url": "https://leetcode.cn/problems/verbal-arithmetic-puzzle/",
+  "language": "python3",
+  "source_sha256": "37b41957ffdeee64aa663ab0ce3feb5dab3f2d3ed58c7ed42571d65f94b80c21",
+  "snapshot_sha256": "876d980316486136b95ada85afa29e6890dbef7185bea5cbb0d069d067daf1ba",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "bc066d9e367cbff15f71b1d26db00d9aa98a7ab728f243d2efad47d95e068660"
+  }
+}

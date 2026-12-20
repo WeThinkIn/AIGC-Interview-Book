@@ -1,0 +1,21 @@
+{
+  "question_id": "852",
+  "internal_id": "882",
+  "slug": "peak-index-in-a-mountain-array",
+  "source_url": "https://leetcode.cn/problems/peak-index-in-a-mountain-array/",
+  "language": "python3",
+  "source_sha256": "f971920f7cf7e48bf444907d7d15bfa14fb4a324030c7ce0d45fe1dfa41c0a12",
+  "snapshot_sha256": "c8456dcbfe69fb3c2ca37d9acc277f0ab626c4a67b673f53049df44e39b7abef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "02010f30c0e58b5711a55cfad8d5363034336594ab30886f11f18b751f779407"
+  }
+}

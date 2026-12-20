@@ -1,0 +1,49 @@
+{
+  "question_id": "4",
+  "internal_id": "4",
+  "slug": "median-of-two-sorted-arrays",
+  "source_url": "https://leetcode.cn/problems/median-of-two-sorted-arrays/",
+  "language": "python3",
+  "source_sha256": "1db3a954e4b61f24aab85ca58e19869c1fcffbc377f0a0f90b78dd40d7a135df",
+  "snapshot_sha256": "64a5694584021b13b3f90974e2af3ae08459159e22718cd71b0856a83d9f8028",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029823,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 27.36630000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:49:41.104969+00:00",
+  "submission_url": "https://leetcode.cn/problems/median-of-two-sorted-arrays/submissions/764029823/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 2099,
+  "totalTestCaseCnt": 2099,
+  "timestamp": 1797403779,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1db3a954e4b61f24aab85ca58e19869c1fcffbc377f0a0f90b78dd40d7a135df",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029823"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/median-of-two-sorted-arrays/submissions/764029823/",
+    "testCases": 2099,
+    "runtime": 100.0,
+    "memory": 27.36630000000005,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:49:41.104969+00:00"
+  }
+}

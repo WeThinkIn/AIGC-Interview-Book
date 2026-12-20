@@ -1,0 +1,21 @@
+{
+  "question_id": "2550",
+  "internal_id": "2680",
+  "slug": "count-collisions-of-monkeys-on-a-polygon",
+  "source_url": "https://leetcode.cn/problems/count-collisions-of-monkeys-on-a-polygon/",
+  "language": "python3",
+  "source_sha256": "15d3b74c1973c78e65fcf8cba4171292fc692fc46d83ed7a6736bf5e54e6e3b2",
+  "snapshot_sha256": "86f8c53854a210c42e028d99bd3eedadcafedfcfaba1d23aabca31e7b3013967",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e5cc3bcb898daf1a5da479236a753096b44a5a4f8f0bcbfd2af7ea751c0c8637"
+  }
+}

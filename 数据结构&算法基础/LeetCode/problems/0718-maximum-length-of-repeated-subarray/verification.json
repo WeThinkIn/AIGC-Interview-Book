@@ -1,0 +1,50 @@
+{
+  "question_id": "718",
+  "internal_id": "718",
+  "slug": "maximum-length-of-repeated-subarray",
+  "source_url": "https://leetcode.cn/problems/maximum-length-of-repeated-subarray/",
+  "language": "python3",
+  "source_sha256": "9fee1d6f93fcc366236320f6b7105117af8d991339b69408a7507f3a2c4601d9",
+  "snapshot_sha256": "01f775ec98ce9ad670b8b13790545d3bf3b4e5445c88187f9679d0be829470a2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154899,
+  "runtimePercentile": 99.9321,
+  "memoryPercentile": 87.91410000000015,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:06:50.099150+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-length-of-repeated-subarray/submissions/764154899/",
+  "runtimeDisplay": "13 ms",
+  "memoryDisplay": "19.7 MB",
+  "passedTestCaseCnt": 55,
+  "totalTestCaseCnt": 55,
+  "timestamp": 1797494806,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "1f2cfe8a65463b8116416289f9727a84d0a065dda23340b3b6028fcce520de56"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9fee1d6f93fcc366236320f6b7105117af8d991339b69408a7507f3a2c4601d9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154899"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-length-of-repeated-subarray/submissions/764154899/",
+    "testCases": 55,
+    "runtime": 99.9321,
+    "memory": 87.91410000000015,
+    "runtimeDisplay": "13 ms",
+    "memoryDisplay": "19.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:06:50.099150+00:00"
+  }
+}

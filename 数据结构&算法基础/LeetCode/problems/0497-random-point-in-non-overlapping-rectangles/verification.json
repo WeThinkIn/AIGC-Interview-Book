@@ -1,0 +1,50 @@
+{
+  "question_id": "497",
+  "internal_id": "914",
+  "slug": "random-point-in-non-overlapping-rectangles",
+  "source_url": "https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/",
+  "language": "python3",
+  "source_sha256": "8b93fa9a1bacb36b8a5bfdbbd3e547d0dd5acf5a4ab246c46ee9c3fb723d9c36",
+  "snapshot_sha256": "fd241f1b7ee9f5293481c3d67e2c7ead182a535edb169121c63bde0bece016e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052453,
+  "runtimePercentile": 89.09089999999999,
+  "memoryPercentile": 81.81799999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:05:35.786587+00:00",
+  "submission_url": "https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/submissions/764052453/",
+  "runtimeDisplay": "20 ms",
+  "memoryDisplay": "22.5 MB",
+  "passedTestCaseCnt": 35,
+  "totalTestCaseCnt": 35,
+  "timestamp": 1797411933,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 46,
+    "examples_sha256": "74d067efb42976ad2e7a0a2ccb1b397805112a1d1cf0608d2f0056d17a1c63fe"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8b93fa9a1bacb36b8a5bfdbbd3e547d0dd5acf5a4ab246c46ee9c3fb723d9c36",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052453"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/submissions/764052453/",
+    "testCases": 35,
+    "runtime": 89.09089999999999,
+    "memory": 81.81799999999996,
+    "runtimeDisplay": "20 ms",
+    "memoryDisplay": "22.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:05:35.786587+00:00"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "number": 480,
+  "title": "滑动窗口中位数",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "bb13dcd1bf7221f72b5f6084055abdadbcff585a5fe54e129b697388e6762fa9",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 648,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1920",
+  "internal_id": "2048",
+  "slug": "build-array-from-permutation",
+  "source_url": "https://leetcode.cn/problems/build-array-from-permutation/",
+  "language": "python3",
+  "source_sha256": "94d5b7fe3b37844f33d3f5af1ce02457fd422e384ea42f110b160c890e568743",
+  "snapshot_sha256": "b2562340df0df154f95b34bcc0d67b69592129077c16741374c9011ffeeb8f08",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8bdd569a4a6fd3fb5f3478585155989b90cf864639c3bd7ef5bbeef7396a6786"
+  }
+}

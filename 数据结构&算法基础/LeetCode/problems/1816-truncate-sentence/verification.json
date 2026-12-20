@@ -1,0 +1,21 @@
+{
+  "question_id": "1816",
+  "internal_id": "1944",
+  "slug": "truncate-sentence",
+  "source_url": "https://leetcode.cn/problems/truncate-sentence/",
+  "language": "python3",
+  "source_sha256": "d2eb361f158f20127bea083c265cbb779bde5ba936799a2b84bba7dafde3e292",
+  "snapshot_sha256": "be1502964caa8ed03ead882746edbfcfcd4ca54f87b4cac578f2b05cbff6431d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5fc93266fd6e0ff0f53dcc365ed8c0e38cd4f97d3b5839fd007d0ce1c39950cb"
+  }
+}

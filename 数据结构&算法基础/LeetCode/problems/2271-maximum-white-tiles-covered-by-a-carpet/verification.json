@@ -1,0 +1,21 @@
+{
+  "question_id": "2271",
+  "internal_id": "2359",
+  "slug": "maximum-white-tiles-covered-by-a-carpet",
+  "source_url": "https://leetcode.cn/problems/maximum-white-tiles-covered-by-a-carpet/",
+  "language": "python3",
+  "source_sha256": "2b14c56617b0b19767761e47d8e6a44ba66252ec1993eea9037754c89b7613d1",
+  "snapshot_sha256": "6d3aaecd8094c4f918abc6b55e58eb12c05eee353bb7a109ddbf5f15f938813e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "db512f40655a99ae9c861f889cb6ea7d310ebdebb0377448b07097720f970632"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 155",
+  "internal_id": "100305",
+  "slug": "er-cha-sou-suo-shu-yu-shuang-xiang-lian-biao-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-sou-suo-shu-yu-shuang-xiang-lian-biao-lcof/",
+  "language": "python3",
+  "source_sha256": "349b27eb3ef0a7b999d25a96f0b719e5d423e5856c066ba9929de3afe2e41ad3",
+  "snapshot_sha256": "83c8fbddcb10762906c5f50564a86738f27064f167352c37eb4605e26cb48917",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 70,
+    "examples_sha256": "65c57a2d812bbc759634cffbfda71ac1c0e4ce0cde989a12a9a5002987b3bb4d"
+  }
+}

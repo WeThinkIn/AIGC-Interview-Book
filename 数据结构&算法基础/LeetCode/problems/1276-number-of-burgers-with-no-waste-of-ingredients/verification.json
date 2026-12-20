@@ -1,0 +1,21 @@
+{
+  "question_id": "1276",
+  "internal_id": "1401",
+  "slug": "number-of-burgers-with-no-waste-of-ingredients",
+  "source_url": "https://leetcode.cn/problems/number-of-burgers-with-no-waste-of-ingredients/",
+  "language": "python3",
+  "source_sha256": "2570c1b3a8521f4d97fbcc812565fd8371d1a8e659512eacec1cd236e55316b9",
+  "snapshot_sha256": "7f66801e0071c7f3133c7e46f0790e9228781a15e491fe9646032d37465cc3be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "ed6abf0083b75e172042f60e0314f8b962daf4c2dbbdf61def3e6b1ae003c09b"
+  }
+}

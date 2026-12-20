@@ -1,0 +1,21 @@
+{
+  "question_id": "949",
+  "internal_id": "986",
+  "slug": "largest-time-for-given-digits",
+  "source_url": "https://leetcode.cn/problems/largest-time-for-given-digits/",
+  "language": "python3",
+  "source_sha256": "e6966b31bd4f622f8f70dda4a15159c8328bc1df0668db95276421a9dc42e145",
+  "snapshot_sha256": "a94817fb09ff0e610f6530fbd136db5377c4550b3f20a761125dbd6c43f01cde",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "e702a312479afc24f119caf716456035fe8152acef385e832865cfdd4357b4dd"
+  }
+}

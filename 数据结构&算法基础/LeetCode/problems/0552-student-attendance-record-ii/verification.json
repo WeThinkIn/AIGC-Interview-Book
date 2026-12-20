@@ -1,0 +1,50 @@
+{
+  "question_id": "552",
+  "internal_id": "552",
+  "slug": "student-attendance-record-ii",
+  "source_url": "https://leetcode.cn/problems/student-attendance-record-ii/",
+  "language": "python3",
+  "source_sha256": "d701d4c2401c5f0d3d87fb53c99a16f73bfcc2bcb8e8d3c741c3285716519c6f",
+  "snapshot_sha256": "9d1a97b067c7d44dea75cd19a59452cbf5e84f1e9e4246e34db6eb0f4068e37c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764054638,
+  "runtimePercentile": 95.6522,
+  "memoryPercentile": 82.60879999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:19:10.822934+00:00",
+  "submission_url": "https://leetcode.cn/problems/student-attendance-record-ii/submissions/764054638/",
+  "runtimeDisplay": "15 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797412749,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 13,
+    "examples_sha256": "81c95a2744fdb03838ae1706f44beb362af41bb2a06aac55584a775cb957a79e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d701d4c2401c5f0d3d87fb53c99a16f73bfcc2bcb8e8d3c741c3285716519c6f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764054638"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/student-attendance-record-ii/submissions/764054638/",
+    "testCases": 59,
+    "runtime": 95.6522,
+    "memory": 82.60879999999997,
+    "runtimeDisplay": "15 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:19:10.822934+00:00"
+  }
+}

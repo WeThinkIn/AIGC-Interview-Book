@@ -1,0 +1,21 @@
+{
+  "question_id": "1856",
+  "internal_id": "1985",
+  "slug": "maximum-subarray-min-product",
+  "source_url": "https://leetcode.cn/problems/maximum-subarray-min-product/",
+  "language": "python3",
+  "source_sha256": "0e791d2a5c0ab9acdb9a92c35650d7e7cd20e6957b06e9f63e82c60be03d8047",
+  "snapshot_sha256": "b7b4490600128332931177dca057e69d8536c1875ce6851604c9da7f9fdc4d42",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ab583b891fb3ceb4ceddf30ae981e99911718916ae30f06f5a62739f894f4746"
+  }
+}

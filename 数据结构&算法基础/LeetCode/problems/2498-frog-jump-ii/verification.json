@@ -1,0 +1,21 @@
+{
+  "question_id": "2498",
+  "internal_id": "2591",
+  "slug": "frog-jump-ii",
+  "source_url": "https://leetcode.cn/problems/frog-jump-ii/",
+  "language": "python3",
+  "source_sha256": "f01f9eb0baad6b4b0a2848ee0df195655b7858311662f5785f624bc87123df25",
+  "snapshot_sha256": "569f9f0b005e6e1a77e8d877ba21e8d48ba4c0692de5ec7d120ae4663a87819d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f2aafbb0e70c3eac489b01e48f57251946707ac0c2a1019f410a7a0db5276673"
+  }
+}

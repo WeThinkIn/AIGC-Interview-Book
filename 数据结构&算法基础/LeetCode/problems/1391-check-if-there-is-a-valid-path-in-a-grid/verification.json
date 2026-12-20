@@ -1,0 +1,21 @@
+{
+  "question_id": "1391",
+  "internal_id": "1507",
+  "slug": "check-if-there-is-a-valid-path-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/check-if-there-is-a-valid-path-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "50c4418db0eb4e81e99fe7f0a70d3ecf3d9eb480c3e135768943087be7e52b60",
+  "snapshot_sha256": "8ccd9bf1fabbc76d604c77d48faf885a401c306c26da0d385573e0544f1862bf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "a9660d1f76edef965ed6a1de412b5330b4ad1c6d574c6323a2b89e55ad91b7d8"
+  }
+}

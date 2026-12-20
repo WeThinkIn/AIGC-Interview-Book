@@ -1,0 +1,62 @@
+{
+  "number": 431,
+  "title": "将 N 叉树编码为二叉树",
+  "slug": "encode-n-ary-tree-to-binary-tree",
+  "url": "https://leetcode.cn/problems/encode-n-ary-tree-to-binary-tree/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "431",
+      "internal_id": "771",
+      "slug": "encode-n-ary-tree-to-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-n-ary-tree-to-binary-tree/",
+      "file": "solution.py",
+      "source_sha256": "da8cc5f75f1bcf5c5fae8fe8b0c8d4610838319b2f39cde2b5134289338c4bd2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "431",
+      "internal_id": "771",
+      "slug": "encode-n-ary-tree-to-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-n-ary-tree-to-binary-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "98cf6ea470d37dd26bdccb5a08bde414cd7dac010297664f3efc248e43fa0953",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "0bfc2fb74bc5474e31a501169e67d8cd279953f307796751b0d30c10a0440f0d"
+    },
+    {
+      "question_id": "431",
+      "internal_id": "771",
+      "slug": "encode-n-ary-tree-to-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-n-ary-tree-to-binary-tree/",
+      "file": "Solution.java",
+      "source_sha256": "3c7f699adc7c250ab1bd4ef05e9e0ffa6338175da86c6580d802f28ee82c9d23",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "0bfc2fb74bc5474e31a501169e67d8cd279953f307796751b0d30c10a0440f0d"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0431.Encode%20N-ary%20Tree%20to%20Binary%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

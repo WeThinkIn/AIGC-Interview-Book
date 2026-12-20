@@ -1,0 +1,21 @@
+{
+  "question_id": "2405",
+  "internal_id": "2487",
+  "slug": "optimal-partition-of-string",
+  "source_url": "https://leetcode.cn/problems/optimal-partition-of-string/",
+  "language": "python3",
+  "source_sha256": "e128d4a7f84ffe40cac1ca4056c68614c755d9bf25990af5c71fff7367e20126",
+  "snapshot_sha256": "4ad0dd1327f27eb12257f0a0ca3be4d38ffd2bea97068ad05b6376fbf5138a63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "85adf57fe227d0e5227dc9aa59c305a683bc829207b9a6c9fcc1b05431059b49"
+  }
+}

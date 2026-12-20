@@ -1,0 +1,21 @@
+{
+  "question_id": "1210",
+  "internal_id": "1322",
+  "slug": "minimum-moves-to-reach-target-with-rotations",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-reach-target-with-rotations/",
+  "language": "python3",
+  "source_sha256": "6713ab3d8799e4d0a74c34fc570699ff225e56385638f2cbe230f054bf1bb7a2",
+  "snapshot_sha256": "bb32f8ec676b8f41f45867f0a9ceae486e9d1aac819c1996f08a234ed98e1f6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "e5ee56754541919b4462b5cae167c5897f7728e0d017feb26ef36f8a2df94dd5"
+  }
+}

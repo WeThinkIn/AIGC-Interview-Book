@@ -1,0 +1,21 @@
+{
+  "question_id": "2578",
+  "internal_id": "2650",
+  "slug": "split-with-minimum-sum",
+  "source_url": "https://leetcode.cn/problems/split-with-minimum-sum/",
+  "language": "python3",
+  "source_sha256": "2b869ef3a0bfb176f416685402e851c1094e05d7dfe9155a3570969c9cd99c7d",
+  "snapshot_sha256": "8db4578d18621e1ad630900abbf7f7589a1978870f3c463a1ec39bfecbcf06df",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a5017dab892b3edcdada25698619ad444de4e13e9349bbc23b5f7204d25f097a"
+  }
+}

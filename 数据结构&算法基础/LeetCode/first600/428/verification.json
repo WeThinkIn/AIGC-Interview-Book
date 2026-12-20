@@ -1,0 +1,62 @@
+{
+  "number": 428,
+  "title": "序列化和反序列化 N 叉树",
+  "slug": "serialize-and-deserialize-n-ary-tree",
+  "url": "https://leetcode.cn/problems/serialize-and-deserialize-n-ary-tree/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "428",
+      "internal_id": "765",
+      "slug": "serialize-and-deserialize-n-ary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/serialize-and-deserialize-n-ary-tree/",
+      "file": "solution.py",
+      "source_sha256": "7f907ce4a54475743311c4944ddf8829f4f063529d6a22d4df6797e6fff60de3",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "428",
+      "internal_id": "765",
+      "slug": "serialize-and-deserialize-n-ary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/serialize-and-deserialize-n-ary-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "b83d7cca0623a8658b3ab73a13cb1e7ae6fa7edc0598f4904772e1a71eb8867d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c936a8dbe50b4c64cc37d37f2f1fa93ed390e76ed6a61e70cd13db9cbbac6697"
+    },
+    {
+      "question_id": "428",
+      "internal_id": "765",
+      "slug": "serialize-and-deserialize-n-ary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/serialize-and-deserialize-n-ary-tree/",
+      "file": "Solution.java",
+      "source_sha256": "f66b7eb98d8608d952c3378a5edebff0b3b8d752c1765a9df7132878c6050dea",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c936a8dbe50b4c64cc37d37f2f1fa93ed390e76ed6a61e70cd13db9cbbac6697"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0428.Serialize%20and%20Deserialize%20N-ary%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

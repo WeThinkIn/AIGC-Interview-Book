@@ -1,0 +1,21 @@
+{
+  "question_id": "1604",
+  "internal_id": "1709",
+  "slug": "alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
+  "source_url": "https://leetcode.cn/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period/",
+  "language": "python3",
+  "source_sha256": "f86581779cfe1b94547237c6277f5028226dc032bc64590470492f18b72ae952",
+  "snapshot_sha256": "5497b6f974752716cf0e148165a24a0b20bcec32418bdacf88cff748ced5d34b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "63ac606aca8ebef3c5b9b799a5b65d62c59623c265ffaaa82b0b442586a4695f"
+  }
+}

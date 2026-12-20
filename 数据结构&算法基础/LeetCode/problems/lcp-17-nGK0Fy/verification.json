@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 17",
+  "internal_id": "1000139",
+  "slug": "nGK0Fy",
+  "source_url": "https://leetcode.cn/problems/nGK0Fy/",
+  "language": "python3",
+  "source_sha256": "5ffda57e2081deb532fd3968bec7ff8d9b44dd7748f2da72a6339eb37819d21f",
+  "snapshot_sha256": "075d93345ecb7c22f76f61f4420c9dc3e73dbde8ff1a3ca7b2989b3bb566ea0f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "d6b0413785b45b2e738c4969610c355f4115334831008697f21667f14a873ff6"
+  }
+}

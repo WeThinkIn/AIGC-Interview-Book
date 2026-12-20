@@ -1,0 +1,21 @@
+{
+  "question_id": "1752",
+  "internal_id": "1878",
+  "slug": "check-if-array-is-sorted-and-rotated",
+  "source_url": "https://leetcode.cn/problems/check-if-array-is-sorted-and-rotated/",
+  "language": "python3",
+  "source_sha256": "d97b56f20674d98583bded0305bd2a5d85e719fb3500c267d305f1b488cc2932",
+  "snapshot_sha256": "9601062a04e041067ecbabb0c183605a4746c40492d279378a6fc388e03632e7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "76edecefc62dfa4dd2744a4fcd9cebef7065b1ea3a8c3fbd244c540e83add06d"
+  }
+}

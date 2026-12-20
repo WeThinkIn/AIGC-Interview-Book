@@ -1,0 +1,21 @@
+{
+  "question_id": "1444",
+  "internal_id": "1555",
+  "slug": "number-of-ways-of-cutting-a-pizza",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/",
+  "language": "python3",
+  "source_sha256": "e2046b4199180b27fe5a73ef0c4b1d39367c4816884f63924828d8d86e102dc7",
+  "snapshot_sha256": "43a9d1da9cb61a5187e95da7a80bb0cf87f128f216c1b28a5326bd7ba73b622f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "0e60bcf7635d3e6ae9808cb9f46078aaa7727d8799595280c0f51a6b41f95a36"
+  }
+}

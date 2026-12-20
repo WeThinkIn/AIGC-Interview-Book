@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 131",
+  "internal_id": "100284",
+  "slug": "jian-sheng-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/jian-sheng-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "9776076f3473fdc330b4d12a710c6dec11ce9ff370dffaef3d792fed01537ff7",
+  "snapshot_sha256": "85483837f4b8f20795c3626def20923155ef0f2f724567c8856c3dd3c532d7e7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "da8ed8d9f258d80b47f83d6ae1d537f98016d25a7dd097434fa2041acd27cb3b"
+  }
+}

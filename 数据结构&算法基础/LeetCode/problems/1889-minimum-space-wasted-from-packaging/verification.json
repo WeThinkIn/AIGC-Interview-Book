@@ -1,0 +1,21 @@
+{
+  "question_id": "1889",
+  "internal_id": "2018",
+  "slug": "minimum-space-wasted-from-packaging",
+  "source_url": "https://leetcode.cn/problems/minimum-space-wasted-from-packaging/",
+  "language": "python3",
+  "source_sha256": "54c61bee86b8a671dab046ca7786227f5e8adeb8fe6256257d68c41ae12263fc",
+  "snapshot_sha256": "2f9a07f1536189a7057e683fdda30876f338fbb36172810df539aa8bdc1fb7a6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "172d496fa953883cc89b18c9a7aa82786206be53c39407862151ae84345e7ae5"
+  }
+}

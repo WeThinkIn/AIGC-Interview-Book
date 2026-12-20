@@ -1,0 +1,21 @@
+{
+  "question_id": "1768",
+  "internal_id": "1894",
+  "slug": "merge-strings-alternately",
+  "source_url": "https://leetcode.cn/problems/merge-strings-alternately/",
+  "language": "python3",
+  "source_sha256": "b2adec1105b15a2b2d12e216f5dad904df0e98324093c172caf3eca1f8f9d584",
+  "snapshot_sha256": "a89659b339e81c368d997d200d4bf30e4059d182cb9dec46e342f05ac5a83e80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4c5d3f04ba7cdb0cef412992afeaca248e7f02f3a80a2e0530a15672ebcd869e"
+  }
+}

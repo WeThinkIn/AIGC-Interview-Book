@@ -1,0 +1,21 @@
+{
+  "question_id": "1373",
+  "internal_id": "1475",
+  "slug": "maximum-sum-bst-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-bst-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "96cff73bb97a6deda67cf369bb5c292a3fb3083bd6e2792eb18ad6decfe7cf3f",
+  "snapshot_sha256": "2f166b4c4550fcb2f54e8b4bd6c15a4f7df2b64bdd9f70cf2af3f8363097f4a0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "29c1d6cfd2cb62b2465cbbeb2983773383a141bbbb02d678ec3c9884a9b3dbd7"
+  }
+}

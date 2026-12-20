@@ -1,0 +1,21 @@
+{
+  "question_id": "1275",
+  "internal_id": "1400",
+  "slug": "find-winner-on-a-tic-tac-toe-game",
+  "source_url": "https://leetcode.cn/problems/find-winner-on-a-tic-tac-toe-game/",
+  "language": "python3",
+  "source_sha256": "2fce785827dd0c6f7364eb52759e3e80fbf52dfaac35995c4ec94b230e475354",
+  "snapshot_sha256": "e69237fc0a77410594ffdcc2ae7be06dc77a3507ca01ee239f68c16d89139e6f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "377f5aaad66ac30795d23d1aa878a8db0df9f7a2537054a0605f04aa2b1d0263"
+  }
+}

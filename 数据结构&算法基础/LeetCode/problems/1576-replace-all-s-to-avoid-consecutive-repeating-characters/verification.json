@@ -1,0 +1,21 @@
+{
+  "question_id": "1576",
+  "internal_id": "1698",
+  "slug": "replace-all-s-to-avoid-consecutive-repeating-characters",
+  "source_url": "https://leetcode.cn/problems/replace-all-s-to-avoid-consecutive-repeating-characters/",
+  "language": "python3",
+  "source_sha256": "544ceb98327f67e1ebb2cfe9d06357feaa5c1d5918bdc20c2c90ebfe1a45b034",
+  "snapshot_sha256": "a014e1d77baa29c1ad5effc5bc21c3d410c8cc6a21163040b311825e3b1c5ecf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9d67569efd705a24351231ffba80efc1c4002cf07372dde1a2bb3a22846692b1"
+  }
+}

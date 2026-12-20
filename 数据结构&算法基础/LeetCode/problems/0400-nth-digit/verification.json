@@ -1,0 +1,50 @@
+{
+  "question_id": "400",
+  "internal_id": "400",
+  "slug": "nth-digit",
+  "source_url": "https://leetcode.cn/problems/nth-digit/",
+  "language": "python3",
+  "source_sha256": "f2ad5285aa13707f24be1d4b591ec7d73a0520c6cacaa89dcaeaf73e431b2fb6",
+  "snapshot_sha256": "850de24b0064d61e5f3430e5825ba06aed06d3462ec721571ab21086cec11c99",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047745,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 40.91010000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:38:25.838990+00:00",
+  "submission_url": "https://leetcode.cn/problems/nth-digit/submissions/764047745/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 72,
+  "totalTestCaseCnt": 72,
+  "timestamp": 1797410304,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 81,
+    "examples_sha256": "ea5880fac30d7ce2e930570dc87000acc4e6a6f622f8f07f0f7960993b99c863"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f2ad5285aa13707f24be1d4b591ec7d73a0520c6cacaa89dcaeaf73e431b2fb6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047745"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/nth-digit/submissions/764047745/",
+    "testCases": 72,
+    "runtime": 100.0,
+    "memory": 40.91010000000006,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:38:25.838990+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2461",
+  "internal_id": "2552",
+  "slug": "maximum-sum-of-distinct-subarrays-with-length-k",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
+  "language": "python3",
+  "source_sha256": "2e8cb0652b175a1f68db46d861acccda1c8478fd10647d48c9982a49b86dc4cc",
+  "snapshot_sha256": "a987dbf7d2c646aaa0cdd179beaf1b01a6f80159c1bb259430a595b469ef0aed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a0409ccf5aa11c7bd0c6eec91e4d544e6f2a7b300eba3221e572936269ef5f99"
+  }
+}

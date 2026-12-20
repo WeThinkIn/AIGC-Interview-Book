@@ -1,0 +1,21 @@
+{
+  "question_id": "1220",
+  "internal_id": "1332",
+  "slug": "count-vowels-permutation",
+  "source_url": "https://leetcode.cn/problems/count-vowels-permutation/",
+  "language": "python3",
+  "source_sha256": "15a2d5ca9b5b3ddeadbceb05e0d2620ae446503d7f4b9c3ddaef6d11d714805e",
+  "snapshot_sha256": "7edf5f6fc774cb31d901632a949e8f31d1aed6ac6cd65f8b305ab7a703195059",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "f87221c63f089271057517cc8d63a6c076c2c5888d4551ce2e28ca7b134d3903"
+  }
+}

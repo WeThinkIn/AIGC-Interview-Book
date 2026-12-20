@@ -1,0 +1,172 @@
+{
+  "LCR 107": {
+    "directory": "lcr-107-2bCMpM",
+    "sha256": "f54b530a9f544ef37edd5ae7811a8e3e12d633d815b2435db9402af85616250f",
+    "snapshot_sha256": "2e06c8bb6481781d932e510732e14f41df484741c98d4df9facc3c0dc6b42ee4",
+    "method": "updateMatrix",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 56": {
+    "directory": "lcp-56-6UEx57",
+    "sha256": "a928744dccc212057c40970a5ea501f804ed81b3c2cce60106740ded98e886d5",
+    "snapshot_sha256": "fbc827ede66be2171606c253f4e58c387cbb12ec95fc629bed5a393ec1530679",
+    "method": "conveyorBelt",
+    "examples": [
+      [
+        [
+          [
+            ">>v",
+            "v^<",
+            "<><"
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            ">>v",
+            ">>v",
+            "^<<"
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            ">^^>",
+            "<^v>",
+            "^v^<"
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      [
+        1,
+        0,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCR 158": {
+    "directory": "lcr-158-shu-zu-zhong-chu-xian-ci-shu-chao-guo-yi-ban-de-shu-zi-lcof",
+    "sha256": "9731cd2d5affa543bc0217deace5453487c1e5f39073eb8c545a26b6d3fa4496",
+    "snapshot_sha256": "b0325c1034fdd8c95f1b3b75c496e364185180cd0697caac1965c6c9f345b95f",
+    "method": "inventoryManagement",
+    "examples": [
+      [
+        [
+          [
+            6,
+            1,
+            3,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        1
+      ]
+    ],
+    "class": "Solution"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1253",
+  "internal_id": "1379",
+  "slug": "reconstruct-a-2-row-binary-matrix",
+  "source_url": "https://leetcode.cn/problems/reconstruct-a-2-row-binary-matrix/",
+  "language": "python3",
+  "source_sha256": "3594e449c3b6bbe45fd874738075b610a0f3b9f51cc8036b57a93fdb49916f55",
+  "snapshot_sha256": "76c549316483b4745a4ba6160c326b3c1eff3a44e3d8e06ce8973a9307548b42",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "eaa02575481291e013b241af8b249745cb0589f0627fedf7fa59c5af50a61a0b"
+  }
+}

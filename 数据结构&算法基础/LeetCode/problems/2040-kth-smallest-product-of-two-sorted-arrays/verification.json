@@ -1,0 +1,21 @@
+{
+  "question_id": "2040",
+  "internal_id": "2150",
+  "slug": "kth-smallest-product-of-two-sorted-arrays",
+  "source_url": "https://leetcode.cn/problems/kth-smallest-product-of-two-sorted-arrays/",
+  "language": "python3",
+  "source_sha256": "c4cefa91c66c009223b979c9ea837b54d3ca065e203676069027d3ec987e6489",
+  "snapshot_sha256": "10eb9d90c3303ebbfd07a5e2cb30ddf44cd06058823d2d3a60d151af1d7e5202",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c6a60f691b4dc071a1c2392d3d3bee6e4c29ef562b545d56d3bb58006fe7e517"
+  }
+}

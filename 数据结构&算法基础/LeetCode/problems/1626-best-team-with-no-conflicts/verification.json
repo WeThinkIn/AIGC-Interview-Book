@@ -1,0 +1,21 @@
+{
+  "question_id": "1626",
+  "internal_id": "1748",
+  "slug": "best-team-with-no-conflicts",
+  "source_url": "https://leetcode.cn/problems/best-team-with-no-conflicts/",
+  "language": "python3",
+  "source_sha256": "393aa7732f3d04b7ae905af827212aa5f5815e6fa93daf0166ce688a912b8c77",
+  "snapshot_sha256": "4eb2f4e6a1e4dd54e5f5740c0e4fc4bfb791db5ec83740a9d19f988230c534cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "321b14951e5c7f7e0688b7a5c7f1a229a2642e579ad1516d3c15163814a1c2b0"
+  }
+}

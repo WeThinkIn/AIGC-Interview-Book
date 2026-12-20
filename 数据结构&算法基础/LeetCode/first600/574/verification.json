@@ -1,0 +1,45 @@
+{
+  "number": 574,
+  "title": "当选者",
+  "slug": "winning-candidate",
+  "url": "https://leetcode.cn/problems/winning-candidate/",
+  "category": "数据库",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "574",
+      "internal_id": "574",
+      "slug": "winning-candidate",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/winning-candidate/",
+      "file": "solution.sql",
+      "source_sha256": "4073a9237b2f4b830e43bd93bed683014410d25a20305730eee9c4d601743bb9",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "574",
+      "internal_id": "574",
+      "slug": "winning-candidate",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/winning-candidate/",
+      "file": "pandas_answer.py",
+      "source_sha256": "a37051d46222d4337dc308c9c4d2bf87ac1eda52ee3fbbcef948d8f291d82ebb",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0574.Winning%20Candidate/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

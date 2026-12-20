@@ -1,0 +1,21 @@
+{
+  "question_id": "2555",
+  "internal_id": "2673",
+  "slug": "maximize-win-from-two-segments",
+  "source_url": "https://leetcode.cn/problems/maximize-win-from-two-segments/",
+  "language": "python3",
+  "source_sha256": "1b4337c7a141b620abd308b899bb27aab0bed50b7c2e0c2ce799727aca89db05",
+  "snapshot_sha256": "1551afc74dc230f875e7091a0ac7f724bb59c50741b43d93cf6b2d400aa9c968",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f57ae466e9179947d40ace96f7ffea9d986cccbb8f08f71df7fe253cadbfa3a7"
+  }
+}

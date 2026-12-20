@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 174",
+  "internal_id": "100333",
+  "slug": "er-cha-sou-suo-shu-de-di-kda-jie-dian-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-sou-suo-shu-de-di-kda-jie-dian-lcof/",
+  "language": "python3",
+  "source_sha256": "b7a67cc98589b2bda60a96acff3ee5fff04f5da84a6ec46d29a6ba6c0345ea8c",
+  "snapshot_sha256": "cadf822cbe7c052fb41193474115142982b0d67112897e19fb4d09f1928fd9f7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "fb215d54bdf004255c570418f824cfe543cdb9f7ab545db6d92d2485f93ec8e8"
+  }
+}

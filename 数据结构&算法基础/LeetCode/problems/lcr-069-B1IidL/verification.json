@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 069",
+  "internal_id": "1000333",
+  "slug": "B1IidL",
+  "source_url": "https://leetcode.cn/problems/B1IidL/",
+  "language": "python3",
+  "source_sha256": "f971920f7cf7e48bf444907d7d15bfa14fb4a324030c7ce0d45fe1dfa41c0a12",
+  "snapshot_sha256": "df3356520c3f013da6e7775a988f80ce326b485385b961b44fa3a56b0c3b5948",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 90,
+    "examples_sha256": "96c251f4cf45df187d16bb2729a8fbcf8840a0376a31694b29892bdd9e5588c0"
+  }
+}

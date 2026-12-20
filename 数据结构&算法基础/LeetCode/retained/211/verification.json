@@ -1,0 +1,11 @@
+{
+  "number": 211,
+  "title": "添加与搜索单词 - 数据结构设计",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "ef8c022de3dc7a6313f4dd6c8af65287ccc981586ef8eccffd0d10eac62abf65",
+  "local_status": "passed",
+  "public": 1,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

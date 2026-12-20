@@ -1,0 +1,21 @@
+{
+  "question_id": "787",
+  "internal_id": "803",
+  "slug": "cheapest-flights-within-k-stops",
+  "source_url": "https://leetcode.cn/problems/cheapest-flights-within-k-stops/",
+  "language": "python3",
+  "source_sha256": "b1315dc1db7031b2f4147986285c7ad757c3fef914b9ebe4f45971316b5666e3",
+  "snapshot_sha256": "5f413c762da1a040cee2b7a34bb85211ebd34f939c894c93c285e554f4cf5fa7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "be9eccf33eaffeb7405c675c3da839c1ed7b4f2cb817c14d8e732dc8dc5122ab"
+  }
+}

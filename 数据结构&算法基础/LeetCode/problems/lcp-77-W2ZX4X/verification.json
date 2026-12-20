@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 77",
+  "internal_id": "1000565",
+  "slug": "W2ZX4X",
+  "source_url": "https://leetcode.cn/problems/W2ZX4X/",
+  "language": "python3",
+  "source_sha256": "f47bc22796305af8a0a6982a3e6635591105d9ae63992b4b485b97656591d9cf",
+  "snapshot_sha256": "676e768fb6d6d271595a485e48c0c33f5f15bbdff797658bde68087a5f901295",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "7d2798ea39606ff81ce4061c6c0e3e27bd1baf26df8c1deae1042d63a2fb6f75"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "345",
+  "internal_id": "345",
+  "slug": "reverse-vowels-of-a-string",
+  "source_url": "https://leetcode.cn/problems/reverse-vowels-of-a-string/",
+  "language": "python3",
+  "source_sha256": "0632b0a91793211a617109d360d1db4a3638e0591108a1323cf55a860192cc5e",
+  "snapshot_sha256": "f26f5f021427e4bbd5f6fc89a62966e659efaf55cdfabb4bc04b88fe9ade23df",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045462,
+  "runtimePercentile": 91.2962,
+  "memoryPercentile": 75.09209999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:25:04.368161+00:00",
+  "submission_url": "https://leetcode.cn/problems/reverse-vowels-of-a-string/submissions/764045462/",
+  "runtimeDisplay": "7 ms",
+  "memoryDisplay": "20.2 MB",
+  "passedTestCaseCnt": 481,
+  "totalTestCaseCnt": 481,
+  "timestamp": 1797409504,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "669a77720746c1d5ad2e24a4930b9558806f536cc33f14e899b964a7e6744515"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0632b0a91793211a617109d360d1db4a3638e0591108a1323cf55a860192cc5e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045462"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/reverse-vowels-of-a-string/submissions/764045462/",
+    "testCases": 481,
+    "runtime": 91.2962,
+    "memory": 75.09209999999995,
+    "runtimeDisplay": "7 ms",
+    "memoryDisplay": "20.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:25:04.368161+00:00"
+  }
+}

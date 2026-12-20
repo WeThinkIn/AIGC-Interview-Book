@@ -1,0 +1,21 @@
+{
+  "question_id": "1017",
+  "internal_id": "1070",
+  "slug": "convert-to-base-2",
+  "source_url": "https://leetcode.cn/problems/convert-to-base-2/",
+  "language": "python3",
+  "source_sha256": "1d259bbb7a08e5eb4010cc1e14454cefbbd803051c9276e2819ebc2ec3bbcdc8",
+  "snapshot_sha256": "f0855ee6f52231429f6c221322a5ce20d59b70dd2d6542c0dc837f2cafa507af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "a8a5170a8cf8e6094c93602c5465755b7c09356c8715d5596d9963dc2d9c507c"
+  }
+}

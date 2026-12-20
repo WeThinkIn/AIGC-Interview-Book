@@ -1,0 +1,21 @@
+{
+  "question_id": "1027",
+  "internal_id": "1087",
+  "slug": "longest-arithmetic-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-arithmetic-subsequence/",
+  "language": "python3",
+  "source_sha256": "4186225959b1afc41069cf9c3250eebca487c8ba4dba6cb34bad26868a1c80f0",
+  "snapshot_sha256": "b2f895fb592f752464f5425ce7e72eebbe652129389228aee508b3fcc15b5f80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 432,
+    "examples_sha256": "eb67f8a48281bb4cddb275cebb53160a124b5251cc144f95ff384788b474304e"
+  }
+}

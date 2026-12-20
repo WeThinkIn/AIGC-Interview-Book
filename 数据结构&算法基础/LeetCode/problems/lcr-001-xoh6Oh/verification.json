@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 001",
+  "internal_id": "1000228",
+  "slug": "xoh6Oh",
+  "source_url": "https://leetcode.cn/problems/xoh6Oh/",
+  "language": "python3",
+  "source_sha256": "0a4f45d6482a65311ff5ef196e2f090b67cf336af5a9d937c487b71a67b4265f",
+  "snapshot_sha256": "4c9f0e30dc67d0510bf40bdfca9008576b7991aff07994dbce596ea391861612",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 115,
+    "examples_sha256": "88a3eb59a5ac19280911b49123756f4b53849e92ef8bd7e44de6273237f0f1df"
+  }
+}

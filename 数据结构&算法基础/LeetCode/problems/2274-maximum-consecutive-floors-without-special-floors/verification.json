@@ -1,0 +1,21 @@
+{
+  "question_id": "2274",
+  "internal_id": "2355",
+  "slug": "maximum-consecutive-floors-without-special-floors",
+  "source_url": "https://leetcode.cn/problems/maximum-consecutive-floors-without-special-floors/",
+  "language": "python3",
+  "source_sha256": "7024d74b23c6f90860ae9491e8afbeee7e813c0e498e17fd1ab2c6c9ba155843",
+  "snapshot_sha256": "34880267c0f05125a30f61d790e3d9b173c0ec969cfaefd58d5c904aabd74cf0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "61232b8558d7239543ae9754685890f7051cab72b43a01dbb79661b44d6b91f1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "number": 328,
+  "title": "奇偶链表",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "2d3f03023af5e4b66ca6a3a9b08f8fe0296b9a01f79bef2c63036e32bc114a5d",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 75,
+  "official_status": "not_submitted"
+}

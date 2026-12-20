@@ -1,0 +1,62 @@
+{
+  "number": 533,
+  "title": "孤独像素 II",
+  "slug": "lonely-pixel-ii",
+  "url": "https://leetcode.cn/problems/lonely-pixel-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "533",
+      "internal_id": "533",
+      "slug": "lonely-pixel-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-ii/",
+      "file": "solution.py",
+      "source_sha256": "b3231245cc2b7d301bd24aa048254ab947e821544a249bd0ac24cf521f9e4173",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 293,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "533",
+      "internal_id": "533",
+      "slug": "lonely-pixel-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "801ff3a83f5c23c53507502e8154bca1e1b32d4d4d5b5a6187cabed50a3104ec",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c473e838830e9631817f6feac88bca35bbed1989b1d8a4ee10e7fcfd3a5a534b"
+    },
+    {
+      "question_id": "533",
+      "internal_id": "533",
+      "slug": "lonely-pixel-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-ii/",
+      "file": "Solution.java",
+      "source_sha256": "51e19c3a76b30c6a024bb2eb1f5b24a1397abdb98e3eb89071ac58cdf8970485",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c473e838830e9631817f6feac88bca35bbed1989b1d8a4ee10e7fcfd3a5a534b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0533.Lonely%20Pixel%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1499",
+  "internal_id": "1622",
+  "slug": "max-value-of-equation",
+  "source_url": "https://leetcode.cn/problems/max-value-of-equation/",
+  "language": "python3",
+  "source_sha256": "6e616eff293687e077b8c7b4dfb67ddf9875a70251e01ce01a687bb967bd3173",
+  "snapshot_sha256": "c86a79e55f25b26855c33b76796502f554513fbfcf3f01c08c42be49f216002e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "aedef9ddbcc689b6614940c73c220da55a9367cf0da32741b9e6b8f462418c77"
+  }
+}

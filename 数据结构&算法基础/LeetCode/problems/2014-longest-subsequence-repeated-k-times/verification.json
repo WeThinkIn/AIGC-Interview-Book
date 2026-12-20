@@ -1,0 +1,21 @@
+{
+  "question_id": "2014",
+  "internal_id": "2140",
+  "slug": "longest-subsequence-repeated-k-times",
+  "source_url": "https://leetcode.cn/problems/longest-subsequence-repeated-k-times/",
+  "language": "python3",
+  "source_sha256": "114af7ea9756b4f4bfd4a628635b9e9ae1d6f160e244db16e4a52237e4f64a68",
+  "snapshot_sha256": "ec68a723c5a29eff8265c617c996a189fcae4bb0dba044654c4b5ec2a5d26139",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2c525bf67afc4d34c319a7f9b8e6fd519d5543357519920275185750cd0077d0"
+  }
+}

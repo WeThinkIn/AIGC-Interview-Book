@@ -1,0 +1,21 @@
+{
+  "question_id": "2117",
+  "internal_id": "2222",
+  "slug": "abbreviating-the-product-of-a-range",
+  "source_url": "https://leetcode.cn/problems/abbreviating-the-product-of-a-range/",
+  "language": "python3",
+  "source_sha256": "43f4b55fbcd9d16a080fda1e47c92bf7382d5d13d0cce24eb4c76583e6ac9653",
+  "snapshot_sha256": "3cf396d913c5a6fb4ec7145492bd772de6227f249eb44aed50afee4936c5c55f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d4722da8dc988ff722469289d036a724568db5acfb11a219353ffe0dd5a91e3f"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1209",
+  "internal_id": "1320",
+  "slug": "remove-all-adjacent-duplicates-in-string-ii",
+  "source_url": "https://leetcode.cn/problems/remove-all-adjacent-duplicates-in-string-ii/",
+  "language": "python3",
+  "source_sha256": "245dcfdc11d6dc26dd6b29a725f519a8e20a8be00ffb26e958ca62d7b29eb551",
+  "snapshot_sha256": "5eed9f6ef66034df4e5e84d52ee6cf5806546c83814be7f76374026997bb57ea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "e9411917e8c2611e340bbfdd2682469ccfa5677fd05d94af4c9c879a2e60e643"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2147",
+  "internal_id": "2251",
+  "slug": "number-of-ways-to-divide-a-long-corridor",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-divide-a-long-corridor/",
+  "language": "python3",
+  "source_sha256": "b56cc436d6fc22c3d427a408907364eb90278f0b27428f5e6ccc3aade64dce01",
+  "snapshot_sha256": "62cd4c79ae7f1a8869867e6a94a97bcdc459cb449f1539c2f37257c25f2bb4e7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "802fc04ff7b282abf138ba18121aaa9332e83484ac6d01825c864ffc64b5b3fb"
+  }
+}

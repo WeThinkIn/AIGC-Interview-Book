@@ -1,0 +1,21 @@
+{
+  "question_id": "2385",
+  "internal_id": "2461",
+  "slug": "amount-of-time-for-binary-tree-to-be-infected",
+  "source_url": "https://leetcode.cn/problems/amount-of-time-for-binary-tree-to-be-infected/",
+  "language": "python3",
+  "source_sha256": "268851f7a7cdff0c86cb843949e8c098ddbcca395c3230f3b0d104ea415e8349",
+  "snapshot_sha256": "ad9ce59d21717a09658b2af769042ce3d3411c12a5bce7275ce9a531ea9c5ffe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f8674236f676487730ccd70260062868e3ce9afe6fdfb8201c969fb209925f46"
+  }
+}

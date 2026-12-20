@@ -1,0 +1,50 @@
+{
+  "question_id": "390",
+  "internal_id": "390",
+  "slug": "elimination-game",
+  "source_url": "https://leetcode.cn/problems/elimination-game/",
+  "language": "python3",
+  "source_sha256": "2bca27180c592e0ebb162030ffca6f4a462a1bc72bd6f61190ad688543c1fbe4",
+  "snapshot_sha256": "3efd9c93ba6dafebb3d29baa1f4f8cf2f5eeb43bf8e30f1e59267ce2a5051b1b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047214,
+  "runtimePercentile": 72.1649,
+  "memoryPercentile": 92.78369999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:35:17.029509+00:00",
+  "submission_url": "https://leetcode.cn/problems/elimination-game/submissions/764047214/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 3377,
+  "totalTestCaseCnt": 3377,
+  "timestamp": 1797410114,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "d5e5966e3ce088999ebedb025f4763de22316da2e4973eb2be846b6d075677e7"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2bca27180c592e0ebb162030ffca6f4a462a1bc72bd6f61190ad688543c1fbe4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047214"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/elimination-game/submissions/764047214/",
+    "testCases": 3377,
+    "runtime": 72.1649,
+    "memory": 92.78369999999998,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:35:17.029509+00:00"
+  }
+}

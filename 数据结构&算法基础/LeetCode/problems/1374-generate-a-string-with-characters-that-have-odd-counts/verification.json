@@ -1,0 +1,21 @@
+{
+  "question_id": "1374",
+  "internal_id": "1490",
+  "slug": "generate-a-string-with-characters-that-have-odd-counts",
+  "source_url": "https://leetcode.cn/problems/generate-a-string-with-characters-that-have-odd-counts/",
+  "language": "python3",
+  "source_sha256": "5be834b974d1ee7a052d2bce3e9f3926f971b3565f64f6d25f2251024ae0ca65",
+  "snapshot_sha256": "998aa592297a3251a3616f426d886d078c5df9ec32cf9b4c655c71614283ff07",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "c3558c776aa0a1a87626d3986fd36c9edcf1a3966c7716f01590b31e0dbe2ea0"
+  }
+}

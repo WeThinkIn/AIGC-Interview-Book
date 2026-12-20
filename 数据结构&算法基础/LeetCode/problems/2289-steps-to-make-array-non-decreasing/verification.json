@@ -1,0 +1,21 @@
+{
+  "question_id": "2289",
+  "internal_id": "2374",
+  "slug": "steps-to-make-array-non-decreasing",
+  "source_url": "https://leetcode.cn/problems/steps-to-make-array-non-decreasing/",
+  "language": "python3",
+  "source_sha256": "2ad5f858d8dfff33396a910d41327d04dfef1657d95f5be8c41f9d38002bb210",
+  "snapshot_sha256": "cbaf7933fff0ecd20b7db3238a03fbaed5850b8294d2e7963e63e238bfb6c11f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3bb8583ba1236c172b30b50f0bb24999f34af572feff08a0e7b31e755e923c81"
+  }
+}

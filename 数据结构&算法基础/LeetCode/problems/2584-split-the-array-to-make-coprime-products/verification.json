@@ -1,0 +1,21 @@
+{
+  "question_id": "2584",
+  "internal_id": "2647",
+  "slug": "split-the-array-to-make-coprime-products",
+  "source_url": "https://leetcode.cn/problems/split-the-array-to-make-coprime-products/",
+  "language": "python3",
+  "source_sha256": "5c8432a3d8b896484d8446a096ebc57ae94c77335c5b50bda0d38d89263e2ebc",
+  "snapshot_sha256": "78f7ba6a62ff1ed305e163a5d9d51189fc2af0eab87aea5456835b582fb25db1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3d25693ca4de3a8b7af129e86babd67665276b65fe8a4d76651815cc6bc74de4"
+  }
+}

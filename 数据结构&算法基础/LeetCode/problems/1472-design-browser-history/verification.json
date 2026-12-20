@@ -1,0 +1,21 @@
+{
+  "question_id": "1472",
+  "internal_id": "1582",
+  "slug": "design-browser-history",
+  "source_url": "https://leetcode.cn/problems/design-browser-history/",
+  "language": "python3",
+  "source_sha256": "8cb251c4cd014b117728a0bafdd1e2be3d3ac918e924c595207b91f9d68bb5da",
+  "snapshot_sha256": "0ca29e37b2404f01894d4eb83c909ff642946280115c94e0f3d5f3df55ea716b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 82,
+    "examples_sha256": "9b22c54905db6e7267ec029e1643c282f743de0cec8e56a7c7a9e50863a01e59"
+  }
+}

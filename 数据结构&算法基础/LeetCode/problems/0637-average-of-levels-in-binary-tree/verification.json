@@ -1,0 +1,50 @@
+{
+  "question_id": "637",
+  "internal_id": "637",
+  "slug": "average-of-levels-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/average-of-levels-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "da7df7121bb55d0089a1416e01fa4b911e44c3099c6f825287d083a6f549d139",
+  "snapshot_sha256": "94594c92db9f9cde1a3f1fdb2a1d27a062a3edbee05c00539cf7765678c60d27",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150395,
+  "runtimePercentile": 57.6485,
+  "memoryPercentile": 69.84850000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:39:40.854120+00:00",
+  "submission_url": "https://leetcode.cn/problems/average-of-levels-in-binary-tree/submissions/764150395/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "20.7 MB",
+  "passedTestCaseCnt": 66,
+  "totalTestCaseCnt": 66,
+  "timestamp": 1797493177,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "9822dc16fdca7a8b8cf94b637145c2a5ddacad5e909f0d3fa5f688b405a0fd70"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "da7df7121bb55d0089a1416e01fa4b911e44c3099c6f825287d083a6f549d139",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150395"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/average-of-levels-in-binary-tree/submissions/764150395/",
+    "testCases": 66,
+    "runtime": 57.6485,
+    "memory": 69.84850000000003,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "20.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:39:40.854120+00:00"
+  }
+}

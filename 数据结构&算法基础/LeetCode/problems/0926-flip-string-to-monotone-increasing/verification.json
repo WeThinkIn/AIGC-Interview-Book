@@ -1,0 +1,21 @@
+{
+  "question_id": "926",
+  "internal_id": "962",
+  "slug": "flip-string-to-monotone-increasing",
+  "source_url": "https://leetcode.cn/problems/flip-string-to-monotone-increasing/",
+  "language": "python3",
+  "source_sha256": "e6b1dc1146b79203f84da9a0b3455ebd404d3aae365889d4c9dcb646f631d4c5",
+  "snapshot_sha256": "5be715dac94187effb692802a9554503a165a9392fd6c37498ec7eef2abbaa77",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "270af45b48ae1da1d10e5ef8ab792f0a225363b7f22abd51d6fd761d5a1902e4"
+  }
+}

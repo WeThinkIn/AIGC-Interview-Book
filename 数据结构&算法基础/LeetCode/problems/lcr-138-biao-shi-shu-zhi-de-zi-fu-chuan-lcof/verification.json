@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 138",
+  "internal_id": "100290",
+  "slug": "biao-shi-shu-zhi-de-zi-fu-chuan-lcof",
+  "source_url": "https://leetcode.cn/problems/biao-shi-shu-zhi-de-zi-fu-chuan-lcof/",
+  "language": "python3",
+  "source_sha256": "fe52c61e824c0a876400089ea524e3e7203f39d8e44bb7838795840123d48840",
+  "snapshot_sha256": "5311bed174849b2ff5ea5f1b70d9d0814bee224182cd5ab87599563fe490e7cb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 83,
+    "examples_sha256": "b711f51439ed18fb795e4486ea47b47d408fdf77ef93c548ac293e46cc316cf4"
+  }
+}

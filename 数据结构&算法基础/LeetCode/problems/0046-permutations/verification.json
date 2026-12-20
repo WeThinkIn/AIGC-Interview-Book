@@ -1,0 +1,49 @@
+{
+  "question_id": "46",
+  "internal_id": "46",
+  "slug": "permutations",
+  "source_url": "https://leetcode.cn/problems/permutations/",
+  "language": "python3",
+  "source_sha256": "e946945f11b1e716c9f24130a0ce891b8f15ecf2acde88ff530d77b1071cdf3b",
+  "snapshot_sha256": "ef36257b7ee5a4384c304cad1e027799f099a2145ddce57077186b9623a01ca5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029178,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 12.7987,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:45:10.138999+00:00",
+  "submission_url": "https://leetcode.cn/problems/permutations/submissions/764029178/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 26,
+  "totalTestCaseCnt": 26,
+  "timestamp": 1797403508,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e946945f11b1e716c9f24130a0ce891b8f15ecf2acde88ff530d77b1071cdf3b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029178"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/permutations/submissions/764029178/",
+    "testCases": 26,
+    "runtime": 100.0,
+    "memory": 12.7987,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:45:10.138999+00:00"
+  }
+}

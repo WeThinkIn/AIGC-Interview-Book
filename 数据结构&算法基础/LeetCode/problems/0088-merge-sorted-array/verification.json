@@ -1,0 +1,50 @@
+{
+  "question_id": "88",
+  "internal_id": "88",
+  "slug": "merge-sorted-array",
+  "source_url": "https://leetcode.cn/problems/merge-sorted-array/",
+  "language": "python3",
+  "source_sha256": "3de584eca5271832c45efe03572506da5e6218138bde1d613505dc25850c77e1",
+  "snapshot_sha256": "2dcac75ea8586fc9036cd2bbba1b11bad6454c70d22840beb5f2e8e3fcd13582",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035842,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 97.10870000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:28:17.512656+00:00",
+  "submission_url": "https://leetcode.cn/problems/merge-sorted-array/submissions/764035842/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 63,
+  "totalTestCaseCnt": 63,
+  "timestamp": 1797406096,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "797fbdd2cc2131ce203b0ca5686d7704cac27872f0baaa7aa2db84e894d13152"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3de584eca5271832c45efe03572506da5e6218138bde1d613505dc25850c77e1",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035842"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/merge-sorted-array/submissions/764035842/",
+    "testCases": 63,
+    "runtime": 100.0,
+    "memory": 97.10870000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:28:17.512656+00:00"
+  }
+}

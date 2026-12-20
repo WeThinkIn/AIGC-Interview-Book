@@ -1,0 +1,21 @@
+{
+  "question_id": "805",
+  "internal_id": "823",
+  "slug": "split-array-with-same-average",
+  "source_url": "https://leetcode.cn/problems/split-array-with-same-average/",
+  "language": "python3",
+  "source_sha256": "efc208563868d8a7fc9a640d478d01069aa2243e11b0cbf8e2608cb58cd6e771",
+  "snapshot_sha256": "b73f45b6c708a2e3b405df3e4e911d7b8b13a6a6e1d471521587556ea83d5f7e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "124fc7bee4470565beb714aba6ad3dc9ffdec4fc6ca4fbffd9bef33fc8392216"
+  }
+}

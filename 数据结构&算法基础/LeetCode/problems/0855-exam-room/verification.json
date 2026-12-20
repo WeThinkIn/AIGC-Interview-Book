@@ -1,0 +1,21 @@
+{
+  "question_id": "855",
+  "internal_id": "885",
+  "slug": "exam-room",
+  "source_url": "https://leetcode.cn/problems/exam-room/",
+  "language": "python3",
+  "source_sha256": "0f3764367d548a16040e244ec49d011c4cdc8477466e71d31e298211a4c5882a",
+  "snapshot_sha256": "722fe41039404a010dcbda7686828fac5571cd4ea4f5138ebebd4616a7e15b8f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "86457e5f68d7b9650351ce0adfa6892ecd5ba3ccf355f3b4eea13d0817fecf97"
+  }
+}

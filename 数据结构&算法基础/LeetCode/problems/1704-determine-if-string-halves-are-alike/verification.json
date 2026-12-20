@@ -1,0 +1,21 @@
+{
+  "question_id": "1704",
+  "internal_id": "1823",
+  "slug": "determine-if-string-halves-are-alike",
+  "source_url": "https://leetcode.cn/problems/determine-if-string-halves-are-alike/",
+  "language": "python3",
+  "source_sha256": "6364817d8f60756c4faf788994b830f61923240ef9b67928f7d82d59842278c3",
+  "snapshot_sha256": "e35474c9c83f776970982c410ed8c113f58791680ae94df671baecb3e77354cb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "103d9c34970c925b60fa881a92dab5b6c3a00c41a9eff01e08b871c73cda5908"
+  }
+}

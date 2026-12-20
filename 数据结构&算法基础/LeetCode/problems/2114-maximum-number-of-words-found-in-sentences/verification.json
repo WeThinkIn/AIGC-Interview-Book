@@ -1,0 +1,21 @@
+{
+  "question_id": "2114",
+  "internal_id": "2219",
+  "slug": "maximum-number-of-words-found-in-sentences",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-words-found-in-sentences/",
+  "language": "python3",
+  "source_sha256": "36448a6379bc97948b311866224020cff516930d8798bc0426b847484f3c09e8",
+  "snapshot_sha256": "a7f9d6fee2fc452ed9a174fc862fefbb5ea43722abb33b80dc2691a7c5406b0c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a04605657e941e4fe24b66d16e930e95a1342815e69d8ff070f1ee109144714e"
+  }
+}

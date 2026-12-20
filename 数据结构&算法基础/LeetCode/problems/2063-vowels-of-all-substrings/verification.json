@@ -1,0 +1,21 @@
+{
+  "question_id": "2063",
+  "internal_id": "2187",
+  "slug": "vowels-of-all-substrings",
+  "source_url": "https://leetcode.cn/problems/vowels-of-all-substrings/",
+  "language": "python3",
+  "source_sha256": "063f866a031884ac0a102b5b031ae0981c0be7ad3d6733c9bf468dad4f67d903",
+  "snapshot_sha256": "5fb8d18865d3af292c120c45d10a8277f0a204c28a9834f26620174769ce9fb9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2696756b3c5bf171fbd25f021a7eb8739ce7f8faeb4f502df09675c601019f65"
+  }
+}

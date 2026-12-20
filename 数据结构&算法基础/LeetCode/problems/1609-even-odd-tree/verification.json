@@ -1,0 +1,21 @@
+{
+  "question_id": "1609",
+  "internal_id": "1731",
+  "slug": "even-odd-tree",
+  "source_url": "https://leetcode.cn/problems/even-odd-tree/",
+  "language": "python3",
+  "source_sha256": "4bdbc8a718162743e71fccb0cac4a1572e1262df3b7edf45b19d4dfe1e8b4757",
+  "snapshot_sha256": "6f476a2dd953cdf48eef153b1deed786942eef2795c6fb037e2b9df47e5942b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "d41397dcc6bebbdcaa9fc697287d525905140da02d2bca979c0d034da4c8a139"
+  }
+}

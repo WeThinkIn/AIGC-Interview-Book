@@ -1,0 +1,50 @@
+{
+  "question_id": "168",
+  "internal_id": "168",
+  "slug": "excel-sheet-column-title",
+  "source_url": "https://leetcode.cn/problems/excel-sheet-column-title/",
+  "language": "python3",
+  "source_sha256": "4b7abafde736cd23fe852ac03a00be05d6521b53b592b96a642a06b2d4f13716",
+  "snapshot_sha256": "9cf942a3a7af73157c6253da8f4699a4d89ae74a3df4a0295d008d9f01e00365",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038912,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 39.81689999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:45:38.067892+00:00",
+  "submission_url": "https://leetcode.cn/problems/excel-sheet-column-title/submissions/764038912/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 22,
+  "totalTestCaseCnt": 22,
+  "timestamp": 1797407138,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 107,
+    "examples_sha256": "8bcf87b838263cd4ad917653992b4d2a161109e5478fe047e807aab728ecb78c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4b7abafde736cd23fe852ac03a00be05d6521b53b592b96a642a06b2d4f13716",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038912"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/excel-sheet-column-title/submissions/764038912/",
+    "testCases": 22,
+    "runtime": 100.0,
+    "memory": 39.81689999999992,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:45:38.067892+00:00"
+  }
+}

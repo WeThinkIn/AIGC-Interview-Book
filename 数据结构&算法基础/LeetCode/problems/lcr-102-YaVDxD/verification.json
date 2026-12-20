@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 102",
+  "internal_id": "1000288",
+  "slug": "YaVDxD",
+  "source_url": "https://leetcode.cn/problems/YaVDxD/",
+  "language": "python3",
+  "source_sha256": "aa4f03a1f2ed27d88348ff9183332f0177ae58a3ac42f1538d1ce194c3ca1bd3",
+  "snapshot_sha256": "2659f6b76b7f3654cbe90fc8b3efcc54f8f0ebe35003e16c301658549d730c92",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "00ccb6cd43be5a0ee127258f35a9d1b2f7cc7fcbc9caa1b69e1fd77958c5d474"
+  }
+}

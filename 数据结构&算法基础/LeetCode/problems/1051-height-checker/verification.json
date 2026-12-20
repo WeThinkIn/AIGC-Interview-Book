@@ -1,0 +1,21 @@
+{
+  "question_id": "1051",
+  "internal_id": "1137",
+  "slug": "height-checker",
+  "source_url": "https://leetcode.cn/problems/height-checker/",
+  "language": "python3",
+  "source_sha256": "eff33d14d1ee0e0fb7c0c21037e4b249244dfa6fc93ce1e128c735675b044b57",
+  "snapshot_sha256": "4103cbb26e4045f2c914571c52303a8f5e4d9fbaab4f161be2661fe3fba35896",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e736b6d6f33d53709ad1ad242a9fcea38c298dfd0fbdbf5ea25e074b0b8c2c9d"
+  }
+}

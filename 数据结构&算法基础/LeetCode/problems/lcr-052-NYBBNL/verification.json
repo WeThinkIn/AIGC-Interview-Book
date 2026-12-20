@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 052",
+  "internal_id": "1000311",
+  "slug": "NYBBNL",
+  "source_url": "https://leetcode.cn/problems/NYBBNL/",
+  "language": "python3",
+  "source_sha256": "0b1b8ea2e353ebe12b952eb54c5827f147d979e750139d766ff56f71bb23bcde",
+  "snapshot_sha256": "149fbe97cc0abc504c4f31be2ad14df8eeddca20b4e0981448dc0fc6e4de7696",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "9eba2d2e119644f3a1f7b4dc26368004466c8c1bea1daf26cbe5ddcbcae1840f"
+  }
+}

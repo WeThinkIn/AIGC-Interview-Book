@@ -1,0 +1,50 @@
+{
+  "question_id": "450",
+  "internal_id": "450",
+  "slug": "delete-node-in-a-bst",
+  "source_url": "https://leetcode.cn/problems/delete-node-in-a-bst/",
+  "language": "python3",
+  "source_sha256": "9dea7deed73e47870bf55886ea64547d088bc6bb7cea338ea5ee68f76f693649",
+  "snapshot_sha256": "a9ce1913fa94a2651b97be40d428fd453c0cd4a90642d318e17d08d1468c70b8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050024,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 54.70349999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:51:29.432188+00:00",
+  "submission_url": "https://leetcode.cn/problems/delete-node-in-a-bst/submissions/764050024/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "21.8 MB",
+  "passedTestCaseCnt": 95,
+  "totalTestCaseCnt": 95,
+  "timestamp": 1797411087,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "3541869d986b0a24cb5d5747df63f243fb93c76a70f714a426a46ec40524aae4"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9dea7deed73e47870bf55886ea64547d088bc6bb7cea338ea5ee68f76f693649",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050024"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/delete-node-in-a-bst/submissions/764050024/",
+    "testCases": 95,
+    "runtime": 100.0,
+    "memory": 54.70349999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "21.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:51:29.432188+00:00"
+  }
+}

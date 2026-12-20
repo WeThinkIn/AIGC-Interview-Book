@@ -1,0 +1,21 @@
+{
+  "question_id": "1284",
+  "internal_id": "1409",
+  "slug": "minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/",
+  "language": "python3",
+  "source_sha256": "b808d2b812d9cc7645c396026a5a62ed6e015a4ca620a880ecc12837d290d630",
+  "snapshot_sha256": "8a0fe1bc8355d1f1c5749a0b29766212643aa1145905abda9244779ef75e74d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "7f5af204dec34bfe4c5fdcf90cb5b21ab068fda5a5a92ded671360f634a87c50"
+  }
+}

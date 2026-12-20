@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 185",
+  "internal_id": "100339",
+  "slug": "nge-tou-zi-de-dian-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/nge-tou-zi-de-dian-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "1665a1f6e9fd038c3d0bee51a9cd1664a38267c53cb7dbd38e4adf00644ad124",
+  "snapshot_sha256": "11320106d9064f6453ec1d627131de77fe398f3512cee43c71bf29fd60febeb9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 6,
+    "examples_sha256": "3f9098a4c186cced1e7beef85050b04fb330fad0085ac720f5ed3130992b292e"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 173",
+  "internal_id": "100331",
+  "slug": "que-shi-de-shu-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/que-shi-de-shu-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "7caef8866405d8ce47e57a1901b7c71f1264c6b047369b70e8660dc13a4668a9",
+  "snapshot_sha256": "d309f5f83f0ce95f84141b4e6371b5d351be81a7c2ed2836d52169c8de0ff467",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "f1612fa373e168a9f771d2d979f9929efe31715d5a48b92102bd5f8d0d84dc53"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2408",
+  "internal_id": "2555",
+  "slug": "design-sql",
+  "source_url": "https://leetcode.cn/problems/design-sql/",
+  "language": "python3",
+  "source_sha256": "8c87e59eedcc93e00f3f4186acf33c9bf62fc7303a4dc695f2baa9d38bc9c3bc",
+  "snapshot_sha256": "dd5d8c2986d08d44126020bd0a4e7609feea8b3d5e6feda559cb6eacae1a5f43",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "909efccfabb21472bb75abdaa81559c4111284e0018ea2d12ad169d6e5706b1a"
+  }
+}

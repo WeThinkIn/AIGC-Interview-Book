@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 186",
+  "internal_id": "100341",
+  "slug": "bu-ke-pai-zhong-de-shun-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/bu-ke-pai-zhong-de-shun-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "4fb92592c9efd94f832065aaf480aacb835813f8a2a9da64d269651123b1f1b8",
+  "snapshot_sha256": "4ae8c819efb77892c0db921a8cbdc0efc11c7b995ee0c673553bed1c68a308ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "2192b12f8d74ab960983ae944630e6d600738eee0a6f1188b80c50c6e3714aa8"
+  }
+}

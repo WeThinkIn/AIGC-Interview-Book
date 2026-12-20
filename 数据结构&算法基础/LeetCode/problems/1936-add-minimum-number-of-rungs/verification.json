@@ -1,0 +1,21 @@
+{
+  "question_id": "1936",
+  "internal_id": "2066",
+  "slug": "add-minimum-number-of-rungs",
+  "source_url": "https://leetcode.cn/problems/add-minimum-number-of-rungs/",
+  "language": "python3",
+  "source_sha256": "aa8cf944bd842ca9ffd7d2356a8211d450906277a809ebd3a8ddb8d6ece1e81e",
+  "snapshot_sha256": "d29fc7b5cd960e180a2bcf4a326bb36cc3b36aa4aed3b3c336e59ef0346c10f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "74e12e2758ae72732cc7292324fe864aa1d70720950ac45612215939d71249c3"
+  }
+}

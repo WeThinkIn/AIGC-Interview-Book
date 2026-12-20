@@ -1,0 +1,21 @@
+{
+  "question_id": "1260",
+  "internal_id": "1386",
+  "slug": "shift-2d-grid",
+  "source_url": "https://leetcode.cn/problems/shift-2d-grid/",
+  "language": "python3",
+  "source_sha256": "f04dee4f1aa20a3f163b0c13b2b7023a5d1d315555d09f985e13bff95fae3159",
+  "snapshot_sha256": "cc0c97612910be0bbbd8fc56e17ccd6a7d4dba5b09f545c94c6cf9e409e80577",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "1f55b07c6eb7744d31e1c51a670be9287bcd1a63dd619bb453585a4f5be1c235"
+  }
+}

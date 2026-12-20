@@ -1,0 +1,21 @@
+{
+  "question_id": "1984",
+  "internal_id": "2112",
+  "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+  "source_url": "https://leetcode.cn/problems/minimum-difference-between-highest-and-lowest-of-k-scores/",
+  "language": "python3",
+  "source_sha256": "df127c5c5cae5ef953a91f131311f9405f6f3a5dd714acb31dffcac08281713e",
+  "snapshot_sha256": "62777da0a831ab6f98f43c7bc350e765239acfb06f89b7f7484c89eda99969f7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7858a724ad2bf4f111f3a43a2569d5d93058a6b9772ebbdafb168b3ab5ec3406"
+  }
+}

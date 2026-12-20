@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 020",
+  "internal_id": "1000256",
+  "slug": "a7VOhD",
+  "source_url": "https://leetcode.cn/problems/a7VOhD/",
+  "language": "python3",
+  "source_sha256": "97b2ec0d1a21b29549703d7844f76693293a46a909c0ef890458ef828ba2f6e8",
+  "snapshot_sha256": "3e070a7f8c04919f173b6e80c45694bd97d836b20e74f59df567655756ee0cbe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 1022,
+    "examples_sha256": "f6a23eb850e70036958cf3398be075ea2935a0d1d3780c9272282cbee89cec14"
+  }
+}

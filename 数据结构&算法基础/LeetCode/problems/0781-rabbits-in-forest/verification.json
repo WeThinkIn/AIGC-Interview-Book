@@ -1,0 +1,21 @@
+{
+  "question_id": "781",
+  "internal_id": "797",
+  "slug": "rabbits-in-forest",
+  "source_url": "https://leetcode.cn/problems/rabbits-in-forest/",
+  "language": "python3",
+  "source_sha256": "244b51dc1278f8be07644cde0ef98fbb01dedbccfb4feb6650f9f481da9c7cf1",
+  "snapshot_sha256": "4ff591a95290cc822b9f8b584ccf01b07540d2c64746ce5a27662ec38a130afc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "5917ab4460ac12bf0c35de36b9384139a236b1d0c90cdc63e461633a9dbaacef"
+  }
+}

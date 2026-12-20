@@ -1,0 +1,21 @@
+{
+  "question_id": "2009",
+  "internal_id": "2119",
+  "slug": "minimum-number-of-operations-to-make-array-continuous",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-make-array-continuous/",
+  "language": "python3",
+  "source_sha256": "f31c6c3580ce37034ef5aaf0fa46a35e17183fabfbc9c197b208bceb8063bbd8",
+  "snapshot_sha256": "bbaa2fcdfe5a7537e4eedf330045442c434120709b080a12456f3784f2429323",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "be22259db01ae3e29ecdb8866dc5455e8e991a1fd931e9275e585d9e69e2d89b"
+  }
+}

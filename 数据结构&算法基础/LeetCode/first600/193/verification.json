@@ -1,0 +1,42 @@
+{
+  "number": 193,
+  "title": "有效电话号码",
+  "slug": "valid-phone-numbers",
+  "url": "https://leetcode.cn/problems/valid-phone-numbers/",
+  "category": "Shell",
+  "level": "简单",
+  "paid": false,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "193",
+      "internal_id": "193",
+      "slug": "valid-phone-numbers",
+      "paid": false,
+      "source_url": "https://leetcode.cn/problems/valid-phone-numbers/",
+      "file": "solution.sh",
+      "source_sha256": "1ac68ee9cd261b7f1bd8a652cf9393779d7b1d296663380ec60db3af07679150",
+      "language": "bash",
+      "primary": true,
+      "local_status": "passed",
+      "public": 1,
+      "extra": 2,
+      "snapshot_sha256": "083438b0472b8c5d717c71fd0ca95f6f0e635016f81ec3b1f845d62b2b2832e1",
+      "official_verdict": "Accepted",
+      "check_status": "10",
+      "submission_id": 764163412,
+      "readback_at": "2026-12-17T08:56:41.164933+00:00",
+      "submission_url": "https://leetcode.cn/problems/valid-phone-numbers/submissions/764163412/",
+      "runtimeDisplay": "44 ms",
+      "memoryDisplay": "3.4 MB",
+      "runtimePercentile": 83.00980000000001,
+      "memoryPercentile": 99.7573,
+      "passedTestCaseCnt": 26,
+      "totalTestCaseCnt": 26,
+      "timestamp": 1797497797,
+      "source_verified": true,
+      "official_status": "accepted_with_percentiles"
+    }
+  ]
+}

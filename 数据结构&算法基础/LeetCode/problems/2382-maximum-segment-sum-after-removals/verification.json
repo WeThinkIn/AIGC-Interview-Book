@@ -1,0 +1,21 @@
+{
+  "question_id": "2382",
+  "internal_id": "2466",
+  "slug": "maximum-segment-sum-after-removals",
+  "source_url": "https://leetcode.cn/problems/maximum-segment-sum-after-removals/",
+  "language": "python3",
+  "source_sha256": "008494d9798c75f06f4386efa720f2ed8e4e5671816057d8eb4efa918e278a00",
+  "snapshot_sha256": "00c8f5aa33b3ba35be5a1caa360a4bae763c7bfeb68c7af57c70681382c1e329",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f170a0639003da0723653ae70d5bd272ff2acf4c9d3db17e9b1576e18636307f"
+  }
+}

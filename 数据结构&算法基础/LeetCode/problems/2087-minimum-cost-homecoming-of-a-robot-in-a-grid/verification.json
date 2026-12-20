@@ -1,0 +1,21 @@
+{
+  "question_id": "2087",
+  "internal_id": "2192",
+  "slug": "minimum-cost-homecoming-of-a-robot-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-homecoming-of-a-robot-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "d01c9fb9804e4cbedc5a4b1588730c771b0dfa35da4e337dc93b529a6ebc966c",
+  "snapshot_sha256": "e587017fd4fe6e8fd077ff3a474e37a7a1f4d4787890f8c7a9912acc2c5c7031",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "37dbfcef2aee76319ea9c3cdf42193bc09d1367322a5fb7d6b16cbe79bc24d8e"
+  }
+}

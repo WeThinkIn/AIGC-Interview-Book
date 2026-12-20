@@ -1,0 +1,21 @@
+{
+  "question_id": "2515",
+  "internal_id": "2598",
+  "slug": "shortest-distance-to-target-string-in-a-circular-array",
+  "source_url": "https://leetcode.cn/problems/shortest-distance-to-target-string-in-a-circular-array/",
+  "language": "python3",
+  "source_sha256": "4d0e8271a51cdad7b5684fb35a205dbe9d72db6773cbbfbd7ecde5fec362dd4b",
+  "snapshot_sha256": "614b56125237ffa1d057c247541b53e6dc5a2fb2c419fa4afd310f226283b306",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3c4f0813b7a0595249734dcd229c7d4980e7371b8f0beed87dd9e3ec1c722812"
+  }
+}

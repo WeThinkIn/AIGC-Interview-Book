@@ -1,0 +1,21 @@
+{
+  "question_id": "2357",
+  "internal_id": "2436",
+  "slug": "make-array-zero-by-subtracting-equal-amounts",
+  "source_url": "https://leetcode.cn/problems/make-array-zero-by-subtracting-equal-amounts/",
+  "language": "python3",
+  "source_sha256": "06c4e873ff7f9301a35e84c73a69d8dd173d744522cf188efc541f3506651381",
+  "snapshot_sha256": "ccf1194c7f69016c1d33f0b3d6a616b5fb066c0d1adc35864d03652c716fb3c4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "75cec25b81b1ee4a59b348d0a9d8e14265a225a046cfaef70afba00a3eae6996"
+  }
+}

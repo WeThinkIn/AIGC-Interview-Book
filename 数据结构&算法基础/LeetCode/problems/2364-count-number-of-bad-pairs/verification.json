@@ -1,0 +1,21 @@
+{
+  "question_id": "2364",
+  "internal_id": "2448",
+  "slug": "count-number-of-bad-pairs",
+  "source_url": "https://leetcode.cn/problems/count-number-of-bad-pairs/",
+  "language": "python3",
+  "source_sha256": "02cbf766d479f6ef4096755b039707f304dc994317b87cb6d563dca85680f05d",
+  "snapshot_sha256": "55ab0db26dc29525da8d1c600cbbd0bcda1d29e36bdb1bd1f4c7461128d8890b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fc46e1c585f5db49d1470f3601f23b3e12a728e322dee6bef3e422c8421858f4"
+  }
+}

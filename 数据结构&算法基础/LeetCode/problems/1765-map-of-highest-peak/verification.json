@@ -1,0 +1,21 @@
+{
+  "question_id": "1765",
+  "internal_id": "1876",
+  "slug": "map-of-highest-peak",
+  "source_url": "https://leetcode.cn/problems/map-of-highest-peak/",
+  "language": "python3",
+  "source_sha256": "be2b1b4ac52b7a0f28bed533cf1da7e2723e6e2684304cbbc26aa7e57769d953",
+  "snapshot_sha256": "7f1b26db8021121ea7b859740b166eb11ce2f30addbd5acb6cc7d15d246b8ef9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "402528380d13250a99d0fcdddec8c67b46ce36a8d7f9baa1ab2c88ce8c1490bf"
+  }
+}

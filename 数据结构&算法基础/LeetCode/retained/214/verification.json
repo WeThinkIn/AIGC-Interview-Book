@@ -1,0 +1,11 @@
+{
+  "number": 214,
+  "title": "最短回文串",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "91f15eff7b7f06eb5e7fbfd76f8b45e4ffb46d6a942ab6e672bda339d2ef4544",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 101,
+  "official_status": "not_submitted"
+}

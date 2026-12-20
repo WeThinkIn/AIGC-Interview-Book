@@ -1,0 +1,11 @@
+{
+  "number": 12,
+  "title": "整数转罗马数字",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "ac555f5a9eb07bdd480c70f1fa066ea105f16fcda347e83eb87bd19da8595690",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 3999,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "5",
+  "internal_id": "5",
+  "slug": "longest-palindromic-substring",
+  "source_url": "https://leetcode.cn/problems/longest-palindromic-substring/",
+  "language": "python3",
+  "source_sha256": "1abb6761d2b331fbf1bc9796816e91fe1fa3cdbe586a964f297dbe8ed1fbc5f3",
+  "snapshot_sha256": "7c23f3e9954d3d62d8b50efdcb1e757a1e3e43dc655152a91cfdf9f32b36b074",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030956,
+  "runtimePercentile": 98.7789,
+  "memoryPercentile": 75.43489999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:57:12.444358+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-palindromic-substring/submissions/764030956/",
+  "runtimeDisplay": "28 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 145,
+  "totalTestCaseCnt": 145,
+  "timestamp": 1797404231,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1abb6761d2b331fbf1bc9796816e91fe1fa3cdbe586a964f297dbe8ed1fbc5f3",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030956"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-palindromic-substring/submissions/764030956/",
+    "testCases": 145,
+    "runtime": 98.7789,
+    "memory": 75.43489999999998,
+    "runtimeDisplay": "28 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:57:12.444358+00:00"
+  }
+}

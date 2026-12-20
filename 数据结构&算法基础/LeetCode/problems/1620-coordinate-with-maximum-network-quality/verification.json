@@ -1,0 +1,21 @@
+{
+  "question_id": "1620",
+  "internal_id": "1726",
+  "slug": "coordinate-with-maximum-network-quality",
+  "source_url": "https://leetcode.cn/problems/coordinate-with-maximum-network-quality/",
+  "language": "python3",
+  "source_sha256": "906223475dde0761b0b16501198498e35b31e94deef3f18aea3f3324109f022f",
+  "snapshot_sha256": "bbaa8301c28873c1bb635a2f4f553ffe6f718010ccff9885aa61a93d1aeb0fce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "93f1244aab2b771acd06bccb5b9dea8226aee6cdb6e7820d906016fba609ff53"
+  }
+}

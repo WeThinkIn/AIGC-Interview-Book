@@ -1,0 +1,21 @@
+{
+  "question_id": "2281",
+  "internal_id": "2368",
+  "slug": "sum-of-total-strength-of-wizards",
+  "source_url": "https://leetcode.cn/problems/sum-of-total-strength-of-wizards/",
+  "language": "python3",
+  "source_sha256": "2864269682e23750e329303e83d8e1a74da54807d8df7279caa24cd62c00f707",
+  "snapshot_sha256": "78315a9818d4a6820c6d00607b1ddde1dcb8e770d62b2345121979c3c7bb11b2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bee269cec23653c58531dfd13fd88f7b2fc52fad115f477dfedbbabeefd8985e"
+  }
+}

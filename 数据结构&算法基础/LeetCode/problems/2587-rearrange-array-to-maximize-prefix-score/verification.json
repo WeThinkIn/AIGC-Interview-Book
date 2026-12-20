@@ -1,0 +1,21 @@
+{
+  "question_id": "2587",
+  "internal_id": "2655",
+  "slug": "rearrange-array-to-maximize-prefix-score",
+  "source_url": "https://leetcode.cn/problems/rearrange-array-to-maximize-prefix-score/",
+  "language": "python3",
+  "source_sha256": "64788edead3534348ca2df8782d6eed00112ca199687431d02cdae975f2a8e1c",
+  "snapshot_sha256": "706221f3a02e59643261a2fb3b453477308970ca7fd1fe6caa6a063d6dfe0f03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3c9dbda134e4d9e68fa0d31dffc02a89220c95e7255c554f0fb4d3c0de1949d8"
+  }
+}

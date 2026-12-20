@@ -1,0 +1,21 @@
+{
+  "question_id": "961",
+  "internal_id": "1001",
+  "slug": "n-repeated-element-in-size-2n-array",
+  "source_url": "https://leetcode.cn/problems/n-repeated-element-in-size-2n-array/",
+  "language": "python3",
+  "source_sha256": "0072c1b28abb3ef2e2798204ad9c61ac15813690a30a790116d6614c17774122",
+  "snapshot_sha256": "46a05a74d8655156b20d07b0bb50809036bd68d95c986d350dd46a187b6b864a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "1173333a7b5dcdd86b47d8ce87907fb6f66ee0e0ad32302857caaa9c12a9c1e2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1039",
+  "internal_id": "1111",
+  "slug": "minimum-score-triangulation-of-polygon",
+  "source_url": "https://leetcode.cn/problems/minimum-score-triangulation-of-polygon/",
+  "language": "python3",
+  "source_sha256": "5f12930592592dff2005c55dcad53d0bee9bd94b737e0c690e75b2d2bc1389b2",
+  "snapshot_sha256": "d3518250f9d8dd158659d0c9e054daeebece2a047defde41b5d68d3c5f7359f9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "79153d8be97a49f7d927386afbf9f9a3f2e139154948ba793214325954df44ed"
+  }
+}

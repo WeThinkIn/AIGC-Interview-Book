@@ -1,0 +1,21 @@
+{
+  "question_id": "2452",
+  "internal_id": "2550",
+  "slug": "words-within-two-edits-of-dictionary",
+  "source_url": "https://leetcode.cn/problems/words-within-two-edits-of-dictionary/",
+  "language": "python3",
+  "source_sha256": "1aae6d9fba708edb547af375d7b2031f316b11f1da40fd4b587208d8b2d0d919",
+  "snapshot_sha256": "6304fc80ee5c984aca01b4279899413951616708e5797f57ff9b673f5f2b92e4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d4c73fd228d78d57d51ded4baa26c8071b6c7f08d0bfabc2d12860871f583e67"
+  }
+}

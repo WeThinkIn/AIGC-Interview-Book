@@ -1,0 +1,21 @@
+{
+  "question_id": "2325",
+  "internal_id": "2406",
+  "slug": "decode-the-message",
+  "source_url": "https://leetcode.cn/problems/decode-the-message/",
+  "language": "python3",
+  "source_sha256": "ccbec6e39490dcd31e63673f0f360c52149a8238371a5aebf9345610e167409d",
+  "snapshot_sha256": "5839d6b297e427e1c0b49b6ff600cb580191ca00815150c0c1f60abd48fca7ab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "033201b536ddec8be1063df5d3d0856010feadbe872df91c569f23f16c024e8e"
+  }
+}

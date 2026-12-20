@@ -1,0 +1,21 @@
+{
+  "question_id": "1409",
+  "internal_id": "1525",
+  "slug": "queries-on-a-permutation-with-key",
+  "source_url": "https://leetcode.cn/problems/queries-on-a-permutation-with-key/",
+  "language": "python3",
+  "source_sha256": "bf7d0b34c73ad9b4b44337072f0a2e533b71e3eec8b2306c52f6bb016908fa4e",
+  "snapshot_sha256": "cfb78fab1884cc1bc7526fadf429da4129d56a23ce7b7d819755b213cbd06237",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "6607d0ce407dd10b62331eebe4429fd414630a13e7e2e1be1f8f01c0cbe3dcf8"
+  }
+}

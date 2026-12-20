@@ -1,0 +1,21 @@
+{
+  "question_id": "906",
+  "internal_id": "942",
+  "slug": "super-palindromes",
+  "source_url": "https://leetcode.cn/problems/super-palindromes/",
+  "language": "python3",
+  "source_sha256": "ae18f0a157a902210c4e48b99eb1e53bff8c8e1d22abaa1b8f5c387b98432dd5",
+  "snapshot_sha256": "44dc1f92f0958a4ac35adfba575795f75e3d176b15295348ca2f75611eeb4bca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 93,
+    "examples_sha256": "627f96cb6e03fe39e439b0d3839147a44491f59589b44f09518502231619c865"
+  }
+}

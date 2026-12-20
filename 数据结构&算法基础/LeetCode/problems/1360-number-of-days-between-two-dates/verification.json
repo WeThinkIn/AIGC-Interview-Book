@@ -1,0 +1,21 @@
+{
+  "question_id": "1360",
+  "internal_id": "1274",
+  "slug": "number-of-days-between-two-dates",
+  "source_url": "https://leetcode.cn/problems/number-of-days-between-two-dates/",
+  "language": "python3",
+  "source_sha256": "12ffed53dac19661da028c2c32eb25ffcd073cef89f6d0b8e82b0ab8ceb9c6fa",
+  "snapshot_sha256": "daabf5c302f93bdfac28a9abafff2ba4d221a182aab9395535bf2faab19530e2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "1d4908da4ee0a57cf495f5c2e178ea58f4992ec284e697493e553658ce0bb685"
+  }
+}

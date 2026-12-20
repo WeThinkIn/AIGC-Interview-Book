@@ -1,0 +1,21 @@
+{
+  "question_id": "970",
+  "internal_id": "1010",
+  "slug": "powerful-integers",
+  "source_url": "https://leetcode.cn/problems/powerful-integers/",
+  "language": "python3",
+  "source_sha256": "ad1ce0ab07a8f5cae4f55b54e01de9892552c23f68544db8af75665ade98678f",
+  "snapshot_sha256": "cac1513d8e83ce6129eed846ea12ee9c96ed5acfd61307ea80f74491012ef33a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "e3a0fb7cfbee133adfd3ee9569332c824aab93e0057e37dd47e968025c328d07"
+  }
+}

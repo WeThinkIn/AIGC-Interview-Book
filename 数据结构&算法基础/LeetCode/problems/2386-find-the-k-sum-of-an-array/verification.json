@@ -1,0 +1,21 @@
+{
+  "question_id": "2386",
+  "internal_id": "2462",
+  "slug": "find-the-k-sum-of-an-array",
+  "source_url": "https://leetcode.cn/problems/find-the-k-sum-of-an-array/",
+  "language": "python3",
+  "source_sha256": "3fd1c5f82b356a21fdc9e3f7a70a5b935d685d913b1b22a978e459965136e89e",
+  "snapshot_sha256": "b938dae28e4dadbf060e7022e25870303134fcca5d71b0f4b313cf5b4e19f682",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e383a5cb0c5000308b672ab6228b846a940d905e69765d94b01e643ec7f46db2"
+  }
+}

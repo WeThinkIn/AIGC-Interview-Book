@@ -1,0 +1,21 @@
+{
+  "question_id": "2243",
+  "internal_id": "2361",
+  "slug": "calculate-digit-sum-of-a-string",
+  "source_url": "https://leetcode.cn/problems/calculate-digit-sum-of-a-string/",
+  "language": "python3",
+  "source_sha256": "65972da286f95c710b0ddfc7bb5c43e3d3b2373b831386b70e471ea238d64486",
+  "snapshot_sha256": "f5494858627ae07e799af779b94204577f9260fc946acf904dfd8607684c65f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fa31bf1ed5d66aecd7e0499b791b631f1bacea7dd0f538c6058f0f73e1c9b9ae"
+  }
+}

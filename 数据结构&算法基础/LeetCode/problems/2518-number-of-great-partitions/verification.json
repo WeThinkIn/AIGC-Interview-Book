@@ -1,0 +1,21 @@
+{
+  "question_id": "2518",
+  "internal_id": "2601",
+  "slug": "number-of-great-partitions",
+  "source_url": "https://leetcode.cn/problems/number-of-great-partitions/",
+  "language": "python3",
+  "source_sha256": "60bcbd587c2b5ceb9de7f6845f2fe51a70e64d7c19180069250c5809a0cce8bc",
+  "snapshot_sha256": "60061c77736530cacf7962f87f39d800fc2fc42ee4d8de718efa767a830bc693",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5957b7c0b3403189ee37ad90af4e6e109e446ded39918605d63b2256e0eb0c30"
+  }
+}

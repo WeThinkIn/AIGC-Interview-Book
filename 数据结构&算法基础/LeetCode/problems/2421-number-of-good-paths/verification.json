@@ -1,0 +1,21 @@
+{
+  "question_id": "2421",
+  "internal_id": "2505",
+  "slug": "number-of-good-paths",
+  "source_url": "https://leetcode.cn/problems/number-of-good-paths/",
+  "language": "python3",
+  "source_sha256": "a88da47306a422dacb846dcb8e1191eae68d1bc77a231c22f6d711f7b2a3a13a",
+  "snapshot_sha256": "4ee86f3555328070fb7a813238d0dde025d30673b785916a2e9ec2545b09ea94",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "dcc86338fcc04fe070154693014407576216725c64ad0ae6ee13820cb015bd69"
+  }
+}

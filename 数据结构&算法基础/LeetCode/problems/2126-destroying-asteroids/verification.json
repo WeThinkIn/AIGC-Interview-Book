@@ -1,0 +1,21 @@
+{
+  "question_id": "2126",
+  "internal_id": "2245",
+  "slug": "destroying-asteroids",
+  "source_url": "https://leetcode.cn/problems/destroying-asteroids/",
+  "language": "python3",
+  "source_sha256": "d2b84959e98876a08ba55f45f5a1f0eca50dffd508170311c308c3cf542d7af2",
+  "snapshot_sha256": "b0d09bf5aafcb60a14c0e667a88b4c39ffb1da661eb6c5a50bee8c4ca13f09ae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d6ee2777cabc137d89d654064540085dbf20db61861b4713303a1ad4a7af8d10"
+  }
+}

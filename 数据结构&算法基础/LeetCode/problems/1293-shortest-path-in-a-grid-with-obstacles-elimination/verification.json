@@ -1,0 +1,21 @@
+{
+  "question_id": "1293",
+  "internal_id": "1414",
+  "slug": "shortest-path-in-a-grid-with-obstacles-elimination",
+  "source_url": "https://leetcode.cn/problems/shortest-path-in-a-grid-with-obstacles-elimination/",
+  "language": "python3",
+  "source_sha256": "a4cefac51f4f76a2804a17755398f4fe8bdf3d9084a0322b7e5d7e041b88698e",
+  "snapshot_sha256": "1cdb826d34aae5a5317cf606f3cb122ef6a9ab9ccf5c5dff71e5847f11f9c22f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "ec1e45c403d35bdf7355b150a863e5cc3139a5097f61e788f9d9f63218694235"
+  }
+}

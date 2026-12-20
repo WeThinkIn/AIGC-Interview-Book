@@ -1,0 +1,21 @@
+{
+  "question_id": "1964",
+  "internal_id": "2096",
+  "slug": "find-the-longest-valid-obstacle-course-at-each-position",
+  "source_url": "https://leetcode.cn/problems/find-the-longest-valid-obstacle-course-at-each-position/",
+  "language": "python3",
+  "source_sha256": "b0d809d0ab2945d504532844cd9d84ba5d9befa11241e8641e9cda9fa9056dcd",
+  "snapshot_sha256": "03081b55db8bae9098198d68c1cc84092b33b87738e2aa799288ecaee4e84a95",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "76cf2fb077da4cb9843e7d57f28660230e9f5bb5762dabd635fcb5f04771ad92"
+  }
+}

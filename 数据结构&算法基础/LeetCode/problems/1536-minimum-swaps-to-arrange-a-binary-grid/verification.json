@@ -1,0 +1,21 @@
+{
+  "question_id": "1536",
+  "internal_id": "1658",
+  "slug": "minimum-swaps-to-arrange-a-binary-grid",
+  "source_url": "https://leetcode.cn/problems/minimum-swaps-to-arrange-a-binary-grid/",
+  "language": "python3",
+  "source_sha256": "c2295905686fe14cde8daa7846497164f2f23b740fa9e043c31f1705f9e12cb0",
+  "snapshot_sha256": "935073125a27e0e0dad87ff95e570fa9a76a0a6ef8f1c2bf472d840478b3e542",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "dcc5a3b2b08317bbfa175f94463ff5cc4f0f92f3479d0d21f6183bf227be5a69"
+  }
+}

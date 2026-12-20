@@ -1,0 +1,21 @@
+{
+  "question_id": "2080",
+  "internal_id": "1294",
+  "slug": "range-frequency-queries",
+  "source_url": "https://leetcode.cn/problems/range-frequency-queries/",
+  "language": "python3",
+  "source_sha256": "93f8f8109c4a2579a08e74c60b6447de8a9509ceaffe4c8cfb9ac4cf9885d415",
+  "snapshot_sha256": "cc11689bf56eeadb930d6ba59be37b8742238d67a3272282674d1fcd31fb8c95",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "59d437167a4abb6c2fc924e42909dbabb4373cfaab20c6a806d3c09b855c6b95"
+  }
+}

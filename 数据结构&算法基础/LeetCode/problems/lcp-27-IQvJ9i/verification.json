@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 27",
+  "internal_id": "1000147",
+  "slug": "IQvJ9i",
+  "source_url": "https://leetcode.cn/problems/IQvJ9i/",
+  "language": "python3",
+  "source_sha256": "dc3ea2977d2b971318ca0747678b3bc3486b70baa1a1115e5e653a20198bc8bb",
+  "snapshot_sha256": "0c4a6a5954f261bab32cb3c3f234a68e39543c2090aba25471ee16509b07bdfe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "0cd7ffc3887a773eca04848047ea8cbb2ac77aeedea47827fe5c217c6a21921d"
+  }
+}

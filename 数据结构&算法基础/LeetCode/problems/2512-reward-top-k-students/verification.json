@@ -1,0 +1,21 @@
+{
+  "question_id": "2512",
+  "internal_id": "2603",
+  "slug": "reward-top-k-students",
+  "source_url": "https://leetcode.cn/problems/reward-top-k-students/",
+  "language": "python3",
+  "source_sha256": "55c13459e32d0f64deedb7164bcbcc41a0aa9d24316959954be9352d3c8e3cbb",
+  "snapshot_sha256": "202776f4865db13ee92e972d4b89c6d1579879cea0ea54f6df8f1591e86b074c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f2a8bc6a73a77a9071052cf5a654257769bb8d17884ee56fbff11eed06be1d78"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1675",
+  "internal_id": "1794",
+  "slug": "minimize-deviation-in-array",
+  "source_url": "https://leetcode.cn/problems/minimize-deviation-in-array/",
+  "language": "python3",
+  "source_sha256": "d941401b226f6d43fc5a5175f4ba12d4bfe6d81d6e522c794c4b19ac61cb2101",
+  "snapshot_sha256": "ca8381f8cf1ca0c552b4352cab76a4225bc45f7310cb8124133413dd466afb27",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "77e421cee8523cf78f303265efa88758b94c5c6649e1a157fc33ba9bf094ae7c"
+  }
+}

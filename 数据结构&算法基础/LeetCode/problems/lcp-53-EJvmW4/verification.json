@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 53",
+  "internal_id": "1000436",
+  "slug": "EJvmW4",
+  "source_url": "https://leetcode.cn/problems/EJvmW4/",
+  "language": "python3",
+  "source_sha256": "f05d007bdd4ad27398d73a7468bde08df433bab68c00df89b214cc24753ae4ce",
+  "snapshot_sha256": "943cfdc4912f4b548e31d2e3df1311aa19f6621bb5590fd0c659966ad260efa0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 120,
+    "examples_sha256": "40ddaca9763a0ac160082407c333d87fa1ba349f25fd2997f9c5ba40d37d446c"
+  }
+}

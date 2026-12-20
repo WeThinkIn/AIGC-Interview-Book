@@ -1,0 +1,21 @@
+{
+  "question_id": "835",
+  "internal_id": "864",
+  "slug": "image-overlap",
+  "source_url": "https://leetcode.cn/problems/image-overlap/",
+  "language": "python3",
+  "source_sha256": "69bc86f60c2d8bdd2d76f6356b308a15f7a20a2db7097abecc43576c5206b79f",
+  "snapshot_sha256": "bfdfe6a5060ba2c0d2cb65344eeba310a334602651161fef6f8c043bfcf8f0cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9fffcf73f387e44cc6cea3b2490c8f4cceb07c3361187f30db1260e4bbd17996"
+  }
+}

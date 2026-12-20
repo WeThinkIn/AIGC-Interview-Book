@@ -1,0 +1,21 @@
+{
+  "question_id": "2374",
+  "internal_id": "2455",
+  "slug": "node-with-highest-edge-score",
+  "source_url": "https://leetcode.cn/problems/node-with-highest-edge-score/",
+  "language": "python3",
+  "source_sha256": "81348d6bca20bc6d7200e8c0256faaf7e8b75a37ad7dcf3a21abe4ecaf8032d0",
+  "snapshot_sha256": "e3ccd13f1c2cb127b719b69e60580fef82181e64a4775c9d450759335872ae58",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a54ddb5e440c55f4229443a54690812096bc78e35c1a7fc16f544d8d903bb81f"
+  }
+}

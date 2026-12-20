@@ -1,0 +1,50 @@
+{
+  "question_id": "553",
+  "internal_id": "553",
+  "slug": "optimal-division",
+  "source_url": "https://leetcode.cn/problems/optimal-division/",
+  "language": "python3",
+  "source_sha256": "2410201353accae05bdaece14272e2e467454f1d3c4379976268e00ff466951d",
+  "snapshot_sha256": "04dfb190c3586b69cd886c25ee6ed670b055dc0206d970ee9dddccfb9ebf1390",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764054686,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 79.16680000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:19:31.504601+00:00",
+  "submission_url": "https://leetcode.cn/problems/optimal-division/submissions/764054686/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 93,
+  "totalTestCaseCnt": 93,
+  "timestamp": 1797412769,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 22,
+    "examples_sha256": "405e67f2632430db4d2bd1783d917e7b6c2d7325f57c33a109de84db90a1867a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2410201353accae05bdaece14272e2e467454f1d3c4379976268e00ff466951d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764054686"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/optimal-division/submissions/764054686/",
+    "testCases": 93,
+    "runtime": 100.0,
+    "memory": 79.16680000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:19:31.504601+00:00"
+  }
+}

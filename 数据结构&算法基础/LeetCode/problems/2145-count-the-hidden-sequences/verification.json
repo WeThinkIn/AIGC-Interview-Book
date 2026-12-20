@@ -1,0 +1,21 @@
+{
+  "question_id": "2145",
+  "internal_id": "2249",
+  "slug": "count-the-hidden-sequences",
+  "source_url": "https://leetcode.cn/problems/count-the-hidden-sequences/",
+  "language": "python3",
+  "source_sha256": "42200ab0abbb25145d38ba4ce5427b3b640616f5f989363ac54f9625c0461c88",
+  "snapshot_sha256": "0666a78a244068e551dafb8fa9989afdbef802ee10a585e4b40035e317dfdc41",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "34384af63f3a85a1fbc232ee64ba315751d1ab333f421af26ee54e04a703b766"
+  }
+}

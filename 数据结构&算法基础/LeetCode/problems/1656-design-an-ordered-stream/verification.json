@@ -1,0 +1,21 @@
+{
+  "question_id": "1656",
+  "internal_id": "1775",
+  "slug": "design-an-ordered-stream",
+  "source_url": "https://leetcode.cn/problems/design-an-ordered-stream/",
+  "language": "python3",
+  "source_sha256": "ce16a7cb5458c159734cd3701f1ded2726859acf782232c38043a27f548fd9e2",
+  "snapshot_sha256": "510ba860a547bfb4603f0023a9f534136849fa05676c2be2cdad1b949cf60edc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 66,
+    "examples_sha256": "e43685fd545049fe8c0630e17bb514e78ca2ac83859b130885aa183e1211b41c"
+  }
+}

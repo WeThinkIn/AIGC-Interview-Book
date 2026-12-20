@@ -1,0 +1,21 @@
+{
+  "question_id": "1915",
+  "internal_id": "2044",
+  "slug": "number-of-wonderful-substrings",
+  "source_url": "https://leetcode.cn/problems/number-of-wonderful-substrings/",
+  "language": "python3",
+  "source_sha256": "b172f69a329ab0d31453ec07f36814cc8763c662081d1bce2b7aa5ccfe21a0a6",
+  "snapshot_sha256": "d13dbfd6d8a605e0032e3ca40bc134baa72a0b4c87d9d9adad0579079f7a89b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3b08060a1c37689330aee33bed7872d9fbb76318c18402e744f1f3ec6cc78572"
+  }
+}

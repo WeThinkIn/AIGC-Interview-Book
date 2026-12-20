@@ -1,0 +1,21 @@
+{
+  "question_id": "1578",
+  "internal_id": "1700",
+  "slug": "minimum-time-to-make-rope-colorful",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-make-rope-colorful/",
+  "language": "python3",
+  "source_sha256": "887dbb5f59fa57d6cf4bb9cf698ff07bea99d5bd7ccff737306336185761df98",
+  "snapshot_sha256": "7b01e2a96b34f1c0983c546c88482f75107c341c9651489bf0f43e1dabe3896e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f94815b61a67c3089aef81b7fbeff9cc18835518da2867b078aee25a28fbbf74"
+  }
+}

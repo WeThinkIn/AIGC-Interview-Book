@@ -1,0 +1,21 @@
+{
+  "question_id": "1432",
+  "internal_id": "1529",
+  "slug": "max-difference-you-can-get-from-changing-an-integer",
+  "source_url": "https://leetcode.cn/problems/max-difference-you-can-get-from-changing-an-integer/",
+  "language": "python3",
+  "source_sha256": "1a78aa334f93b39e889ad5ae539353b24ac496834b3704a2d67e66ed0d6ab8fc",
+  "snapshot_sha256": "6f208a00fe0a46bd1b9babb91bc00ce07c0584c21c1e25e138ea825ec6185e62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "23899841563d0081958b99b8e226c3b9d2f69c9dd77df282ac427ffce3bc98ef"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1838",
+  "internal_id": "1966",
+  "slug": "frequency-of-the-most-frequent-element",
+  "source_url": "https://leetcode.cn/problems/frequency-of-the-most-frequent-element/",
+  "language": "python3",
+  "source_sha256": "d9ae3e20043cbdb3cd5ddd75c94a72dfc30624ba0ec04f9835d80ec76b58274e",
+  "snapshot_sha256": "46c14b49d95e29da2989e2857f34b9d44f07740ccf54ad9fc7237b6e7ee13247",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f10e11dc15cb57ac3d70f43cdcf67b8449395781d02d01e8a0fbfe31af43600b"
+  }
+}

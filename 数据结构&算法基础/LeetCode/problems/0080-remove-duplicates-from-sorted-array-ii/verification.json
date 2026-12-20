@@ -1,0 +1,50 @@
+{
+  "question_id": "80",
+  "internal_id": "80",
+  "slug": "remove-duplicates-from-sorted-array-ii",
+  "source_url": "https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/",
+  "language": "python3",
+  "source_sha256": "175a78994e837a4f13dc2133d6a6b6c9489b18e0a29b945cceb2a9c8668f8872",
+  "snapshot_sha256": "c289fd41b696bb734817d60b0a4b97ae339cd3fb70e7daf7478aadd1b1140cea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035478,
+  "runtimePercentile": 79.0487,
+  "memoryPercentile": 44.38070000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:25:49.981148+00:00",
+  "submission_url": "https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/submissions/764035478/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "20.9 MB",
+  "passedTestCaseCnt": 170,
+  "totalTestCaseCnt": 170,
+  "timestamp": 1797405950,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "b65fc46c703e9f480b656d01b0b866a9014e8802f2cd883fe21fde3481e03d4b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "175a78994e837a4f13dc2133d6a6b6c9489b18e0a29b945cceb2a9c8668f8872",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035478"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/submissions/764035478/",
+    "testCases": 170,
+    "runtime": 79.0487,
+    "memory": 44.38070000000004,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "20.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:25:49.981148+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1594",
+  "internal_id": "1716",
+  "slug": "maximum-non-negative-product-in-a-matrix",
+  "source_url": "https://leetcode.cn/problems/maximum-non-negative-product-in-a-matrix/",
+  "language": "python3",
+  "source_sha256": "66ef5048767a83c70f844450f0af370cfb7dda110ad8ba35a29d56f2450f787c",
+  "snapshot_sha256": "5f56f95e96d080587085d5ec0f27891010249f81be18670890cc28b22262d92b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a11face751e829c5c7ad5aa9df25122e6ae42aff6f844ae4ab083f05333a597a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 64",
+  "internal_id": "1000479",
+  "slug": "U7WvvU",
+  "source_url": "https://leetcode.cn/problems/U7WvvU/",
+  "language": "python3",
+  "source_sha256": "5b3c6e46ca3c379fbb9597ec6d423d653aafb740bc9352935b700450a1b73de4",
+  "snapshot_sha256": "d219791868e774e251efccdd46c947e4482ad70dd5c3c5ad7f50f33257887818",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "996c96bd5f5382853b389db2201e3de04edb16e5f43611482154d8ecadf97cef"
+  }
+}

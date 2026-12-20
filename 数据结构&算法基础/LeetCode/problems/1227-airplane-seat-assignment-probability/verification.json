@@ -1,0 +1,21 @@
+{
+  "question_id": "1227",
+  "internal_id": "1362",
+  "slug": "airplane-seat-assignment-probability",
+  "source_url": "https://leetcode.cn/problems/airplane-seat-assignment-probability/",
+  "language": "python3",
+  "source_sha256": "4af87394d6834b573ceb8623a620d66969cb5ffb7dfa0c59ccbab55a6dff8ea3",
+  "snapshot_sha256": "9b31d04602a84a9bb307793d4744e05da87b1c871486b116799105205212ee4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "cb5548c6d2aed34d7ea90658d1f83e7421089cd8ec6a744ea85e1dee953fdbe2"
+  }
+}

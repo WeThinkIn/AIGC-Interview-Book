@@ -1,0 +1,49 @@
+{
+  "question_id": "114",
+  "internal_id": "114",
+  "slug": "flatten-binary-tree-to-linked-list",
+  "source_url": "https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/",
+  "language": "python3",
+  "source_sha256": "978a4c255128417c33e7c37a687388a3a3b5d8cb6ecae65e568560255d702a76",
+  "snapshot_sha256": "0d0442a6c5c77c8d33c6ebc03ce17a96069b29eec5618575095b2be193951f44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028827,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 88.49549999999991,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:42:43.991211+00:00",
+  "submission_url": "https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/submissions/764028827/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 225,
+  "totalTestCaseCnt": 225,
+  "timestamp": 1797403362,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "978a4c255128417c33e7c37a687388a3a3b5d8cb6ecae65e568560255d702a76",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028827"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/submissions/764028827/",
+    "testCases": 225,
+    "runtime": 100.0,
+    "memory": 88.49549999999991,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:42:43.991211+00:00"
+  }
+}

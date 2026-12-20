@@ -1,0 +1,21 @@
+{
+  "question_id": "953",
+  "internal_id": "990",
+  "slug": "verifying-an-alien-dictionary",
+  "source_url": "https://leetcode.cn/problems/verifying-an-alien-dictionary/",
+  "language": "python3",
+  "source_sha256": "e53f17f94a2ae8a0d7417ba50fa6ed13c88d9ea68c50427dc56a19454d18e8c4",
+  "snapshot_sha256": "a6d933532a01829e54c9d7f55c62b96d45454e15555ebbde411f853ceaecee20",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "9afea82a4a6cd7c38bcd5870ef9218be2583a4f661f55c71ea770ae1e7c707ae"
+  }
+}

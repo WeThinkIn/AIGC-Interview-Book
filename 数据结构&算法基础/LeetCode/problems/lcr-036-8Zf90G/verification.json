@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 036",
+  "internal_id": "1000279",
+  "slug": "8Zf90G",
+  "source_url": "https://leetcode.cn/problems/8Zf90G/",
+  "language": "python3",
+  "source_sha256": "ee085f3c525347877931238d0cbfd48a404fc8f13000ca5d7a448a5f14d25335",
+  "snapshot_sha256": "6ca19e0793004377a01765765eac4494e5d5494ecfb50656b4ea8a99c60d826b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "75a84838a0310a0fd55760a533d6775be920c8c0a709b7ffbb0faec7625df640"
+  }
+}

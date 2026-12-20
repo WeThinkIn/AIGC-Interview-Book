@@ -1,0 +1,21 @@
+{
+  "question_id": "1863",
+  "internal_id": "1993",
+  "slug": "sum-of-all-subset-xor-totals",
+  "source_url": "https://leetcode.cn/problems/sum-of-all-subset-xor-totals/",
+  "language": "python3",
+  "source_sha256": "3b0b69d1cd317bfbe65b19caaa234d8eb48fa2afc3be5c0d7bed5ee738cdd99c",
+  "snapshot_sha256": "1cb353cf39586aac278395f2562883b5119610261847091662bb855a5c5d8b31",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "03fdf49f429e3120849f08ae149e128a71078cee65e962b9d07a1af65b9703f2"
+  }
+}

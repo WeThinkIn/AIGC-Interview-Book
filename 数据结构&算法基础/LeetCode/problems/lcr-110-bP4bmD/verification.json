@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 110",
+  "internal_id": "1000303",
+  "slug": "bP4bmD",
+  "source_url": "https://leetcode.cn/problems/bP4bmD/",
+  "language": "python3",
+  "source_sha256": "47f0de69ee45711d451eede9e35be6ac956c8e5a9eaf3a7a1183b8c92f71dd63",
+  "snapshot_sha256": "6a81229a17f4d70a80b859d3ea1484551a32dfe51c379ff209d3da356c08d379",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 85,
+    "examples_sha256": "def10fac272c8eabd23c5ba56d0647107dbb1f2fb9aa9f1aa71bec08571385e0"
+  }
+}

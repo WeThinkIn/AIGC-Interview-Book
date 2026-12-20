@@ -1,0 +1,21 @@
+{
+  "question_id": "2122",
+  "internal_id": "2241",
+  "slug": "recover-the-original-array",
+  "source_url": "https://leetcode.cn/problems/recover-the-original-array/",
+  "language": "python3",
+  "source_sha256": "a94af7121af61848765949be8a2d1a5025318504f8cf4db17f6fba306ff959dd",
+  "snapshot_sha256": "e2cb83702f07334e091502e7fedb9a4773a49fd194472546165939582b229690",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7375f43635945a37ee493eab6a1f61ef2cc8cdfc905dddfbd8cc3f6f4279e996"
+  }
+}

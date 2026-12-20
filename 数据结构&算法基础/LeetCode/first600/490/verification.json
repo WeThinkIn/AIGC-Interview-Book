@@ -1,0 +1,62 @@
+{
+  "number": 490,
+  "title": "迷宫",
+  "slug": "the-maze",
+  "url": "https://leetcode.cn/problems/the-maze/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "490",
+      "internal_id": "490",
+      "slug": "the-maze",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze/",
+      "file": "solution.py",
+      "source_sha256": "0edb742a21a14c9a87bd6de5431de3872ba2f356d9f4dde4357160d79d9cf25c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 130,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "490",
+      "internal_id": "490",
+      "slug": "the-maze",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze/",
+      "file": "solution.cpp",
+      "source_sha256": "1a190d93dd350167e29fdd272d0e2886140113d632f8bf5b6caab20655b48f10",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2d9108cd284007159d27976b9410971ac2217ee181eed01ce4cc61fa190e09d0"
+    },
+    {
+      "question_id": "490",
+      "internal_id": "490",
+      "slug": "the-maze",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/the-maze/",
+      "file": "Solution.java",
+      "source_sha256": "b948480c997c4ca7e65754b1bd4b41d812eee262e1acffd59908f06075acafac",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2d9108cd284007159d27976b9410971ac2217ee181eed01ce4cc61fa190e09d0"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0490.The%20Maze/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

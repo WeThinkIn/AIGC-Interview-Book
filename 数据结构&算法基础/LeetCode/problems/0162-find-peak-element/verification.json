@@ -1,0 +1,50 @@
+{
+  "question_id": "162",
+  "internal_id": "162",
+  "slug": "find-peak-element",
+  "source_url": "https://leetcode.cn/problems/find-peak-element/",
+  "language": "python3",
+  "source_sha256": "44da559176c7d850034c0eb8daf64da7e0a483aa37f9a29281494c3dd38ccc22",
+  "snapshot_sha256": "09c95699b75ce1d8ffd106210e8af6b9e5c2fa70636edf8380afdee4da6c6d9a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038621,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 99.40100000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:43:51.865313+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-peak-element/submissions/764038621/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 79,
+  "totalTestCaseCnt": 79,
+  "timestamp": 1797407032,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 101,
+    "examples_sha256": "3612d1694c3c047cb4f95f7555f4dd19cd0410c1972f4ab9ad88406b1778b930"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "44da559176c7d850034c0eb8daf64da7e0a483aa37f9a29281494c3dd38ccc22",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038621"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-peak-element/submissions/764038621/",
+    "testCases": 79,
+    "runtime": 100.0,
+    "memory": 99.40100000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:43:51.865313+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1553",
+  "internal_id": "1676",
+  "slug": "minimum-number-of-days-to-eat-n-oranges",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/",
+  "language": "python3",
+  "source_sha256": "1d11112b95dbb4fa72997332d5559e4be26510b15d84bd3555a4c32f7db64c6d",
+  "snapshot_sha256": "6931f7bba1a922e9e8db7bb77e6867256087b44d7f279dede33921b6a05c10aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "062681bc2eb82133a85ee1924eee273fb5af3e0cfc7f7af0806c273aed744432"
+  }
+}

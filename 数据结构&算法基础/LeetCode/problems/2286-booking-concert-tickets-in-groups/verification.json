@@ -1,0 +1,21 @@
+{
+  "question_id": "2286",
+  "internal_id": "2380",
+  "slug": "booking-concert-tickets-in-groups",
+  "source_url": "https://leetcode.cn/problems/booking-concert-tickets-in-groups/",
+  "language": "python3",
+  "source_sha256": "466bebdc5767cdb5e4170db4c6578c653a89f9c123faa8a60d31ebe50d5551ee",
+  "snapshot_sha256": "15bfcb4fc81a3c69e0794c3ff429ce0387cf8ac835420ac860e3669077cfac22",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "51c04460ba351d0812d5d66f6b109b8c9afa99573783b7f0f67b240e36edaa3c"
+  }
+}

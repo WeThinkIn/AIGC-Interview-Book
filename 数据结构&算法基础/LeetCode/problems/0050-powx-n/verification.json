@@ -1,0 +1,50 @@
+{
+  "question_id": "50",
+  "internal_id": "50",
+  "slug": "powx-n",
+  "source_url": "https://leetcode.cn/problems/powx-n/",
+  "language": "python3",
+  "source_sha256": "f489230a7b289673387dd9305e6e975856cde3129cb82950393073168a488fb5",
+  "snapshot_sha256": "4e91c0d93ff90951df1c133056256049c14c6b1cfc3c9f11f37950378be2ed3c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764034676,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 13.32459999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:20:39.683707+00:00",
+  "submission_url": "https://leetcode.cn/problems/powx-n/submissions/764034676/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 309,
+  "totalTestCaseCnt": 309,
+  "timestamp": 1797405640,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 115,
+    "examples_sha256": "cb250e6c86e5e3ec1d06f5efb8f72bc6c826a5e2865120ef051e8c445cbb5aec"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f489230a7b289673387dd9305e6e975856cde3129cb82950393073168a488fb5",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764034676"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/powx-n/submissions/764034676/",
+    "testCases": 309,
+    "runtime": 100.0,
+    "memory": 13.32459999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:20:39.683707+00:00"
+  }
+}

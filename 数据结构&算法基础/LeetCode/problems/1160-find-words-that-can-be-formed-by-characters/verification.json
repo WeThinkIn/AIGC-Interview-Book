@@ -1,0 +1,21 @@
+{
+  "question_id": "1160",
+  "internal_id": "1112",
+  "slug": "find-words-that-can-be-formed-by-characters",
+  "source_url": "https://leetcode.cn/problems/find-words-that-can-be-formed-by-characters/",
+  "language": "python3",
+  "source_sha256": "7f6ab0d70537b95ad031de44ad22c3a152ca248ca5df41c5ddda47f7888ce639",
+  "snapshot_sha256": "76996a18e60fe93328781f3acf7a669dde22ac2656920b5d8b9120b40e0962c4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "66db4eba65ff4c33f478ef3455e45db9b663b112130cf48d8f908174cd090269"
+  }
+}

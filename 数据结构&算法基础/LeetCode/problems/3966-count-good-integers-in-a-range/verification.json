@@ -1,0 +1,21 @@
+{
+  "question_id": "3966",
+  "internal_id": "4310",
+  "slug": "count-good-integers-in-a-range",
+  "source_url": "https://leetcode.cn/problems/count-good-integers-in-a-range/",
+  "language": "python3",
+  "source_sha256": "fb4b1ab4712e76cb5f81d1fcaad7b0da542522daaa4cbb83cc40be5ea4210c40",
+  "snapshot_sha256": "506ddc81e4e0089d21187c80ae12019054766944452db90644f8aed337880fb2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "4d1c6cad2477ff571a5a1ac73bcc00d84ec52fcd52f07c67e91f0bd97cb7f9b3"
+  }
+}

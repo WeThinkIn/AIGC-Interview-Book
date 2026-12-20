@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 48",
+  "internal_id": "1000374",
+  "slug": "fsa7oZ",
+  "source_url": "https://leetcode.cn/problems/fsa7oZ/",
+  "language": "python3",
+  "source_sha256": "821118e39c105931260ab9fa56545492616bfb3ddf846d2fd8189c28074ea59f",
+  "snapshot_sha256": "4fafa7520b403d65922dc77738949f6587ca8d00e013652d483be755d568f3e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 238,
+    "examples_sha256": "d6c6597ff210fb34309ded6bc8217cae9c1a15d63a848181d37b0ae6ff03ce60"
+  }
+}

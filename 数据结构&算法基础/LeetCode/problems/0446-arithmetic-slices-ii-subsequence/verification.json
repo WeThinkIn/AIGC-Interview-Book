@@ -1,0 +1,50 @@
+{
+  "question_id": "446",
+  "internal_id": "446",
+  "slug": "arithmetic-slices-ii-subsequence",
+  "source_url": "https://leetcode.cn/problems/arithmetic-slices-ii-subsequence/",
+  "language": "python3",
+  "source_sha256": "e0436ce625a793718dfd73fae1a0c0d626716b6f135379af7dbfa19bbe19864c",
+  "snapshot_sha256": "d65e758ffae3f0aeb428b13499e7d370d4425a058e74adb93cd6898401fbc1f8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049790,
+  "runtimePercentile": 91.93549999999999,
+  "memoryPercentile": 85.48390000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:50:05.595410+00:00",
+  "submission_url": "https://leetcode.cn/problems/arithmetic-slices-ii-subsequence/submissions/764049790/",
+  "runtimeDisplay": "374 ms",
+  "memoryDisplay": "56.2 MB",
+  "passedTestCaseCnt": 101,
+  "totalTestCaseCnt": 101,
+  "timestamp": 1797411003,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "e53de3617cc1717dbed94cb4d992f26be6f2714836f2360b3d0b794c74110fac"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e0436ce625a793718dfd73fae1a0c0d626716b6f135379af7dbfa19bbe19864c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049790"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/arithmetic-slices-ii-subsequence/submissions/764049790/",
+    "testCases": 101,
+    "runtime": 91.93549999999999,
+    "memory": 85.48390000000002,
+    "runtimeDisplay": "374 ms",
+    "memoryDisplay": "56.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:50:05.595410+00:00"
+  }
+}

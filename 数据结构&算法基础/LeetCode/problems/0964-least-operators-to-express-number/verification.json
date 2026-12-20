@@ -1,0 +1,21 @@
+{
+  "question_id": "964",
+  "internal_id": "1004",
+  "slug": "least-operators-to-express-number",
+  "source_url": "https://leetcode.cn/problems/least-operators-to-express-number/",
+  "language": "python3",
+  "source_sha256": "5bfddf75bce586148c0ee403e5b788dc9fa9d54689cbb09cfb3709976747809d",
+  "snapshot_sha256": "d02fb9f393fceb6e4e09e7acb8125fc6b641471adb0701a07613fd4b0087abf5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 1492,
+    "examples_sha256": "8ba01d902db9af37b3f48af20013a37a621c94663a76d5b04e537c4e9fbfecd5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1018",
+  "internal_id": "1071",
+  "slug": "binary-prefix-divisible-by-5",
+  "source_url": "https://leetcode.cn/problems/binary-prefix-divisible-by-5/",
+  "language": "python3",
+  "source_sha256": "7507f938a7519764694e7901d738fb03fdf6a00db7896aaab3cff0ee0ac198df",
+  "snapshot_sha256": "1a0b216cc23388b354e22a7189efa15c9c5fd28a40de88e3ea4a96ed1dd3aba9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "366ba3303fb60e40130a097e16d2b5956f5c8b5e8ae4d86a142fe4a49bae10ed"
+  }
+}

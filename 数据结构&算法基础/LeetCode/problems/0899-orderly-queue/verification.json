@@ -1,0 +1,21 @@
+{
+  "question_id": "899",
+  "internal_id": "935",
+  "slug": "orderly-queue",
+  "source_url": "https://leetcode.cn/problems/orderly-queue/",
+  "language": "python3",
+  "source_sha256": "38e0443cd1826abc9e6f7d18d7e234e0e4e341034f6aec880727d06d85cadc8a",
+  "snapshot_sha256": "1b4b0eb95759d42cc017464cdca09b32e6910a21cc63b493d53070851fce784b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 206,
+    "examples_sha256": "0ffbd3a93a299b06847013d5ad03fb090b2eeaa4dee6bd508b11647dbef80356"
+  }
+}

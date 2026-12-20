@@ -1,0 +1,50 @@
+{
+  "question_id": "720",
+  "internal_id": "720",
+  "slug": "longest-word-in-dictionary",
+  "source_url": "https://leetcode.cn/problems/longest-word-in-dictionary/",
+  "language": "python3",
+  "source_sha256": "8e3d296f5e8ead10d0a2c4abb52229e7fc75911005228e379c4e312a9ee0a694",
+  "snapshot_sha256": "bb18703c954c904fc6f0505bf4f971e7a1759b1cb11bde4a1c3bb81e296d1840",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155030,
+  "runtimePercentile": 84.8485,
+  "memoryPercentile": 96.96960000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:07:37.242495+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-word-in-dictionary/submissions/764155030/",
+  "runtimeDisplay": "8 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797494853,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "4fbc2377b82dbd445c85bad6f259f191cbc86fb250125273537375011370e4e3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8e3d296f5e8ead10d0a2c4abb52229e7fc75911005228e379c4e312a9ee0a694",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155030"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-word-in-dictionary/submissions/764155030/",
+    "testCases": 59,
+    "runtime": 84.8485,
+    "memory": 96.96960000000001,
+    "runtimeDisplay": "8 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:07:37.242495+00:00"
+  }
+}

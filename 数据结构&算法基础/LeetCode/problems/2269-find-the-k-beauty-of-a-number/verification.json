@@ -1,0 +1,21 @@
+{
+  "question_id": "2269",
+  "internal_id": "1430",
+  "slug": "find-the-k-beauty-of-a-number",
+  "source_url": "https://leetcode.cn/problems/find-the-k-beauty-of-a-number/",
+  "language": "python3",
+  "source_sha256": "c191f33ac3920b8958a1b0e6a2e93c1f50b3ccbf364e516d4ab081f040ac0d95",
+  "snapshot_sha256": "9d61c3882610be2e9fba02edee06827fa2748e84a7c3d4857a316e7efca52358",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3f697fb9bc62a585d11f15aacbd9b0626472fd837f7c6d5b7a58af715c4ab505"
+  }
+}

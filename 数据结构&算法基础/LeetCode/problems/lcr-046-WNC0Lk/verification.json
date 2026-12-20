@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 046",
+  "internal_id": "1000299",
+  "slug": "WNC0Lk",
+  "source_url": "https://leetcode.cn/problems/WNC0Lk/",
+  "language": "python3",
+  "source_sha256": "f8c08ba6d22031e9dab0e329c0ec14507ea79431f417e9073aa720a8aae1c9f6",
+  "snapshot_sha256": "bf7ad5e59034fed4a230e58659cc50356d4e06dcf8f78785b10b7a37d853f43d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "f8fa9df3cf8a5861989d922455847c7156070cea06729e6b9192bd85f523d496"
+  }
+}

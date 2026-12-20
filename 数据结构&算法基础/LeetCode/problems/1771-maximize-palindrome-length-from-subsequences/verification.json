@@ -1,0 +1,21 @@
+{
+  "question_id": "1771",
+  "internal_id": "1897",
+  "slug": "maximize-palindrome-length-from-subsequences",
+  "source_url": "https://leetcode.cn/problems/maximize-palindrome-length-from-subsequences/",
+  "language": "python3",
+  "source_sha256": "ec0dd89ba3214bee2b75242ecbaade813808f562ead5aa632b81fb2327d2bafc",
+  "snapshot_sha256": "83f2b3b9b46c937981ec4cd441efb7f067bf207f589644e215a0d1f5564c4fd9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "efacfa94b3cb876bd56b104255d8ad8bba3f35a063967e036c5b89201bb75ea4"
+  }
+}

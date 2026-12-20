@@ -1,0 +1,21 @@
+{
+  "question_id": "2064",
+  "internal_id": "2188",
+  "slug": "minimized-maximum-of-products-distributed-to-any-store",
+  "source_url": "https://leetcode.cn/problems/minimized-maximum-of-products-distributed-to-any-store/",
+  "language": "python3",
+  "source_sha256": "61a03e621df03777609ed9dbd9f9f088e6a395dab55e0ff458fe984e7030c397",
+  "snapshot_sha256": "25a30911f2e0e6002d9fdd59b6e9481cdda6a39603a7ed7fa37fe7160b8fd5c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8a3e2dae160a8975edd19a2046f64733eb9e69e6ede57151c21f12e161cd0a8f"
+  }
+}

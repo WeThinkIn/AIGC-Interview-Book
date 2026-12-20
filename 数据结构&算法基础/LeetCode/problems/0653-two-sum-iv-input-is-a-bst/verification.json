@@ -1,0 +1,50 @@
+{
+  "question_id": "653",
+  "internal_id": "653",
+  "slug": "two-sum-iv-input-is-a-bst",
+  "source_url": "https://leetcode.cn/problems/two-sum-iv-input-is-a-bst/",
+  "language": "python3",
+  "source_sha256": "6aaaa9df7697891491c172670cd9cd7c5f77ab5fed60e94cbb180f03c0b920e2",
+  "snapshot_sha256": "41f4f0ece067f2c4b485acefeb4bb5822d77cbc7795831087146f798d4c8b461",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151255,
+  "runtimePercentile": 83.49520000000001,
+  "memoryPercentile": 97.5729,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:44:47.837655+00:00",
+  "submission_url": "https://leetcode.cn/problems/two-sum-iv-input-is-a-bst/submissions/764151255/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "21.5 MB",
+  "passedTestCaseCnt": 423,
+  "totalTestCaseCnt": 423,
+  "timestamp": 1797493484,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "657b511a213f0b9a3d16ad06b168d25441fa65b9a69bf67d2672332acf96d970"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6aaaa9df7697891491c172670cd9cd7c5f77ab5fed60e94cbb180f03c0b920e2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151255"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/two-sum-iv-input-is-a-bst/submissions/764151255/",
+    "testCases": 423,
+    "runtime": 83.49520000000001,
+    "memory": 97.5729,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "21.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:44:47.837655+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "470",
+  "internal_id": "903",
+  "slug": "implement-rand10-using-rand7",
+  "source_url": "https://leetcode.cn/problems/implement-rand10-using-rand7/",
+  "language": "python3",
+  "source_sha256": "9b80155375c8b054c93f41d8cf30f3eb30371cfbd02806be33e95a7891d09518",
+  "snapshot_sha256": "ec1e649c7d89adf1df60b534cfb87fa032cb70fd9194e7e0477cd7ae8f7f4f0a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051165,
+  "runtimePercentile": 82.40969999999997,
+  "memoryPercentile": 81.92729999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:57:55.738503+00:00",
+  "submission_url": "https://leetcode.cn/problems/implement-rand10-using-rand7/submissions/764051165/",
+  "runtimeDisplay": "150 ms",
+  "memoryDisplay": "21.1 MB",
+  "passedTestCaseCnt": 12,
+  "totalTestCaseCnt": 12,
+  "timestamp": 1797411473,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 5,
+    "examples_sha256": "5d8b2302a376f81e3a511c3cb13552078874e9222fc6b9f6d1fee428ed866e3e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9b80155375c8b054c93f41d8cf30f3eb30371cfbd02806be33e95a7891d09518",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051165"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/implement-rand10-using-rand7/submissions/764051165/",
+    "testCases": 12,
+    "runtime": 82.40969999999997,
+    "memory": 81.92729999999992,
+    "runtimeDisplay": "150 ms",
+    "memoryDisplay": "21.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:57:55.738503+00:00"
+  }
+}

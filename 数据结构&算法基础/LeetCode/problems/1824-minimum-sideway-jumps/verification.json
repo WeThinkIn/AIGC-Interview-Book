@@ -1,0 +1,21 @@
+{
+  "question_id": "1824",
+  "internal_id": "1952",
+  "slug": "minimum-sideway-jumps",
+  "source_url": "https://leetcode.cn/problems/minimum-sideway-jumps/",
+  "language": "python3",
+  "source_sha256": "b73e9467dcd87ca9b3c523b9443ca3a7caed0b8a05f1cf3363294588784cace4",
+  "snapshot_sha256": "a24f666b09b4055d183ad38c36c5166cc71b3caf45061a6330cc6b0fd82d46b7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "019cef64fb210de5c717d9e426a837f5cd7f1b573a00abcf096e8c7130ba1734"
+  }
+}

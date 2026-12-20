@@ -1,0 +1,21 @@
+{
+  "question_id": "1301",
+  "internal_id": "1234",
+  "slug": "number-of-paths-with-max-score",
+  "source_url": "https://leetcode.cn/problems/number-of-paths-with-max-score/",
+  "language": "python3",
+  "source_sha256": "207677498cd39225252a3a2b9d8256cc4f6834c8c4553cbaae3877b1779e93c7",
+  "snapshot_sha256": "dee70f05612efd099601fd42b807227b51661d5f1658f4999fb602e7aec28a7a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "c1b1c8679c5fd3f40910cf8fa8616976524cf6b54e5d4a6c5175cbb575130aa5"
+  }
+}

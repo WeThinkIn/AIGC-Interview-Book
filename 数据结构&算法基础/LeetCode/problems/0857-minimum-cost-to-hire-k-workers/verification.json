@@ -1,0 +1,21 @@
+{
+  "question_id": "857",
+  "internal_id": "887",
+  "slug": "minimum-cost-to-hire-k-workers",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-hire-k-workers/",
+  "language": "python3",
+  "source_sha256": "78fa1564da09bc0d0286e58dd099f4c1f9f30e72edad2d0c03915470198e6633",
+  "snapshot_sha256": "45750524acf0e6b2a64a55f26a79a3564a8cf229501ef85998b7df9aa1486d3e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "744eb1bbe27c08093c93b1dcc28f5be75626315295ae5ac0872df8d1a3866206"
+  }
+}

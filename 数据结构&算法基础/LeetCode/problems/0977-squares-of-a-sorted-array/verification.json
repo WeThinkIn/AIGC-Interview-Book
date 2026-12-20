@@ -1,0 +1,21 @@
+{
+  "question_id": "977",
+  "internal_id": "1019",
+  "slug": "squares-of-a-sorted-array",
+  "source_url": "https://leetcode.cn/problems/squares-of-a-sorted-array/",
+  "language": "python3",
+  "source_sha256": "5b7e169866942217d118c351b1f2654d56b39f408c44e967b643f92a19c05f65",
+  "snapshot_sha256": "96aa6b7aae755d02dae88ede2b90b04a9004ad8d9a7e5db815e5a7b48e7da923",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "3cbe4e56e2a132b10068402e53a4b21b6fe67a848acbc4076383e511ed8339aa"
+  }
+}

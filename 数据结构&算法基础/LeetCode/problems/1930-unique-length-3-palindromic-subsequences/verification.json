@@ -1,0 +1,21 @@
+{
+  "question_id": "1930",
+  "internal_id": "2059",
+  "slug": "unique-length-3-palindromic-subsequences",
+  "source_url": "https://leetcode.cn/problems/unique-length-3-palindromic-subsequences/",
+  "language": "python3",
+  "source_sha256": "101a220efac957085751eb664e6e61270e58646558b05712ab9707e105634a8e",
+  "snapshot_sha256": "fb5d92f1f410cacfdca9d70b4b35fb88502fb17caa7bd53e3f1cce1c51f045b4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "bdfc60be7a0bc5d5ab0573f8558f451188f42f7779f2fe6b9dd4d64777925078"
+  }
+}

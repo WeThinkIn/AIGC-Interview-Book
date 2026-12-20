@@ -1,0 +1,21 @@
+{
+  "question_id": "1008",
+  "internal_id": "1050",
+  "slug": "construct-binary-search-tree-from-preorder-traversal",
+  "source_url": "https://leetcode.cn/problems/construct-binary-search-tree-from-preorder-traversal/",
+  "language": "python3",
+  "source_sha256": "d4c6f0072c105c2d317d55c4f099da16393af4fd1c2f6ec690e42797e3d2ea02",
+  "snapshot_sha256": "588e9ef14ff2a45917d39d69132d7b33381bf656e9354bb2c74ed5df10d505cd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "6fb8f802c0cecc8ec22bf2254b6bba07e864429f4db7adce6a0523304f4f0bcb"
+  }
+}

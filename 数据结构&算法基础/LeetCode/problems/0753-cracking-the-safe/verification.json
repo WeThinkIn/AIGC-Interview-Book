@@ -1,0 +1,50 @@
+{
+  "question_id": "753",
+  "internal_id": "754",
+  "slug": "cracking-the-safe",
+  "source_url": "https://leetcode.cn/problems/cracking-the-safe/",
+  "language": "python3",
+  "source_sha256": "02bf6bed36d272a4a97461c101e561ce4a60d7f831803fb20f19e2342c3a2be7",
+  "snapshot_sha256": "79df16f538b12ad3f3ab854efcb50882db8468e84daf52e56d75699f4baca538",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156741,
+  "runtimePercentile": 92.62299999999999,
+  "memoryPercentile": 98.3606,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:17:39.633208+00:00",
+  "submission_url": "https://leetcode.cn/problems/cracking-the-safe/submissions/764156741/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 38,
+  "totalTestCaseCnt": 38,
+  "timestamp": 1797495455,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 38,
+    "examples_sha256": "bb2ad8e814d4187cf626bef005564a0b88b98adde46093a9719ceaa044237b04"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "02bf6bed36d272a4a97461c101e561ce4a60d7f831803fb20f19e2342c3a2be7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156741"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/cracking-the-safe/submissions/764156741/",
+    "testCases": 38,
+    "runtime": 92.62299999999999,
+    "memory": 98.3606,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:17:39.633208+00:00"
+  }
+}

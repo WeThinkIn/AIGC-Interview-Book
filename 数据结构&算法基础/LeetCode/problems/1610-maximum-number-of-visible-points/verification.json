@@ -1,0 +1,21 @@
+{
+  "question_id": "1610",
+  "internal_id": "1733",
+  "slug": "maximum-number-of-visible-points",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-visible-points/",
+  "language": "python3",
+  "source_sha256": "d0e5f9cd05352e459ad77de39b8e6e070de715d128cf57ddeedc83e084fa8d99",
+  "snapshot_sha256": "262f08ba0e9a6389fd2e66529a39b8834baf9deceefc3538da5d3a0eb2417b76",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "bdce418989709abd7f7dbabe4cd79592e274cb7a0d231142dde9f4668f879f78"
+  }
+}

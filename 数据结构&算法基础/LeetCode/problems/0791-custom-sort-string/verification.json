@@ -1,0 +1,21 @@
+{
+  "question_id": "791",
+  "internal_id": "807",
+  "slug": "custom-sort-string",
+  "source_url": "https://leetcode.cn/problems/custom-sort-string/",
+  "language": "python3",
+  "source_sha256": "72abb5f1ec81922e72337209fee58568a742235fbc307757437bc2da29b6449e",
+  "snapshot_sha256": "6f389d2b8a0a0849357e7ff1e48dd23ee4d651cab1d27a9a7f6fa8b0eccf610f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "8ff7308c1e5d634f30d5c5a1ddc4998425fe805ac2eeacdfd3f9a3d9fe355fc2"
+  }
+}

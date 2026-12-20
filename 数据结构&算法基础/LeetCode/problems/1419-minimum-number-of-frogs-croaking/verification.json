@@ -1,0 +1,21 @@
+{
+  "question_id": "1419",
+  "internal_id": "1534",
+  "slug": "minimum-number-of-frogs-croaking",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-frogs-croaking/",
+  "language": "python3",
+  "source_sha256": "e66a010afcc27cd965c89ca4efbc72a6194e307304ca0770d365ab042945af15",
+  "snapshot_sha256": "97e658cbe81e6b8e466b1680b4847b47d2dcc4f421102d394d1ef82fda140d06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2514d20034d7255539a53d7e1854859a6d3198ebb82577254513a0b4afd98545"
+  }
+}

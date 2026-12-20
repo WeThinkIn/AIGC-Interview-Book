@@ -1,0 +1,21 @@
+{
+  "question_id": "845",
+  "internal_id": "875",
+  "slug": "longest-mountain-in-array",
+  "source_url": "https://leetcode.cn/problems/longest-mountain-in-array/",
+  "language": "python3",
+  "source_sha256": "10c6f3964060e8fc458d9d4b865d1ae3a3ee1d149dc0405f7a25ad22df854009",
+  "snapshot_sha256": "dcdc8ccf7800ca09b6e8a3da2b2f4a30d57677977aecdeb1aa0228b391d71451",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fe0003f284b67d72b6576a36da4748409ccb0c07962f50e74707d2d098ae19b1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1653",
+  "internal_id": "1756",
+  "slug": "minimum-deletions-to-make-string-balanced",
+  "source_url": "https://leetcode.cn/problems/minimum-deletions-to-make-string-balanced/",
+  "language": "python3",
+  "source_sha256": "0b9aea05d19fe413b8056669d4484c805b82c17e46ba4c82b255ec85ae9ad9fd",
+  "snapshot_sha256": "d573d9cc65642558c99e56fe3a5ca981f336292fb7c12da6d932fee893c8c230",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "0ec87f3f8f515c82442e9af5c793169ff430e07349a01bffa9064ae18bc330dd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "778",
+  "internal_id": "794",
+  "slug": "swim-in-rising-water",
+  "source_url": "https://leetcode.cn/problems/swim-in-rising-water/",
+  "language": "python3",
+  "source_sha256": "0ff54e0e7356636cd4371726cd62fd040bbaba2ba06e77c3d8504f9c5571f352",
+  "snapshot_sha256": "009a44bda5ac37feae4beb9537fecbaf0ea47aadfe778bbc1746a916e8ac64a5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "b2c2fc64321879692186958f4b215115a2dad1c49bd785d143d246d6e57e8462"
+  }
+}

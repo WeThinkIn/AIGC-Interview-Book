@@ -1,0 +1,21 @@
+{
+  "question_id": "1877",
+  "internal_id": "1988",
+  "slug": "minimize-maximum-pair-sum-in-array",
+  "source_url": "https://leetcode.cn/problems/minimize-maximum-pair-sum-in-array/",
+  "language": "python3",
+  "source_sha256": "6e040632d908e2ed242fe944f6bd9acce9cb3aeee9f1fab03035317810bfcf38",
+  "snapshot_sha256": "45ebf8eb1085d239d28c36e428fac6b39e8f3ef302142bc6a16bb76968ca7d69",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dc63f94604612b46f8de6b6205ef4915a0e736832b6756438e5769938a62bdd3"
+  }
+}

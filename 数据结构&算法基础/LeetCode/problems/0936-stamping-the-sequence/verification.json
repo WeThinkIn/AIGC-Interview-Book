@@ -1,0 +1,21 @@
+{
+  "question_id": "936",
+  "internal_id": "973",
+  "slug": "stamping-the-sequence",
+  "source_url": "https://leetcode.cn/problems/stamping-the-sequence/",
+  "language": "python3",
+  "source_sha256": "6d011c3591dcd315e89238ebd5c603667809554efa52015871c3319414f0d7e9",
+  "snapshot_sha256": "2bd0c01a7cbc701ae630257afde21640be7be025684c4f2f0cea644a32c6a5b3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "548a8d5c3e07b4c3ecab097a09cac816052515c7ca1f7c4268d5e9665e66a45c"
+  }
+}

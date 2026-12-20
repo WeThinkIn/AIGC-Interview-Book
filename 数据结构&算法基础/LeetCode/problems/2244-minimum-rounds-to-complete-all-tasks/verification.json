@@ -1,0 +1,21 @@
+{
+  "question_id": "2244",
+  "internal_id": "2362",
+  "slug": "minimum-rounds-to-complete-all-tasks",
+  "source_url": "https://leetcode.cn/problems/minimum-rounds-to-complete-all-tasks/",
+  "language": "python3",
+  "source_sha256": "393fb99e5c4a4ae55348e6aff4e0426cc88bd2e31629dbc50bb9c0371c8fac7e",
+  "snapshot_sha256": "dadef492ec35abc6578117d6c02b1c6d78bcfbaeb7352d280ccb673728504c4a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "baa8ea07216fda71d9dc6db2e50162a8e261be70b5b9a9a8e41733afaa8c3ace"
+  }
+}

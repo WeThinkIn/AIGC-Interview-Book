@@ -1,0 +1,50 @@
+{
+  "question_id": "662",
+  "internal_id": "662",
+  "slug": "maximum-width-of-binary-tree",
+  "source_url": "https://leetcode.cn/problems/maximum-width-of-binary-tree/",
+  "language": "python3",
+  "source_sha256": "299b58591f415bfc79386010c022ccc475b2320af6c2e52006d3b2e678bce4da",
+  "snapshot_sha256": "607e2367cb6ae84f715f66b24bee94eb3e32f1ac3b4ccdc68d3f0853a247c428",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151790,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 22.573800000000062,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:47:36.772841+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-width-of-binary-tree/submissions/764151790/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 117,
+  "totalTestCaseCnt": 117,
+  "timestamp": 1797493652,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "125c91f18a15813f6b6a7705c0341cdbd7021165b7ed2e6d7d5ed6069cf9a2e8"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "299b58591f415bfc79386010c022ccc475b2320af6c2e52006d3b2e678bce4da",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151790"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-width-of-binary-tree/submissions/764151790/",
+    "testCases": 117,
+    "runtime": 100.0,
+    "memory": 22.573800000000062,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:47:36.772841+00:00"
+  }
+}

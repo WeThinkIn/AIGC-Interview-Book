@@ -1,0 +1,21 @@
+{
+  "question_id": "2032",
+  "internal_id": "2159",
+  "slug": "two-out-of-three",
+  "source_url": "https://leetcode.cn/problems/two-out-of-three/",
+  "language": "python3",
+  "source_sha256": "086efed049278b2df4b231b506dc3762c9b7a48dfdd7fb62ff1b92cbe3c7611e",
+  "snapshot_sha256": "a7e056f6e7065406b00ea1aa64983205a3187712c58f5660217874c943b18095",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "7b0dc54b0e8959b99bdf78cb45316d200a5965039e7186a05b3ff5dbcaf931ef"
+  }
+}

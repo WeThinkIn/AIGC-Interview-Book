@@ -1,0 +1,21 @@
+{
+  "question_id": "915",
+  "internal_id": "951",
+  "slug": "partition-array-into-disjoint-intervals",
+  "source_url": "https://leetcode.cn/problems/partition-array-into-disjoint-intervals/",
+  "language": "python3",
+  "source_sha256": "d4882a5fadd1b5fc660c1f186b72f6136a64f029971e1db924c16525a51f4b9d",
+  "snapshot_sha256": "5e597a5c0e0e96fccbf3643669c7ef15d1c955d6715a5cf883331a43d4bf1744",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "fd6ae50edb1c0f22e7eda122e0c9e1747bd6b690d4bb4798e6ae8e96e3a3c42a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2231",
+  "internal_id": "2327",
+  "slug": "largest-number-after-digit-swaps-by-parity",
+  "source_url": "https://leetcode.cn/problems/largest-number-after-digit-swaps-by-parity/",
+  "language": "python3",
+  "source_sha256": "108e7b8e033b51bcac3544a8e2545a955bd1e95e0d5e24070e1817777f8049d8",
+  "snapshot_sha256": "74f5f3ee27b7b1d1169ca766291a573a16dd1ad04d5900fe86c98c970b6f11bb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "52faf5af2e3d7f9b97ff8b1cc710a163af7b373efcf5ea1e7576e0a3667cf25b"
+  }
+}

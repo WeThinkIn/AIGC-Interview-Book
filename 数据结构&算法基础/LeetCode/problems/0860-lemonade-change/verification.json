@@ -1,0 +1,21 @@
+{
+  "question_id": "860",
+  "internal_id": "890",
+  "slug": "lemonade-change",
+  "source_url": "https://leetcode.cn/problems/lemonade-change/",
+  "language": "python3",
+  "source_sha256": "0acc60782d6485139c5819cd01436b8da6ca58c1b38b0bb706867dfa333cb6fb",
+  "snapshot_sha256": "c233a6b5d94fa057ac0f541a0638f99ef9e2fe565fd63d458a746376e82fe4eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0c2b468a7faf60bb5cd476c6ed12a37e8aef9dbde66b7ea001929fe0c6c1bff5"
+  }
+}

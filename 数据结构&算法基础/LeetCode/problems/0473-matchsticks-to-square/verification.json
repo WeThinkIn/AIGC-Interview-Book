@@ -1,0 +1,50 @@
+{
+  "question_id": "473",
+  "internal_id": "473",
+  "slug": "matchsticks-to-square",
+  "source_url": "https://leetcode.cn/problems/matchsticks-to-square/",
+  "language": "python3",
+  "source_sha256": "4e7f6b119f441d6960502e10461876efa666e5c3000ce0a805d8046e582714d1",
+  "snapshot_sha256": "15125d7c9d2aed21debfbd1c331fb1df09a89e0523684ef7f4002c2abe3aacfd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051277,
+  "runtimePercentile": 98.4456,
+  "memoryPercentile": 13.471400000000074,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:58:37.056344+00:00",
+  "submission_url": "https://leetcode.cn/problems/matchsticks-to-square/submissions/764051277/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.8 MB",
+  "passedTestCaseCnt": 195,
+  "totalTestCaseCnt": 195,
+  "timestamp": 1797411515,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "f5894949a943e5accc10fa7606c503fbf67db81a70e4384559dc25b89c7203b6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4e7f6b119f441d6960502e10461876efa666e5c3000ce0a805d8046e582714d1",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051277"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/matchsticks-to-square/submissions/764051277/",
+    "testCases": 195,
+    "runtime": 98.4456,
+    "memory": 13.471400000000074,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:58:37.056344+00:00"
+  }
+}

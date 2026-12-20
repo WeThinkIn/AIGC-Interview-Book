@@ -1,0 +1,21 @@
+{
+  "question_id": "1200",
+  "internal_id": "1306",
+  "slug": "minimum-absolute-difference",
+  "source_url": "https://leetcode.cn/problems/minimum-absolute-difference/",
+  "language": "python3",
+  "source_sha256": "767621006419fda1e68e5dd05010f5005d869f4ff5877f4b02d63a418b107f72",
+  "snapshot_sha256": "dc8b2bcc5f9f6ce72b64d9606630d60b101c35cd04130a74c67ed7e53702529f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "0df72907e6e630a640558e20cc58b85b4e9c900f0f5986f80ddc115a9b272f44"
+  }
+}

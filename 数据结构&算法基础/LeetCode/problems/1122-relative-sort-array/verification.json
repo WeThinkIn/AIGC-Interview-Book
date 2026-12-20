@@ -1,0 +1,21 @@
+{
+  "question_id": "1122",
+  "internal_id": "1217",
+  "slug": "relative-sort-array",
+  "source_url": "https://leetcode.cn/problems/relative-sort-array/",
+  "language": "python3",
+  "source_sha256": "d852b76ef5aac29eff351eeea147f1ccf9ff36746032db6f505692f4b61ea98a",
+  "snapshot_sha256": "a42893c791c8a47c63a0156a3ebcdd83a4ecb7b50994737e7de1dec73486833a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "74b462d4f09cfd902b905a8e2d792e63e0fa3b8091a625287b8b6b8c1a1f251f"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "3743",
+  "internal_id": "4030",
+  "slug": "maximize-cyclic-partition-score",
+  "source_url": "https://leetcode.cn/problems/maximize-cyclic-partition-score/",
+  "language": "python3",
+  "source_sha256": "1b3695006c7ee02ff7602283cb20309f972b877b0e6aee399e8f6b9a13461326",
+  "snapshot_sha256": "fd45d630c2b7d57732c87d60ee85d3c53af45c80be5aea04d5ef692b4b4bd300",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 576,
+    "examples_sha256": "3535b6b4c3eefbe67ccc24f56960de07a2ce1e2f5d2c9972eb592b22866e6654"
+  }
+}

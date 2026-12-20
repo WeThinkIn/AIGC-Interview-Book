@@ -1,0 +1,21 @@
+{
+  "question_id": "1029",
+  "internal_id": "1095",
+  "slug": "two-city-scheduling",
+  "source_url": "https://leetcode.cn/problems/two-city-scheduling/",
+  "language": "python3",
+  "source_sha256": "94d53ddcd2c55617278c57fb2b49c80d70edf59158087d14fa105d4c2f5e5665",
+  "snapshot_sha256": "b2a22ad5482b0cf3e95b6d439972edb9971d0605b77aee91525ff383364e95f5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "344543dfffe16d5dca71689e82c92c1d9839a20f05d3de3ca18535c743e2ed3c"
+  }
+}

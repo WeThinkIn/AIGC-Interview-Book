@@ -1,0 +1,21 @@
+{
+  "question_id": "2575",
+  "internal_id": "2713",
+  "slug": "find-the-divisibility-array-of-a-string",
+  "source_url": "https://leetcode.cn/problems/find-the-divisibility-array-of-a-string/",
+  "language": "python3",
+  "source_sha256": "45ce23b8781887a746a00125f953fd552f72be6e07d1ccfc0673e205c9f837e3",
+  "snapshot_sha256": "e320cde64e4a1b39c2cb9cff8c855f147a244c4522034acb62b9416f0a8f9197",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "edb21e0ad1bc4b0f6d4fb20076627e0d533295ffb5897b276dc53d2a22f856d3"
+  }
+}

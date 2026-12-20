@@ -1,0 +1,21 @@
+{
+  "question_id": "2536",
+  "internal_id": "2625",
+  "slug": "increment-submatrices-by-one",
+  "source_url": "https://leetcode.cn/problems/increment-submatrices-by-one/",
+  "language": "python3",
+  "source_sha256": "d8ee8045f10006a3b8a0b47d37aa0f1b6952bdf814faf182bff3bb041699e4b5",
+  "snapshot_sha256": "d2291ac627e71cad33d40d13606b2910c2076888695ed55509be52625ef569b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2c323664f5ea6fff4f771c2f6383edb4b00ceb8c1a6eb0b8258fbc0f75c9be95"
+  }
+}

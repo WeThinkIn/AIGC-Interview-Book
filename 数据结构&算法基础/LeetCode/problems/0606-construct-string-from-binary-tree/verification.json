@@ -1,0 +1,50 @@
+{
+  "question_id": "606",
+  "internal_id": "606",
+  "slug": "construct-string-from-binary-tree",
+  "source_url": "https://leetcode.cn/problems/construct-string-from-binary-tree/",
+  "language": "python3",
+  "source_sha256": "d174735ca8623e173995d99a0ff8cfdb3eed1f06e71fdfb27cfda1fdcaf96472",
+  "snapshot_sha256": "5f27dc8995a089d6c4f9500fe7844009990615387d9293f90121fa39c51181d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149363,
+  "runtimePercentile": 38.12950000000001,
+  "memoryPercentile": 48.92190000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:34:05.083624+00:00",
+  "submission_url": "https://leetcode.cn/problems/construct-string-from-binary-tree/submissions/764149363/",
+  "runtimeDisplay": "5 ms",
+  "memoryDisplay": "20.2 MB",
+  "passedTestCaseCnt": 160,
+  "totalTestCaseCnt": 160,
+  "timestamp": 1797492841,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "4bc6c3891c3dd12c062322acf7eb011108024d20bed8e94ab326b40d252f83c2"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d174735ca8623e173995d99a0ff8cfdb3eed1f06e71fdfb27cfda1fdcaf96472",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149363"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/construct-string-from-binary-tree/submissions/764149363/",
+    "testCases": 160,
+    "runtime": 38.12950000000001,
+    "memory": 48.92190000000014,
+    "runtimeDisplay": "5 ms",
+    "memoryDisplay": "20.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:34:05.083624+00:00"
+  }
+}

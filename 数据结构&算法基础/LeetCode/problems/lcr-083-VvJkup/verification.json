@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 083",
+  "internal_id": "1000234",
+  "slug": "VvJkup",
+  "source_url": "https://leetcode.cn/problems/VvJkup/",
+  "language": "python3",
+  "source_sha256": "e946945f11b1e716c9f24130a0ce891b8f15ecf2acde88ff530d77b1071cdf3b",
+  "snapshot_sha256": "42a7bb08d42b574866a7a5c82477b620c6a61568e33e7f4c0cbfd13f32eba0aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "e9cad2d4c94cbed0f78a4bce366752b5a93338cf64fde255323390e149a4bea2"
+  }
+}

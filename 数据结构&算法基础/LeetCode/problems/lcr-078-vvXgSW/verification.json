@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 078",
+  "internal_id": "1000342",
+  "slug": "vvXgSW",
+  "source_url": "https://leetcode.cn/problems/vvXgSW/",
+  "language": "python3",
+  "source_sha256": "79b405a751979a53cb9bab64d47c9ab4575b4efbc0dfbce487e428b611b64c94",
+  "snapshot_sha256": "9c93ddb521a7dfe0966fa7e103ff4d1b491f63c7f8da138886ea61dc6395b564",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "9e623d506a25450b87ae9d3a296d2b0995c982e4dee27c5fc80ee07cdcbe4188"
+  }
+}

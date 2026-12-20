@@ -1,0 +1,62 @@
+{
+  "number": 261,
+  "title": "以图判树",
+  "slug": "graph-valid-tree",
+  "url": "https://leetcode.cn/problems/graph-valid-tree/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "261",
+      "internal_id": "261",
+      "slug": "graph-valid-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/graph-valid-tree/",
+      "file": "solution.py",
+      "source_sha256": "6fbc673e69fe13742d2d9af80169d46d9d031c4bda3f5ab788d7eafc818f59c8",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1099,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "261",
+      "internal_id": "261",
+      "slug": "graph-valid-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/graph-valid-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "998b155d7dee3d75ba684a56e16a7a9093085445e4d97b0761c3ac2f122cc493",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "af7097f273ffca17cd661ba3f18b6ecd5d42cd682599ea2166ca8fa967a6f37c"
+    },
+    {
+      "question_id": "261",
+      "internal_id": "261",
+      "slug": "graph-valid-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/graph-valid-tree/",
+      "file": "Solution.java",
+      "source_sha256": "20926261ea938662b452c7ebcdb7c458569a5e142b4a93092ab413d8072b2271",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "af7097f273ffca17cd661ba3f18b6ecd5d42cd682599ea2166ca8fa967a6f37c"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0261.Graph%20Valid%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

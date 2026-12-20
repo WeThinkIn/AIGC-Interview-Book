@@ -1,0 +1,50 @@
+{
+  "question_id": "713",
+  "internal_id": "713",
+  "slug": "subarray-product-less-than-k",
+  "source_url": "https://leetcode.cn/problems/subarray-product-less-than-k/",
+  "language": "python3",
+  "source_sha256": "53712c1d13fde88ea6c8711d82346d0fdef7638b6cfd057a5d757a771895abf4",
+  "snapshot_sha256": "4e2c7706d4c9f4f6ad545809d198ab4fe2e41743bb9e84cda38e7299aa1c3183",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154637,
+  "runtimePercentile": 88.82730000000001,
+  "memoryPercentile": 94.03810000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:05:14.738876+00:00",
+  "submission_url": "https://leetcode.cn/problems/subarray-product-less-than-k/submissions/764154637/",
+  "runtimeDisplay": "26 ms",
+  "memoryDisplay": "21.1 MB",
+  "passedTestCaseCnt": 562,
+  "totalTestCaseCnt": 562,
+  "timestamp": 1797494710,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "5e3d2093c7a5bd842bedb86abcbcbe4371357447a617ea024cbe2d351d27d491"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "53712c1d13fde88ea6c8711d82346d0fdef7638b6cfd057a5d757a771895abf4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154637"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/subarray-product-less-than-k/submissions/764154637/",
+    "testCases": 562,
+    "runtime": 88.82730000000001,
+    "memory": 94.03810000000001,
+    "runtimeDisplay": "26 ms",
+    "memoryDisplay": "21.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:05:14.738876+00:00"
+  }
+}

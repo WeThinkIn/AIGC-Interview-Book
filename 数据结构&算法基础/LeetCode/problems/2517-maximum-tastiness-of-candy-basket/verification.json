@@ -1,0 +1,21 @@
+{
+  "question_id": "2517",
+  "internal_id": "2600",
+  "slug": "maximum-tastiness-of-candy-basket",
+  "source_url": "https://leetcode.cn/problems/maximum-tastiness-of-candy-basket/",
+  "language": "python3",
+  "source_sha256": "f4facf81a7c59aca91de2286c74326866be3fabc30dff3e9214d78ba5a7c2418",
+  "snapshot_sha256": "776ff5037575f8c3e9e6c56b2814211be6b78e741936667ce5b66bc47f33bb0b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1cccf5043e46fabc0f32f4ca0ed96b4b415706fd2f22498c0766f8cb506205d7"
+  }
+}

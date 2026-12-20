@@ -1,0 +1,50 @@
+{
+  "question_id": "28",
+  "internal_id": "28",
+  "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "source_url": "https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+  "language": "python3",
+  "source_sha256": "dc33f2d61e4fe24c804e44616b9b696188f27cd9095d294c057ca4f5a24815e6",
+  "snapshot_sha256": "b324d52cfcd593228f1db7528f3bb6e3d109b5dffc7efe768e5f4546e5662243",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764033630,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 90.27670000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:14:05.963121+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/submissions/764033630/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 88,
+  "totalTestCaseCnt": 88,
+  "timestamp": 1797405246,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "5a30b4cba44a3ca4085704172140934682dab3b7e4ecc42e31acc7aa6e0b51e3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "dc33f2d61e4fe24c804e44616b9b696188f27cd9095d294c057ca4f5a24815e6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764033630"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/submissions/764033630/",
+    "testCases": 88,
+    "runtime": 100.0,
+    "memory": 90.27670000000005,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:14:05.963121+00:00"
+  }
+}

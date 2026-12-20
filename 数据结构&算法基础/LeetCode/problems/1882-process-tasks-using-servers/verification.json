@@ -1,0 +1,21 @@
+{
+  "question_id": "1882",
+  "internal_id": "2012",
+  "slug": "process-tasks-using-servers",
+  "source_url": "https://leetcode.cn/problems/process-tasks-using-servers/",
+  "language": "python3",
+  "source_sha256": "f087b322012ee1cfd153c128b3fb0258c650000a6bcaeb266cb097a43dd2e567",
+  "snapshot_sha256": "2a89e3e16e737b0549fc6dd8d9909838a07bdfc0561d74b0b8a0d384074fdefb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d7e0f1faf4b01b5c04137fc34bc1e00c4076720128f08817b524e7ba22d5984b"
+  }
+}

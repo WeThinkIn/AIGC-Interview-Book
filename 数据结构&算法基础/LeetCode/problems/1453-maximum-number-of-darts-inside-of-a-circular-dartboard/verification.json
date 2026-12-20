@@ -1,0 +1,21 @@
+{
+  "question_id": "1453",
+  "internal_id": "1563",
+  "slug": "maximum-number-of-darts-inside-of-a-circular-dartboard",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-darts-inside-of-a-circular-dartboard/",
+  "language": "python3",
+  "source_sha256": "ee9536d416a6478e9c0901bd020c0349145cab21e59e52dbe5bbdf2a4225ad10",
+  "snapshot_sha256": "3b6f56318b4944759c9225ee3f448cd0674f5ad492482e87b05e048abe2b7b83",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "f9e163e48da1732dcd467c88fb702c329aa5d78e824d6a56bafa98115ad55770"
+  }
+}

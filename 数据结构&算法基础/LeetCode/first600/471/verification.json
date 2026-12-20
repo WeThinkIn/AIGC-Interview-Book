@@ -1,0 +1,62 @@
+{
+  "number": 471,
+  "title": "编码最短长度的字符串",
+  "slug": "encode-string-with-shortest-length",
+  "url": "https://leetcode.cn/problems/encode-string-with-shortest-length/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "471",
+      "internal_id": "471",
+      "slug": "encode-string-with-shortest-length",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-string-with-shortest-length/",
+      "file": "solution.py",
+      "source_sha256": "805ecdc6c56fefa2ee87e9ce6f0611b0c7b68481a9ff4e5ef293e9f01f5a3daa",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 514,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "471",
+      "internal_id": "471",
+      "slug": "encode-string-with-shortest-length",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-string-with-shortest-length/",
+      "file": "solution.cpp",
+      "source_sha256": "c3c6817c63f04a529104412acbe4dac0ca349feac86426ed246735201c3c2375",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "303f56673c47687307567f1fbe1d926800d43cf64d9277ade63da71cf8d34be2"
+    },
+    {
+      "question_id": "471",
+      "internal_id": "471",
+      "slug": "encode-string-with-shortest-length",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-string-with-shortest-length/",
+      "file": "Solution.java",
+      "source_sha256": "65574cf0b7c648e043ea23388be33ab9dce1bca04d10f5b136260a8705185f86",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "303f56673c47687307567f1fbe1d926800d43cf64d9277ade63da71cf8d34be2"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0471.Encode%20String%20with%20Shortest%20Length/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

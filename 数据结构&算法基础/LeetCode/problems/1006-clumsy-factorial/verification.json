@@ -1,0 +1,21 @@
+{
+  "question_id": "1006",
+  "internal_id": "1048",
+  "slug": "clumsy-factorial",
+  "source_url": "https://leetcode.cn/problems/clumsy-factorial/",
+  "language": "python3",
+  "source_sha256": "239b133399f4c6c6bcfd367a747d73ecad601e812e1ef59d19e6cd65a9252737",
+  "snapshot_sha256": "b19c44362f2535544866e98a6af9ecc246337c5a8b3fc0ef75249f3f9f536f8c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 222,
+    "examples_sha256": "e3461a52947c3cc79bf2fc63bc06030464872f252b1d3c77a9bcfe4c0873fbb0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2458",
+  "internal_id": "2545",
+  "slug": "height-of-binary-tree-after-subtree-removal-queries",
+  "source_url": "https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/",
+  "language": "python3",
+  "source_sha256": "be5259c050401f7ea98ef2d6f258f55d9f21d803744c4b56fafbb19c31d614ec",
+  "snapshot_sha256": "725f5daa09fea0649064da6d4cbdd28dad71d863bea74088245e7a251323f901",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4d960058358322d20383daca576ca599822b7c5e675e7458ec616aab9b049fab"
+  }
+}

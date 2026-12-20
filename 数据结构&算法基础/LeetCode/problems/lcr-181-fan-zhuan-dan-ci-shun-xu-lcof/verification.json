@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 181",
+  "internal_id": "100328",
+  "slug": "fan-zhuan-dan-ci-shun-xu-lcof",
+  "source_url": "https://leetcode.cn/problems/fan-zhuan-dan-ci-shun-xu-lcof/",
+  "language": "python3",
+  "source_sha256": "0986581d801bfe69293946e8746a638ca95a6282cab3bba964345d65f7d0a4c6",
+  "snapshot_sha256": "fc7a6763ef4881b9c64d088360bb94dc9ebf56b53ad8e4689c3b120634c14a5b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "442e5849fdfd3e05c79cf0ee7ffc59fdd85da0b9eb05a6ac7dfb88533565d56b"
+  }
+}

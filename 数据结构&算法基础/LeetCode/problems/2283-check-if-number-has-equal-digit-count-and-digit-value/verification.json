@@ -1,0 +1,21 @@
+{
+  "question_id": "2283",
+  "internal_id": "2377",
+  "slug": "check-if-number-has-equal-digit-count-and-digit-value",
+  "source_url": "https://leetcode.cn/problems/check-if-number-has-equal-digit-count-and-digit-value/",
+  "language": "python3",
+  "source_sha256": "f7b794e99ab626234c65548df9c4781a79cf65717cd6ba0c1ed5ec50dc0a2562",
+  "snapshot_sha256": "49f6d951ed4018df9a99583875aeaf7b1aa4fc8b266ee55a206474c1d29b2bd6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9112ff0f61020018e388f53f38200c12e6178a06a0d2ec8d21ac438c58ad1bf4"
+  }
+}

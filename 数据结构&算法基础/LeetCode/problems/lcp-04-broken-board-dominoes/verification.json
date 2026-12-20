@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 04",
+  "internal_id": "100093",
+  "slug": "broken-board-dominoes",
+  "source_url": "https://leetcode.cn/problems/broken-board-dominoes/",
+  "language": "python3",
+  "source_sha256": "cd8f6eecbaade7487399bd726ddbc36ac67d667e62cd743ecda4bc7c741d9732",
+  "snapshot_sha256": "53188438ccc820d4a34834aa41e4fc4963c883083df0c7bf8f1e1e4a72b75835",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 752,
+    "examples_sha256": "2c3d97cf044a1bbabc0ba6fe6a23a8a8a5ec99d806529fcbf13ad3ae9cde0e26"
+  }
+}

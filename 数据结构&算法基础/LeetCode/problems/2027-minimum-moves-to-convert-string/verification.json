@@ -1,0 +1,21 @@
+{
+  "question_id": "2027",
+  "internal_id": "2154",
+  "slug": "minimum-moves-to-convert-string",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-convert-string/",
+  "language": "python3",
+  "source_sha256": "66884a22baf9a2f9f9e6333ab3271d572ae9987ba3364fddde4c69087ebc8f5a",
+  "snapshot_sha256": "ad93490e5e917339b7e0084e09b160ab9f724fb0c5d5d015b13fede06966d941",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "573d1f7b0b354bbce5e967570f20faf588b707c093c8da7cfb80f30d49efffc1"
+  }
+}

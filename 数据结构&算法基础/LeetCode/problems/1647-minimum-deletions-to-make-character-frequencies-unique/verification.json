@@ -1,0 +1,21 @@
+{
+  "question_id": "1647",
+  "internal_id": "1770",
+  "slug": "minimum-deletions-to-make-character-frequencies-unique",
+  "source_url": "https://leetcode.cn/problems/minimum-deletions-to-make-character-frequencies-unique/",
+  "language": "python3",
+  "source_sha256": "9f0016ef1c06cb1a74c41fafc4ee467a31d8c3f02872af81c1c9a541beb3e513",
+  "snapshot_sha256": "ca846721d3091cc49c08e5e982dee9188662e192e77a3de811d1cbf7da29bd91",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "1faec2b90ef14ee12b3a284506074f8d033a1f03834f88cdb48fc2f56e09cccd"
+  }
+}

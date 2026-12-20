@@ -1,0 +1,21 @@
+{
+  "question_id": "796",
+  "internal_id": "812",
+  "slug": "rotate-string",
+  "source_url": "https://leetcode.cn/problems/rotate-string/",
+  "language": "python3",
+  "source_sha256": "b530b1bb47ac009d2ea18680d62602b082f035010184be33680cb9309a77f099",
+  "snapshot_sha256": "bb916c7b93b33dbb6bfbe2bba30e95d2be59a0dfa3060f404b213b16d5e5ea0f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "ef34bc50fe7d74b3313c7240764c7ba36e2e1a7d13b9cb5e3ed2b612dc073cfb"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "172",
+  "internal_id": "172",
+  "slug": "factorial-trailing-zeroes",
+  "source_url": "https://leetcode.cn/problems/factorial-trailing-zeroes/",
+  "language": "python3",
+  "source_sha256": "b0fb936cf6b67e9e32c48f5ac7ce7d7224de4cc87e528a610978a9e1e0ab577d",
+  "snapshot_sha256": "76dc594255a3d31f099273106965bf2e41153d703c5b8ea7d338d030a032b6d9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039031,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 80.71060000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:46:20.522069+00:00",
+  "submission_url": "https://leetcode.cn/problems/factorial-trailing-zeroes/submissions/764039031/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 500,
+  "totalTestCaseCnt": 500,
+  "timestamp": 1797407180,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "dde52be0d9b417d45aa109366923a074258a5c52c7489a552f9733e109d1e9fe"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b0fb936cf6b67e9e32c48f5ac7ce7d7224de4cc87e528a610978a9e1e0ab577d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039031"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/factorial-trailing-zeroes/submissions/764039031/",
+    "testCases": 500,
+    "runtime": 100.0,
+    "memory": 80.71060000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:46:20.522069+00:00"
+  }
+}

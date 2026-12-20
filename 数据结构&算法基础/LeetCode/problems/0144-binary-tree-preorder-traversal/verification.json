@@ -1,0 +1,50 @@
+{
+  "question_id": "144",
+  "internal_id": "144",
+  "slug": "binary-tree-preorder-traversal",
+  "source_url": "https://leetcode.cn/problems/binary-tree-preorder-traversal/",
+  "language": "python3",
+  "source_sha256": "97dbd9c80dc226337b43ddb5c67c475a0423426621c4568d7df1c93425ad8da9",
+  "snapshot_sha256": "7500a935b8cbac7807a5510a4f2fa7c3015358d05dfd279fcbcbab9c2aaf9fa5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038198,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 86.11480000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:41:24.892237+00:00",
+  "submission_url": "https://leetcode.cn/problems/binary-tree-preorder-traversal/submissions/764038198/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 71,
+  "totalTestCaseCnt": 71,
+  "timestamp": 1797406885,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 101,
+    "examples_sha256": "bc01d12d3570c25043098619bc00a09caad09bc0fe9bcdcb582fe9829059d459"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "97dbd9c80dc226337b43ddb5c67c475a0423426621c4568d7df1c93425ad8da9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038198"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/binary-tree-preorder-traversal/submissions/764038198/",
+    "testCases": 71,
+    "runtime": 100.0,
+    "memory": 86.11480000000003,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:41:24.892237+00:00"
+  }
+}

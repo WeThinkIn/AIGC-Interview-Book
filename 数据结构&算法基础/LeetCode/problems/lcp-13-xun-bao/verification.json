@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 13",
+  "internal_id": "1000093",
+  "slug": "xun-bao",
+  "source_url": "https://leetcode.cn/problems/xun-bao/",
+  "language": "python3",
+  "source_sha256": "7f6b318e6dc1747da1ba8b63dbd9c5ea4001a0ddf811319f3d200ed39ada6106",
+  "snapshot_sha256": "f5d9592de163aaf9d8eb748b814957bd21129efa300c8f34b63a5695ced03366",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 240,
+    "examples_sha256": "c589eb791fda0916089ab4e5f62b0a4630b2b0f1bb6634d7db888c153dd0dd69"
+  }
+}

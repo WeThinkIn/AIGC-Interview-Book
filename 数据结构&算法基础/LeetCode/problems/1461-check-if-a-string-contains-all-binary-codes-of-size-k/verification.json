@@ -1,0 +1,21 @@
+{
+  "question_id": "1461",
+  "internal_id": "1557",
+  "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+  "source_url": "https://leetcode.cn/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+  "language": "python3",
+  "source_sha256": "85a36aaf99ed91ca5c0a557673c7219c6efb5f57cefe8e1138ac5ec72eb84557",
+  "snapshot_sha256": "6b5f63502dfea8a4081b00198af0bd96ebdcd91e9ae57a90021ccc908c9632ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "0ab45adf5d6d3f39701ad33bf1f59ee39007066aef3e13d4bcb8a333c9593709"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1297",
+  "internal_id": "1423",
+  "slug": "maximum-number-of-occurrences-of-a-substring",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-occurrences-of-a-substring/",
+  "language": "python3",
+  "source_sha256": "871a2788b193f3c167e385c3e6285345843466263cca45fbec3b809822562d44",
+  "snapshot_sha256": "572a42f2745d7100dd62046d9e404f35b44eb987431b67ae2744e54cdf46e135",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "b078161eb45e8472c39531e76d72018e376fac340a2ceacda726bc4027cdafa4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 044",
+  "internal_id": "1000297",
+  "slug": "hPov7L",
+  "source_url": "https://leetcode.cn/problems/hPov7L/",
+  "language": "python3",
+  "source_sha256": "7aa3093b65a124201b20af7dfcfbea5c627d245464107f362002413e0179dd40",
+  "snapshot_sha256": "a171022e90b98ff39be85a0ec9e8ede7c54f649956abe8a74e2d93e0ee1beb90",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 5,
+    "generated": 90,
+    "examples_sha256": "a0309278052440bba778dbbc175b0e7e219e7053257f664a7008f67926aceb0c"
+  }
+}

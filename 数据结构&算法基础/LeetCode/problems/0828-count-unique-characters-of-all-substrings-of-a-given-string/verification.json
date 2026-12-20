@@ -1,0 +1,21 @@
+{
+  "question_id": "828",
+  "internal_id": "855",
+  "slug": "count-unique-characters-of-all-substrings-of-a-given-string",
+  "source_url": "https://leetcode.cn/problems/count-unique-characters-of-all-substrings-of-a-given-string/",
+  "language": "python3",
+  "source_sha256": "6f970d89c3324f611c7a897ccb5bd76fd0742c1d8539674b615cf8684d262297",
+  "snapshot_sha256": "23a50d8bd5f35fd82e6c0e5234ae21afd39018ae8dcc635d1d9d7fdd9f820a52",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "055a1cc9a9d612166685fdc8d39a4b7aa69300c582085419f171b81ac1e5e2f4"
+  }
+}

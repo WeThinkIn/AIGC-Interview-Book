@@ -1,0 +1,21 @@
+{
+  "question_id": "2426",
+  "internal_id": "2513",
+  "slug": "number-of-pairs-satisfying-inequality",
+  "source_url": "https://leetcode.cn/problems/number-of-pairs-satisfying-inequality/",
+  "language": "python3",
+  "source_sha256": "e1556610eba83fc8f8b79af5a42a738e10bdaecf20569d67051437d27bb3608c",
+  "snapshot_sha256": "23a26d2502d208225eb85160a89642a10b65d5e0b62608c88346f5f853cd6688",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e5f79b9a491230c73655bb35397b81c2146a6fec7ee93bd9c69192d1c729979f"
+  }
+}

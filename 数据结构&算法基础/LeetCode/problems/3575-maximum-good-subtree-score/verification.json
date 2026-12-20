@@ -1,0 +1,21 @@
+{
+  "question_id": "3575",
+  "internal_id": "3875",
+  "slug": "maximum-good-subtree-score",
+  "source_url": "https://leetcode.cn/problems/maximum-good-subtree-score/",
+  "language": "python3",
+  "source_sha256": "593d34685892d960eba5adc9bf416adfe84872c69cf43ad7f71748997d03d7ed",
+  "snapshot_sha256": "6d0f5958ac0f65f7f1ad485701c006889fed807ed63bad08caa755139e1fc968",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 85,
+    "examples_sha256": "4a9d33bc4c04594df86bc16df6ef314d7e211d86d76f0b82efbd48064e6650d7"
+  }
+}

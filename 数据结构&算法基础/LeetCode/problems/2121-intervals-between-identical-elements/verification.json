@@ -1,0 +1,21 @@
+{
+  "question_id": "2121",
+  "internal_id": "2240",
+  "slug": "intervals-between-identical-elements",
+  "source_url": "https://leetcode.cn/problems/intervals-between-identical-elements/",
+  "language": "python3",
+  "source_sha256": "bc932b950ca445ea1e0a5b55ec384a0264ca185efc636ed7ac0aff789b477fca",
+  "snapshot_sha256": "b74a1aa4570e5a78da7d0c6125bef2b7d45b92b06aa2db1761d54630b60ae5e7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6679e291645699148377368127618a5adfd8f6d997e374e4fd6581398b6e9d68"
+  }
+}

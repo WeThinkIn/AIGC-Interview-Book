@@ -1,0 +1,21 @@
+{
+  "question_id": "874",
+  "internal_id": "906",
+  "slug": "walking-robot-simulation",
+  "source_url": "https://leetcode.cn/problems/walking-robot-simulation/",
+  "language": "python3",
+  "source_sha256": "e8ce0f3b9af22eda07e8ec5a250e8e57cfabaaeb055069a12922babc6ff44eee",
+  "snapshot_sha256": "87f44b862b425833340c2fd7911058149c26cabda8a670127f424e1675d70cc5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "356a8944fe333ff34314cb8571eb07c2807b1900aab0516b4411439116281552"
+  }
+}

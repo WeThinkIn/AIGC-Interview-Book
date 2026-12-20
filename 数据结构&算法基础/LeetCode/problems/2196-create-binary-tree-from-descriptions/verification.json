@@ -1,0 +1,21 @@
+{
+  "question_id": "2196",
+  "internal_id": "2306",
+  "slug": "create-binary-tree-from-descriptions",
+  "source_url": "https://leetcode.cn/problems/create-binary-tree-from-descriptions/",
+  "language": "python3",
+  "source_sha256": "d64f10c552f95908aa01b99cb81e7eed606c8aa84be7fc050dd6b39fe07303e7",
+  "snapshot_sha256": "2130b14e49df744628a11bab613ed339774c8160f890d5d7da5daf3f4faf1d34",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dfba4d7b220a216a62646fe8301a1611d4b2b9b3aed899f50cb593e521f6bd41"
+  }
+}

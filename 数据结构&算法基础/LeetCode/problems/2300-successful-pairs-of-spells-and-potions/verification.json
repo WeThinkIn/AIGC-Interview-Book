@@ -1,0 +1,21 @@
+{
+  "question_id": "2300",
+  "internal_id": "2392",
+  "slug": "successful-pairs-of-spells-and-potions",
+  "source_url": "https://leetcode.cn/problems/successful-pairs-of-spells-and-potions/",
+  "language": "python3",
+  "source_sha256": "e9e4ed06aa89de67e4f21d1b4b414445c366acba0adc01c3121ccacf3c5e3f3e",
+  "snapshot_sha256": "74e53dde0def83c569d45fc90825a1d9f747681f2c045fe9ca04f9e061415bed",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "72f29dca9b0463b2a26a7106c9a5978a6d8e62b586ad8c73deeca22238e30ddf"
+  }
+}

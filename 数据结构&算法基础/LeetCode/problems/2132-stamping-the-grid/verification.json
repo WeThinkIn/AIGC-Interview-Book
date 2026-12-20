@@ -1,0 +1,21 @@
+{
+  "question_id": "2132",
+  "internal_id": "2200",
+  "slug": "stamping-the-grid",
+  "source_url": "https://leetcode.cn/problems/stamping-the-grid/",
+  "language": "python3",
+  "source_sha256": "790fdc69c8e74917a9bfb29df26ed698ff14db7c1d27df0a3167b93b6d5dca48",
+  "snapshot_sha256": "a067ab51b8cc9211e614f88d6690157a20112c045be936160dc19c5c37ab399e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "63b26bb3c4d88afa30678b14901591926385c53ef2c582dec8ca8e88b1f8b817"
+  }
+}

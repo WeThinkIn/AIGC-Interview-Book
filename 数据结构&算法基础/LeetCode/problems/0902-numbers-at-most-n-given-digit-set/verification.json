@@ -1,0 +1,21 @@
+{
+  "question_id": "902",
+  "internal_id": "938",
+  "slug": "numbers-at-most-n-given-digit-set",
+  "source_url": "https://leetcode.cn/problems/numbers-at-most-n-given-digit-set/",
+  "language": "python3",
+  "source_sha256": "bd1a9e14b559eeb7ed0d4347a7f02297aa83f368ed9d935cd4ee485287e5f6f2",
+  "snapshot_sha256": "345552863612b66ec00a08823f9097c929416987fe4be66999e196c70fb2c5ab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "b80823a0005804a213a43feb61b7f268250e18d0832cfff6d5d2a6f7c1c28bd9"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "703",
+  "internal_id": "789",
+  "slug": "kth-largest-element-in-a-stream",
+  "source_url": "https://leetcode.cn/problems/kth-largest-element-in-a-stream/",
+  "language": "python3",
+  "source_sha256": "4bcd6c587c9f969e26ab40b59272a36f9ae4ea1a0aa4aa9d9595f19f57c750b8",
+  "snapshot_sha256": "464a6bbff478e34cf92627b2a7524377c52b8ee4e0c46b7dc150aff5e07fbfd7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154161,
+  "runtimePercentile": 77.62570000000002,
+  "memoryPercentile": 44.90240000000012,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:02:05.093222+00:00",
+  "submission_url": "https://leetcode.cn/problems/kth-largest-element-in-a-stream/submissions/764154161/",
+  "runtimeDisplay": "14 ms",
+  "memoryDisplay": "25.2 MB",
+  "passedTestCaseCnt": 12,
+  "totalTestCaseCnt": 12,
+  "timestamp": 1797494521,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "97757a8d6fd2d80eb1e7f7a6493beaf78fda5fb96fb6a1a5c9966e3fa9a2e3f4"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4bcd6c587c9f969e26ab40b59272a36f9ae4ea1a0aa4aa9d9595f19f57c750b8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154161"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/kth-largest-element-in-a-stream/submissions/764154161/",
+    "testCases": 12,
+    "runtime": 77.62570000000002,
+    "memory": 44.90240000000012,
+    "runtimeDisplay": "14 ms",
+    "memoryDisplay": "25.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:02:05.093222+00:00"
+  }
+}

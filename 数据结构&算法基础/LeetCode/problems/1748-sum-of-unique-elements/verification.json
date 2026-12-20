@@ -1,0 +1,21 @@
+{
+  "question_id": "1748",
+  "internal_id": "1848",
+  "slug": "sum-of-unique-elements",
+  "source_url": "https://leetcode.cn/problems/sum-of-unique-elements/",
+  "language": "python3",
+  "source_sha256": "a73fc83c883bc6c6cd85bda989ce8aec0b252dfcb164376c2414664809bdb567",
+  "snapshot_sha256": "d6e0d24bd3ffa5ab374db737ca54feb07954f6bfe5327e503493f7fc81a3589a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "765461158576d7e6065305c881d39f3f3a5c8afc6b6e1513bf15daf8ae4c7e08"
+  }
+}

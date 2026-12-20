@@ -1,0 +1,21 @@
+{
+  "question_id": "2486",
+  "internal_id": "2572",
+  "slug": "append-characters-to-string-to-make-subsequence",
+  "source_url": "https://leetcode.cn/problems/append-characters-to-string-to-make-subsequence/",
+  "language": "python3",
+  "source_sha256": "565fbace15b8aeb78bc78a7bc92213dd28cf3bbe934fecd1d07d0a7923e90f9f",
+  "snapshot_sha256": "da66e91e6e372677696c336f8f3ac894a948226882645c0b1937103f3d39f95a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0fc9f4c8aac21dd4fc9c41c4f5ed20d96559b7ea4a7938927619baade3a37755"
+  }
+}

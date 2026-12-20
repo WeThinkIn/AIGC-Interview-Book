@@ -1,0 +1,21 @@
+{
+  "question_id": "1775",
+  "internal_id": "1901",
+  "slug": "equal-sum-arrays-with-minimum-number-of-operations",
+  "source_url": "https://leetcode.cn/problems/equal-sum-arrays-with-minimum-number-of-operations/",
+  "language": "python3",
+  "source_sha256": "f76e6fae9dc53752eb8cbe88d36918ee23249ad9ec95bd7a3e9073c83faa0264",
+  "snapshot_sha256": "d374c23e91b95de129a2f1f46ea510891f9a109e8ed6aec80a02ae91cbd7325f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b0ea289a4cd14845b2a97bdd64d5c9c4f9483341182547e41975c92a733d2128"
+  }
+}

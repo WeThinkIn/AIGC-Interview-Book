@@ -1,0 +1,21 @@
+{
+  "question_id": "1679",
+  "internal_id": "1798",
+  "slug": "max-number-of-k-sum-pairs",
+  "source_url": "https://leetcode.cn/problems/max-number-of-k-sum-pairs/",
+  "language": "python3",
+  "source_sha256": "53158a8d2ad788541c8f33289a43f2978b02427b60243a7ed57263b848e858cc",
+  "snapshot_sha256": "18d13004af01474a85a6595285048c5ae682b532f3d1eca43baff979209891c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "1792a2417f87550f2da8d46af28eb39bf263a4d58beae3c847c8943e2740bb73"
+  }
+}

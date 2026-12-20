@@ -1,0 +1,62 @@
+{
+  "number": 353,
+  "title": "贪吃蛇",
+  "slug": "design-snake-game",
+  "url": "https://leetcode.cn/problems/design-snake-game/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "353",
+      "internal_id": "353",
+      "slug": "design-snake-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-snake-game/",
+      "file": "solution.py",
+      "source_sha256": "e6b282ca5592a147984ee88165011fac90e3f13c559deaf47b8164bf41bf8809",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "353",
+      "internal_id": "353",
+      "slug": "design-snake-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-snake-game/",
+      "file": "solution.cpp",
+      "source_sha256": "36724791632e4c9277938ffc391783419db6be9c6e699e90f7f288c5f0db0f14",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d5fb0601d2dcd50866433e732be614b406b3ec649f0caff8da96b6b701a44bb9"
+    },
+    {
+      "question_id": "353",
+      "internal_id": "353",
+      "slug": "design-snake-game",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-snake-game/",
+      "file": "Solution.java",
+      "source_sha256": "254cf2ad9abf05d2412341817e964070f8a473d2cb3be7fd3f772dc1643716a9",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d5fb0601d2dcd50866433e732be614b406b3ec649f0caff8da96b6b701a44bb9"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0353.Design%20Snake%20Game/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1846",
+  "internal_id": "1956",
+  "slug": "maximum-element-after-decreasing-and-rearranging",
+  "source_url": "https://leetcode.cn/problems/maximum-element-after-decreasing-and-rearranging/",
+  "language": "python3",
+  "source_sha256": "9f614e5ee94f7ba3080466f3e675c8b65fa95ba51f9075edcb80dcdd18e8576b",
+  "snapshot_sha256": "e0214829c4fced1048c01816243b69b114a09f4d798b765c614e8d95cc001dea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4f31c3fdc87e53adb840ef5ad9c16d7770bfc7f8d55ffdedd5429d5635172da6"
+  }
+}

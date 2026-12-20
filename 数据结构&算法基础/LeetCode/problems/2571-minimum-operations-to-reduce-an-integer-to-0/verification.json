@@ -1,0 +1,21 @@
+{
+  "question_id": "2571",
+  "internal_id": "2710",
+  "slug": "minimum-operations-to-reduce-an-integer-to-0",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-reduce-an-integer-to-0/",
+  "language": "python3",
+  "source_sha256": "d0f9f62457e880b90965081c6131996a873845fbba003a47187c25da9c2adc04",
+  "snapshot_sha256": "9a7265e72c330abea3d5504e4157b2394b73ed2890899bfb8546ac5c4feee19e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9e46c1930c0560892cf57e5906bce71d2e88bb65526841ed00c4198040782d59"
+  }
+}

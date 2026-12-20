@@ -1,0 +1,21 @@
+{
+  "question_id": "1828",
+  "internal_id": "1939",
+  "slug": "queries-on-number-of-points-inside-a-circle",
+  "source_url": "https://leetcode.cn/problems/queries-on-number-of-points-inside-a-circle/",
+  "language": "python3",
+  "source_sha256": "1b01103a1528f5cbb04ff7083f9f2f340736076f76e522eaafe1dda4f1c69a1e",
+  "snapshot_sha256": "019a92dae1baa672b8971dca95c0a8f9d3a7350d0bd0253c18991c5e93057fd0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5eb69a4d4d8cfebede7e9480e5498ecf06eb6e7e05fdbb97378fedb33b673ec9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1760",
+  "internal_id": "1886",
+  "slug": "minimum-limit-of-balls-in-a-bag",
+  "source_url": "https://leetcode.cn/problems/minimum-limit-of-balls-in-a-bag/",
+  "language": "python3",
+  "source_sha256": "a351f88ca37adb9d55c4cd071162f8294aba425eccfa9fb83ff0af0256675273",
+  "snapshot_sha256": "6f6674726c452550fdaec2d7d5fae92f3e3d3770298002eb03113ebc06a6c056",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fafd0fa7fdf7fc962c4b8729fe90bf0c830caa976b4615b8e41c8088bbfe7307"
+  }
+}

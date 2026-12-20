@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 088",
+  "internal_id": "1000243",
+  "slug": "GzCJIP",
+  "source_url": "https://leetcode.cn/problems/GzCJIP/",
+  "language": "python3",
+  "source_sha256": "56cfe3b96295ad2c8d4c7d48b1b48509a5c1cbf6f87fce810219fb1cff90d0f3",
+  "snapshot_sha256": "4312310d42386a79ead42b2b16f6fe00baa1edc773a3afa667b7b899dea9ed7d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "77be6c6be928174fbe2728d32c4361fecf923908a80ce5d572bcc8dae1222d27"
+  }
+}

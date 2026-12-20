@@ -1,0 +1,21 @@
+{
+  "question_id": "1318",
+  "internal_id": "1441",
+  "slug": "minimum-flips-to-make-a-or-b-equal-to-c",
+  "source_url": "https://leetcode.cn/problems/minimum-flips-to-make-a-or-b-equal-to-c/",
+  "language": "python3",
+  "source_sha256": "afe82dc75740a35839709311a5fffd031ce22d30bb87704ac2d8c1128f8c155e",
+  "snapshot_sha256": "88102c78082b1ede28cc54177a1930f15bab213cdebc6148832202dbaa724a20",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "62c07d47c270bbca19756553143fa5cb228e0bb67e6eeb4bcf2c168128c152de"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 065",
+  "internal_id": "1000329",
+  "slug": "iSwD2y",
+  "source_url": "https://leetcode.cn/problems/iSwD2y/",
+  "language": "python3",
+  "source_sha256": "86978dad31fdcb76e680e4828413a63beb0fa73ca1f71f17351c9b52ebbb7850",
+  "snapshot_sha256": "4ebea4d5e2b82462191a85ac3af77be4894cbf477d0089dd795d0d7dca6f22c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "527e5eaf9ee2f9485aad54e43605fd6b6050e75a2017ab8d5b6b345e04ba7521"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1239",
+  "internal_id": "1360",
+  "slug": "maximum-length-of-a-concatenated-string-with-unique-characters",
+  "source_url": "https://leetcode.cn/problems/maximum-length-of-a-concatenated-string-with-unique-characters/",
+  "language": "python3",
+  "source_sha256": "1e065987d3436980a590a407120c66845be0aa1f9a9012b49eab18e257798233",
+  "snapshot_sha256": "815ed9c17475f5f183306226d75b9a7ec91f332e8448cce75f0eb98f0ea2997f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "16431683d7bb77bfbad83c1ab058d24883bc54adf21a3bd4ee9dc8c82389338f"
+  }
+}

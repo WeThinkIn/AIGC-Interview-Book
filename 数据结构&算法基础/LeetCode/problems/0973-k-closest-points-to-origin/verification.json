@@ -1,0 +1,21 @@
+{
+  "question_id": "973",
+  "internal_id": "1014",
+  "slug": "k-closest-points-to-origin",
+  "source_url": "https://leetcode.cn/problems/k-closest-points-to-origin/",
+  "language": "python3",
+  "source_sha256": "2de7c5e9cc500951b469282868e34732a087a825c4b1884d9d6d20be7f7ed0ce",
+  "snapshot_sha256": "1060b88c0527db754605144a792872a40e65f20336f589e305ba9c3ef1ce7019",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "15e75ed1386c2e561f732c7aece78f2e9451c375ac56a5a2f586baa6364e92ae"
+  }
+}

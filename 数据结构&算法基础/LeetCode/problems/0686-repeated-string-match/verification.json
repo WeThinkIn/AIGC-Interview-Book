@@ -1,0 +1,50 @@
+{
+  "question_id": "686",
+  "internal_id": "686",
+  "slug": "repeated-string-match",
+  "source_url": "https://leetcode.cn/problems/repeated-string-match/",
+  "language": "python3",
+  "source_sha256": "e00a3cb32dd0eff25dd1a541159e322882e0f197b7a8bab5da1951a8d537c7da",
+  "snapshot_sha256": "0ff3f8c7dea7f74eaa4193d06dcb1ff6d812d7a3b4661cce18f95ae48f60b915",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153182,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 99.115,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:55:56.792466+00:00",
+  "submission_url": "https://leetcode.cn/problems/repeated-string-match/submissions/764153182/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 64,
+  "totalTestCaseCnt": 64,
+  "timestamp": 1797494152,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "25c43a80f11c6dfeebba0dd18e7f0bc1da960a58d266eb40bb824bfdea4112ba"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e00a3cb32dd0eff25dd1a541159e322882e0f197b7a8bab5da1951a8d537c7da",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153182"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/repeated-string-match/submissions/764153182/",
+    "testCases": 64,
+    "runtime": 100.0,
+    "memory": 99.115,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:55:56.792466+00:00"
+  }
+}

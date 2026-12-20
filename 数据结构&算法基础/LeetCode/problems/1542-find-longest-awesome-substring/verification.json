@@ -1,0 +1,21 @@
+{
+  "question_id": "1542",
+  "internal_id": "1668",
+  "slug": "find-longest-awesome-substring",
+  "source_url": "https://leetcode.cn/problems/find-longest-awesome-substring/",
+  "language": "python3",
+  "source_sha256": "99eec8f831910453bd5c8f218509663880abe4e92623cdb23853bde897c8bf45",
+  "snapshot_sha256": "17b550a9d4a62d44117db1c75bba9c0af521d5ab2762995887aea99c7f0642e5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a9b8bdf7e209f3a906ffe5b14d7da35e13d123fdc47c972a9c427b7ede48ca74"
+  }
+}

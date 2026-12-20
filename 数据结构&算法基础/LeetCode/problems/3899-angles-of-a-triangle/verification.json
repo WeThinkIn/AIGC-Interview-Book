@@ -1,0 +1,21 @@
+{
+  "question_id": "3899",
+  "internal_id": "4266",
+  "slug": "angles-of-a-triangle",
+  "source_url": "https://leetcode.cn/problems/angles-of-a-triangle/",
+  "language": "python3",
+  "source_sha256": "80934ac164b9d74527c2af3313bcb2d58f2fcca3aec065f376c97da4f332a6b1",
+  "snapshot_sha256": "22c2ea138caa10c4479d7602d67cfb74f6ac3e83b3a570c8c3f791f345109328",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "9584974de8b1a96d0b0083f7f659f90880e991f514c5b4be0861a701a159f6fb"
+  }
+}

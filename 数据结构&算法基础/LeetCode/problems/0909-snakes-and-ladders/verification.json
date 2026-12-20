@@ -1,0 +1,21 @@
+{
+  "question_id": "909",
+  "internal_id": "945",
+  "slug": "snakes-and-ladders",
+  "source_url": "https://leetcode.cn/problems/snakes-and-ladders/",
+  "language": "python3",
+  "source_sha256": "83dbccf8e5abec1f627e50e5061dc4dd345e10801f92bc84fef38485a4b6ac76",
+  "snapshot_sha256": "c292e3de20e729708eba932f85281d601e10a82d9443ca3a39e1d902fdf68f57",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "df0ea802135d9619fcfdfd6c9eb66d3d0dab29715bac10c6e1ef88f983177a55"
+  }
+}

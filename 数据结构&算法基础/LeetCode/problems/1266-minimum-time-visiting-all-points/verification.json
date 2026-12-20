@@ -1,0 +1,21 @@
+{
+  "question_id": "1266",
+  "internal_id": "1395",
+  "slug": "minimum-time-visiting-all-points",
+  "source_url": "https://leetcode.cn/problems/minimum-time-visiting-all-points/",
+  "language": "python3",
+  "source_sha256": "23b2bc40296d73ed57324349cee4c4e9244eecf52bc127c5ec63b0377bb9585d",
+  "snapshot_sha256": "343a6e1b84e27ac48a7f4fd541e1042ca00cc7179dc81558ecb3f85349894e2c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "2cb7d273dfc42683dcfe570eb4ee81f37177c93218f24f21c68a0c56c0bae621"
+  }
+}

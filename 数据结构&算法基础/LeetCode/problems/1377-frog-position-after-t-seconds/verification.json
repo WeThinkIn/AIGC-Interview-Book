@@ -1,0 +1,21 @@
+{
+  "question_id": "1377",
+  "internal_id": "1493",
+  "slug": "frog-position-after-t-seconds",
+  "source_url": "https://leetcode.cn/problems/frog-position-after-t-seconds/",
+  "language": "python3",
+  "source_sha256": "ed268f9aaa9ba647d32b885ad5a0e8ab8a59db9aafb426354559bf46c0027c92",
+  "snapshot_sha256": "b05c9a11b7132b0a8dffc0396e351550797f49e1e3c604d556115f86058c5cac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "b8aab92e3124e065060207b7e334d542a37efc667b07f6eda8be73b48a95a7f3"
+  }
+}

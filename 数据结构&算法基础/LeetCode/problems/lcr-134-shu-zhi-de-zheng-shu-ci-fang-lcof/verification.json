@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 134",
+  "internal_id": "100295",
+  "slug": "shu-zhi-de-zheng-shu-ci-fang-lcof",
+  "source_url": "https://leetcode.cn/problems/shu-zhi-de-zheng-shu-ci-fang-lcof/",
+  "language": "python3",
+  "source_sha256": "f489230a7b289673387dd9305e6e975856cde3129cb82950393073168a488fb5",
+  "snapshot_sha256": "110ec9d1df15d1569cf1b552c7bf83278064f4c16d2970bc696fc9026f6dc078",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 115,
+    "examples_sha256": "cb250e6c86e5e3ec1d06f5efb8f72bc6c826a5e2865120ef051e8c445cbb5aec"
+  }
+}

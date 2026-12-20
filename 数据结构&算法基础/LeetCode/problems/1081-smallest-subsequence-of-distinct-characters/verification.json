@@ -1,0 +1,21 @@
+{
+  "question_id": "1081",
+  "internal_id": "1159",
+  "slug": "smallest-subsequence-of-distinct-characters",
+  "source_url": "https://leetcode.cn/problems/smallest-subsequence-of-distinct-characters/",
+  "language": "python3",
+  "source_sha256": "365e33d903121e22fd08f56e4b97beae0bb04ddc8d970ef5df0b19de163a46c5",
+  "snapshot_sha256": "e7574d82666ba60a6abc34d6ac217e3d2896746d6f4b4e171f77d05910686508",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "28c4fa5ddc930d0416cb9e770789a982e736968fb884191b33e730a3582b45f6"
+  }
+}

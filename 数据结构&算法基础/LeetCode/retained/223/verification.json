@@ -1,0 +1,11 @@
+{
+  "number": 223,
+  "title": "矩形面积",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "caf69ccdcbccff352cdb8a5bf2da9c085a27d605d108de517e84418c177b5d25",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

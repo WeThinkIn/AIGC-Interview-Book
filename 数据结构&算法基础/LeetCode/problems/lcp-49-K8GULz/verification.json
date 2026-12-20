@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 49",
+  "internal_id": "1000359",
+  "slug": "K8GULz",
+  "source_url": "https://leetcode.cn/problems/K8GULz/",
+  "language": "python3",
+  "source_sha256": "612b8f4db4188feb080899cb0015ea424bbffbc8c87c55a3eca87fa23ed6fbe6",
+  "snapshot_sha256": "4d44cedc0e5780bf546213663feb9c4b1890a7e49a85ef350d6e3d81fd18cb4c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 746,
+    "examples_sha256": "77aa811fc1b99ca2938200e7f19f00f626a78064446c6cce24fd67e7545b32ad"
+  }
+}

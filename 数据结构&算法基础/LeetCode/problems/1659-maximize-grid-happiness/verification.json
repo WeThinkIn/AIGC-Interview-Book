@@ -1,0 +1,21 @@
+{
+  "question_id": "1659",
+  "internal_id": "1778",
+  "slug": "maximize-grid-happiness",
+  "source_url": "https://leetcode.cn/problems/maximize-grid-happiness/",
+  "language": "python3",
+  "source_sha256": "0b7e56fb5c37b79cf0639b555a2fc0db4f4d5270828d05875fca788336a7fc0a",
+  "snapshot_sha256": "37c6b2ae08a8ad20d4ecd3258346e05e95a42ffca584115813101383e16dfa05",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "99d68229ed1c7091d5be7dbda0ef3fb5b0abc400ffa577cdc404e591e034b376"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1668",
+  "internal_id": "1764",
+  "slug": "maximum-repeating-substring",
+  "source_url": "https://leetcode.cn/problems/maximum-repeating-substring/",
+  "language": "python3",
+  "source_sha256": "56372a48d5b4fad62a7eb63aa2a6cfe556b1d18df8590754a2994e9d461a91cb",
+  "snapshot_sha256": "53790d207b53cdb850d5d5907aef18807ad35cc621b1ee28b8d3acb2adaee39c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "251b7b1f8cdf5c5792c34e097b0bc0573f6dbf49a2b8ce4c8f0d7c7f61e787a3"
+  }
+}

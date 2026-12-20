@@ -1,0 +1,49 @@
+{
+  "question_id": "739",
+  "internal_id": "739",
+  "slug": "daily-temperatures",
+  "source_url": "https://leetcode.cn/problems/daily-temperatures/",
+  "language": "python3",
+  "source_sha256": "c81fb86d2444ac35b1b686ef64eee8d5673da87469e81027db033d89bfed470a",
+  "snapshot_sha256": "74bbd179b9b3a28f4c7544f342cd658c0d400ac0e241a251bb7bd7026370b6ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029986,
+  "runtimePercentile": 65.6193,
+  "memoryPercentile": 27.96479999999976,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:50:42.163187+00:00",
+  "submission_url": "https://leetcode.cn/problems/daily-temperatures/submissions/764029986/",
+  "runtimeDisplay": "91 ms",
+  "memoryDisplay": "28.2 MB",
+  "passedTestCaseCnt": 48,
+  "totalTestCaseCnt": 48,
+  "timestamp": 1797403840,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c81fb86d2444ac35b1b686ef64eee8d5673da87469e81027db033d89bfed470a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029986"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/daily-temperatures/submissions/764029986/",
+    "testCases": 48,
+    "runtime": 65.6193,
+    "memory": 27.96479999999976,
+    "runtimeDisplay": "91 ms",
+    "memoryDisplay": "28.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:50:42.163187+00:00"
+  }
+}

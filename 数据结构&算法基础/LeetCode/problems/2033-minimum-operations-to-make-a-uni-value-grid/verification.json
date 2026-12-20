@@ -1,0 +1,21 @@
+{
+  "question_id": "2033",
+  "internal_id": "2160",
+  "slug": "minimum-operations-to-make-a-uni-value-grid",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-a-uni-value-grid/",
+  "language": "python3",
+  "source_sha256": "3227b17aafb182538b5b58cdc5551d3aed540149961a6f02a82b529529401057",
+  "snapshot_sha256": "5a19502c1230134725a976761700ccd6b8f10fae6c08f17bbe08aa82fd2076e9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3a96115076fa3c51c2a8ce255ed6463f9182f16955c33420cd8475bb77cfd766"
+  }
+}

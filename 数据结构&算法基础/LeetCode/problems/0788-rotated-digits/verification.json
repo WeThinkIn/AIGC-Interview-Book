@@ -1,0 +1,21 @@
+{
+  "question_id": "788",
+  "internal_id": "804",
+  "slug": "rotated-digits",
+  "source_url": "https://leetcode.cn/problems/rotated-digits/",
+  "language": "python3",
+  "source_sha256": "cfb820a8ef64474a5926bc4bb0fb3524f5428aea9bc9d4a45276ec4a39588b28",
+  "snapshot_sha256": "6e55f5c3e30089a0f2c4bc3b33f9a9b24ee13a0e6cb5b549a2e8e44ff94ca08c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "f35883a7ce8b029d59a0bb666dc86392282d6430bd6b3e2811229eb6b5c9da5a"
+  }
+}

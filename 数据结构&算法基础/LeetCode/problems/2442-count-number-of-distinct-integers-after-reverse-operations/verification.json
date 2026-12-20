@@ -1,0 +1,21 @@
+{
+  "question_id": "2442",
+  "internal_id": "2525",
+  "slug": "count-number-of-distinct-integers-after-reverse-operations",
+  "source_url": "https://leetcode.cn/problems/count-number-of-distinct-integers-after-reverse-operations/",
+  "language": "python3",
+  "source_sha256": "3e8e52ff7838c611210c59a8ee69fb5d262cf2dc00380ac74d5697941d82f23c",
+  "snapshot_sha256": "edbf4bc8eb82dbd520c3f7032f87bcfbffa1bbfd6604baa51f11bc363e87424e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "57c5f5e8c34c5b74214f240ef0bf8f7aa2fd08280f142240434a791010437f36"
+  }
+}

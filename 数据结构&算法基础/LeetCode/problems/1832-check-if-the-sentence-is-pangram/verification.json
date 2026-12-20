@@ -1,0 +1,21 @@
+{
+  "question_id": "1832",
+  "internal_id": "1960",
+  "slug": "check-if-the-sentence-is-pangram",
+  "source_url": "https://leetcode.cn/problems/check-if-the-sentence-is-pangram/",
+  "language": "python3",
+  "source_sha256": "f8f79c25ad9461607f4e611fd520b3e4c7fd3ff4464ea00b3cab1fcc989bb141",
+  "snapshot_sha256": "8389ea947dd42ad521b4dcc8ffc3af9e3b1cfe022153ac64978289e8cc621e5f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "351e4e75544cf80b7c44c696bb4ab8a04d0c5dfbafc79fd10b1a20b7b4639dea"
+  }
+}

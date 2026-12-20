@@ -1,0 +1,21 @@
+{
+  "question_id": "2531",
+  "internal_id": "2615",
+  "slug": "make-number-of-distinct-characters-equal",
+  "source_url": "https://leetcode.cn/problems/make-number-of-distinct-characters-equal/",
+  "language": "python3",
+  "source_sha256": "d9856348dab83ff0073dd7ada24cc2bf33562b193152c8ac6a033cc916958dba",
+  "snapshot_sha256": "1bc7969a5fa57659b0fc28ecf1f9d96cf48cf2e970da36ecc3da25e8f8f8f2ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "208f16a688bd1daa9db2cf55a4c46ee6e71541243f887c382071aedfd19003d0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "154",
+  "internal_id": "154",
+  "slug": "find-minimum-in-rotated-sorted-array-ii",
+  "source_url": "https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array-ii/",
+  "language": "python3",
+  "source_sha256": "b24d1bbcf6874dda4e843e837a844c442a4fd3cbe226a0468167cd19be2090cf",
+  "snapshot_sha256": "2365e2cdc3ab7a4f7103d2e3a6e9ca0d858642c4326b2b6e76130a0e90c06294",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038555,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 86.22079999999993,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:43:30.586835+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array-ii/submissions/764038555/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 194,
+  "totalTestCaseCnt": 194,
+  "timestamp": 1797407011,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "676e0c9680639267fa428b2453c421df045d7a1b62580e628853920286d70485"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b24d1bbcf6874dda4e843e837a844c442a4fd3cbe226a0468167cd19be2090cf",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038555"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array-ii/submissions/764038555/",
+    "testCases": 194,
+    "runtime": 100.0,
+    "memory": 86.22079999999993,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:43:30.586835+00:00"
+  }
+}

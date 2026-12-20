@@ -1,0 +1,21 @@
+{
+  "question_id": "1405",
+  "internal_id": "1304",
+  "slug": "longest-happy-string",
+  "source_url": "https://leetcode.cn/problems/longest-happy-string/",
+  "language": "python3",
+  "source_sha256": "e8973b8573d2db9991adea585d9fe8f1a8c60632ec38b9a7b6729138925691b6",
+  "snapshot_sha256": "563c7efcabe5fc27c06aea97036545f83986afd328c0c76535f59cb297e22276",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "e6035722dc59521e779dcba160b95cf2febe8e29ba957500895c3515f367cb2a"
+  }
+}

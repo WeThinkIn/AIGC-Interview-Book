@@ -1,0 +1,62 @@
+{
+  "number": 548,
+  "title": "将数组分割成和相等的子数组",
+  "slug": "split-array-with-equal-sum",
+  "url": "https://leetcode.cn/problems/split-array-with-equal-sum/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "548",
+      "internal_id": "548",
+      "slug": "split-array-with-equal-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-array-with-equal-sum/",
+      "file": "solution.py",
+      "source_sha256": "af378a1fc960a80b8503653169cc4d36058b821db8dcaea798f9dae823ce17cb",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 221,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "548",
+      "internal_id": "548",
+      "slug": "split-array-with-equal-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-array-with-equal-sum/",
+      "file": "solution.cpp",
+      "source_sha256": "d15ed6bd0f59d3ae80fd90db9c7e5468bf73d60a218c0bb346def7316f78f39d",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9d462c8f1517aff5c670e19367e7bca902fdd575980721e5f783382ccbecc6b0"
+    },
+    {
+      "question_id": "548",
+      "internal_id": "548",
+      "slug": "split-array-with-equal-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-array-with-equal-sum/",
+      "file": "Solution.java",
+      "source_sha256": "554d17563a4685acd6df6fb4545c2b000fee12c060ad1fa0c8af4f00dde3ef7a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9d462c8f1517aff5c670e19367e7bca902fdd575980721e5f783382ccbecc6b0"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0548.Split%20Array%20with%20Equal%20Sum/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

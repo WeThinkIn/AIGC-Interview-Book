@@ -1,0 +1,21 @@
+{
+  "question_id": "1157",
+  "internal_id": "1262",
+  "slug": "online-majority-element-in-subarray",
+  "source_url": "https://leetcode.cn/problems/online-majority-element-in-subarray/",
+  "language": "python3",
+  "source_sha256": "835debb7e54262cbdd3e48f70d1de311ae9c063adb21ecafe56e0d40f52639ea",
+  "snapshot_sha256": "c8eb6020e887333cc0cbd146a9a7f089bd3ff8581d0b9ae832928ec66ac24719",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "e6b21909d2662716341a99b8e00181e1828581b826d4cd0da0f96ce3fd75d905"
+  }
+}

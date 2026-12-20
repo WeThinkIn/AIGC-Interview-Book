@@ -1,0 +1,21 @@
+{
+  "question_id": "1034",
+  "internal_id": "1104",
+  "slug": "coloring-a-border",
+  "source_url": "https://leetcode.cn/problems/coloring-a-border/",
+  "language": "python3",
+  "source_sha256": "208cc7bcf4c5264a672795deeed33c062e5c269e787f34ba436be03934395ff3",
+  "snapshot_sha256": "56a3349d1ca0369a3ed600812275f9b014d15ba5fae337368c9c11f9de474ab4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "50c3887c7545c0a0a7dba5b3c3feaf6fdcd0fd4a7bdc63bd6b169aeffef38f82"
+  }
+}

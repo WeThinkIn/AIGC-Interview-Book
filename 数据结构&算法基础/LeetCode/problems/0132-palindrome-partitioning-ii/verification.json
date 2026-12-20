@@ -1,0 +1,50 @@
+{
+  "question_id": "132",
+  "internal_id": "132",
+  "slug": "palindrome-partitioning-ii",
+  "source_url": "https://leetcode.cn/problems/palindrome-partitioning-ii/",
+  "language": "python3",
+  "source_sha256": "3efddab723229ecf1d39561edf6a066dda98fe5d35abe5fbb435236b07b75e5e",
+  "snapshot_sha256": "d9f7847972724cd943173b9ed6fe4c7e0e214d466ebe5f102b6af91acf9d1a94",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764037780,
+  "runtimePercentile": 90.93199999999992,
+  "memoryPercentile": 91.70959999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:38:59.979343+00:00",
+  "submission_url": "https://leetcode.cn/problems/palindrome-partitioning-ii/submissions/764037780/",
+  "runtimeDisplay": "350 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 37,
+  "totalTestCaseCnt": 37,
+  "timestamp": 1797406740,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "6a9241639454c51b85aee1e09785dd8bd8e2fb02daec1ce69dd5284945db947b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3efddab723229ecf1d39561edf6a066dda98fe5d35abe5fbb435236b07b75e5e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764037780"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/palindrome-partitioning-ii/submissions/764037780/",
+    "testCases": 37,
+    "runtime": 90.93199999999992,
+    "memory": 91.70959999999995,
+    "runtimeDisplay": "350 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:38:59.979343+00:00"
+  }
+}

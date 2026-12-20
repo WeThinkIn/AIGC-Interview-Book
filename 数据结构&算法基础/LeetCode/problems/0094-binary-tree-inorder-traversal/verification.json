@@ -1,0 +1,49 @@
+{
+  "question_id": "94",
+  "internal_id": "94",
+  "slug": "binary-tree-inorder-traversal",
+  "source_url": "https://leetcode.cn/problems/binary-tree-inorder-traversal/",
+  "language": "python3",
+  "source_sha256": "54d2636db6eda0e8ca140a1a2b6775da4c050c3d3939a76e888d2be54f972d80",
+  "snapshot_sha256": "e3d83f31ee7757419d134ecdf4de68bafc20d1e19e0eb8df992b221c9be74b0a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028347,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 46.91080000000009,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:39:39.496270+00:00",
+  "submission_url": "https://leetcode.cn/problems/binary-tree-inorder-traversal/submissions/764028347/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 71,
+  "totalTestCaseCnt": 71,
+  "timestamp": 1797403177,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "54d2636db6eda0e8ca140a1a2b6775da4c050c3d3939a76e888d2be54f972d80",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028347"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/binary-tree-inorder-traversal/submissions/764028347/",
+    "testCases": 71,
+    "runtime": 100.0,
+    "memory": 46.91080000000009,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:39:39.496270+00:00"
+  }
+}

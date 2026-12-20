@@ -1,0 +1,21 @@
+{
+  "question_id": "2001",
+  "internal_id": "2129",
+  "slug": "number-of-pairs-of-interchangeable-rectangles",
+  "source_url": "https://leetcode.cn/problems/number-of-pairs-of-interchangeable-rectangles/",
+  "language": "python3",
+  "source_sha256": "31991d5565fa7c24f5d3f52c6ed195decb97b3c197add474686a3de7aa2ccb98",
+  "snapshot_sha256": "8db49e9d37e2ddd568bee5b355c83c052bd7bc5899bac0597bad9495f74170c6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ced8aeddbc97251a1d1db3c1850145e0e1e9e1c8bcf273dda16d20617b82eb16"
+  }
+}

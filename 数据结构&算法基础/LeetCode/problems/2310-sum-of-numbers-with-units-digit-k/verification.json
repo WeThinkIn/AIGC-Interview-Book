@@ -1,0 +1,21 @@
+{
+  "question_id": "2310",
+  "internal_id": "1334",
+  "slug": "sum-of-numbers-with-units-digit-k",
+  "source_url": "https://leetcode.cn/problems/sum-of-numbers-with-units-digit-k/",
+  "language": "python3",
+  "source_sha256": "e24a182c7c1b2044f07bc0c853684545632676f23767405c4f0fa32c3480cf0c",
+  "snapshot_sha256": "94b777c9020f62d185629c8cf9ed2419a42a57ea3e56a387de03d6e2596198d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "de98be67a2e739790fc16b09860ac644660ac34ec4663c57a5fb7f93cfbf929d"
+  }
+}

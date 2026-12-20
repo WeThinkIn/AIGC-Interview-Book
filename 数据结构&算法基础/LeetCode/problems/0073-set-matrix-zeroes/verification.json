@@ -1,0 +1,49 @@
+{
+  "question_id": "73",
+  "internal_id": "73",
+  "slug": "set-matrix-zeroes",
+  "source_url": "https://leetcode.cn/problems/set-matrix-zeroes/",
+  "language": "python3",
+  "source_sha256": "9746f97c71a7f70bd9760d6cf0a92d7a1fbaa3734ab646ce422d5f0543ab55fd",
+  "snapshot_sha256": "96523a06158223e77a2a5ba731c9fca38d8d02908a5c2dce69a3b9455621f770",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027627,
+  "runtimePercentile": 62.0345,
+  "memoryPercentile": 45.7723000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:34:16.613215+00:00",
+  "submission_url": "https://leetcode.cn/problems/set-matrix-zeroes/submissions/764027627/",
+  "runtimeDisplay": "6 ms",
+  "memoryDisplay": "20.5 MB",
+  "passedTestCaseCnt": 215,
+  "totalTestCaseCnt": 215,
+  "timestamp": 1797402855,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9746f97c71a7f70bd9760d6cf0a92d7a1fbaa3734ab646ce422d5f0543ab55fd",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027627"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/set-matrix-zeroes/submissions/764027627/",
+    "testCases": 215,
+    "runtime": 62.0345,
+    "memory": 45.7723000000001,
+    "runtimeDisplay": "6 ms",
+    "memoryDisplay": "20.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:34:16.613215+00:00"
+  }
+}

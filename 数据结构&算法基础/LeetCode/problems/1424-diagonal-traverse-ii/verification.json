@@ -1,0 +1,21 @@
+{
+  "question_id": "1424",
+  "internal_id": "1539",
+  "slug": "diagonal-traverse-ii",
+  "source_url": "https://leetcode.cn/problems/diagonal-traverse-ii/",
+  "language": "python3",
+  "source_sha256": "3cee35c05d26231ca90462eba87c6a2070acdc553469c07339fb3109e91e3d0d",
+  "snapshot_sha256": "8e4438793c47dbb051b31518bed85408f27b305625ab28dafc39251a0e394ff2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "5d7dc94f0b1012f971d515849f999bd32f37f634631d551bdcfb0519aaee17ca"
+  }
+}

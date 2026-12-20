@@ -1,0 +1,21 @@
+{
+  "question_id": "1324",
+  "internal_id": "1449",
+  "slug": "print-words-vertically",
+  "source_url": "https://leetcode.cn/problems/print-words-vertically/",
+  "language": "python3",
+  "source_sha256": "b8a00f717b3b8c3fddd68150a6e7864f553f921f403c0be1aced86620f1a4141",
+  "snapshot_sha256": "a4027feb619f878a89a045d09171c694cc2b36ef4dd7fe9463292cf54a4f2a65",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "71f33474ac5128ac18bd3aad7de02ddfedadafe9cba90f3f716239601a366a08"
+  }
+}

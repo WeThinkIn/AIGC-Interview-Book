@@ -1,0 +1,21 @@
+{
+  "question_id": "1569",
+  "internal_id": "1692",
+  "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+  "language": "python3",
+  "source_sha256": "e5ab6b38b45b303abd24818de4017726d15aba780c1c4f8650bef782090b72b3",
+  "snapshot_sha256": "e9f5dc00fbddaa7ca3fbf0e7d72e88ef39cece2bd7be24950ef92305ec8a5531",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0731ec54002e0249116238db809effdc11210247e3811527792803435bef7a96"
+  }
+}

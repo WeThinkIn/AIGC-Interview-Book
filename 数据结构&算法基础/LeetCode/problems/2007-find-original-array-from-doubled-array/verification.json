@@ -1,0 +1,21 @@
+{
+  "question_id": "2007",
+  "internal_id": "2117",
+  "slug": "find-original-array-from-doubled-array",
+  "source_url": "https://leetcode.cn/problems/find-original-array-from-doubled-array/",
+  "language": "python3",
+  "source_sha256": "665781c8a10bbd3aba3215e695cd5428788b4fc0fa548356f30cc58aa7c3049e",
+  "snapshot_sha256": "a62de3d21d5e499b79f8fc86a6948f6f6dd08ae29a3ac98761f1be2555ebd522",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "45a32b442d9b0abf5570a4ba8215168ce375276530449b0f333050f2c80461ce"
+  }
+}

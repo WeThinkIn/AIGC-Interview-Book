@@ -1,0 +1,21 @@
+{
+  "question_id": "LCS 02",
+  "internal_id": "1000226",
+  "slug": "WqXACV",
+  "source_url": "https://leetcode.cn/problems/WqXACV/",
+  "language": "python3",
+  "source_sha256": "0f4a5fb217da2a0fc21606a4e0c452e74eba5ef283eb019c6d30fe4afbb291fd",
+  "snapshot_sha256": "193eea51a82f1194fc3c372bdbc42d715dbfabfa2f24720a7b31344664369004",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "075c5f1b9c7fcefa696f9c818ee572224da3e5405c922e66fc015f9088fe4fcd"
+  }
+}

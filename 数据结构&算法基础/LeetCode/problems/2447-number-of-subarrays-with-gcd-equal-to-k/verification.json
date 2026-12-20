@@ -1,0 +1,21 @@
+{
+  "question_id": "2447",
+  "internal_id": "2546",
+  "slug": "number-of-subarrays-with-gcd-equal-to-k",
+  "source_url": "https://leetcode.cn/problems/number-of-subarrays-with-gcd-equal-to-k/",
+  "language": "python3",
+  "source_sha256": "4352ce7c6bcdf9a3b4d6f7ee89b8c3c1107e08ef812221aab9cbe0874fcd5bc9",
+  "snapshot_sha256": "2186c067baa42253f20a765d8a99f26d1afb3f5b50de4ec4e920b00e7129ae8b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9a89b40393f50f84c2a0e0e450eb06a47b2d8fd420aef22c716722dd4115ae03"
+  }
+}

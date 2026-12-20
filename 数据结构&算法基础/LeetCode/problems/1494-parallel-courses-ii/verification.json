@@ -1,0 +1,21 @@
+{
+  "question_id": "1494",
+  "internal_id": "1587",
+  "slug": "parallel-courses-ii",
+  "source_url": "https://leetcode.cn/problems/parallel-courses-ii/",
+  "language": "python3",
+  "source_sha256": "8fbcfaa228f7ee2b4ace26b3f441baab3242c5ec78b0feb670939d283ac3f560",
+  "snapshot_sha256": "150321212ae346e26b79b2729cae03f8f314767093237773980d039d77745076",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "d777af6af2fe8607df4fb4d45dae384724920cd2bb98059b7c7ac150a291e036"
+  }
+}

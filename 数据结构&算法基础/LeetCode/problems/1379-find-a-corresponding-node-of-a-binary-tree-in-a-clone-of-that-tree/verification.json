@@ -1,0 +1,21 @@
+{
+  "question_id": "1379",
+  "internal_id": "1498",
+  "slug": "find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree",
+  "source_url": "https://leetcode.cn/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/",
+  "language": "python3",
+  "source_sha256": "85228231f76318d432c097f39f12adf77fdbeb352c5e73f1afa286d75995ea85",
+  "snapshot_sha256": "1aa30a7386be92fab566f4a11462c5177c66fd7f90989ba49eabf78146a6e876",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "8ddbca186d7cc08672b361a219617db7de238a5c2f5f2bc80f6411137a0d9ed9"
+  }
+}

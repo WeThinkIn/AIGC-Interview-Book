@@ -1,0 +1,50 @@
+{
+  "question_id": "402",
+  "internal_id": "402",
+  "slug": "remove-k-digits",
+  "source_url": "https://leetcode.cn/problems/remove-k-digits/",
+  "language": "python3",
+  "source_sha256": "03cf0b8f777140219646c42d2859583ec0ae363f7fe1f773038323d4e9bc7f34",
+  "snapshot_sha256": "df7eb8cad4fa791e1b2938ed07dfcd83382ba46aad620dbeba52d4f7ccf0aba0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047874,
+  "runtimePercentile": 82.9269,
+  "memoryPercentile": 30.93730000000026,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:39:06.715186+00:00",
+  "submission_url": "https://leetcode.cn/problems/remove-k-digits/submissions/764047874/",
+  "runtimeDisplay": "18 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 44,
+  "totalTestCaseCnt": 44,
+  "timestamp": 1797410345,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "9fd743d64815cce3702efaa3c5d2fb42b5a670951243713647a1cf07cc2943fd"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "03cf0b8f777140219646c42d2859583ec0ae363f7fe1f773038323d4e9bc7f34",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047874"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/remove-k-digits/submissions/764047874/",
+    "testCases": 44,
+    "runtime": 82.9269,
+    "memory": 30.93730000000026,
+    "runtimeDisplay": "18 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:39:06.715186+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "844",
+  "internal_id": "874",
+  "slug": "backspace-string-compare",
+  "source_url": "https://leetcode.cn/problems/backspace-string-compare/",
+  "language": "python3",
+  "source_sha256": "ac779fa6d46a5f166b894fc03ac202018a6c9d4ae4c11dfa36384af3ff092bbe",
+  "snapshot_sha256": "f20c35178c18f21e5d4cf8b887bc85729ea695d4e31c88621ffc7ac972477181",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "52d52a5c77e7f65be6a7eab4fea4fc2dc0cd883aff455b20ded44a6721ba4e73"
+  }
+}

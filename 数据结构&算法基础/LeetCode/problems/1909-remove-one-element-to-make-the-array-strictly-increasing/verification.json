@@ -1,0 +1,21 @@
+{
+  "question_id": "1909",
+  "internal_id": "2020",
+  "slug": "remove-one-element-to-make-the-array-strictly-increasing",
+  "source_url": "https://leetcode.cn/problems/remove-one-element-to-make-the-array-strictly-increasing/",
+  "language": "python3",
+  "source_sha256": "4471313a318126d4f4de85c43b666a34029961f90213ad81ce419f1dc7685d83",
+  "snapshot_sha256": "c8f51101e6eb63504e0ef5b610e2e94dca90d0bb0b419c57643c074eecd93b39",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e88ab25d4d322d6a647a43f560fc0e01ec406a65c9bdf3fd7f754394c49aa717"
+  }
+}

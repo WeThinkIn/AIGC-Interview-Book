@@ -1,0 +1,21 @@
+{
+  "question_id": "2131",
+  "internal_id": "2237",
+  "slug": "longest-palindrome-by-concatenating-two-letter-words",
+  "source_url": "https://leetcode.cn/problems/longest-palindrome-by-concatenating-two-letter-words/",
+  "language": "python3",
+  "source_sha256": "4c4beb4ad5893b5e5b7b7b066c477b1ecf8b4d21f58e930758c8e7c0b78157fa",
+  "snapshot_sha256": "89cf995f55d00f3d8b11ec071f09529bd0c49733a4ee9bf6c7509e2191970e84",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "86571dff6e14e0682e35606eea99f67abcc2c9b2090818b263db0f18a727394c"
+  }
+}

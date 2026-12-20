@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 089",
+  "internal_id": "1000245",
+  "slug": "Gu0c2T",
+  "source_url": "https://leetcode.cn/problems/Gu0c2T/",
+  "language": "python3",
+  "source_sha256": "a35c8304dcc7bee742cdab76e853c0d8a76c17c6325d3404cd5dc9ab7b3a7f32",
+  "snapshot_sha256": "2d66a842e13f3bf787d066a9a04ab30f7aa778f06d5493d65b8efb36b5875dd3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "6f43060b50cafbd7ba76ce8a85d9ae7aa740537b6dce515d50e28d765820f0a7"
+  }
+}

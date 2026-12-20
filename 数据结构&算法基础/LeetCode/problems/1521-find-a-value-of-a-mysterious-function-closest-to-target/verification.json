@@ -1,0 +1,21 @@
+{
+  "question_id": "1521",
+  "internal_id": "1645",
+  "slug": "find-a-value-of-a-mysterious-function-closest-to-target",
+  "source_url": "https://leetcode.cn/problems/find-a-value-of-a-mysterious-function-closest-to-target/",
+  "language": "python3",
+  "source_sha256": "fabaec18eb3df835c9b035deb564e9f0037b1b6640b741537277d760313e01f2",
+  "snapshot_sha256": "9282ba8e2408a1ca6f4ecbc73081d031dec563a5b8a558a0c756d8478fdc1529",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f056894f8d05b815925fa20f77cefba998f6650e3086e869fdda520378ac9ef9"
+  }
+}

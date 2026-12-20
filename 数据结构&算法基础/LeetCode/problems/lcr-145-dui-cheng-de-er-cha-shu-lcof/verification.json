@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 145",
+  "internal_id": "100289",
+  "slug": "dui-cheng-de-er-cha-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/dui-cheng-de-er-cha-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "e3157efcb50f5bedb0b168f518dd243ed72e90ae115d82bb06647f9d50a42ba2",
+  "snapshot_sha256": "bd0956d47ad93a399d01c5b300e46390ca36de88822bd8baffdece7640abd6db",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "5cae007eb386165e8dbc66f609f5e6c6a570a180d4d19d286e3011ee121de003"
+  }
+}

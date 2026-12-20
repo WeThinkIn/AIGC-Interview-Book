@@ -1,0 +1,21 @@
+{
+  "question_id": "1992",
+  "internal_id": "2103",
+  "slug": "find-all-groups-of-farmland",
+  "source_url": "https://leetcode.cn/problems/find-all-groups-of-farmland/",
+  "language": "python3",
+  "source_sha256": "494a0dff9ee916b5641258a46b368cb2b86fa3d98972e2233f23875de83db0bc",
+  "snapshot_sha256": "fc54f04caa7764237504158446f80693a5ea86eece16b2bc5d1788000b8f2d81",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f1866c32a8ede1733c4f282905179ce84284f479a76f405399d9a024946d7fae"
+  }
+}

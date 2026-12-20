@@ -1,0 +1,21 @@
+{
+  "question_id": "1880",
+  "internal_id": "2010",
+  "slug": "check-if-word-equals-summation-of-two-words",
+  "source_url": "https://leetcode.cn/problems/check-if-word-equals-summation-of-two-words/",
+  "language": "python3",
+  "source_sha256": "d185ba8d694d154edef292af0ee8da0ffe55c7cd8d685ac4f540154e9893d966",
+  "snapshot_sha256": "e0f7a369ca5f14df387e5b10d63b6d5300f212da6f003a256744c194a3a4193f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6a715b1187ab9085265244155f6bf4069793fa337db2296e7e1e7979bb9cdcce"
+  }
+}

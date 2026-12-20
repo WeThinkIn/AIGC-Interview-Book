@@ -1,0 +1,50 @@
+{
+  "question_id": "581",
+  "internal_id": "581",
+  "slug": "shortest-unsorted-continuous-subarray",
+  "source_url": "https://leetcode.cn/problems/shortest-unsorted-continuous-subarray/",
+  "language": "python3",
+  "source_sha256": "3fe78ab4e2a8e872ce3a88c5ccb14d5535af1b7f9aa969a4253987c27853bd57",
+  "snapshot_sha256": "9a724a51a612bb387d20516559491b3249fb88be8d1b135f4c4f2df5f6e30159",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148501,
+  "runtimePercentile": 75.2409,
+  "memoryPercentile": 98.4588,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:28:55.616718+00:00",
+  "submission_url": "https://leetcode.cn/problems/shortest-unsorted-continuous-subarray/submissions/764148501/",
+  "runtimeDisplay": "8 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 307,
+  "totalTestCaseCnt": 307,
+  "timestamp": 1797492531,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "9bfefe7e5693934c8f22ff1766f60f39855805069a024593c00a150c0bb57415"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3fe78ab4e2a8e872ce3a88c5ccb14d5535af1b7f9aa969a4253987c27853bd57",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148501"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/shortest-unsorted-continuous-subarray/submissions/764148501/",
+    "testCases": 307,
+    "runtime": 75.2409,
+    "memory": 98.4588,
+    "runtimeDisplay": "8 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:28:55.616718+00:00"
+  }
+}

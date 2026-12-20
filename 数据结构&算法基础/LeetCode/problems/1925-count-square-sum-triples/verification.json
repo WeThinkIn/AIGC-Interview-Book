@@ -1,0 +1,21 @@
+{
+  "question_id": "1925",
+  "internal_id": "2037",
+  "slug": "count-square-sum-triples",
+  "source_url": "https://leetcode.cn/problems/count-square-sum-triples/",
+  "language": "python3",
+  "source_sha256": "6a229479de106acf6eb7c8cee5372c98d31b975f2a222239e3fe4b3ad451c2a2",
+  "snapshot_sha256": "58177a5ec4a2102a46d528240caa0eb7abd199907bc9c8147628b93e584468c2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "41bfb13726605e0e5935ff9a4dfdbc3fda8abb2900feaf8b431808d38242b9c0"
+  }
+}

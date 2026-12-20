@@ -1,0 +1,21 @@
+{
+  "question_id": "1300",
+  "internal_id": "1232",
+  "slug": "sum-of-mutated-array-closest-to-target",
+  "source_url": "https://leetcode.cn/problems/sum-of-mutated-array-closest-to-target/",
+  "language": "python3",
+  "source_sha256": "8763fa340b44ea9a96d2b1d89217c6e4e545db2fed02ca1fec4c53362bc74aaf",
+  "snapshot_sha256": "d6206572cd47315b9496b24afc36dc4b9adf5b92ea3cc3518d04543fdebc0924",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "968f948fd0ee5d0e1b8e161e5b97382c71be2760404933d3cd2672a7b790344a"
+  }
+}

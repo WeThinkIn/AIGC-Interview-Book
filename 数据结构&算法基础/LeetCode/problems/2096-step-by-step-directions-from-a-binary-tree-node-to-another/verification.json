@@ -1,0 +1,21 @@
+{
+  "question_id": "2096",
+  "internal_id": "2217",
+  "slug": "step-by-step-directions-from-a-binary-tree-node-to-another",
+  "source_url": "https://leetcode.cn/problems/step-by-step-directions-from-a-binary-tree-node-to-another/",
+  "language": "python3",
+  "source_sha256": "78ccb51ec3354d4529325f7daa2e2e7ca899e16216635cd3db6f4d86086b84ee",
+  "snapshot_sha256": "cf22e5b5b043fb56971287438284e70fca987e037cc1acb89f26b9a978bf774f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dae898ff3778c3900e2badb4fc09c86aa9b80cb07ea53c4544830d79f07df6f6"
+  }
+}

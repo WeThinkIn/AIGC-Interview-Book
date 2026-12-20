@@ -1,0 +1,21 @@
+{
+  "question_id": "2049",
+  "internal_id": "2175",
+  "slug": "count-nodes-with-the-highest-score",
+  "source_url": "https://leetcode.cn/problems/count-nodes-with-the-highest-score/",
+  "language": "python3",
+  "source_sha256": "f5dab4ff5203559ce57955a4418b190e76b3f1e3ac76749badffebced61e97f0",
+  "snapshot_sha256": "84f151c43833dae3718772f21b47537521404df547035f62060dad987b38596d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "97f7ef20b5fe5f8d051a5fe3804623337bb6076b4f8965a75e61da58bd1403c5"
+  }
+}

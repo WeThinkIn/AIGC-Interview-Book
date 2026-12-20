@@ -1,0 +1,21 @@
+{
+  "question_id": "764",
+  "internal_id": "769",
+  "slug": "largest-plus-sign",
+  "source_url": "https://leetcode.cn/problems/largest-plus-sign/",
+  "language": "python3",
+  "source_sha256": "d8f13322abd2c576f6bcdcaa6f29a2ec0989588e3cfe627b41e0366cf30a7468",
+  "snapshot_sha256": "13a628924a565faea112d6990042ff9eff4b3ff4a9e17b16bbbe3835faf26b3d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "38e60694986c2a291ea50bcdfd47564180433ede0a1abb5e061f1910ddacb6b5"
+  }
+}

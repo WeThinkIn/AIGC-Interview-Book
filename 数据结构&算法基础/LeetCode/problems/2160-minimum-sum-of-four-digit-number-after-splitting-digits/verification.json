@@ -1,0 +1,21 @@
+{
+  "question_id": "2160",
+  "internal_id": "2264",
+  "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+  "source_url": "https://leetcode.cn/problems/minimum-sum-of-four-digit-number-after-splitting-digits/",
+  "language": "python3",
+  "source_sha256": "b77b44126a7094ae36e904ea06dfb5d5eedc015079a6da8f71df54c31345c127",
+  "snapshot_sha256": "5a078c6d51b9b3822522e31f2edecb6beb54b6016fec0518cf2fe0229c68e687",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1af8baff98dc799d6b30678117e03bf38932479901d56c5755c6cac5b1b3b56d"
+  }
+}

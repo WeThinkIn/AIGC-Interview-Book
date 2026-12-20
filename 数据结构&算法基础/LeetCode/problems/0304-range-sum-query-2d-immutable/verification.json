@@ -1,0 +1,50 @@
+{
+  "question_id": "304",
+  "internal_id": "304",
+  "slug": "range-sum-query-2d-immutable",
+  "source_url": "https://leetcode.cn/problems/range-sum-query-2d-immutable/",
+  "language": "python3",
+  "source_sha256": "462a07ebc86b7c2e013ae5a08b59e5e7606ed1d405e1a51e9bf7acada6bfb222",
+  "snapshot_sha256": "4db5d01414ff879941d0f1d928d95df939f0178a0e4c23f0865751cb0c10ef4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764040497,
+  "runtimePercentile": 98.12200000000001,
+  "memoryPercentile": 36.93080000000022,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:55:15.246449+00:00",
+  "submission_url": "https://leetcode.cn/problems/range-sum-query-2d-immutable/submissions/764040497/",
+  "runtimeDisplay": "81 ms",
+  "memoryDisplay": "33.2 MB",
+  "passedTestCaseCnt": 22,
+  "totalTestCaseCnt": 22,
+  "timestamp": 1797407715,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "d35c8dfdba36f0c01a37067482a8c8f6911f0691228ddb35a8b91b4084ed4064"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "462a07ebc86b7c2e013ae5a08b59e5e7606ed1d405e1a51e9bf7acada6bfb222",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764040497"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/range-sum-query-2d-immutable/submissions/764040497/",
+    "testCases": 22,
+    "runtime": 98.12200000000001,
+    "memory": 36.93080000000022,
+    "runtimeDisplay": "81 ms",
+    "memoryDisplay": "33.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:55:15.246449+00:00"
+  }
+}

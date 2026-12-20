@@ -1,0 +1,11 @@
+{
+  "number": 368,
+  "title": "最大整除子集",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "a32a27ce919fd3ebaee56fa7e20c47ca9e72dde0607f512b628756e15edc2522",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 75,
+  "official_status": "not_submitted"
+}

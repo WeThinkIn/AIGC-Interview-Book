@@ -1,0 +1,21 @@
+{
+  "question_id": "1003",
+  "internal_id": "1045",
+  "slug": "check-if-word-is-valid-after-substitutions",
+  "source_url": "https://leetcode.cn/problems/check-if-word-is-valid-after-substitutions/",
+  "language": "python3",
+  "source_sha256": "48e14c53ccfbfb46db871e25325f8caf54379ff2f5557665df78cd6d14189298",
+  "snapshot_sha256": "30ba3087b0c952b744ee963d7a66f12628b9f268a29e5640a898dd1a0360293f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e55a56a60a39ab1b91b4030d642f6b2b00aade79d7da253ee894728cec89f159"
+  }
+}

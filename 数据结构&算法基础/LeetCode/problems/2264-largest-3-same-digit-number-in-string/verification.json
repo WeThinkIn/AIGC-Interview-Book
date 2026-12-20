@@ -1,0 +1,21 @@
+{
+  "question_id": "2264",
+  "internal_id": "2346",
+  "slug": "largest-3-same-digit-number-in-string",
+  "source_url": "https://leetcode.cn/problems/largest-3-same-digit-number-in-string/",
+  "language": "python3",
+  "source_sha256": "b75193252be4d7ce79bae8ae6fdb84ca8346604b25e26cb91c7c38ed0248e156",
+  "snapshot_sha256": "a5d010b5c15f55ae2bd00e13c1e1196063528ce7006ab2dd70873c777e9cb8cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "e1593bf4fcf77a6cd90b220f2fa0933f0672e8de8e22fdf995498cb6866c97f8"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "668",
+  "internal_id": "668",
+  "slug": "kth-smallest-number-in-multiplication-table",
+  "source_url": "https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/",
+  "language": "python3",
+  "source_sha256": "3f98b11038bd52a43bba9a594f9ea4d7aaf7cc04aa94642c8d83c96c977fd448",
+  "snapshot_sha256": "6449a6001f4a421fe6ad5bc457f533f5203f18a5c58e1b4bd870e9f7c66890ce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152074,
+  "runtimePercentile": 99.3671,
+  "memoryPercentile": 78.48129999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:49:14.422451+00:00",
+  "submission_url": "https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/submissions/764152074/",
+  "runtimeDisplay": "136 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 71,
+  "totalTestCaseCnt": 71,
+  "timestamp": 1797493750,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "25ae6246f47b582a96486866f2de0decad9711435d9356b8eda13100091ddac6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3f98b11038bd52a43bba9a594f9ea4d7aaf7cc04aa94642c8d83c96c977fd448",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152074"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/submissions/764152074/",
+    "testCases": 71,
+    "runtime": 99.3671,
+    "memory": 78.48129999999992,
+    "runtimeDisplay": "136 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:49:14.422451+00:00"
+  }
+}

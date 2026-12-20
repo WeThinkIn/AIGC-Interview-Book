@@ -1,0 +1,21 @@
+{
+  "question_id": "1026",
+  "internal_id": "1092",
+  "slug": "maximum-difference-between-node-and-ancestor",
+  "source_url": "https://leetcode.cn/problems/maximum-difference-between-node-and-ancestor/",
+  "language": "python3",
+  "source_sha256": "de86c695a7b5b982b3740859cfe2f9f603698f69d4f04c3184b7898f3276bd9a",
+  "snapshot_sha256": "55f05a977a0f5afa789eb1a2deb5ef50a198c8d5f319786764589095e6aaf7fe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "acc7ad03e0cbfd3aafe8f45dd2197f0fc1aefbe58fc5675087df2a85d6904d92"
+  }
+}

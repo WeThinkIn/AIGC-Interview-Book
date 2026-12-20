@@ -1,0 +1,21 @@
+{
+  "question_id": "1901",
+  "internal_id": "2047",
+  "slug": "find-a-peak-element-ii",
+  "source_url": "https://leetcode.cn/problems/find-a-peak-element-ii/",
+  "language": "python3",
+  "source_sha256": "6acf778d21ca9e1932f7d96bfe98c9907d14b2cdbe80f45e76041adc6accc9f6",
+  "snapshot_sha256": "fab24cd00d74360ca2d856cb83903de5a6c3301498dc05ac3a89d5412c6dc5fb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7d01e084120251db9da3436b421ed4c10292ba1a1d9b45c849185ae10c92ebbd"
+  }
+}

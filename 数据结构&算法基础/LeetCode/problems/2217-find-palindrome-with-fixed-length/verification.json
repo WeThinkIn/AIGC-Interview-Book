@@ -1,0 +1,21 @@
+{
+  "question_id": "2217",
+  "internal_id": "1375",
+  "slug": "find-palindrome-with-fixed-length",
+  "source_url": "https://leetcode.cn/problems/find-palindrome-with-fixed-length/",
+  "language": "python3",
+  "source_sha256": "2aecd89ff464acc03ec0a90ddb197bd3f40f05568541193359475432b2ae6a66",
+  "snapshot_sha256": "c4e508e58413fba82bc4b418724de02da32f48466506eac47123e092b95f3116",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0c417970759a9628f111e7f0df20fd167c9a9dd474c9ba8e50a3187a0986b431"
+  }
+}

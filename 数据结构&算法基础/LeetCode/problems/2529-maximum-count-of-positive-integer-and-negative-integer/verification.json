@@ -1,0 +1,21 @@
+{
+  "question_id": "2529",
+  "internal_id": "2614",
+  "slug": "maximum-count-of-positive-integer-and-negative-integer",
+  "source_url": "https://leetcode.cn/problems/maximum-count-of-positive-integer-and-negative-integer/",
+  "language": "python3",
+  "source_sha256": "abdeecd8dfecd0a2398e103a71ba25c87315ca199c16764a20d6df84d6cbab12",
+  "snapshot_sha256": "13b779898469174d095bc7e5a607e0187cdd371f6dd43029897ae349cd7d0e58",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d634a29123375f39d8bbc87a27ded8214059300bdf15a11e72185609bf753465"
+  }
+}

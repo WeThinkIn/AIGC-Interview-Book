@@ -1,0 +1,21 @@
+{
+  "question_id": "842",
+  "internal_id": "872",
+  "slug": "split-array-into-fibonacci-sequence",
+  "source_url": "https://leetcode.cn/problems/split-array-into-fibonacci-sequence/",
+  "language": "python3",
+  "source_sha256": "c8ad5399912017dcfc1612a6e750fe0d825e88c7abd19ed5c9ebcf7d72250300",
+  "snapshot_sha256": "709db47be4d1b1a4835a4e520773ff7c7e52af0edc48dcc17651e933b3273d44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 88,
+    "examples_sha256": "169a7e13ab828a9923355469f70ff7f61b5b8b8158e90a0a8e55c5dfe21fffe2"
+  }
+}

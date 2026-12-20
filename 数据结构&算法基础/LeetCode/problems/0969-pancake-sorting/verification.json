@@ -1,0 +1,21 @@
+{
+  "question_id": "969",
+  "internal_id": "1009",
+  "slug": "pancake-sorting",
+  "source_url": "https://leetcode.cn/problems/pancake-sorting/",
+  "language": "python3",
+  "source_sha256": "a2c9beef0ede7b9607ec9d6b9734ebce9888de7cf401267129336a266ac728bd",
+  "snapshot_sha256": "a0d66b47c3a50c173c177c7a4b61a5eec4944dd0c16623cb7599d72d787430bd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "1058c9ee700df1714f4caaf5e0cc4d9d40ee5d0da5f1f62732692cecf76cf4f9"
+  }
+}

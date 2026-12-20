@@ -1,0 +1,21 @@
+{
+  "question_id": "822",
+  "internal_id": "842",
+  "slug": "card-flipping-game",
+  "source_url": "https://leetcode.cn/problems/card-flipping-game/",
+  "language": "python3",
+  "source_sha256": "986b10a6af359de9256e0c2ca616f2a8733ef3be94ced092fe212bbc332b067d",
+  "snapshot_sha256": "0b7cef2f00fe4b483fbc640140582cddd9761c77920303bbfc21faf25b15ab45",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "668c911002a8df5266b8a9eb055d8a9b3da4890092b7c559e9ea26c3365ba7ea"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1833",
+  "internal_id": "1961",
+  "slug": "maximum-ice-cream-bars",
+  "source_url": "https://leetcode.cn/problems/maximum-ice-cream-bars/",
+  "language": "python3",
+  "source_sha256": "7fe23d1e47662b3e53105fb2d3f51813c9d4a4ecb5a3545e20778fc18b0cdf02",
+  "snapshot_sha256": "57655d8273e1d408b71d49b7507f31d213c00ee7297196788c4ed65c8f163bf5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4b0f88e6ca4205761a12db59bb4dedc4b29a79055949e6af158fd20002ad11cd"
+  }
+}

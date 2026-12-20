@@ -1,0 +1,21 @@
+{
+  "question_id": "1390",
+  "internal_id": "1284",
+  "slug": "four-divisors",
+  "source_url": "https://leetcode.cn/problems/four-divisors/",
+  "language": "python3",
+  "source_sha256": "27eb7dce038e5c0a492beffdbd88434a10481d951ab0e550176d9549f24fa912",
+  "snapshot_sha256": "4c3b34ec9f1e5a0dc902aa76b3fe39678705c3344fdd096c1cc716f31534a9f8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "bc141fe33a029589c1ebb391f2198c4e2e17c9a99c832ec7f8470becc8dc8d8c"
+  }
+}

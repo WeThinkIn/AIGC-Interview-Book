@@ -1,0 +1,21 @@
+{
+  "question_id": "2086",
+  "internal_id": "2191",
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "language": "python3",
+  "source_sha256": "afb18fd503e4a97a8c8012a87147112db77737e5da0838ccc986fcec69cd28e0",
+  "snapshot_sha256": "0673176f3a65579be6f475838d1f4bf1f5f76f25752c4e508f9ae1030b095aa0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1b4089a580a553dcd3a6565544ae557b72ce49f2d47d9e9c9d709db40e857a4d"
+  }
+}

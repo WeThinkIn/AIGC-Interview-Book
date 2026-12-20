@@ -1,0 +1,21 @@
+{
+  "question_id": "2042",
+  "internal_id": "2168",
+  "slug": "check-if-numbers-are-ascending-in-a-sentence",
+  "source_url": "https://leetcode.cn/problems/check-if-numbers-are-ascending-in-a-sentence/",
+  "language": "python3",
+  "source_sha256": "d833fadd51c2d198449f7fd3b597fe35577f4122754c3406109d8d4b58c62060",
+  "snapshot_sha256": "a75ec8f6838818bdcaa24e68375834bb29f8611986f7ed3ad1255ad3eb0359bc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3279c80013c530bfb7f7d55c194f0bc256b8f7273d3663fb758135bed7c2cd9c"
+  }
+}

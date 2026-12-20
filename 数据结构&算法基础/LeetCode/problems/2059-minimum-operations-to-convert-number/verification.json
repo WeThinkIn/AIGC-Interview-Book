@@ -1,0 +1,21 @@
+{
+  "question_id": "2059",
+  "internal_id": "2183",
+  "slug": "minimum-operations-to-convert-number",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-convert-number/",
+  "language": "python3",
+  "source_sha256": "37322a0ee9072f33e2fef9c6c96b6a393990f67689323a5b62433d4967a6212e",
+  "snapshot_sha256": "0867d1e47383eebf0116eb698f797ec8bfb8db45ad1838eb254847838b243972",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5e4fc17be5885659cc0ce4a708bd547d4144a46da5befb955a23aaa5a061d29a"
+  }
+}

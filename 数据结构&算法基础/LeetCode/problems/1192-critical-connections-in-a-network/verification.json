@@ -1,0 +1,21 @@
+{
+  "question_id": "1192",
+  "internal_id": "1300",
+  "slug": "critical-connections-in-a-network",
+  "source_url": "https://leetcode.cn/problems/critical-connections-in-a-network/",
+  "language": "python3",
+  "source_sha256": "63b319ece7d1c8ee67778bb91ba9ad333719a032fa928c0085a3ba0b07b2df7a",
+  "snapshot_sha256": "7b606e5f2fd422c2c662e8255a8442494fdfa3beb27be210504f779aa1f5a90d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "1d28c12b4f5d5dbc35eda647cf0240381e32b1dcae3069967811353074d76f7b"
+  }
+}

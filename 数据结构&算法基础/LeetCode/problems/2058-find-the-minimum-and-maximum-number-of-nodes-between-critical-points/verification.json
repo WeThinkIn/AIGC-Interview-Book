@@ -1,0 +1,21 @@
+{
+  "question_id": "2058",
+  "internal_id": "2182",
+  "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+  "source_url": "https://leetcode.cn/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points/",
+  "language": "python3",
+  "source_sha256": "21fbc6122274dbeda1fe312d280c20036b55cb1e9f841018e512ecee517c7f26",
+  "snapshot_sha256": "67d3588522872b2ef6a6ccf2413e6f5bca042bb3020daeae09317a5e1c172fe5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "385c8c74f248188f7b86f69055085e503f4a01bb39e2ea176d93f280ca2afc02"
+  }
+}

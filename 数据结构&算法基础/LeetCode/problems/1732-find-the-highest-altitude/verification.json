@@ -1,0 +1,21 @@
+{
+  "question_id": "1732",
+  "internal_id": "1833",
+  "slug": "find-the-highest-altitude",
+  "source_url": "https://leetcode.cn/problems/find-the-highest-altitude/",
+  "language": "python3",
+  "source_sha256": "d20013e6122a54c8c8e679fe307581580c8c03e7ecfbd31661a4991a1d1dcdf7",
+  "snapshot_sha256": "5ee239e2be4c067370b84c74a75fae5fae297c36f55f22c949d86fd595c13e35",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "135e2b8d5935220d61959b3426c244f791fc0a65fbc4885288b12bf3cf34b026"
+  }
+}

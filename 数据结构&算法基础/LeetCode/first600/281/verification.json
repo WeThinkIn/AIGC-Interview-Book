@@ -1,0 +1,62 @@
+{
+  "number": 281,
+  "title": "锯齿迭代器",
+  "slug": "zigzag-iterator",
+  "url": "https://leetcode.cn/problems/zigzag-iterator/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "281",
+      "internal_id": "281",
+      "slug": "zigzag-iterator",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/zigzag-iterator/",
+      "file": "solution.py",
+      "source_sha256": "148d100c6b938e452f945a7bd2a1bb9f5c4abc0e6d6aa95bb98ab8747eed4b4c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 216,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "281",
+      "internal_id": "281",
+      "slug": "zigzag-iterator",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/zigzag-iterator/",
+      "file": "solution.cpp",
+      "source_sha256": "a26c2836e7c8683e352f1835fc9d134ee1bd8726ebe40c3f6d0a8644098fe15b",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e75b30fbc91cd8d1e91a0264edbab55471728dc33975d85e3794c6339cc232c9"
+    },
+    {
+      "question_id": "281",
+      "internal_id": "281",
+      "slug": "zigzag-iterator",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/zigzag-iterator/",
+      "file": "Solution.java",
+      "source_sha256": "5398d1092a7592c4547d442dd000dab12a3d43574908cbdfe399ef7da290b3a8",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e75b30fbc91cd8d1e91a0264edbab55471728dc33975d85e3794c6339cc232c9"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0281.Zigzag%20Iterator/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

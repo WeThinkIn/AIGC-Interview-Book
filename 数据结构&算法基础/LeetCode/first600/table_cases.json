@@ -1,0 +1,3274 @@
+{
+  "175": {
+    "tables": {
+      "Person": [
+        "personId",
+        "lastName",
+        "firstName"
+      ],
+      "Address": [
+        "addressId",
+        "personId",
+        "city",
+        "state"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Wang",
+              "Allen"
+            ],
+            [
+              2,
+              "Alice",
+              "Bob"
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              "New York City",
+              "New York"
+            ],
+            [
+              2,
+              3,
+              "Leetcode",
+              "California"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Allen",
+            "Wang",
+            null,
+            null
+          ],
+          [
+            "Bob",
+            "Alice",
+            "New York City",
+            "New York"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "X",
+              "Y"
+            ]
+          ],
+          [
+            [
+              8,
+              1,
+              "A",
+              "CA"
+            ],
+            [
+              9,
+              1,
+              "B",
+              "NY"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Y",
+            "X",
+            "A",
+            "CA"
+          ],
+          [
+            "Y",
+            "X",
+            "B",
+            "NY"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "combine_two_tables"
+  },
+  "176": {
+    "tables": {
+      "Employee": [
+        "id",
+        "salary"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ],
+            [
+              2,
+              200
+            ],
+            [
+              3,
+              300
+            ]
+          ]
+        ],
+        "want": [
+          [
+            200
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ]
+          ]
+        ],
+        "want": [
+          [
+            null
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              200
+            ],
+            [
+              2,
+              200
+            ],
+            [
+              3,
+              100
+            ]
+          ]
+        ],
+        "want": [
+          [
+            100
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          []
+        ],
+        "want": [
+          [
+            null
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "second_highest_salary"
+  },
+  "177": {
+    "tables": {
+      "Employee": [
+        "id",
+        "salary"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ],
+            [
+              2,
+              200
+            ],
+            [
+              3,
+              300
+            ]
+          ]
+        ],
+        "want": [
+          [
+            200
+          ]
+        ],
+        "argument": 2,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ]
+          ]
+        ],
+        "want": [
+          [
+            null
+          ]
+        ],
+        "argument": 2,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ],
+            [
+              2,
+              100
+            ],
+            [
+              3,
+              50
+            ]
+          ]
+        ],
+        "want": [
+          [
+            50
+          ]
+        ],
+        "argument": 2,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              100
+            ]
+          ]
+        ],
+        "want": [
+          [
+            null
+          ]
+        ],
+        "argument": 0,
+        "public": false
+      },
+      {
+        "args": [
+          []
+        ],
+        "want": [
+          [
+            null
+          ]
+        ],
+        "argument": -1,
+        "public": false
+      }
+    ],
+    "api": "nth_highest_salary"
+  },
+  "178": {
+    "tables": {
+      "Scores": [
+        "id",
+        "score"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              3.5
+            ],
+            [
+              2,
+              3.65
+            ],
+            [
+              3,
+              4.0
+            ],
+            [
+              4,
+              3.85
+            ],
+            [
+              5,
+              4.0
+            ],
+            [
+              6,
+              3.65
+            ]
+          ]
+        ],
+        "want": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3.85,
+            2
+          ],
+          [
+            3.65,
+            3
+          ],
+          [
+            3.65,
+            3
+          ],
+          [
+            3.5,
+            4
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              2.2
+            ],
+            [
+              3,
+              2.2
+            ],
+            [
+              1,
+              1.8
+            ]
+          ]
+        ],
+        "want": [
+          [
+            2.2,
+            1
+          ],
+          [
+            2.2,
+            1
+          ],
+          [
+            1.8,
+            2
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "order_scores"
+  },
+  "180": {
+    "tables": {
+      "Logs": [
+        "id",
+        "num"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              4,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            9
+          ],
+          [
+            2
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        "want": [],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "consecutive_numbers"
+  },
+  "181": {
+    "tables": {
+      "Employee": [
+        "id",
+        "name",
+        "salary",
+        "managerId"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Joe",
+              70000,
+              3
+            ],
+            [
+              2,
+              "Henry",
+              80000,
+              4
+            ],
+            [
+              3,
+              "Sam",
+              60000,
+              null
+            ],
+            [
+              4,
+              "Max",
+              90000,
+              null
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Joe"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "A",
+              2,
+              null
+            ],
+            [
+              2,
+              "B",
+              2,
+              1
+            ],
+            [
+              3,
+              "C",
+              3,
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "C"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_employees"
+  },
+  "182": {
+    "tables": {
+      "Person": [
+        "id",
+        "email"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "a@b.com"
+            ],
+            [
+              2,
+              "c@d.com"
+            ],
+            [
+              3,
+              "a@b.com"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "a@b.com"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "b"
+            ],
+            [
+              2,
+              "b"
+            ],
+            [
+              3,
+              "b"
+            ],
+            [
+              4,
+              "c"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "b"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "duplicate_emails"
+  },
+  "183": {
+    "tables": {
+      "Customers": [
+        "id",
+        "name"
+      ],
+      "Orders": [
+        "id",
+        "customerId"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Joe"
+            ],
+            [
+              2,
+              "Henry"
+            ],
+            [
+              3,
+              "Sam"
+            ],
+            [
+              4,
+              "Max"
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Henry"
+          ],
+          [
+            "Max"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "A"
+            ],
+            [
+              2,
+              "A"
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "A"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "X"
+            ]
+          ],
+          []
+        ],
+        "want": [
+          [
+            "X"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_customers"
+  },
+  "184": {
+    "tables": {
+      "Employee": [
+        "id",
+        "name",
+        "salary",
+        "departmentId"
+      ],
+      "Department": [
+        "id",
+        "name"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Joe",
+              70000,
+              1
+            ],
+            [
+              2,
+              "Jim",
+              90000,
+              1
+            ],
+            [
+              3,
+              "Henry",
+              80000,
+              2
+            ],
+            [
+              4,
+              "Sam",
+              60000,
+              2
+            ],
+            [
+              5,
+              "Max",
+              90000,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              "IT"
+            ],
+            [
+              2,
+              "Sales"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "IT",
+            "Jim",
+            90000
+          ],
+          [
+            "Sales",
+            "Henry",
+            80000
+          ],
+          [
+            "IT",
+            "Max",
+            90000
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "Jane",
+              27,
+              1
+            ],
+            [
+              2,
+              "Max",
+              27,
+              2
+            ],
+            [
+              3,
+              "Lynn",
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              "R"
+            ],
+            [
+              2,
+              "R"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "R",
+            "Jane",
+            27
+          ],
+          [
+            "R",
+            "Max",
+            27
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "department_highest_salary"
+  },
+  "185": {
+    "tables": {
+      "Employee": [
+        "id",
+        "name",
+        "salary",
+        "departmentId"
+      ],
+      "Department": [
+        "id",
+        "name"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Joe",
+              85000,
+              1
+            ],
+            [
+              2,
+              "Henry",
+              80000,
+              2
+            ],
+            [
+              3,
+              "Sam",
+              60000,
+              2
+            ],
+            [
+              4,
+              "Max",
+              90000,
+              1
+            ],
+            [
+              5,
+              "Janet",
+              69000,
+              1
+            ],
+            [
+              6,
+              "Randy",
+              85000,
+              1
+            ],
+            [
+              7,
+              "Will",
+              70000,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              "IT"
+            ],
+            [
+              2,
+              "Sales"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "IT",
+            "Max",
+            90000
+          ],
+          [
+            "IT",
+            "Joe",
+            85000
+          ],
+          [
+            "IT",
+            "Randy",
+            85000
+          ],
+          [
+            "IT",
+            "Will",
+            70000
+          ],
+          [
+            "Sales",
+            "Henry",
+            80000
+          ],
+          [
+            "Sales",
+            "Sam",
+            60000
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "A",
+              30,
+              1
+            ],
+            [
+              2,
+              "B",
+              20,
+              1
+            ],
+            [
+              3,
+              "C",
+              10,
+              1
+            ],
+            [
+              4,
+              "D",
+              10,
+              1
+            ],
+            [
+              5,
+              "E",
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              "IT"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "IT",
+            "A",
+            30
+          ],
+          [
+            "IT",
+            "B",
+            20
+          ],
+          [
+            "IT",
+            "C",
+            10
+          ],
+          [
+            "IT",
+            "D",
+            10
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "top_three_salaries"
+  },
+  "196": {
+    "tables": {
+      "Person": [
+        "id",
+        "email"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "john@example.com"
+            ],
+            [
+              2,
+              "bob@example.com"
+            ],
+            [
+              3,
+              "john@example.com"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1,
+            "john@example.com"
+          ],
+          [
+            2,
+            "bob@example.com"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              9,
+              "x"
+            ],
+            [
+              2,
+              "x"
+            ],
+            [
+              1,
+              "y"
+            ],
+            [
+              4,
+              "x"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            2,
+            "x"
+          ],
+          [
+            1,
+            "y"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "delete_duplicate_emails"
+  },
+  "197": {
+    "tables": {
+      "Weather": [
+        "id",
+        "recordDate",
+        "temperature"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "2015-01-01",
+              10
+            ],
+            [
+              2,
+              "2015-01-02",
+              25
+            ],
+            [
+              3,
+              "2015-01-03",
+              20
+            ],
+            [
+              4,
+              "2015-01-04",
+              30
+            ]
+          ]
+        ],
+        "want": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              "2024-03-02",
+              44
+            ],
+            [
+              3,
+              "2024-02-28",
+              25
+            ],
+            [
+              1,
+              "2024-02-29",
+              26
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "rising_temperature"
+  },
+  "262": {
+    "tables": {
+      "Trips": [
+        "id",
+        "client_id",
+        "driver_id",
+        "city_id",
+        "status",
+        "request_at"
+      ],
+      "Users": [
+        "users_id",
+        "banned",
+        "role"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "1",
+              "1",
+              "10",
+              "1",
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              "2",
+              "2",
+              "11",
+              "1",
+              "cancelled_by_driver",
+              "2013-10-01"
+            ],
+            [
+              "3",
+              "3",
+              "12",
+              "6",
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              "4",
+              "4",
+              "13",
+              "6",
+              "cancelled_by_client",
+              "2013-10-01"
+            ],
+            [
+              "5",
+              "1",
+              "10",
+              "1",
+              "completed",
+              "2013-10-02"
+            ],
+            [
+              "6",
+              "2",
+              "11",
+              "6",
+              "completed",
+              "2013-10-02"
+            ],
+            [
+              "7",
+              "3",
+              "12",
+              "6",
+              "completed",
+              "2013-10-02"
+            ],
+            [
+              "8",
+              "2",
+              "12",
+              "12",
+              "completed",
+              "2013-10-03"
+            ],
+            [
+              "9",
+              "3",
+              "10",
+              "12",
+              "completed",
+              "2013-10-03"
+            ],
+            [
+              "10",
+              "4",
+              "13",
+              "12",
+              "cancelled_by_driver",
+              "2013-10-03"
+            ]
+          ],
+          [
+            [
+              "1",
+              "No",
+              "client"
+            ],
+            [
+              "2",
+              "Yes",
+              "client"
+            ],
+            [
+              "3",
+              "No",
+              "client"
+            ],
+            [
+              "4",
+              "No",
+              "client"
+            ],
+            [
+              "10",
+              "No",
+              "driver"
+            ],
+            [
+              "11",
+              "No",
+              "driver"
+            ],
+            [
+              "12",
+              "No",
+              "driver"
+            ],
+            [
+              "13",
+              "No",
+              "driver"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "2013-10-01",
+            0.33
+          ],
+          [
+            "2013-10-02",
+            0
+          ],
+          [
+            "2013-10-03",
+            0.5
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              1,
+              10,
+              1,
+              "cancelled_by_client",
+              "2013-10-01"
+            ],
+            [
+              1,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              2,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              3,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              4,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              5,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              6,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              7,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-01"
+            ],
+            [
+              8,
+              1,
+              11,
+              1,
+              "completed",
+              "2013-10-03"
+            ],
+            [
+              9,
+              1,
+              10,
+              1,
+              "completed",
+              "2013-10-04"
+            ]
+          ],
+          [
+            [
+              1,
+              "No",
+              "client"
+            ],
+            [
+              10,
+              "No",
+              "driver"
+            ],
+            [
+              11,
+              "Yes",
+              "driver"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "2013-10-01",
+            0.13
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "trips_and_users"
+  },
+  "511": {
+    "tables": {
+      "Activity": [
+        "player_id",
+        "device_id",
+        "event_date",
+        "games_played"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              "2016-03-01",
+              5
+            ],
+            [
+              1,
+              2,
+              "2016-05-02",
+              6
+            ],
+            [
+              2,
+              3,
+              "2017-06-25",
+              1
+            ],
+            [
+              3,
+              1,
+              "2016-03-02",
+              0
+            ],
+            [
+              3,
+              4,
+              "2018-07-03",
+              5
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1,
+            "2016-03-01"
+          ],
+          [
+            2,
+            "2017-06-25"
+          ],
+          [
+            3,
+            "2016-03-02"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              "2024-02-29",
+              6
+            ],
+            [
+              1,
+              9,
+              "2024-02-16",
+              0
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1,
+            "2024-02-16"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "game_analysis"
+  },
+  "550": {
+    "tables": {
+      "Activity": [
+        "player_id",
+        "device_id",
+        "event_date",
+        "games_played"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              "2016-03-01",
+              5
+            ],
+            [
+              1,
+              2,
+              "2016-03-02",
+              6
+            ],
+            [
+              2,
+              3,
+              "2017-06-25",
+              1
+            ],
+            [
+              3,
+              1,
+              "2016-03-02",
+              0
+            ],
+            [
+              3,
+              4,
+              "2018-07-03",
+              5
+            ]
+          ]
+        ],
+        "want": [
+          [
+            0.33
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              1,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              2,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              3,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              4,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              5,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              6,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              7,
+              1,
+              "2024-02-28",
+              0
+            ],
+            [
+              1,
+              2,
+              "2024-02-29",
+              0
+            ],
+            [
+              3,
+              2,
+              "2024-03-01",
+              1
+            ],
+            [
+              3,
+              3,
+              "2024-03-02",
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            0.13
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "gameplay_analysis"
+  },
+  "570": {
+    "tables": {
+      "Employee": [
+        "id",
+        "name",
+        "department",
+        "managerId"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              101,
+              "John",
+              "A",
+              null
+            ],
+            [
+              102,
+              "Dan",
+              "A",
+              101
+            ],
+            [
+              103,
+              "James",
+              "A",
+              101
+            ],
+            [
+              104,
+              "Amy",
+              "A",
+              101
+            ],
+            [
+              105,
+              "Anne",
+              "A",
+              101
+            ],
+            [
+              106,
+              "Ron",
+              "B",
+              101
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "John"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "A",
+              "X",
+              null
+            ],
+            [
+              2,
+              "B",
+              "X",
+              1
+            ],
+            [
+              3,
+              "B",
+              "X",
+              1
+            ],
+            [
+              4,
+              "B",
+              "X",
+              1
+            ],
+            [
+              5,
+              "B",
+              "X",
+              1
+            ]
+          ]
+        ],
+        "want": [],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_managers"
+  },
+  "577": {
+    "tables": {
+      "Employee": [
+        "empId",
+        "name",
+        "supervisor",
+        "salary"
+      ],
+      "Bonus": [
+        "empId",
+        "bonus"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              3,
+              "Brad",
+              null,
+              4000
+            ],
+            [
+              1,
+              "John",
+              3,
+              1000
+            ],
+            [
+              2,
+              "Dan",
+              3,
+              2000
+            ],
+            [
+              4,
+              "Thomas",
+              3,
+              4000
+            ]
+          ],
+          [
+            [
+              2,
+              500
+            ],
+            [
+              4,
+              2000
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Brad",
+            null
+          ],
+          [
+            "John",
+            null
+          ],
+          [
+            "Dan",
+            500
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              "Alice",
+              null,
+              70
+            ],
+            [
+              3,
+              "Bob",
+              2,
+              80
+            ]
+          ],
+          [
+            [
+              2,
+              1000
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Bob",
+            null
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "employee_bonus"
+  },
+  "584": {
+    "tables": {
+      "Customer": [
+        "id",
+        "name",
+        "referee_id"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "Will",
+              null
+            ],
+            [
+              2,
+              "Jane",
+              null
+            ],
+            [
+              3,
+              "Alex",
+              2
+            ],
+            [
+              4,
+              "Bill",
+              null
+            ],
+            [
+              5,
+              "Zack",
+              1
+            ],
+            [
+              6,
+              "Mark",
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Will"
+          ],
+          [
+            "Jane"
+          ],
+          [
+            "Bill"
+          ],
+          [
+            "Zack"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "A",
+              null
+            ],
+            [
+              2,
+              "B",
+              1
+            ],
+            [
+              3,
+              "C",
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_customer_referee"
+  },
+  "585": {
+    "tables": {
+      "Insurance": [
+        "pid",
+        "tiv_2015",
+        "tiv_2016",
+        "lat",
+        "lon"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              10,
+              5,
+              10,
+              10
+            ],
+            [
+              2,
+              20,
+              20,
+              20,
+              20
+            ],
+            [
+              3,
+              10,
+              30,
+              20,
+              20
+            ],
+            [
+              4,
+              10,
+              40,
+              40,
+              40
+            ]
+          ]
+        ],
+        "want": [
+          [
+            45
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              22,
+              13.3,
+              1,
+              1
+            ],
+            [
+              2,
+              22,
+              12.25,
+              1,
+              2
+            ],
+            [
+              3,
+              12,
+              27,
+              1,
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            13.3
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_investments"
+  },
+  "586": {
+    "tables": {
+      "orders": [
+        "order_number",
+        "customer_number"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        "want": [
+          [
+            3
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              8
+            ]
+          ]
+        ],
+        "want": [
+          [
+            8
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "largest_orders"
+  },
+  "595": {
+    "tables": {
+      "World": [
+        "name",
+        "continent",
+        "area",
+        "population",
+        "gdp"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Afghanistan",
+              "Asia",
+              652230,
+              25500100,
+              20343000000
+            ],
+            [
+              "Albania",
+              "Europe",
+              28748,
+              2831741,
+              12960000000
+            ],
+            [
+              "Algeria",
+              "Africa",
+              2381741,
+              37100000,
+              188681000000
+            ],
+            [
+              "Andorra",
+              "Europe",
+              468,
+              78115,
+              3712000000
+            ],
+            [
+              "Angola",
+              "Africa",
+              1246700,
+              20609294,
+              100990000000
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Afghanistan",
+            25500100,
+            652230
+          ],
+          [
+            "Algeria",
+            37100000,
+            2381741
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              "A",
+              "B",
+              3000000,
+              0,
+              0
+            ],
+            [
+              "C",
+              "D",
+              0,
+              25000000,
+              0
+            ],
+            [
+              "E",
+              "F",
+              2999999,
+              24999999,
+              0
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "A",
+            0,
+            3000000
+          ],
+          [
+            "C",
+            25000000,
+            0
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "big_countries"
+  },
+  "596": {
+    "tables": {
+      "Courses": [
+        "student",
+        "class"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "A",
+              "Math"
+            ],
+            [
+              "B",
+              "English"
+            ],
+            [
+              "C",
+              "Math"
+            ],
+            [
+              "D",
+              "Biology"
+            ],
+            [
+              "E",
+              "Math"
+            ],
+            [
+              "F",
+              "Computer"
+            ],
+            [
+              "G",
+              "Math"
+            ],
+            [
+              "H",
+              "Math"
+            ],
+            [
+              "I",
+              "Math"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "Math"
+          ]
+        ],
+        "argument": null,
+        "public": true
+      },
+      {
+        "args": [
+          [
+            [
+              "0",
+              "A"
+            ],
+            [
+              "1",
+              "A"
+            ],
+            [
+              "2",
+              "A"
+            ],
+            [
+              "3",
+              "A"
+            ],
+            [
+              "4",
+              "A"
+            ],
+            [
+              "0",
+              "B"
+            ],
+            [
+              "1",
+              "B"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "3",
+              "B"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "A"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "find_classes"
+  },
+  "512": {
+    "tables": {
+      "Activity": [
+        "player_id",
+        "device_id",
+        "event_date",
+        "games_played"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              5,
+              9,
+              "2024-02-28",
+              0
+            ],
+            [
+              5,
+              2,
+              "2024-02-29",
+              6
+            ],
+            [
+              7,
+              3,
+              "2023-06-18",
+              1
+            ],
+            [
+              5,
+              8,
+              "2023-01-01",
+              8
+            ]
+          ]
+        ],
+        "want": [
+          [
+            5,
+            8
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          []
+        ],
+        "want": [],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "first_device"
+  },
+  "534": {
+    "tables": {
+      "Activity": [
+        "player_id",
+        "device_id",
+        "event_date",
+        "games_played"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              5,
+              9,
+              "2024-02-28",
+              0
+            ],
+            [
+              5,
+              2,
+              "2024-02-29",
+              6
+            ],
+            [
+              7,
+              3,
+              "2023-06-18",
+              1
+            ],
+            [
+              5,
+              8,
+              "2023-01-01",
+              8
+            ]
+          ]
+        ],
+        "want": [
+          [
+            5,
+            "2023-01-01",
+            8
+          ],
+          [
+            5,
+            "2024-02-28",
+            8
+          ],
+          [
+            5,
+            "2024-02-29",
+            14
+          ],
+          [
+            7,
+            "2023-06-18",
+            1
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          []
+        ],
+        "want": [],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "running_games"
+  },
+  "569": {
+    "tables": {
+      "Employee": [
+        "id",
+        "company",
+        "salary"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "R",
+              5
+            ],
+            [
+              7,
+              "R",
+              5
+            ],
+            [
+              2,
+              "T",
+              8
+            ],
+            [
+              9,
+              "T",
+              8
+            ],
+            [
+              11,
+              "T",
+              30
+            ],
+            [
+              6,
+              "C",
+              0
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1,
+            "R",
+            5
+          ],
+          [
+            7,
+            "R",
+            5
+          ],
+          [
+            9,
+            "T",
+            8
+          ],
+          [
+            6,
+            "C",
+            0
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              3,
+              "A",
+              2
+            ],
+            [
+              1,
+              "A",
+              9
+            ],
+            [
+              2,
+              "A",
+              1
+            ],
+            [
+              4,
+              "A",
+              10
+            ]
+          ]
+        ],
+        "want": [
+          [
+            3,
+            "A",
+            2
+          ],
+          [
+            1,
+            "A",
+            9
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "median_salary"
+  },
+  "571": {
+    "tables": {
+      "Numbers": [
+        "num",
+        "frequency"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              -2,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        ],
+        "want": [
+          [
+            -0.5
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              100000000
+            ],
+            [
+              9,
+              1
+            ]
+          ]
+        ],
+        "want": [
+          [
+            5
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        ],
+        "want": [
+          [
+            2
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "median_frequency"
+  },
+  "574": {
+    "tables": {
+      "Candidate": [
+        "id",
+        "name"
+      ],
+      "Vote": [
+        "id",
+        "candidateId"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              3,
+              "A"
+            ],
+            [
+              1,
+              "B"
+            ],
+            [
+              2,
+              "C"
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              1
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "B"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              "K"
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "K"
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "election_winner"
+  },
+  "578": {
+    "tables": {
+      "SurveyLog": [
+        "id",
+        "action",
+        "question_id",
+        "answer_id",
+        "q_num",
+        "timestamp"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              "show",
+              8,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "show",
+              4,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "answer",
+              8,
+              13,
+              9,
+              11
+            ],
+            [
+              1,
+              "answer",
+              4,
+              13,
+              9,
+              11
+            ],
+            [
+              1,
+              "show",
+              6,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "skip",
+              6,
+              null,
+              9,
+              11
+            ]
+          ]
+        ],
+        "want": [
+          [
+            4
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "show",
+              3,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "show",
+              3,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "answer",
+              3,
+              13,
+              9,
+              11
+            ],
+            [
+              1,
+              "show",
+              5,
+              null,
+              9,
+              11
+            ],
+            [
+              1,
+              "answer",
+              5,
+              13,
+              9,
+              11
+            ]
+          ]
+        ],
+        "want": [
+          [
+            5
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "highest_answer_rate"
+  },
+  "579": {
+    "tables": {
+      "Employee": [
+        "id",
+        "month",
+        "salary"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              4,
+              7
+            ],
+            [
+              2,
+              5,
+              11
+            ],
+            [
+              3,
+              8,
+              22
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              6,
+              9
+            ]
+          ]
+        ],
+        "want": [
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            1,
+            5
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1,
+              10
+            ]
+          ]
+        ],
+        "want": [],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "cumulative_salary"
+  },
+  "580": {
+    "tables": {
+      "Student": [
+        "student_id",
+        "student_name",
+        "gender",
+        "dept_id"
+      ],
+      "Department": [
+        "dept_id",
+        "dept_name"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              11,
+              "K",
+              "F",
+              8
+            ],
+            [
+              12,
+              "Q",
+              "M",
+              9
+            ]
+          ],
+          [
+            [
+              7,
+              "D"
+            ],
+            [
+              8,
+              "B"
+            ],
+            [
+              9,
+              "A"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "A",
+            1
+          ],
+          [
+            "B",
+            1
+          ],
+          [
+            "D",
+            0
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [],
+          [
+            [
+              1,
+              "X"
+            ],
+            [
+              3,
+              "C"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            "C",
+            0
+          ],
+          [
+            "X",
+            0
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "department_sizes"
+  },
+  "597": {
+    "tables": {
+      "FriendRequest": [
+        "sender_id",
+        "send_to_id",
+        "request_date"
+      ],
+      "RequestAccepted": [
+        "requester_id",
+        "accepter_id",
+        "accept_date"
+      ]
+    },
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              "2013-02-07"
+            ],
+            [
+              1,
+              2,
+              "2013-02-08"
+            ],
+            [
+              2,
+              1,
+              "2013-02-07"
+            ],
+            [
+              3,
+              8,
+              "2013-02-07"
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              "2013-02-07"
+            ],
+            [
+              1,
+              2,
+              "2013-02-08"
+            ],
+            [
+              4,
+              8,
+              "2013-02-08"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            0.67
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [],
+          []
+        ],
+        "want": [
+          [
+            0
+          ]
+        ],
+        "argument": null,
+        "public": false
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              66,
+              "2013-02-07"
+            ],
+            [
+              1,
+              66,
+              "2013-02-07"
+            ],
+            [
+              2,
+              66,
+              "2013-02-07"
+            ],
+            [
+              3,
+              66,
+              "2013-02-07"
+            ],
+            [
+              4,
+              66,
+              "2013-02-07"
+            ],
+            [
+              5,
+              66,
+              "2013-02-07"
+            ],
+            [
+              6,
+              66,
+              "2013-02-07"
+            ],
+            [
+              7,
+              66,
+              "2013-02-07"
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              "2013-02-07"
+            ]
+          ]
+        ],
+        "want": [
+          [
+            0.13
+          ]
+        ],
+        "argument": null,
+        "public": false
+      }
+    ],
+    "api": "overall_acceptance"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 071",
+  "internal_id": "1000335",
+  "slug": "cuyjEf",
+  "source_url": "https://leetcode.cn/problems/cuyjEf/",
+  "language": "python3",
+  "source_sha256": "f480ff391255ba37c72e1064b6cd3a07d562bfeef0f953ff81c4c0f1c4be31f3",
+  "snapshot_sha256": "b8977c562ee73883109ed0f16bb8b7d7e5f4a5af2c276c05e4a9119ef746c17f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "8fef881d9c7357f7bf95aca1c3bde32c263afae2cc6b24449f65480c34831b09"
+  }
+}

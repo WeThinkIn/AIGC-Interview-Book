@@ -1,0 +1,21 @@
+{
+  "question_id": "1287",
+  "internal_id": "1221",
+  "slug": "element-appearing-more-than-25-in-sorted-array",
+  "source_url": "https://leetcode.cn/problems/element-appearing-more-than-25-in-sorted-array/",
+  "language": "python3",
+  "source_sha256": "a8defdaa2043bff38370efa2465276ed4a477af0c4e83f265189624b647cc3c3",
+  "snapshot_sha256": "04dea59602cf6cabdf8ad6c564eeeda20d5165ef5ae253938e182aa430b56c38",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "9463dcb1bbd09c88bbe2e60f05c587cbf27165cf3129ffb40f9ea7f723bf4b78"
+  }
+}

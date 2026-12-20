@@ -1,0 +1,21 @@
+{
+  "question_id": "950",
+  "internal_id": "987",
+  "slug": "reveal-cards-in-increasing-order",
+  "source_url": "https://leetcode.cn/problems/reveal-cards-in-increasing-order/",
+  "language": "python3",
+  "source_sha256": "1df06be078702e72de20a9a79bf0004ed14fca471d6ca75f8925edffc3ece891",
+  "snapshot_sha256": "1944197bdf170d92d160a468a7dc0dd650fb12f3d69542268a6b5b6f917733b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "b87b4b47a7bec3f346daa53e4dec26143171e36a4ea7101ce55561d53daad765"
+  }
+}

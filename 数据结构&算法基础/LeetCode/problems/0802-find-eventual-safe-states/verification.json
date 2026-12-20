@@ -1,0 +1,21 @@
+{
+  "question_id": "802",
+  "internal_id": "820",
+  "slug": "find-eventual-safe-states",
+  "source_url": "https://leetcode.cn/problems/find-eventual-safe-states/",
+  "language": "python3",
+  "source_sha256": "5276b5b312dc1853df729635c533736e66962e324166e7672f790d24051b9113",
+  "snapshot_sha256": "d3e72c94031c0f17beaad664bb19cd92841d13fd9c17f7ec65ba97f0804f1e2e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "045b02f34287c803fd0e2cb231bd81a60be16666e52cfd76d374ee25185156c4"
+  }
+}

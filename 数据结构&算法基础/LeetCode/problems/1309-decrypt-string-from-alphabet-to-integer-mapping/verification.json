@@ -1,0 +1,21 @@
+{
+  "question_id": "1309",
+  "internal_id": "1434",
+  "slug": "decrypt-string-from-alphabet-to-integer-mapping",
+  "source_url": "https://leetcode.cn/problems/decrypt-string-from-alphabet-to-integer-mapping/",
+  "language": "python3",
+  "source_sha256": "397278da8d7d8bdd1d7dcabdc67da66963332ecd7bc3009cc220dcfa982e8ea6",
+  "snapshot_sha256": "eb4d890ec2695c3e565ea5350c2248d79b9e6139053ee3a753576a0c3ae59ed5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "66ac2dedcb0c1f602c96ffd2f6dd16f8bd2478ad43e177f24400adf40a04e7da"
+  }
+}

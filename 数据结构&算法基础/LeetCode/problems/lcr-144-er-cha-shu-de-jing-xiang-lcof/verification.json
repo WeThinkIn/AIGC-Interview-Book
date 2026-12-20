@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 144",
+  "internal_id": "100288",
+  "slug": "er-cha-shu-de-jing-xiang-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-shu-de-jing-xiang-lcof/",
+  "language": "python3",
+  "source_sha256": "f2c32a80503b15f8d084b16a8c81ccac2f65d08a7a3ddaa921e9376dbb2e1976",
+  "snapshot_sha256": "f0706455f34763687e3769a16bad7045e11759a40db109baa04bd87df8dedf96",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "7e983218e5156ba3998f76f9dadef5193d5649994eb47872233ca1935503221a"
+  }
+}

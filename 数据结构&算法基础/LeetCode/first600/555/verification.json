@@ -1,0 +1,62 @@
+{
+  "number": 555,
+  "title": "分割连接字符串",
+  "slug": "split-concatenated-strings",
+  "url": "https://leetcode.cn/problems/split-concatenated-strings/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "555",
+      "internal_id": "555",
+      "slug": "split-concatenated-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-concatenated-strings/",
+      "file": "solution.py",
+      "source_sha256": "f66b556a2f12d46badd25e2e20a41f76d18702ad1ecd27c97300c70bcf106243",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "555",
+      "internal_id": "555",
+      "slug": "split-concatenated-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-concatenated-strings/",
+      "file": "solution.cpp",
+      "source_sha256": "d9a282aa55400f61083f17a420c220260ab026820f25087f5253388285579717",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8f73def78e32d6203691115065f3c4dce446a3f8151bf0b4417fae9735fe40f4"
+    },
+    {
+      "question_id": "555",
+      "internal_id": "555",
+      "slug": "split-concatenated-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/split-concatenated-strings/",
+      "file": "Solution.java",
+      "source_sha256": "0d46a0375ed47df8d1d26f1da43c83d89927e0c9aa661e6704fd9b7d9b0d279a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8f73def78e32d6203691115065f3c4dce446a3f8151bf0b4417fae9735fe40f4"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0555.Split%20Concatenated%20Strings/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

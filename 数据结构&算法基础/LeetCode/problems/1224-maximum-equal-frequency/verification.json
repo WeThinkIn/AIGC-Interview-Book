@@ -1,0 +1,21 @@
+{
+  "question_id": "1224",
+  "internal_id": "1344",
+  "slug": "maximum-equal-frequency",
+  "source_url": "https://leetcode.cn/problems/maximum-equal-frequency/",
+  "language": "python3",
+  "source_sha256": "28390abc3c909cecb6e07d6c188de95b04e9630285eeaeedd51bd23c9b613989",
+  "snapshot_sha256": "42c829023311e83f7af6f94684b3ea6c8bd05dc914e5b7461687ba81ffa05727",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 1157,
+    "examples_sha256": "c256ff6fba1772f8cc83d02b36bc30a31a2b29f2c226142a849ec4d390ee1c8e"
+  }
+}

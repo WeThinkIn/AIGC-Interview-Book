@@ -1,0 +1,21 @@
+{
+  "question_id": "1223",
+  "internal_id": "1343",
+  "slug": "dice-roll-simulation",
+  "source_url": "https://leetcode.cn/problems/dice-roll-simulation/",
+  "language": "python3",
+  "source_sha256": "b7fbaf6764602a195b638206b0876c48785ccef623e46bccc5055e26f61a5370",
+  "snapshot_sha256": "69a64b9a2236c51e2af531f647178a24d12d0f84301ff0ded9cf0579712f88d3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "5fdfe58d79d0039a481d5c0942bbb9eaf46b121a3c013dcf725f8884b2694636"
+  }
+}

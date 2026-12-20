@@ -1,0 +1,21 @@
+{
+  "question_id": "2002",
+  "internal_id": "2130",
+  "slug": "maximum-product-of-the-length-of-two-palindromic-subsequences",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/",
+  "language": "python3",
+  "source_sha256": "08a7c2ed31d404e98d7c3fdd053da6704c440875d0d8e585c3423bcc32423595",
+  "snapshot_sha256": "4bab7e28f38a4052e2fe75d5020b5bd0101a8f647544487e587bfe3f6e6d6e06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "99b6d6076651a6d7db616f3ff14ff9c7f0423666aa7da2e6df99c71c8dd955b0"
+  }
+}

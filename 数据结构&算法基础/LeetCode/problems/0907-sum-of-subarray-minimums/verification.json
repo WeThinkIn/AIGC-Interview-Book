@@ -1,0 +1,21 @@
+{
+  "question_id": "907",
+  "internal_id": "943",
+  "slug": "sum-of-subarray-minimums",
+  "source_url": "https://leetcode.cn/problems/sum-of-subarray-minimums/",
+  "language": "python3",
+  "source_sha256": "06e1ef675c46c5e7cb8e7e38b20f3c39cd2e3d2c3af94ebd5887a8340fb332ed",
+  "snapshot_sha256": "ebfc5dcdd7d0f928855b641a0e8d6d31da36c8f72e0791f534bcce7c991f01b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "886e96a8d97492851a6f4f96b23685ac8cb337e81764510b4ce4d80bbd39a7f4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1283",
+  "internal_id": "1408",
+  "slug": "find-the-smallest-divisor-given-a-threshold",
+  "source_url": "https://leetcode.cn/problems/find-the-smallest-divisor-given-a-threshold/",
+  "language": "python3",
+  "source_sha256": "ec5d6e7815a52cc596917725748656ea6f8112fb8f2680f4177e38f3dc33dcfd",
+  "snapshot_sha256": "34c9da5b05b94c403251c2e1b21e80ffb9239be5b320678666bfb2ce6b29c3fe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "a6fd3d3707d62db6198927e8b0cba6f5babf42ad85992c777989e52d9ae77189"
+  }
+}

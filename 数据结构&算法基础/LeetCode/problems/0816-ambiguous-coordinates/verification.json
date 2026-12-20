@@ -1,0 +1,21 @@
+{
+  "question_id": "816",
+  "internal_id": "834",
+  "slug": "ambiguous-coordinates",
+  "source_url": "https://leetcode.cn/problems/ambiguous-coordinates/",
+  "language": "python3",
+  "source_sha256": "800282bca4ab7e899520e0c31671f9ecc5a03ea0dcf7d603b3c95ac4c1383ba6",
+  "snapshot_sha256": "5dbf0ca47d71e23361492c5dc65f03d1ef4c005374509c74c7ccfcb53556f71a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6d14c60aeb2b624b33cabc935040e7f10d29f505e29d15299d718b215b64007d"
+  }
+}

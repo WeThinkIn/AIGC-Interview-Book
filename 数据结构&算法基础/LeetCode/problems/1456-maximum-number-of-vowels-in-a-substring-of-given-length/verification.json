@@ -1,0 +1,21 @@
+{
+  "question_id": "1456",
+  "internal_id": "1567",
+  "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+  "language": "python3",
+  "source_sha256": "1e37ccf2daa772541ed78159a12f0566d61f9fc03527043586c6a9a86a07433f",
+  "snapshot_sha256": "5574879254774d012e4b6aaed0ff9136607cae1a924a26ff42df5bf01aa2593f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "eb1792e7d58f21adaeedf6ebf5b77dd7f56b7b5aa1b5d6be6a9b68a87bcf0de5"
+  }
+}

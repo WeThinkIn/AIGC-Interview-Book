@@ -1,0 +1,62 @@
+{
+  "number": 248,
+  "title": "中心对称数 III",
+  "slug": "strobogrammatic-number-iii",
+  "url": "https://leetcode.cn/problems/strobogrammatic-number-iii/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "248",
+      "internal_id": "248",
+      "slug": "strobogrammatic-number-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-iii/",
+      "file": "solution.py",
+      "source_sha256": "4d37f93f58fdab05bcdd298644e1d47a8074b6719099a2fa1208ffd04ba2a4a8",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 403,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "248",
+      "internal_id": "248",
+      "slug": "strobogrammatic-number-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-iii/",
+      "file": "solution.cpp",
+      "source_sha256": "35161a20068eead2bcb2fca05cb684bb03e95e27c855e202ec5008f085dcd7cd",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b11887fe670dc1976936da1b98ffae11b68fee766f1267379b2bcca7cd5be848"
+    },
+    {
+      "question_id": "248",
+      "internal_id": "248",
+      "slug": "strobogrammatic-number-iii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-iii/",
+      "file": "Solution.java",
+      "source_sha256": "5a552b6a86ab1f6422ce18c3c0c3054c355cbea31a7bad194f3b61c8fdb165cd",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "b11887fe670dc1976936da1b98ffae11b68fee766f1267379b2bcca7cd5be848"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0248.Strobogrammatic%20Number%20III/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

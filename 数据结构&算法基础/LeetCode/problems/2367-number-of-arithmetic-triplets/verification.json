@@ -1,0 +1,21 @@
+{
+  "question_id": "2367",
+  "internal_id": "2442",
+  "slug": "number-of-arithmetic-triplets",
+  "source_url": "https://leetcode.cn/problems/number-of-arithmetic-triplets/",
+  "language": "python3",
+  "source_sha256": "39965344b0648d0a9175e152098b12f0440215328b2c24b61fcb4068a978ebab",
+  "snapshot_sha256": "2059b769a129993c9fdeae9c85d135672bf5b7df50626d4f900bfb6aa65cb71a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bd934ed478ee6e2fcedb45d55b3a1c4872d0bd8660705bd25e86becc3ab6c2f5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1796",
+  "internal_id": "1904",
+  "slug": "second-largest-digit-in-a-string",
+  "source_url": "https://leetcode.cn/problems/second-largest-digit-in-a-string/",
+  "language": "python3",
+  "source_sha256": "5f1a5040e846663669bb946ce48bf898948358129caa6260cd99c8e2578910b9",
+  "snapshot_sha256": "2e151a5c5ce8d6ee11fa1cc9606b9c924dd572c77c0b30effbf51f3d73dfb67b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6d783ed7835838eb3841fb38c7d0e6383d9b8823b045e93239504490c5fd56fc"
+  }
+}

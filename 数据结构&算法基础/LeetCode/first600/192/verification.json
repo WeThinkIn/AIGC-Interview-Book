@@ -1,0 +1,42 @@
+{
+  "number": 192,
+  "title": "统计词频",
+  "slug": "word-frequency",
+  "url": "https://leetcode.cn/problems/word-frequency/",
+  "category": "Shell",
+  "level": "中等",
+  "paid": false,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "192",
+      "internal_id": "192",
+      "slug": "word-frequency",
+      "paid": false,
+      "source_url": "https://leetcode.cn/problems/word-frequency/",
+      "file": "solution.sh",
+      "source_sha256": "38980cc2ed3fadb13f24cd88d56d5fafc7dfa32caab2cb47777b4766f1df1dfe",
+      "language": "bash",
+      "primary": true,
+      "local_status": "passed",
+      "public": 1,
+      "extra": 3,
+      "snapshot_sha256": "002c9c6a065258bcf0ca2a4d80b2bd429fef301aef8a82fd378887b22f19410f",
+      "official_verdict": "Accepted",
+      "check_status": "10",
+      "submission_id": 764163346,
+      "readback_at": "2026-12-17T08:56:17.974512+00:00",
+      "submission_url": "https://leetcode.cn/problems/word-frequency/submissions/764163346/",
+      "runtimeDisplay": "35 ms",
+      "memoryDisplay": "3.9 MB",
+      "runtimePercentile": 96.5616,
+      "memoryPercentile": 63.610299999999995,
+      "passedTestCaseCnt": 14,
+      "totalTestCaseCnt": 14,
+      "timestamp": 1797497774,
+      "source_verified": true,
+      "official_status": "accepted_with_percentiles"
+    }
+  ]
+}

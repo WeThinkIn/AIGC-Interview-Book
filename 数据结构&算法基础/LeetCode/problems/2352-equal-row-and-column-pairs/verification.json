@@ -1,0 +1,21 @@
+{
+  "question_id": "2352",
+  "internal_id": "2428",
+  "slug": "equal-row-and-column-pairs",
+  "source_url": "https://leetcode.cn/problems/equal-row-and-column-pairs/",
+  "language": "python3",
+  "source_sha256": "895d2f64e0052ec2766c93bec825162ea1445806c1f3695345df74c9d8f2db50",
+  "snapshot_sha256": "01aaa32c2875207c6bf1fe7cda7a2d0dcb811887a1c3868f7cfb6f9728275e2d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6223393819a6378fa99527f467ec7006aa976f89d4e804d992e89de9d75e363f"
+  }
+}

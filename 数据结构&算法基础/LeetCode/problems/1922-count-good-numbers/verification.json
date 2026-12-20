@@ -1,0 +1,21 @@
+{
+  "question_id": "1922",
+  "internal_id": "2050",
+  "slug": "count-good-numbers",
+  "source_url": "https://leetcode.cn/problems/count-good-numbers/",
+  "language": "python3",
+  "source_sha256": "d872922a26bffd42cee91185cb79985dab77717b8e0b6f622593bd7a0684953e",
+  "snapshot_sha256": "e8f746a9bf1bb872b8890d5492d744eb3ae9f55b356e594fe07bd1888cec3849",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "aaed8f885fa35864fce2ece7626282837edeaf6dcadf24d30df8fd256fe03854"
+  }
+}

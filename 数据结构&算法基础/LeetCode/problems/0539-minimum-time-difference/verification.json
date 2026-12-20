@@ -1,0 +1,50 @@
+{
+  "question_id": "539",
+  "internal_id": "539",
+  "slug": "minimum-time-difference",
+  "source_url": "https://leetcode.cn/problems/minimum-time-difference/",
+  "language": "python3",
+  "source_sha256": "fbd04acd4b6d1a4294fb1556fbacf4c56bb145545ceef6bd465bbfe4d82cbf71",
+  "snapshot_sha256": "3054cc9dd687d2056b60861d9d4fef6f629bcd5d7a2a246a11148d004709d88e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764054262,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 98.7805,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:16:43.337966+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-time-difference/submissions/764054262/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.6 MB",
+  "passedTestCaseCnt": 116,
+  "totalTestCaseCnt": 116,
+  "timestamp": 1797412601,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "33ffea5cb7488076ef12cc3c6bb96b73a1fe04f7c811a631ab5af012361607ff"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fbd04acd4b6d1a4294fb1556fbacf4c56bb145545ceef6bd465bbfe4d82cbf71",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764054262"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-time-difference/submissions/764054262/",
+    "testCases": 116,
+    "runtime": 100.0,
+    "memory": 98.7805,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:16:43.337966+00:00"
+  }
+}

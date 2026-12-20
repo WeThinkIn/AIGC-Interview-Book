@@ -1,0 +1,62 @@
+{
+  "number": 531,
+  "title": "孤独像素 I",
+  "slug": "lonely-pixel-i",
+  "url": "https://leetcode.cn/problems/lonely-pixel-i/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "531",
+      "internal_id": "531",
+      "slug": "lonely-pixel-i",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-i/",
+      "file": "solution.py",
+      "source_sha256": "b4a645b1dcd7eb148d8dc04fde9f912f82577e5e969ded80f920eae75ffaa9f0",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "531",
+      "internal_id": "531",
+      "slug": "lonely-pixel-i",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-i/",
+      "file": "solution.cpp",
+      "source_sha256": "89ff82fab9fe23023e52aed41343057174b4859e5beb28e0bb32b0f7870831ce",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c20704d0d8094efea422f54f9bba7f2bac0795779d152d514aff973cec066283"
+    },
+    {
+      "question_id": "531",
+      "internal_id": "531",
+      "slug": "lonely-pixel-i",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/lonely-pixel-i/",
+      "file": "Solution.java",
+      "source_sha256": "56f2c14032bef1e3d06e5678e42f555a16a4f47eb18733712e30e7503d44a500",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "c20704d0d8094efea422f54f9bba7f2bac0795779d152d514aff973cec066283"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0531.Lonely%20Pixel%20I/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

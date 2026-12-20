@@ -1,0 +1,21 @@
+{
+  "question_id": "952",
+  "internal_id": "989",
+  "slug": "largest-component-size-by-common-factor",
+  "source_url": "https://leetcode.cn/problems/largest-component-size-by-common-factor/",
+  "language": "python3",
+  "source_sha256": "9489d7690504d0b18f6855e915a39577cbb218a6d6d10068bdfdd1382cb405b1",
+  "snapshot_sha256": "ec5bf83cfb91bcad6998dabaf03b50416d46ca5c956a05b473f08218cb98a210",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "3977cff844147deffb9e4463fd4d4589a3c866cdbf684018d2b2948ac5f3510f"
+  }
+}

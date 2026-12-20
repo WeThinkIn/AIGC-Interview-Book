@@ -1,0 +1,21 @@
+{
+  "question_id": "1861",
+  "internal_id": "1972",
+  "slug": "rotating-the-box",
+  "source_url": "https://leetcode.cn/problems/rotating-the-box/",
+  "language": "python3",
+  "source_sha256": "ac2888b7dcb2e89de67c0d18de4f15995ab133f9b99b002347baf494dea4624e",
+  "snapshot_sha256": "0d2a30c031c8789ce7411110b473518251eeb451557f8dbb086490a0349e720a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5ea1af61f532478729ab91b96b547523f421e94721e0c4071b0dfcefe97e6049"
+  }
+}

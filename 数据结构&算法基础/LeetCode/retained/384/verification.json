@@ -1,0 +1,11 @@
+{
+  "number": 384,
+  "title": "打乱数组",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "0d7adac9ab477a5b68e4db201f9b61ab909aa9c28d1b847f84d22d1672d027d0",
+  "local_status": "passed",
+  "public": 1,
+  "extra": 46,
+  "official_status": "not_submitted"
+}

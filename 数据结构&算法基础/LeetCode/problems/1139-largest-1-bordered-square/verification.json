@@ -1,0 +1,21 @@
+{
+  "question_id": "1139",
+  "internal_id": "1239",
+  "slug": "largest-1-bordered-square",
+  "source_url": "https://leetcode.cn/problems/largest-1-bordered-square/",
+  "language": "python3",
+  "source_sha256": "fe85a648e038b480ddb2c3d5af44150529e061e18a0a1b111b46f4707fd2f71e",
+  "snapshot_sha256": "ca8bf7495d3cfa6186fb6cce887a57de22bb6d9ec31f03ca5203b1f05919c284",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "e2fc4c505e2226b4e10e0d21d43b5a033058dbbf6a98260dce8c253f3ac86e3c"
+  }
+}

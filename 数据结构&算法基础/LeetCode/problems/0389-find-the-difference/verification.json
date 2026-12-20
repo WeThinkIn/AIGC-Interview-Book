@@ -1,0 +1,50 @@
+{
+  "question_id": "389",
+  "internal_id": "389",
+  "slug": "find-the-difference",
+  "source_url": "https://leetcode.cn/problems/find-the-difference/",
+  "language": "python3",
+  "source_sha256": "1f10c9fc34880ec25addd3aaf1b7521dc0b5a7c3c0e6c4808059b308970ece73",
+  "snapshot_sha256": "70fbbcac9d22fa01d69a73b0b52557c0d1745dea1e819fe2684aacc780d59d9c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047156,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 86.47679999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:34:56.093549+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-the-difference/submissions/764047156/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 54,
+  "totalTestCaseCnt": 54,
+  "timestamp": 1797410094,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "a941a95bf33cb464268a07f862e265896d9767b56a9a421da95ed6a5531bfc30"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1f10c9fc34880ec25addd3aaf1b7521dc0b5a7c3c0e6c4808059b308970ece73",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047156"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-the-difference/submissions/764047156/",
+    "testCases": 54,
+    "runtime": 100.0,
+    "memory": 86.47679999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:34:56.093549+00:00"
+  }
+}

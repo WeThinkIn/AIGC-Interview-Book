@@ -1,0 +1,21 @@
+{
+  "question_id": "1603",
+  "internal_id": "1708",
+  "slug": "design-parking-system",
+  "source_url": "https://leetcode.cn/problems/design-parking-system/",
+  "language": "python3",
+  "source_sha256": "48682d70552ef6efecd66581b6001f0b91dab3b43285ce6372d7336dce390d00",
+  "snapshot_sha256": "61142fae3ddaa8b594ed7b278f39551eae1ca2d3a0decdca2168729c5b5cc644",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 66,
+    "examples_sha256": "a1d2c082fff8d903f4dc6457b0d8fb60b6669455e61c4c12822b22225541af65"
+  }
+}

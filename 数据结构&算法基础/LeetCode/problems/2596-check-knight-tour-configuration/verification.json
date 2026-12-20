@@ -1,0 +1,21 @@
+{
+  "question_id": "2596",
+  "internal_id": "2662",
+  "slug": "check-knight-tour-configuration",
+  "source_url": "https://leetcode.cn/problems/check-knight-tour-configuration/",
+  "language": "python3",
+  "source_sha256": "5bd2d7193dfe18f8d74b0287fa27e441bf02261f1383f86f3bc4b99dfba87f0e",
+  "snapshot_sha256": "7e49c38e574f7286defa2cc6fb17acd0c6e3b6f707a6b58bd600d3272cff011c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "41824f582590e4615ac37a411fb03681b7135d69ffcb3f6c37b48532e5583fe9"
+  }
+}

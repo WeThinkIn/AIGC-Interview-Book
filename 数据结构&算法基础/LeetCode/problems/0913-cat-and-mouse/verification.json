@@ -1,0 +1,21 @@
+{
+  "question_id": "913",
+  "internal_id": "949",
+  "slug": "cat-and-mouse",
+  "source_url": "https://leetcode.cn/problems/cat-and-mouse/",
+  "language": "python3",
+  "source_sha256": "11cbb0a20cb7b5e172a1eba40988f29555067090a344b0f284004748c5214858",
+  "snapshot_sha256": "ee5d30908b0c436f1f7439a49cf4e520d00f38872baf5f2ad5ebf8f7fa8c3dde",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "d6aa4813abf99f5418a2134fa422e86cec9bfbaa13b40f3f1153e2005567ae1e"
+  }
+}

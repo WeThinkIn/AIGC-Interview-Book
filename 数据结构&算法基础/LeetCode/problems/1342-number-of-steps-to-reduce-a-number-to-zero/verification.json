@@ -1,0 +1,21 @@
+{
+  "question_id": "1342",
+  "internal_id": "1444",
+  "slug": "number-of-steps-to-reduce-a-number-to-zero",
+  "source_url": "https://leetcode.cn/problems/number-of-steps-to-reduce-a-number-to-zero/",
+  "language": "python3",
+  "source_sha256": "56baeef995eb3a082b0db13529d43eab7b4b121104e8fe96330e36fc1d543026",
+  "snapshot_sha256": "938073e752aeab40a8596c8aa10c9b30f201310bbc35efc9ad004c9c3eb4b07f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "89ca858aad06c99ec180e802253c7830c1b1bced67dccef8f0f40c848d655fe4"
+  }
+}

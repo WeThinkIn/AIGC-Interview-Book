@@ -1,0 +1,21 @@
+{
+  "question_id": "2176",
+  "internal_id": "2277",
+  "slug": "count-equal-and-divisible-pairs-in-an-array",
+  "source_url": "https://leetcode.cn/problems/count-equal-and-divisible-pairs-in-an-array/",
+  "language": "python3",
+  "source_sha256": "a516459d4a19ed9c3126680d369e38fe6ec0a84eff196db494e393467257e93f",
+  "snapshot_sha256": "b491f76b709c89cfb480a93442a82965b562db22e60a8d19c3294dbe089c2524",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "551c89d50c0fe13da7fefe3239b483d1b9ebe65e67340dcae1887380b4e1b9e5"
+  }
+}

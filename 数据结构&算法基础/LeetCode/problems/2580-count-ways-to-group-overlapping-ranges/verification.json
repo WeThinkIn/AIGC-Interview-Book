@@ -1,0 +1,21 @@
+{
+  "question_id": "2580",
+  "internal_id": "2651",
+  "slug": "count-ways-to-group-overlapping-ranges",
+  "source_url": "https://leetcode.cn/problems/count-ways-to-group-overlapping-ranges/",
+  "language": "python3",
+  "source_sha256": "6ad88b7ad60d4bc6f664b4e38d23eb57e44dc428f617a11c7050d2cc9938f0b5",
+  "snapshot_sha256": "735b2f94e0a2f9f89403ecabf23fd70edd8d6a8861a6fbc4c2e49a25604c7c95",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b30fe052ac04aeab5632b5d8893b6b08809ff047b6c73ca5731243c49e69d96a"
+  }
+}

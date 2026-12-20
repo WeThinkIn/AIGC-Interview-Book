@@ -1,0 +1,21 @@
+{
+  "question_id": "1036",
+  "internal_id": "1106",
+  "slug": "escape-a-large-maze",
+  "source_url": "https://leetcode.cn/problems/escape-a-large-maze/",
+  "language": "python3",
+  "source_sha256": "0d1db0cdf6076ab63283f42b6cb06c264d7dea45c8d4028b3e7b60de65f57a7e",
+  "snapshot_sha256": "421a7e53fb1b4e87b821dbc660780a3cf052fbddfa6f075db0b6af0c7912a18d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "035bb99fe4bbe40fba21523abf9f000ff8de6e4e753469102a9399cabef28275"
+  }
+}

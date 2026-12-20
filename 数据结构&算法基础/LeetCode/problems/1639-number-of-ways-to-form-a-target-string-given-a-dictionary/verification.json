@@ -1,0 +1,21 @@
+{
+  "question_id": "1639",
+  "internal_id": "1744",
+  "slug": "number-of-ways-to-form-a-target-string-given-a-dictionary",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-form-a-target-string-given-a-dictionary/",
+  "language": "python3",
+  "source_sha256": "abdd1230d60c01c0ddd83e92715c704879704cdc5de5dc7450138812e24b31e3",
+  "snapshot_sha256": "05c3f0f192631ca6b602cecb19ac8e25e86a836964cba5840ea32661f20fe154",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "b92086853031ef2eaf22b24da8de21fd5cbe957d615343f1d40a21b95bf900ca"
+  }
+}

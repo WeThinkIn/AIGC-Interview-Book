@@ -1,0 +1,62 @@
+{
+  "number": 588,
+  "title": "设计内存文件系统",
+  "slug": "design-in-memory-file-system",
+  "url": "https://leetcode.cn/problems/design-in-memory-file-system/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "588",
+      "internal_id": "588",
+      "slug": "design-in-memory-file-system",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-in-memory-file-system/",
+      "file": "solution.py",
+      "source_sha256": "da32410ea19f8af9d7fe75d4b9ab67e04b2a7ce56a0fbdec9ee6eeaeb527b302",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "588",
+      "internal_id": "588",
+      "slug": "design-in-memory-file-system",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-in-memory-file-system/",
+      "file": "solution.cpp",
+      "source_sha256": "92ce157961a5cd290bbb8d90d8e98ebbe487bee4b5a4992d152926c25d559ba0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "01eb0f72cf48bc673f0b9317f713e0e543c06d260b9ba7d92e0f30aa76b4096b"
+    },
+    {
+      "question_id": "588",
+      "internal_id": "588",
+      "slug": "design-in-memory-file-system",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-in-memory-file-system/",
+      "file": "Solution.java",
+      "source_sha256": "c3c2b7b3987466c95726a12bbb9b0fb452a0ee1d79cc39348219d6115e0716ba",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "01eb0f72cf48bc673f0b9317f713e0e543c06d260b9ba7d92e0f30aa76b4096b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0588.Design%20In-Memory%20File%20System/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

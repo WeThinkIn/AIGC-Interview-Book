@@ -1,0 +1,21 @@
+{
+  "question_id": "1470",
+  "internal_id": "1580",
+  "slug": "shuffle-the-array",
+  "source_url": "https://leetcode.cn/problems/shuffle-the-array/",
+  "language": "python3",
+  "source_sha256": "a7c722b8b6075f5c47bd1c97134d586e3efc7928508e50c64af32c77fc6e6ef7",
+  "snapshot_sha256": "8e6d17b3b5a2e9997f0f16fc02c790547e3e7d2c53ba70762a8e0aff4066e443",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2c30b826c30d9a1b9c7835bf684aca8699bc363ca3dffd10138f12aec080702a"
+  }
+}

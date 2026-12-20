@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 31",
+  "internal_id": "1000218",
+  "slug": "Db3wC1",
+  "source_url": "https://leetcode.cn/problems/Db3wC1/",
+  "language": "python3",
+  "source_sha256": "ba1cee9645f7a2b04fdd8140001c57f9ad99908e6861b856c8c23c948da08d88",
+  "snapshot_sha256": "e928d4168825ebac6d7ba896c3e09c047927cb410c2be12c83c33864c8af6665",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 1264,
+    "examples_sha256": "194343d0910a2cda9e0f57ffee3a0a548794ac2098cafbcb9bec13226f137102"
+  }
+}

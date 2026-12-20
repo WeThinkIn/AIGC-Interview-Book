@@ -1,0 +1,21 @@
+{
+  "question_id": "2070",
+  "internal_id": "2179",
+  "slug": "most-beautiful-item-for-each-query",
+  "source_url": "https://leetcode.cn/problems/most-beautiful-item-for-each-query/",
+  "language": "python3",
+  "source_sha256": "5cbee9fbab9605da49f9801d587b9b6e723451aaffdc6fde93eb03c373168ba9",
+  "snapshot_sha256": "b5f358c8b5770c002a15910d8ecd6f5c397db7369acd74631be87c0a71bd3c16",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "eb93c0ec282795c336978b5de09c483256d07289deb3f8ea60e035f9b7e0e56c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2130",
+  "internal_id": "2236",
+  "slug": "maximum-twin-sum-of-a-linked-list",
+  "source_url": "https://leetcode.cn/problems/maximum-twin-sum-of-a-linked-list/",
+  "language": "python3",
+  "source_sha256": "d43738b9d32fa0cf574a5980c9bd0b253fb9945f1b55b638bbf170a1d0730666",
+  "snapshot_sha256": "4eb86bd4715e824aadf4d201d8b6bfc49610cc86d6d5bc1b1737d875baa8c4a8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b492a893e25a52545ef5c718e9025f1a664360f2662dabc8e121b063b6bf5047"
+  }
+}

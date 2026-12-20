@@ -1,0 +1,45 @@
+{
+  "number": 512,
+  "title": "游戏玩法分析 II",
+  "slug": "game-play-analysis-ii",
+  "url": "https://leetcode.cn/problems/game-play-analysis-ii/",
+  "category": "数据库",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "512",
+      "internal_id": "1180",
+      "slug": "game-play-analysis-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/game-play-analysis-ii/",
+      "file": "solution.sql",
+      "source_sha256": "f3ec328c9328aed632c23672970a165dc8799cfb26595c301dcffcd35a522759",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "512",
+      "internal_id": "1180",
+      "slug": "game-play-analysis-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/game-play-analysis-ii/",
+      "file": "pandas_answer.py",
+      "source_sha256": "1a392c81f87729c28e2775a2ef69c332023baf8862008d23b8b2b7ae633391d1",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0512.Game%20Play%20Analysis%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

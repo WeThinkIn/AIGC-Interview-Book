@@ -1,0 +1,21 @@
+{
+  "question_id": "1186",
+  "internal_id": "1288",
+  "slug": "maximum-subarray-sum-with-one-deletion",
+  "source_url": "https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/",
+  "language": "python3",
+  "source_sha256": "fa20355b5900564d67f69a215c88c42e31cac5f8061173d78a9a53667e5bd011",
+  "snapshot_sha256": "11e5f78aa9c352bc82f455f552421bd9ee499106119bfee91a8a19804b1e76ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "7f2bda1b7698213ef857000c2698eb76f9095c120505fde038b58c084ab4c596"
+  }
+}

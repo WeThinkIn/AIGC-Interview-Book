@@ -1,0 +1,21 @@
+{
+  "question_id": "995",
+  "internal_id": "1037",
+  "slug": "minimum-number-of-k-consecutive-bit-flips",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-k-consecutive-bit-flips/",
+  "language": "python3",
+  "source_sha256": "6739b18a7fd8c4cc034adfc7db6f1996b8ae04a217c0e97e01785d2a7fea0a79",
+  "snapshot_sha256": "254d9a216fa218078777dbcb9ba6e770ea32fb8ac4376b4a9582062cc0c8f943",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "f2661c317bc7cddad24f94620cd75054c6ee5d5fc2a18b038eeefeb37841ab07"
+  }
+}

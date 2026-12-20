@@ -1,0 +1,50 @@
+{
+  "question_id": "748",
+  "internal_id": "749",
+  "slug": "shortest-completing-word",
+  "source_url": "https://leetcode.cn/problems/shortest-completing-word/",
+  "language": "python3",
+  "source_sha256": "27988c69045de20c99eb32dcfa2ac01f3cc99d1fe0b055ba1431a429acbe94d4",
+  "snapshot_sha256": "def7a42e7290862e92d29c46d52a8fe14fccae936031566d07804d6bc8264a71",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156543,
+  "runtimePercentile": 95.68350000000001,
+  "memoryPercentile": 43.16660000000016,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:16:25.922065+00:00",
+  "submission_url": "https://leetcode.cn/problems/shortest-completing-word/submissions/764156543/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 102,
+  "totalTestCaseCnt": 102,
+  "timestamp": 1797495381,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "1771a2c493f299f1ebd50ecb4bbf18e581f052f1f00fe15d7ec18b4b54c5902d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "27988c69045de20c99eb32dcfa2ac01f3cc99d1fe0b055ba1431a429acbe94d4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156543"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/shortest-completing-word/submissions/764156543/",
+    "testCases": 102,
+    "runtime": 95.68350000000001,
+    "memory": 43.16660000000016,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:16:25.922065+00:00"
+  }
+}

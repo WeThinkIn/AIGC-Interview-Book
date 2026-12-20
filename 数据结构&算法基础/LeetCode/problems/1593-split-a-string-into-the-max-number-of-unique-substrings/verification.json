@@ -1,0 +1,21 @@
+{
+  "question_id": "1593",
+  "internal_id": "1715",
+  "slug": "split-a-string-into-the-max-number-of-unique-substrings",
+  "source_url": "https://leetcode.cn/problems/split-a-string-into-the-max-number-of-unique-substrings/",
+  "language": "python3",
+  "source_sha256": "79909895b5c526f1993ff334698b2fe4d99cd46d714292e7e3035c21464665b5",
+  "snapshot_sha256": "c845f41c8de6354bca7a4a4bf51c068f6b79e6b75612590883cf134c01f95ef4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "36f2b68f240186673bfbe968925df8a4652e68fff4e62b2ab4228ce2b6dd854f"
+  }
+}

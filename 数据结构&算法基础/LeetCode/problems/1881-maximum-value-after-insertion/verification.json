@@ -1,0 +1,21 @@
+{
+  "question_id": "1881",
+  "internal_id": "2011",
+  "slug": "maximum-value-after-insertion",
+  "source_url": "https://leetcode.cn/problems/maximum-value-after-insertion/",
+  "language": "python3",
+  "source_sha256": "660ed57760955d24808545ceef8965a8349073828ec49a3f81d27bd311e04e18",
+  "snapshot_sha256": "54c8689b62f6ca006536f0aa20c104d2be43cf7cb53a3b2adfa40e2dbe2883e9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c9c34469253c7d20ebe23dc6b25b43a91fc6fc8a4d017594647078fa21efc104"
+  }
+}

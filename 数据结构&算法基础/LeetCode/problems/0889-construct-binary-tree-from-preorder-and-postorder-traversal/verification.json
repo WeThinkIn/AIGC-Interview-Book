@@ -1,0 +1,21 @@
+{
+  "question_id": "889",
+  "internal_id": "925",
+  "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+  "source_url": "https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-postorder-traversal/",
+  "language": "python3",
+  "source_sha256": "88938fefc68983c89d85909118e4ad757a56993cd9b4e06d13a6dbceeb374b0d",
+  "snapshot_sha256": "a597dbb6bbbe36972cf49e9782450cd0bbf9fc0e00b0bcefac132e576fc01467",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ce1f566b822cb5e9ea2b53d3942f641a50cb5ad8742f224072e619f00f0af8b4"
+  }
+}

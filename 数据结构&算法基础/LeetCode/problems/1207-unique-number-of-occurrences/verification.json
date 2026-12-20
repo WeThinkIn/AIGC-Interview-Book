@@ -1,0 +1,21 @@
+{
+  "question_id": "1207",
+  "internal_id": "1319",
+  "slug": "unique-number-of-occurrences",
+  "source_url": "https://leetcode.cn/problems/unique-number-of-occurrences/",
+  "language": "python3",
+  "source_sha256": "5bfc020f919ce7dabba14a7a592196632252f6fa4ecb51df144c41bb5ca3e67f",
+  "snapshot_sha256": "6b9f13b76018dfbeba2f31584429ab6a56b82bb2f571206ebf619dace28af78a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "c1fe6b62c82f91832e31f9199947bc84a7e7c0a9eb92ce3e0414b810c8be3e14"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2091",
+  "internal_id": "2212",
+  "slug": "removing-minimum-and-maximum-from-array",
+  "source_url": "https://leetcode.cn/problems/removing-minimum-and-maximum-from-array/",
+  "language": "python3",
+  "source_sha256": "6e2a74fd5387acfaff6c3c213a248699a51ab9d136969455d8a28c320289625d",
+  "snapshot_sha256": "0222188139ba7fc3d4511a05dc03f825477840117d60a574548b44db3bcf960d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d983830b9de53697be8cf894a9d8f32d82fc36c22d152fec403576bf6b0b1324"
+  }
+}

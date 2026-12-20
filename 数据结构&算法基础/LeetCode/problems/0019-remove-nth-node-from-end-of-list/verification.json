@@ -1,0 +1,49 @@
+{
+  "question_id": "19",
+  "internal_id": "19",
+  "slug": "remove-nth-node-from-end-of-list",
+  "source_url": "https://leetcode.cn/problems/remove-nth-node-from-end-of-list/",
+  "language": "python3",
+  "source_sha256": "1c06127dc9086669d1aecd61cca430e8b731b921d3283496e51911d12e7de3bc",
+  "snapshot_sha256": "92096670fd9c43a3c6b1284d9a0fef66861c33b3b4dc067283bd0893e2f1d4f4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028047,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 46.55439999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:37:38.339005+00:00",
+  "submission_url": "https://leetcode.cn/problems/remove-nth-node-from-end-of-list/submissions/764028047/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 208,
+  "totalTestCaseCnt": 208,
+  "timestamp": 1797403057,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1c06127dc9086669d1aecd61cca430e8b731b921d3283496e51911d12e7de3bc",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028047"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/remove-nth-node-from-end-of-list/submissions/764028047/",
+    "testCases": 208,
+    "runtime": 100.0,
+    "memory": 46.55439999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:37:38.339005+00:00"
+  }
+}

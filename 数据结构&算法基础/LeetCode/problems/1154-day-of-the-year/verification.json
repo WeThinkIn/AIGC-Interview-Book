@@ -1,0 +1,21 @@
+{
+  "question_id": "1154",
+  "internal_id": "1260",
+  "slug": "day-of-the-year",
+  "source_url": "https://leetcode.cn/problems/day-of-the-year/",
+  "language": "python3",
+  "source_sha256": "db4a09c2d35a36b56e95071f33c6db7ddeb7ed506612a851f580e46b486ad6e6",
+  "snapshot_sha256": "57ccd3be6ebf45f34efb5d30dcb3210cb12ba82339315f9ab16024561fde1540",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 73,
+    "examples_sha256": "27132954bf9a9d3f295e6e24d1fff9567d2c7637dda6fd0035a73261ff894ed2"
+  }
+}

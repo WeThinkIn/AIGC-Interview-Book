@@ -1,0 +1,50 @@
+{
+  "question_id": "86",
+  "internal_id": "86",
+  "slug": "partition-list",
+  "source_url": "https://leetcode.cn/problems/partition-list/",
+  "language": "python3",
+  "source_sha256": "9464851a0d648a36420edcfe383985e86553332e6d6b9e365404f472f185c7b1",
+  "snapshot_sha256": "305bdfece69c8588d1aa69730cd5e8910066cd39a40c360bde28de87abc309a8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035748,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 41.60850000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:27:34.577653+00:00",
+  "submission_url": "https://leetcode.cn/problems/partition-list/submissions/764035748/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 169,
+  "totalTestCaseCnt": 169,
+  "timestamp": 1797406055,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "327447d8d2aaa6f53933d9f886d23603b3627b5b7e8282722cad6ce65a6dd386"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9464851a0d648a36420edcfe383985e86553332e6d6b9e365404f472f185c7b1",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035748"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/partition-list/submissions/764035748/",
+    "testCases": 169,
+    "runtime": 100.0,
+    "memory": 41.60850000000005,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:27:34.577653+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2384",
+  "internal_id": "2475",
+  "slug": "largest-palindromic-number",
+  "source_url": "https://leetcode.cn/problems/largest-palindromic-number/",
+  "language": "python3",
+  "source_sha256": "3d1c2faaa826b9c63bc3f899d9f6bd4142817c2ada59fd868d6443ae5f1fb787",
+  "snapshot_sha256": "64c0d00b6c590d8c719d2324a1e102c27d45f7a5eaf40d6a01e61c954cb76c66",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "048934aabb4118681b71cb4835e9b1242d0fd16cd088316abd54affc18dacb8f"
+  }
+}

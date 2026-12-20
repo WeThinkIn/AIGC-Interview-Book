@@ -1,0 +1,21 @@
+{
+  "question_id": "2414",
+  "internal_id": "2492",
+  "slug": "length-of-the-longest-alphabetical-continuous-substring",
+  "source_url": "https://leetcode.cn/problems/length-of-the-longest-alphabetical-continuous-substring/",
+  "language": "python3",
+  "source_sha256": "9a5f4dbf1a499391f81ac5bdca35fc6431163c126f333d24b34e41965319f1b3",
+  "snapshot_sha256": "b34cc77ce89ee60d15f663509adea476c19ac7111069ed7c0d805debd15266b0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e253c7f2673020d9d10ef9763075667facc8bb662dc8740723f6ca7b4896107b"
+  }
+}

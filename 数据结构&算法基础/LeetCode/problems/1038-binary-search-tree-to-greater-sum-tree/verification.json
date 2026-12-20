@@ -1,0 +1,21 @@
+{
+  "question_id": "1038",
+  "internal_id": "1114",
+  "slug": "binary-search-tree-to-greater-sum-tree",
+  "source_url": "https://leetcode.cn/problems/binary-search-tree-to-greater-sum-tree/",
+  "language": "python3",
+  "source_sha256": "b22bdb047450ae4c2c71cadef9a6c65fd02a52525865329a07ce71a74f1aeddc",
+  "snapshot_sha256": "f78d7802bc43f97546cc2ff3ecd194062ad39232b53572d0dcfd189619205588",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "0b514faabb3de09f69abb22b2a4ca88ecb7b3cbcdeca0c68b227f379a7b0a1a7"
+  }
+}

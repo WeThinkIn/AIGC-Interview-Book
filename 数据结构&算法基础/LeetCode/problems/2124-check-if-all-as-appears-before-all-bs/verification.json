@@ -1,0 +1,21 @@
+{
+  "question_id": "2124",
+  "internal_id": "2243",
+  "slug": "check-if-all-as-appears-before-all-bs",
+  "source_url": "https://leetcode.cn/problems/check-if-all-as-appears-before-all-bs/",
+  "language": "python3",
+  "source_sha256": "83ac7106aa83776e0d5810299f969d95fbde49b98671c62f7bdcab7a37a8b4d8",
+  "snapshot_sha256": "be0d7a5dca6470aad1ea5752a3b5d43439fe4e3bf2067595323d905efab9b8eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "887591b8a0dd29ed1470f0eec6e3148ec1432bd7b7fb3245bdccb041b82174a7"
+  }
+}

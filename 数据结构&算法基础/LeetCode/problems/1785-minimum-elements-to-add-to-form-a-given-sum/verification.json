@@ -1,0 +1,21 @@
+{
+  "question_id": "1785",
+  "internal_id": "1911",
+  "slug": "minimum-elements-to-add-to-form-a-given-sum",
+  "source_url": "https://leetcode.cn/problems/minimum-elements-to-add-to-form-a-given-sum/",
+  "language": "python3",
+  "source_sha256": "49d7641aa8279598ee7e8941ec2a41976e88fadd8bec2e4242d003d1f0e98ef9",
+  "snapshot_sha256": "0f873767ddde8e41403c0ab5156f059c74814a75f419f8c7922e68136ee5a273",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "664bd59dd160464279ccd1f09c41acd9d13b4afadd8ca43b7f6488ed6f460315"
+  }
+}

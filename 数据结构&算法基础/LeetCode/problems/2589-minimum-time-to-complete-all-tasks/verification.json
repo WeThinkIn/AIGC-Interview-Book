@@ -1,0 +1,21 @@
+{
+  "question_id": "2589",
+  "internal_id": "2657",
+  "slug": "minimum-time-to-complete-all-tasks",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-complete-all-tasks/",
+  "language": "python3",
+  "source_sha256": "ba66b8d207b08ee53876bec347fa8b1efa7fbefd9d09b3c72873c9dcb8b62d7e",
+  "snapshot_sha256": "6594881a9d5267e60ae2fa361653e5bb4a3bfb38c19a0a52d69245a9df2e82a4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e98a5bb48190a61c527ed8bfdfeff093c65104b4e3939279c1806d50431de652"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2552",
+  "internal_id": "2682",
+  "slug": "count-increasing-quadruplets",
+  "source_url": "https://leetcode.cn/problems/count-increasing-quadruplets/",
+  "language": "python3",
+  "source_sha256": "181980d8580f8d0e84f10a95b850e7b8a23fcd7769c28c0cae191d1b6ef8066f",
+  "snapshot_sha256": "2e87f34f8a2e78cd5e49026b44e6db1ae9f424dfdae7cdc9a9ec008d48d2a8c4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a0c364ce4de4ab2bee9f346cd904e0a5c76957cf10bae65dfff1e34d20bce4d4"
+  }
+}

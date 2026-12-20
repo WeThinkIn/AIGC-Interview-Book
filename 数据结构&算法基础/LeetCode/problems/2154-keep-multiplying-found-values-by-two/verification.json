@@ -1,0 +1,21 @@
+{
+  "question_id": "2154",
+  "internal_id": "2274",
+  "slug": "keep-multiplying-found-values-by-two",
+  "source_url": "https://leetcode.cn/problems/keep-multiplying-found-values-by-two/",
+  "language": "python3",
+  "source_sha256": "ab8464fb5fd620c48c96fc990bf51248e3ac1d168de7dd853408991fb0958e71",
+  "snapshot_sha256": "424e85500c59b7ec51588244328d61a3c466d4934738e15b2d84f4669bef9382",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1fa7375fa37036de59884f836864729448319e87fa9b6545b22c8eacff687c28"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "number": 235,
+  "title": "二叉搜索树的最近公共祖先",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "5f1d2fd95a3beb240c4449351e1ca99c9d7ed758a618939bfbb03cb9fac1264b",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 64,
+  "official_status": "not_submitted"
+}

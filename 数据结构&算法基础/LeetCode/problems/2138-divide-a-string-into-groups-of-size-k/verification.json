@@ -1,0 +1,21 @@
+{
+  "question_id": "2138",
+  "internal_id": "2260",
+  "slug": "divide-a-string-into-groups-of-size-k",
+  "source_url": "https://leetcode.cn/problems/divide-a-string-into-groups-of-size-k/",
+  "language": "python3",
+  "source_sha256": "e5cfe41a2e5a10da59e4b4bca1bc1b051746f854381cad460a1b38d427260300",
+  "snapshot_sha256": "cf7b08969194d9fd088f3e77f27078e5cdeeb71df86dccf5d51234eeac70d04c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3ed23c3460682a813a9905cc0066dfd133c19e1f964d1b898917c88d0f157d58"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1530",
+  "internal_id": "1653",
+  "slug": "number-of-good-leaf-nodes-pairs",
+  "source_url": "https://leetcode.cn/problems/number-of-good-leaf-nodes-pairs/",
+  "language": "python3",
+  "source_sha256": "72cd6f62486347cc72a5955f33516d309e783ad1b44237e2577b8c22068f9442",
+  "snapshot_sha256": "3480f219527184b9cd896f2f62b72a30c42d48a7437bc8b74f5b22c56b19dea4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f1a61dab2a12f4f3930f3be759ddd52f5816fe388d51829a1f6489dd2890b34d"
+  }
+}

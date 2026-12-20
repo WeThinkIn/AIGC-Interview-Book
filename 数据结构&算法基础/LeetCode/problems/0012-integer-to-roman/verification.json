@@ -1,0 +1,50 @@
+{
+  "question_id": "12",
+  "internal_id": "12",
+  "slug": "integer-to-roman",
+  "source_url": "https://leetcode.cn/problems/integer-to-roman/",
+  "language": "python3",
+  "source_sha256": "4814894948b9cd58a19c1aecec617b31d1d8c85f62adb7374ec4183ef47ab32c",
+  "snapshot_sha256": "094e1c8345250779c61e9ba6874a3ca2364d614302c6b9b009cf02e0019381d8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764033244,
+  "runtimePercentile": 82.2587,
+  "memoryPercentile": 78.55330000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:11:39.254838+00:00",
+  "submission_url": "https://leetcode.cn/problems/integer-to-roman/submissions/764033244/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 3999,
+  "totalTestCaseCnt": 3999,
+  "timestamp": 1797405099,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 3999,
+    "examples_sha256": "4217a91f14e7fc7f48484897cc21c2b2886ef3b56681beed68b8e97d4bd3a45c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4814894948b9cd58a19c1aecec617b31d1d8c85f62adb7374ec4183ef47ab32c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764033244"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/integer-to-roman/submissions/764033244/",
+    "testCases": 3999,
+    "runtime": 82.2587,
+    "memory": 78.55330000000002,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:11:39.254838+00:00"
+  }
+}

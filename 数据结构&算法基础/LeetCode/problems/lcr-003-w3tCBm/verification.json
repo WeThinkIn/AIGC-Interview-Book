@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 003",
+  "internal_id": "1000230",
+  "slug": "w3tCBm",
+  "source_url": "https://leetcode.cn/problems/w3tCBm/",
+  "language": "python3",
+  "source_sha256": "4f173c4218b184dd9fddcd913d7872131029979020ad37a27f9e328f6f3fbdfe",
+  "snapshot_sha256": "fc10d6031d08b0fdf4df2fbdd499efbcd630024595dbb8fcc67617989ae94d88",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "fbde9534642e83f424f73d0403a7082d6eecb77e37130b1dfccf314f07f03f37"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2333",
+  "internal_id": "2418",
+  "slug": "minimum-sum-of-squared-difference",
+  "source_url": "https://leetcode.cn/problems/minimum-sum-of-squared-difference/",
+  "language": "python3",
+  "source_sha256": "d9695d16024f5ee0e55027816c89114308b8906586d875e08be0421862304217",
+  "snapshot_sha256": "b51418d111fdfd7a3f9aab9009def8da2b4985248066fe8c5d2747039c3bb536",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "959d92e80401067e2275b22f84c9b7ea141f1a241cec13ab3dfe12d28e557c9e"
+  }
+}

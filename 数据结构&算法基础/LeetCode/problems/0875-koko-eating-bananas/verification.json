@@ -1,0 +1,21 @@
+{
+  "question_id": "875",
+  "internal_id": "907",
+  "slug": "koko-eating-bananas",
+  "source_url": "https://leetcode.cn/problems/koko-eating-bananas/",
+  "language": "python3",
+  "source_sha256": "41cfe3f902d1f2e2aca31e1363cbe1ce2cc68001e280ff9e1dda4b62a847aa58",
+  "snapshot_sha256": "d9d893a045e09d83cca8baba0686208be1d86aa8c6801bc564448037af9aed13",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "54380458c1d34461c53b30c9fbeb4bbad7db2798cc43a2b59df358fd0a61e5bb"
+  }
+}

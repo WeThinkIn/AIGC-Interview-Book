@@ -1,0 +1,21 @@
+{
+  "question_id": "826",
+  "internal_id": "853",
+  "slug": "most-profit-assigning-work",
+  "source_url": "https://leetcode.cn/problems/most-profit-assigning-work/",
+  "language": "python3",
+  "source_sha256": "52be02d7bd9daa1eb23494a11b886ce1538bb47af8389d84c3e55e3ffa00e539",
+  "snapshot_sha256": "48a141d3f5288670d816ae9e91af029ad5d4a08701722a165ba9f4229e3402a8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3233cf95bd62e5d1cf405cb4b7e03c1fc3dadfcc36f4bd735b70586ae83fc80d"
+  }
+}

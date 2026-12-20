@@ -1,0 +1,21 @@
+{
+  "question_id": "843",
+  "internal_id": "873",
+  "slug": "guess-the-word",
+  "source_url": "https://leetcode.cn/problems/guess-the-word/",
+  "language": "python3",
+  "source_sha256": "a28794f725d63203548b07a3ec1e7a3ab4e513f27f3c72614dfec4986ba97f15",
+  "snapshot_sha256": "34ca813cfb8c750d24d8f2749504f1a7c0d4a26198f9a2b40517c4057485b277",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "7eb22120cd0e985b3cf2faba44943c8eae75d4cb7862c56213a8e0a019f67254"
+  }
+}

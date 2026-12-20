@@ -1,0 +1,21 @@
+{
+  "question_id": "1408",
+  "internal_id": "1524",
+  "slug": "string-matching-in-an-array",
+  "source_url": "https://leetcode.cn/problems/string-matching-in-an-array/",
+  "language": "python3",
+  "source_sha256": "06d7ffbc103af88719e290fa4b706e53d0329de9817a7be5c1768ca18bf128f5",
+  "snapshot_sha256": "1ce94031bcecdb3aedf547a7000d1cb0fcd880b13b70bd955989eba426d2f430",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "d48974fd3a9854fd7bad4d207db90eed031449cba6331e1b6389418035ac4d1c"
+  }
+}

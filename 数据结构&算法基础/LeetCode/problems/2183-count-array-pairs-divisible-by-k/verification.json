@@ -1,0 +1,21 @@
+{
+  "question_id": "2183",
+  "internal_id": "2301",
+  "slug": "count-array-pairs-divisible-by-k",
+  "source_url": "https://leetcode.cn/problems/count-array-pairs-divisible-by-k/",
+  "language": "python3",
+  "source_sha256": "9e551a7a274c0d34869beca3648f8523d73bf7e7cbb163e3bc11718a2a80565e",
+  "snapshot_sha256": "cba2c12f98960070c402c46b208b9fef4d3b6084cd6f8371ead48b0b20db21c8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f7fa5fd12a66131b4bff3222367a4e2a837448f23b3af12de0ed785286986f2e"
+  }
+}

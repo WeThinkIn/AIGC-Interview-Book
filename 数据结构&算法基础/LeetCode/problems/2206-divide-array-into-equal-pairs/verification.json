@@ -1,0 +1,21 @@
+{
+  "question_id": "2206",
+  "internal_id": "2308",
+  "slug": "divide-array-into-equal-pairs",
+  "source_url": "https://leetcode.cn/problems/divide-array-into-equal-pairs/",
+  "language": "python3",
+  "source_sha256": "bd389e054080565ff4160501ff4c3fcdf9e751da71e6fc842292b077e331a1ef",
+  "snapshot_sha256": "35cc7bf5eef171472764677728bb4ea74c2bd6f2330b9a1cd906c1fa8aadfb86",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8e967513e89501d1e5f8d244286f6919c922b645f5b2fb3856f8d51886b96585"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1780",
+  "internal_id": "1889",
+  "slug": "check-if-number-is-a-sum-of-powers-of-three",
+  "source_url": "https://leetcode.cn/problems/check-if-number-is-a-sum-of-powers-of-three/",
+  "language": "python3",
+  "source_sha256": "27cc041f3e7628c0a6f9bc721a19dcc2a8f85cab5b24ddf0c85d993dce57d99f",
+  "snapshot_sha256": "3b6cb8bcb70bf6daeee16ff9a986d834d9c9c3fcbe5fb795ee029cd3ff6042b4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0756bd1bdea89b37e64e57c6d17e4d3b8430b83212eba17717f85920f5845477"
+  }
+}

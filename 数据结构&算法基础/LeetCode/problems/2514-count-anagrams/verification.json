@@ -1,0 +1,21 @@
+{
+  "question_id": "2514",
+  "internal_id": "2605",
+  "slug": "count-anagrams",
+  "source_url": "https://leetcode.cn/problems/count-anagrams/",
+  "language": "python3",
+  "source_sha256": "5e8894013423acc3496c39b04dd714f8d135cf3baa92521d5aa05ac30a416b4b",
+  "snapshot_sha256": "33b18b4b0bddc10fbbe756c34fd4ec66680b6cf3efe53200d8c44b9416d5d5d5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9d494112a21568fecd297c4232efc50a72ea6d1cad1344e27ad3d00c3d251b36"
+  }
+}

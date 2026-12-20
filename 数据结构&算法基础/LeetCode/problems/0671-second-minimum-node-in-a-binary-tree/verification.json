@@ -1,0 +1,50 @@
+{
+  "question_id": "671",
+  "internal_id": "671",
+  "slug": "second-minimum-node-in-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/second-minimum-node-in-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "791013d4c5adc245fd0a152810025be280f0afbbda6ec8301de66a078c43ccef",
+  "snapshot_sha256": "b4a43ee1d38959321eddbd32f2291a49ed284d2e20ba0796bdb1fc122c1b9e62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152262,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 89.24320000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:50:28.389517+00:00",
+  "submission_url": "https://leetcode.cn/problems/second-minimum-node-in-a-binary-tree/submissions/764152262/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 39,
+  "totalTestCaseCnt": 39,
+  "timestamp": 1797493824,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "edd8b5ee77e961ba29c9e545cbefe7046766b7fe27ef60dd6f342f46403c905d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "791013d4c5adc245fd0a152810025be280f0afbbda6ec8301de66a078c43ccef",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152262"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/second-minimum-node-in-a-binary-tree/submissions/764152262/",
+    "testCases": 39,
+    "runtime": 100.0,
+    "memory": 89.24320000000006,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:50:28.389517+00:00"
+  }
+}

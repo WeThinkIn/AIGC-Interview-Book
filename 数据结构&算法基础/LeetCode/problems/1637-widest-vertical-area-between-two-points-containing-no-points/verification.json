@@ -1,0 +1,21 @@
+{
+  "question_id": "1637",
+  "internal_id": "1742",
+  "slug": "widest-vertical-area-between-two-points-containing-no-points",
+  "source_url": "https://leetcode.cn/problems/widest-vertical-area-between-two-points-containing-no-points/",
+  "language": "python3",
+  "source_sha256": "4d042e8d4650f05a2a4b86c68e5a08e09d2b54b01ab5c7212f2dd2b92a9227b5",
+  "snapshot_sha256": "e8e2ba9447f2549d51a306eb2482c11c245deb0fa6042c7bab36179bcb35d842",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "8c5f0d7c11da12e0f489c4ff9d084df8cb01e94039a90c17ecd40c2369119012"
+  }
+}

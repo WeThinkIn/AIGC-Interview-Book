@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 093",
+  "internal_id": "1000271",
+  "slug": "Q91FMA",
+  "source_url": "https://leetcode.cn/problems/Q91FMA/",
+  "language": "python3",
+  "source_sha256": "b8437097409879098a9a13bf4e9621fad2167f419721be98aae3006dcbe37a7c",
+  "snapshot_sha256": "0600de3d38f25abe06629d63adfb2782394af3e7e8130467a1f55e0508441b4a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "8577061079b37aa732fc8cc39e586cab28295c3f6b7587fc6312c8d867020e90"
+  }
+}

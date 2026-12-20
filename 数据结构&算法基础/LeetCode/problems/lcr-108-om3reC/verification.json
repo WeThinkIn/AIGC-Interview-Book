@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 108",
+  "internal_id": "1000300",
+  "slug": "om3reC",
+  "source_url": "https://leetcode.cn/problems/om3reC/",
+  "language": "python3",
+  "source_sha256": "84d24c6dacdbca61f26c0e54b93f1e00f25445d7dd2fdbb4a1810bc085d3c77f",
+  "snapshot_sha256": "db1f144d0ca899e3bbbd39bd9393514b7290e0291e8a7b4b55c768aca5032306",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "75ca333d3ecf8bdb7c3ff727d8cfad7e45a2354398d177abcf327add238153f7"
+  }
+}

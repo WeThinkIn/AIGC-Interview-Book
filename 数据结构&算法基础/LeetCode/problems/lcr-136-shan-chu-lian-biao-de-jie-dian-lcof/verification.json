@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 136",
+  "internal_id": "100299",
+  "slug": "shan-chu-lian-biao-de-jie-dian-lcof",
+  "source_url": "https://leetcode.cn/problems/shan-chu-lian-biao-de-jie-dian-lcof/",
+  "language": "python3",
+  "source_sha256": "041643633c3e8ca30607bf83bcb20e5d41c62bc1b395dc52c85da1a5a8f31a74",
+  "snapshot_sha256": "be323c399dbc3195a36493ed14383f5a0d561a88c3f469a6e0e13dc45c55105f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "08c54b8acf6349bafc5de82b7a1e1a9be55f360715a5af6cbf070af896c51c6d"
+  }
+}

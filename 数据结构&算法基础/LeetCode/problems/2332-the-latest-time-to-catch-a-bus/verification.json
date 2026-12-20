@@ -1,0 +1,21 @@
+{
+  "question_id": "2332",
+  "internal_id": "2417",
+  "slug": "the-latest-time-to-catch-a-bus",
+  "source_url": "https://leetcode.cn/problems/the-latest-time-to-catch-a-bus/",
+  "language": "python3",
+  "source_sha256": "a44c827666902fc0f2977c3747675d9b0bb78e761a2cfa652146984e8043886c",
+  "snapshot_sha256": "807515d825f9ab2b13f80126e2c5817ab93fcf9e06e0da3fcab7a9b88a039bf3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8283be7d00a9f114f7baa5f664c17596f2cdaf04ee9723241b2567a3fcbe2aee"
+  }
+}

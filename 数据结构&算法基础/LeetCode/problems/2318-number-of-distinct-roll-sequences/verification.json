@@ -1,0 +1,21 @@
+{
+  "question_id": "2318",
+  "internal_id": "2404",
+  "slug": "number-of-distinct-roll-sequences",
+  "source_url": "https://leetcode.cn/problems/number-of-distinct-roll-sequences/",
+  "language": "python3",
+  "source_sha256": "236defd8424d976dbe1fba8bf13d545363d37d64c2359788fb13f7b47feda552",
+  "snapshot_sha256": "18540c1b42dad39672792cad481fb1c316dca2728c57ed96de150974d3a50520",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7616d3eeed4ab74e2eee2822ba00d7d4fc555bae11a0b4d4ef2854d9414f018b"
+  }
+}

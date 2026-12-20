@@ -1,0 +1,11 @@
+{
+  "number": 427,
+  "title": "建立四叉树",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "4939182dc8524885bd4daf48f1a76776bed01a816eeb3378cf7482e6c210796a",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 46,
+  "official_status": "not_submitted"
+}

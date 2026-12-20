@@ -1,0 +1,21 @@
+{
+  "question_id": "2250",
+  "internal_id": "2333",
+  "slug": "count-number-of-rectangles-containing-each-point",
+  "source_url": "https://leetcode.cn/problems/count-number-of-rectangles-containing-each-point/",
+  "language": "python3",
+  "source_sha256": "6584dad1b19974764b83305668543cb784fa58664cfea10e005e4cafcda4d3d3",
+  "snapshot_sha256": "13fda1313d22ba76ac6798199bd5fc322e95f0dd01bd6596e5cc2d54f7c5cb69",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "00c2dac6c9e91d71d4f4ca1937a67bce08a195c7be5711a071f2426229eb84fe"
+  }
+}

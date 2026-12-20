@@ -1,0 +1,62 @@
+{
+  "number": 568,
+  "title": "最大休假天数",
+  "slug": "maximum-vacation-days",
+  "url": "https://leetcode.cn/problems/maximum-vacation-days/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "568",
+      "internal_id": "568",
+      "slug": "maximum-vacation-days",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-vacation-days/",
+      "file": "solution.py",
+      "source_sha256": "6c7e154900adcb7041c8c615ba585b40a5c469fc29ce989ba2e76ca697edc276",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 100,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "568",
+      "internal_id": "568",
+      "slug": "maximum-vacation-days",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-vacation-days/",
+      "file": "solution.cpp",
+      "source_sha256": "b15f95362bc266404fdad95adf8cadd3cbfceb5e0c2974325dc17ad435b848ff",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1de314dd47a2bc28c50e0d39e1eb8cab15e9ba118ce2150b2e3726d9e4c74f61"
+    },
+    {
+      "question_id": "568",
+      "internal_id": "568",
+      "slug": "maximum-vacation-days",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-vacation-days/",
+      "file": "Solution.java",
+      "source_sha256": "7d61d0741fd8af6410f247282b5c4fa133a8aba3ea19f5197a0bfe6c8309d77a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1de314dd47a2bc28c50e0d39e1eb8cab15e9ba118ce2150b2e3726d9e4c74f61"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0568.Maximum%20Vacation%20Days/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

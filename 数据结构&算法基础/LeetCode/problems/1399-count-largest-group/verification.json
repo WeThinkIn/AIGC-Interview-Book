@@ -1,0 +1,21 @@
+{
+  "question_id": "1399",
+  "internal_id": "1500",
+  "slug": "count-largest-group",
+  "source_url": "https://leetcode.cn/problems/count-largest-group/",
+  "language": "python3",
+  "source_sha256": "51d7a7afcd6032a2de0ded038b2ca3a39116c99955b05165610feb04ca0f1b20",
+  "snapshot_sha256": "04a32ea5db27be552e76e48618d542ca0afff4e067642aca92dcf52ea2cc9008",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "88acfc84bc959bb27b11814d742dab8c790d66b95f14973feb061e5aa2e52834"
+  }
+}

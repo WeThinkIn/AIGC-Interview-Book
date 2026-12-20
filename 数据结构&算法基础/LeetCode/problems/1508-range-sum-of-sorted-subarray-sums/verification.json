@@ -1,0 +1,21 @@
+{
+  "question_id": "1508",
+  "internal_id": "1615",
+  "slug": "range-sum-of-sorted-subarray-sums",
+  "source_url": "https://leetcode.cn/problems/range-sum-of-sorted-subarray-sums/",
+  "language": "python3",
+  "source_sha256": "b949d63bad33453f268807fc7fee838e06b355810574929c6a4d638c282a6763",
+  "snapshot_sha256": "308b770dc60e5e96f55aa86d4d7d26b08077c63501d991578638af59014e0c2c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "562761896aff2f37729dcc9761170a640312b96cdff0ff976e6536ccde9ed30b"
+  }
+}

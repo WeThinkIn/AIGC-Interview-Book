@@ -1,0 +1,21 @@
+{
+  "question_id": "2415",
+  "internal_id": "2493",
+  "slug": "reverse-odd-levels-of-binary-tree",
+  "source_url": "https://leetcode.cn/problems/reverse-odd-levels-of-binary-tree/",
+  "language": "python3",
+  "source_sha256": "f3b574d33e86f934907ca1bb404c3ff8930053e5b216daea76984db97530ef31",
+  "snapshot_sha256": "51415a17943405d4ca7cc09f2724edf266a7fa2a59ca288cbb53fa91979735af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8e401e17a5966993f43c10ec575e266368382c1222790da1c29fd1c6d48d4c78"
+  }
+}

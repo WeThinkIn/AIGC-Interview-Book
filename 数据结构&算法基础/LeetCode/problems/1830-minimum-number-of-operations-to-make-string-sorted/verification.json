@@ -1,0 +1,21 @@
+{
+  "question_id": "1830",
+  "internal_id": "1941",
+  "slug": "minimum-number-of-operations-to-make-string-sorted",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-make-string-sorted/",
+  "language": "python3",
+  "source_sha256": "7d31c1e64131962023b0d7e83c3b7b1dbf8fabfe0259b90cb59843baf9c527ee",
+  "snapshot_sha256": "41962aff66208400ecc5029ff51dac8c2a88d3a4da476ad77f27940a98687350",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b4408923d2c5e0d55f5216045aef97c435183fdeed27acabb938de8bf67ae387"
+  }
+}

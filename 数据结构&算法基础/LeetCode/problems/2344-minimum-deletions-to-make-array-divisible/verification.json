@@ -1,0 +1,21 @@
+{
+  "question_id": "2344",
+  "internal_id": "2423",
+  "slug": "minimum-deletions-to-make-array-divisible",
+  "source_url": "https://leetcode.cn/problems/minimum-deletions-to-make-array-divisible/",
+  "language": "python3",
+  "source_sha256": "ab03dd1924dc63f8c7eb0155a1f53b3b8140a5457babff31871e0acfa279b6ca",
+  "snapshot_sha256": "2e26d0664bb093b7797509ef491603a9cd0fbdb5a1befd07b68d559398dd3b5b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ee675943eb44e2a8ccea387d42c32f71e8011e4001b52f805eba159e59f6b298"
+  }
+}

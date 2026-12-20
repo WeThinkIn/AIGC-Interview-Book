@@ -1,0 +1,21 @@
+{
+  "question_id": "1169",
+  "internal_id": "1272",
+  "slug": "invalid-transactions",
+  "source_url": "https://leetcode.cn/problems/invalid-transactions/",
+  "language": "python3",
+  "source_sha256": "02f7183542a2681c5950e19a9c2cb3e490789eb4edc9673e1f4ed2d71e6e31cd",
+  "snapshot_sha256": "a831b4151de5af79d4c98c596cd6e6a3b4ec6612fd31c8fb398a6761a78bbdf9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 71,
+    "examples_sha256": "53c10219e6964c99efe5df637a88446368af580cc8695d9c747e21e91f1b38d5"
+  }
+}

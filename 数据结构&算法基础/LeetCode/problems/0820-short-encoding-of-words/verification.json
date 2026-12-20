@@ -1,0 +1,21 @@
+{
+  "question_id": "820",
+  "internal_id": "839",
+  "slug": "short-encoding-of-words",
+  "source_url": "https://leetcode.cn/problems/short-encoding-of-words/",
+  "language": "python3",
+  "source_sha256": "86978dad31fdcb76e680e4828413a63beb0fa73ca1f71f17351c9b52ebbb7850",
+  "snapshot_sha256": "9e0ef8370fa11f958f07016bfc00b32675b64bce3cf7cdd1e183366d35eeaa98",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "527e5eaf9ee2f9485aad54e43605fd6b6050e75a2017ab8d5b6b345e04ba7521"
+  }
+}

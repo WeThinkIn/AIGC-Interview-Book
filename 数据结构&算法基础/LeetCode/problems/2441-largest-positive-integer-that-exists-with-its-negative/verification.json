@@ -1,0 +1,21 @@
+{
+  "question_id": "2441",
+  "internal_id": "2524",
+  "slug": "largest-positive-integer-that-exists-with-its-negative",
+  "source_url": "https://leetcode.cn/problems/largest-positive-integer-that-exists-with-its-negative/",
+  "language": "python3",
+  "source_sha256": "16651cc3e97823e3f8bd33189b7d8bea13f0a4cd67fda35a3140915bc032fb18",
+  "snapshot_sha256": "11742ab2a26def3e7e8e6aaab06267d1501a838787e1e180c4b9f90aac27ae79",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "623b9cd2faaf6f190be8f611680878b32a02b6d1ef37912d2169df636ed2bc88"
+  }
+}

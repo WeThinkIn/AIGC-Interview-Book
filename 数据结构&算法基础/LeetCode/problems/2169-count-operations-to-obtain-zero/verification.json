@@ -1,0 +1,21 @@
+{
+  "question_id": "2169",
+  "internal_id": "2288",
+  "slug": "count-operations-to-obtain-zero",
+  "source_url": "https://leetcode.cn/problems/count-operations-to-obtain-zero/",
+  "language": "python3",
+  "source_sha256": "eb2d35cdd8dbcc012794ce47fa8a7c41b277a7e104c98e7245d9297e7dae416e",
+  "snapshot_sha256": "fb241a3709b3f12943db8ace275b0f8e588d3e21d30bad312e196337f4c4dbb2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "09e1c15ee74c37911f8c7e0f272f38d2b7ca320a4187513ba34425824b63c060"
+  }
+}

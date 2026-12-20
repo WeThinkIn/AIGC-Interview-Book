@@ -1,0 +1,50 @@
+{
+  "question_id": "334",
+  "internal_id": "334",
+  "slug": "increasing-triplet-subsequence",
+  "source_url": "https://leetcode.cn/problems/increasing-triplet-subsequence/",
+  "language": "python3",
+  "source_sha256": "48c6fb21f2c2789c50add50a397fc6b3e60192982d2d755d58fc9ac092e35019",
+  "snapshot_sha256": "bced98d20ad1bc404a83a38b0010e58ed059943b7708e31a3e914da019d7b740",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044983,
+  "runtimePercentile": 91.7313,
+  "memoryPercentile": 72.73880000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:22:16.220036+00:00",
+  "submission_url": "https://leetcode.cn/problems/increasing-triplet-subsequence/submissions/764044983/",
+  "runtimeDisplay": "13 ms",
+  "memoryDisplay": "38.1 MB",
+  "passedTestCaseCnt": 89,
+  "totalTestCaseCnt": 89,
+  "timestamp": 1797409336,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "f4ea65832bb1d63e299542be7f3a83067d6a8da9237a94674361287313ded8e2"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "48c6fb21f2c2789c50add50a397fc6b3e60192982d2d755d58fc9ac092e35019",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044983"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/increasing-triplet-subsequence/submissions/764044983/",
+    "testCases": 89,
+    "runtime": 91.7313,
+    "memory": 72.73880000000001,
+    "runtimeDisplay": "13 ms",
+    "memoryDisplay": "38.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:22:16.220036+00:00"
+  }
+}

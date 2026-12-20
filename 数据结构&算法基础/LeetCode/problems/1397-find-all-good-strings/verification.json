@@ -1,0 +1,21 @@
+{
+  "question_id": "1397",
+  "internal_id": "1513",
+  "slug": "find-all-good-strings",
+  "source_url": "https://leetcode.cn/problems/find-all-good-strings/",
+  "language": "python3",
+  "source_sha256": "60af9deab00bb3b2da3838ad495fd80a5a5b5223d7abd653775d64266b533d46",
+  "snapshot_sha256": "cebc065022910b19df5f4cc4fb505d5adc232ad27fae0dae18bc564af0d19f4c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "6373e7c0c8604201a700e92bd6bff0958097fd8bff5b674066f80d46a7d53f9e"
+  }
+}

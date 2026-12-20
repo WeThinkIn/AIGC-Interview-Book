@@ -1,0 +1,21 @@
+{
+  "question_id": "792",
+  "internal_id": "808",
+  "slug": "number-of-matching-subsequences",
+  "source_url": "https://leetcode.cn/problems/number-of-matching-subsequences/",
+  "language": "python3",
+  "source_sha256": "4ee6809fa8797635481382d1943f96784d27249a983592e59b6a5f6f72fc1b68",
+  "snapshot_sha256": "bc79d6036765220e0291169c2e93c4cf4ff61eaf262f0429836aec52e115bced",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "f58b3224872295f6dd45bc6df2711d52633ec60fa699d326ec82088c669ae4d2"
+  }
+}

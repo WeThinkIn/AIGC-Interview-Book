@@ -1,0 +1,21 @@
+{
+  "question_id": "1345",
+  "internal_id": "1447",
+  "slug": "jump-game-iv",
+  "source_url": "https://leetcode.cn/problems/jump-game-iv/",
+  "language": "python3",
+  "source_sha256": "d4827577909096c498c68168ddf7f3989acf926634e80016d5987864be9416a1",
+  "snapshot_sha256": "f1abf5cc0910380781fe7b72ec144b97343b41fdca8473f679a03fa6fbb5547f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "1e7ba12c19cc71ebd3f26b62698fd03dd47f78f028fe7e4878daa83ae7efe2ab"
+  }
+}

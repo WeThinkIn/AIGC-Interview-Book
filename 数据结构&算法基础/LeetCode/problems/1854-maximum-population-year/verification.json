@@ -1,0 +1,21 @@
+{
+  "question_id": "1854",
+  "internal_id": "1983",
+  "slug": "maximum-population-year",
+  "source_url": "https://leetcode.cn/problems/maximum-population-year/",
+  "language": "python3",
+  "source_sha256": "9eac23aa49d8b92810a4ad6e1ff104ce7816a79a73e4ddff8dcfdfbf79fd2abd",
+  "snapshot_sha256": "588daf88955e23badedc007abbfb3bbebf3a5fb03994c0eba8150b20d70aa0d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5eeac8fe08b240eb9ba533a75b0980fc9877e71616c3d111ec790aeecb075384"
+  }
+}

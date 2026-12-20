@@ -1,0 +1,21 @@
+{
+  "question_id": "1128",
+  "internal_id": "1227",
+  "slug": "number-of-equivalent-domino-pairs",
+  "source_url": "https://leetcode.cn/problems/number-of-equivalent-domino-pairs/",
+  "language": "python3",
+  "source_sha256": "7c2f0b7fad91d81a8fc406c9864b25b7c6b66b0c9d023440bd5b0141ae0e218b",
+  "snapshot_sha256": "3dcae6b32c020964b9a0712038104efca0f7f5c77ce6093e62934bc8bd841de8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "df31ed05aa8dc038898bda9a6c46b94ec37f3005b4eed46df11a3e09996af010"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2257",
+  "internal_id": "2343",
+  "slug": "count-unguarded-cells-in-the-grid",
+  "source_url": "https://leetcode.cn/problems/count-unguarded-cells-in-the-grid/",
+  "language": "python3",
+  "source_sha256": "53d1c29b98f06966eda0d4161fe5d2489b1833265d7cc461d6efa71ac66df1b5",
+  "snapshot_sha256": "67b2034f579631e7f5d60a651f28b7118c29daec307aaab4d35b2d7ced68ff23",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9bea8d497435b679eea731f4abf603f9e885f5a68979cf96ec12f5393152ae79"
+  }
+}

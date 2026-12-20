@@ -1,0 +1,21 @@
+{
+  "question_id": "1048",
+  "internal_id": "1129",
+  "slug": "longest-string-chain",
+  "source_url": "https://leetcode.cn/problems/longest-string-chain/",
+  "language": "python3",
+  "source_sha256": "122e618ca3771b17825e40c8bcbc999c08d8015341a2cb848bacb95db61be143",
+  "snapshot_sha256": "c84706fe3ff2bfd27c55d2dd1ecfbf278b177210d20ff6e57f25ff28d2ae7e97",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "05cff887431292f7ac89dab10eae33c3d9bdf26d0f6bc7903d67c673fda49f7f"
+  }
+}

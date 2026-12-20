@@ -1,0 +1,21 @@
+{
+  "question_id": "2155",
+  "internal_id": "2261",
+  "slug": "all-divisions-with-the-highest-score-of-a-binary-array",
+  "source_url": "https://leetcode.cn/problems/all-divisions-with-the-highest-score-of-a-binary-array/",
+  "language": "python3",
+  "source_sha256": "87b6519b65d6a43d2a2d73b462ebc711dd3e5d946d77bfbfc95850a6dd5b42a2",
+  "snapshot_sha256": "e1aaf360941dbac7bc28bbb248448024b5594d60fbf2edabaf6a57054503e52f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "13f0fa098e30e3a9f91e78a6f06ce2b012f3e5267c6c23c65505b52af63be0a3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1544",
+  "internal_id": "1666",
+  "slug": "make-the-string-great",
+  "source_url": "https://leetcode.cn/problems/make-the-string-great/",
+  "language": "python3",
+  "source_sha256": "3b9c6529c16856e2261acde297f173c969973a2185e633c428d28a125164de75",
+  "snapshot_sha256": "25f2bacbf121d67c2b6f4faf0ceba82ff1fea2a18248677320927e2c9dd05788",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5373e596b7461a8ac60cb19459d244c3ecf35cd85e57bf4f25fe10088aa9cbe9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 038",
+  "internal_id": "1000282",
+  "slug": "iIQa4I",
+  "source_url": "https://leetcode.cn/problems/iIQa4I/",
+  "language": "python3",
+  "source_sha256": "c81fb86d2444ac35b1b686ef64eee8d5673da87469e81027db033d89bfed470a",
+  "snapshot_sha256": "ae8364fd126eafef023b399dbda06d47d0ed79fc2e0b2e1b4298e78fe29bfb61",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "265e038d8738c4b509141f27339dfbc9067de6022c6fa16e802dd16ba95f019d"
+  }
+}

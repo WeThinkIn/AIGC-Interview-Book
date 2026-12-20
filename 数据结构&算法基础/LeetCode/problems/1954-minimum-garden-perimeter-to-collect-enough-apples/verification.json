@@ -1,0 +1,21 @@
+{
+  "question_id": "1954",
+  "internal_id": "1295",
+  "slug": "minimum-garden-perimeter-to-collect-enough-apples",
+  "source_url": "https://leetcode.cn/problems/minimum-garden-perimeter-to-collect-enough-apples/",
+  "language": "python3",
+  "source_sha256": "cce6c32331c75fbb25aec68b5cecb46fa552f64fc5acf33c232db2439ef7e138",
+  "snapshot_sha256": "216e57be9ef4b2c8c429dbaad8291c7c8f90293cb7a8f47145e07bc1589f7dc8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7eca74e6a3d744f69827b3fa6bfc63e70a0f52a123d2c20a386d3abd6528a35d"
+  }
+}

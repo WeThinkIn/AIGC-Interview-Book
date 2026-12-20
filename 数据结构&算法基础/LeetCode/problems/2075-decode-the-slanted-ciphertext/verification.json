@@ -1,0 +1,21 @@
+{
+  "question_id": "2075",
+  "internal_id": "2197",
+  "slug": "decode-the-slanted-ciphertext",
+  "source_url": "https://leetcode.cn/problems/decode-the-slanted-ciphertext/",
+  "language": "python3",
+  "source_sha256": "ec1f8b506b475296927a99385301068d6765daa52fb6f618ba6aa36ab6d932d9",
+  "snapshot_sha256": "b4354df2779b3dc901dbfb750421b57c6a256bb64c560675b1fcdd5b7a54d304",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f3252fcf1d82aef2e339db4584c4e24b7529d6c2749ad31e95c95046c0a11d24"
+  }
+}

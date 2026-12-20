@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 005",
+  "internal_id": "1000236",
+  "slug": "aseY1I",
+  "source_url": "https://leetcode.cn/problems/aseY1I/",
+  "language": "python3",
+  "source_sha256": "12121ae099a1ffdb7971dc5e31bbb085862c53d32093130fcbb5b07283d0cba7",
+  "snapshot_sha256": "5f41f783b224b6348d8d9d35bf5e7ef36be331b4254fcae7038c83d8c8f22af9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "95cfd5bb44eab57fc978d7491276722f632f2909eb02a2de9221825f01e3c6b5"
+  }
+}

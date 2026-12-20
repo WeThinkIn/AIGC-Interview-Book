@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 55",
+  "internal_id": "1000438",
+  "slug": "PTXy4P",
+  "source_url": "https://leetcode.cn/problems/PTXy4P/",
+  "language": "python3",
+  "source_sha256": "316a85fd883726042b952791e138d84773d4d1198bb244b8c7cdecfdec309ed0",
+  "snapshot_sha256": "f2866511ac3c27814df22b6a828221112ffebf2c13e1f8d9fa155afa7506392e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "151a84667178990181d9161e7f640907a86c49e3b95ecd7308c28d32dc7bc50c"
+  }
+}

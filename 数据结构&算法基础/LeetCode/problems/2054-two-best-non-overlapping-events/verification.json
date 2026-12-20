@@ -1,0 +1,21 @@
+{
+  "question_id": "2054",
+  "internal_id": "2164",
+  "slug": "two-best-non-overlapping-events",
+  "source_url": "https://leetcode.cn/problems/two-best-non-overlapping-events/",
+  "language": "python3",
+  "source_sha256": "f974a707518600c60b96f37e447a0344b8f7503babc925ef1270263ed36aa16a",
+  "snapshot_sha256": "04d47ca690de126dd44e117f1e8f10e56668ebc4fd5a24301f243dccd2dbf069",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "166ac7ea30bda779f6c2692e729f71fe15aff24e8626bb836e24cfacb5d5b44e"
+  }
+}

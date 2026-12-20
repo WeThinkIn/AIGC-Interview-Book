@@ -1,0 +1,21 @@
+{
+  "question_id": "1641",
+  "internal_id": "1761",
+  "slug": "count-sorted-vowel-strings",
+  "source_url": "https://leetcode.cn/problems/count-sorted-vowel-strings/",
+  "language": "python3",
+  "source_sha256": "17b299ce59c81a86a6dc0feb2c120ff316672d10aa41bcc2f579b795e23bdc67",
+  "snapshot_sha256": "997958f6f973263f437cd681bde4ee24e41ed34a0b87922bdd2445a3a7c1174f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "d878b8988b8662e2c26bb780e9b8899ee0d8890636e9c5bfef75806afe64727b"
+  }
+}

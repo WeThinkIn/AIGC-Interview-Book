@@ -1,0 +1,21 @@
+{
+  "question_id": "1080",
+  "internal_id": "1157",
+  "slug": "insufficient-nodes-in-root-to-leaf-paths",
+  "source_url": "https://leetcode.cn/problems/insufficient-nodes-in-root-to-leaf-paths/",
+  "language": "python3",
+  "source_sha256": "1705f42f5f86774080458659e077dbfb9b7dcad6d1bf9513d3cd2be241a1aea8",
+  "snapshot_sha256": "f14d45902000a1ca0cf2bd6555c975e59d9221e14f70f16b622475b92d033807",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "9cdcf3004a8f928aea7d3be0df47eead33831c4770a2ffb24264afb26e4b9f6b"
+  }
+}

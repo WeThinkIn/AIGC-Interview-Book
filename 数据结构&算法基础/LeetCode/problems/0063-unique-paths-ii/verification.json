@@ -1,0 +1,50 @@
+{
+  "question_id": "63",
+  "internal_id": "63",
+  "slug": "unique-paths-ii",
+  "source_url": "https://leetcode.cn/problems/unique-paths-ii/",
+  "language": "python3",
+  "source_sha256": "fa2194c21e3c9d1cd9ac2bb7025712aba0cc05bf9c67d6a6c8854429dc97d91d",
+  "snapshot_sha256": "abfea1f01519c766f6d225f874663160a5848cac36ca0544bf7ffebd5b0a50c3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035049,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 26.138499999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:23:07.677409+00:00",
+  "submission_url": "https://leetcode.cn/problems/unique-paths-ii/submissions/764035049/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 43,
+  "totalTestCaseCnt": 43,
+  "timestamp": 1797405788,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "a91e689a81170b10cff921613dd762b22d38a85f0b3fd9819ee2e5d4b28d2a62"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fa2194c21e3c9d1cd9ac2bb7025712aba0cc05bf9c67d6a6c8854429dc97d91d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035049"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/unique-paths-ii/submissions/764035049/",
+    "testCases": 43,
+    "runtime": 100.0,
+    "memory": 26.138499999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:23:07.677409+00:00"
+  }
+}

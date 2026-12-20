@@ -1,0 +1,11 @@
+{
+  "number": 150,
+  "title": "逆波兰表达式求值",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "7c9b11cea0ad0be09cebe71c9b86e146515374be1afc96c822c570ad7653c5a3",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

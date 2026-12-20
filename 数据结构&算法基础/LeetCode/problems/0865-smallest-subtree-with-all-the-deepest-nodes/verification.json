@@ -1,0 +1,21 @@
+{
+  "question_id": "865",
+  "internal_id": "896",
+  "slug": "smallest-subtree-with-all-the-deepest-nodes",
+  "source_url": "https://leetcode.cn/problems/smallest-subtree-with-all-the-deepest-nodes/",
+  "language": "python3",
+  "source_sha256": "6b2dabea58eb93d343b20f004b3d7dbbde6de64e2ade65506f637b820366aa26",
+  "snapshot_sha256": "45b157a90cbc8225385ec87347d1a3441d5e6a49cc1b59034c2b94d2c2b84020",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 81,
+    "examples_sha256": "2699c1a6e5c33e76e85ab5ade9ae8f3d4f1fab1026c3382d1d88d3273c35fd7f"
+  }
+}

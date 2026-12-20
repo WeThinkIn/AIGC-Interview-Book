@@ -1,0 +1,21 @@
+{
+  "question_id": "2390",
+  "internal_id": "2470",
+  "slug": "removing-stars-from-a-string",
+  "source_url": "https://leetcode.cn/problems/removing-stars-from-a-string/",
+  "language": "python3",
+  "source_sha256": "95bd54b1cd08d85f89df08103798e4f4b69a8a4a2cf828d61f9730b45d105bb2",
+  "snapshot_sha256": "3132ec991a63374ae42bb0f03ca1db23d3ea9371fd618102a01c9e0142f93dae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7293d3ade22bfb19e0b01da98a686cac935fb66ecb141262c643ab9984ee9d6f"
+  }
+}

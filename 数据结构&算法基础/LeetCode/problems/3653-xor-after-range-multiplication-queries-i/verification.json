@@ -1,0 +1,21 @@
+{
+  "question_id": "3653",
+  "internal_id": "3974",
+  "slug": "xor-after-range-multiplication-queries-i",
+  "source_url": "https://leetcode.cn/problems/xor-after-range-multiplication-queries-i/",
+  "language": "python3",
+  "source_sha256": "1c3140ce9ac61f33bc36c9c8060eb9b94bbc21ca90855ae5d38262c46fa83094",
+  "snapshot_sha256": "cbfa5e4d2c59b6be2088f27ee2440f120ce84aabe9a08924e5edf98bc9da7089",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "837c982d4e351ab188f369cc859c37d6da695dfd4e015ffb9c84f0bff4b92320"
+  }
+}

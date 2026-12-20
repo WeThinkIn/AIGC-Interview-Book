@@ -1,0 +1,50 @@
+{
+  "question_id": "81",
+  "internal_id": "81",
+  "slug": "search-in-rotated-sorted-array-ii",
+  "source_url": "https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/",
+  "language": "python3",
+  "source_sha256": "eb8592f6a138bed344867124559c3b4cf435f28be81a2d31686dc99003655326",
+  "snapshot_sha256": "35bf0249f558433dc9afdd53e747086e785c1920d19450ce55fadd36784c5193",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764035527,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 32.56389999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:26:09.870664+00:00",
+  "submission_url": "https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/submissions/764035527/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 286,
+  "totalTestCaseCnt": 286,
+  "timestamp": 1797405970,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "c2fa9149653eb725cc5f823ab80b6f764ab920c56905a387836e7f90367cd718"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "eb8592f6a138bed344867124559c3b4cf435f28be81a2d31686dc99003655326",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764035527"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/submissions/764035527/",
+    "testCases": 286,
+    "runtime": 100.0,
+    "memory": 32.56389999999996,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:26:09.870664+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2241",
+  "internal_id": "2352",
+  "slug": "design-an-atm-machine",
+  "source_url": "https://leetcode.cn/problems/design-an-atm-machine/",
+  "language": "python3",
+  "source_sha256": "9af55cdabde3ba20fb2488e8d5cd6050c8e3e4e43273859e6830be7242533759",
+  "snapshot_sha256": "f4e28347b0b5446cf8a793acfb7c70e3024c12efab0ca8e9d98778c690abdef2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "0ff86dbeb5315acde1755c5a0c0a0e358de1f7082745df92894b83264807106f"
+  }
+}

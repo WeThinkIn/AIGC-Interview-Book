@@ -1,0 +1,21 @@
+{
+  "question_id": "2392",
+  "internal_id": "2472",
+  "slug": "build-a-matrix-with-conditions",
+  "source_url": "https://leetcode.cn/problems/build-a-matrix-with-conditions/",
+  "language": "python3",
+  "source_sha256": "b991a00ed0a89742c5bd479d0aec7e6420041f31b2d472f74edb6914cd7c3fc7",
+  "snapshot_sha256": "db60c72c505678cf2da32c2683940e64ad39d4ea451366a4337ba2f8530df9f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "68d786bbf419c82ef9eba6c076db10f4cd1dbb6a0eb217ae8f9aad6461fc5e30"
+  }
+}

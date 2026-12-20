@@ -1,0 +1,62 @@
+{
+  "number": 294,
+  "title": "翻转游戏 II",
+  "slug": "flip-game-ii",
+  "url": "https://leetcode.cn/problems/flip-game-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "294",
+      "internal_id": "294",
+      "slug": "flip-game-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game-ii/",
+      "file": "solution.py",
+      "source_sha256": "e50cd2ed7b8e4aa5cc12dfb80dabcf34c4a1f862dcadc75327a8da2e96cb8d3f",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2047,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "294",
+      "internal_id": "294",
+      "slug": "flip-game-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "fd089c91a5d67436272ffc6f483a47b9c54207fce10aed47924cdd8f192ad803",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "4420e907e46cfdb3a6c41f1b90cad08f9f1a679b8f4158b807c2bc3ba58f5dd4"
+    },
+    {
+      "question_id": "294",
+      "internal_id": "294",
+      "slug": "flip-game-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/flip-game-ii/",
+      "file": "Solution.java",
+      "source_sha256": "eae8a7750a3a3fdecba8c6afa34950663e0708093799bd5ec777d4cd029d8208",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "4420e907e46cfdb3a6c41f1b90cad08f9f1a679b8f4158b807c2bc3ba58f5dd4"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0294.Flip%20Game%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

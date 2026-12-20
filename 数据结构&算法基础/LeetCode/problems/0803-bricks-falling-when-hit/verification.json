@@ -1,0 +1,21 @@
+{
+  "question_id": "803",
+  "internal_id": "821",
+  "slug": "bricks-falling-when-hit",
+  "source_url": "https://leetcode.cn/problems/bricks-falling-when-hit/",
+  "language": "python3",
+  "source_sha256": "cc81d5e237f6ddd7af83718789baaa1fa0a76a51944e5d4f2193235138340caa",
+  "snapshot_sha256": "04562a66731ed94f6638ec8030fdf0032f1f55360bce9722424296ffd09cabc6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 46,
+    "examples_sha256": "df6b6a86ac20ceaff01e783729722fbe53b90c81062a7908e527b540afafa9a2"
+  }
+}

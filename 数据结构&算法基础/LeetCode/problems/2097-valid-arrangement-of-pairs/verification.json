@@ -1,0 +1,21 @@
+{
+  "question_id": "2097",
+  "internal_id": "2201",
+  "slug": "valid-arrangement-of-pairs",
+  "source_url": "https://leetcode.cn/problems/valid-arrangement-of-pairs/",
+  "language": "python3",
+  "source_sha256": "a17f0597ecf2e43409215156a2f084f201401b27a02fe0d962cd49767f26a061",
+  "snapshot_sha256": "198b2b245f5d59a55caf254be00d3d6190be91264261c1d381f606be68914956",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0aa444908282f1a3f48b2c08dbdf531387b368b2b165267db06bae72451b2c53"
+  }
+}

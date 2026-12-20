@@ -1,0 +1,50 @@
+{
+  "question_id": "609",
+  "internal_id": "609",
+  "slug": "find-duplicate-file-in-system",
+  "source_url": "https://leetcode.cn/problems/find-duplicate-file-in-system/",
+  "language": "python3",
+  "source_sha256": "a9559fc6f4a35e9a344e3828930265c9d3b082dfc244b8b47978c2df7e4aee56",
+  "snapshot_sha256": "e9ead4f12611501d8aa2bc1584f1e3c2ff223ac9d7d26872cb1dfec40f79a07a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149419,
+  "runtimePercentile": 78.9473,
+  "memoryPercentile": 15.788799999999974,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:34:29.111042+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-duplicate-file-in-system/submissions/764149419/",
+  "runtimeDisplay": "19 ms",
+  "memoryDisplay": "26.2 MB",
+  "passedTestCaseCnt": 162,
+  "totalTestCaseCnt": 162,
+  "timestamp": 1797492865,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 46,
+    "examples_sha256": "c8c3c27215cbb3e0965fbbe6ba5653eed8ed6030c4b5e1b6263863d059356919"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "a9559fc6f4a35e9a344e3828930265c9d3b082dfc244b8b47978c2df7e4aee56",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149419"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-duplicate-file-in-system/submissions/764149419/",
+    "testCases": 162,
+    "runtime": 78.9473,
+    "memory": 15.788799999999974,
+    "runtimeDisplay": "19 ms",
+    "memoryDisplay": "26.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:34:29.111042+00:00"
+  }
+}

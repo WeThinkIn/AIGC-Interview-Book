@@ -1,0 +1,50 @@
+{
+  "question_id": "292",
+  "internal_id": "292",
+  "slug": "nim-game",
+  "source_url": "https://leetcode.cn/problems/nim-game/",
+  "language": "python3",
+  "source_sha256": "4335f03ea8e900b01701e3ceaecb30683d4b328b30500b4ff6136fa89bb23175",
+  "snapshot_sha256": "a331f2f7af634f4f66c2cb267542f9d92c848e7ce200b52dfda967b9852a0d43",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764043747,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 19.88550000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:14:55.829063+00:00",
+  "submission_url": "https://leetcode.cn/problems/nim-game/submissions/764043747/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 60,
+  "totalTestCaseCnt": 60,
+  "timestamp": 1797408896,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "4e4eac143018ad5c9c0bd9d39d2caec509ffd55ecd5cbfbf1950ab0d0178ff13"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4335f03ea8e900b01701e3ceaecb30683d4b328b30500b4ff6136fa89bb23175",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764043747"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/nim-game/submissions/764043747/",
+    "testCases": 60,
+    "runtime": 100.0,
+    "memory": 19.88550000000004,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:14:55.829063+00:00"
+  }
+}

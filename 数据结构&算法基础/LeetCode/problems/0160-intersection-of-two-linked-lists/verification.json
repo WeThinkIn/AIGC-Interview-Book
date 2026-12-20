@@ -1,0 +1,49 @@
+{
+  "question_id": "160",
+  "internal_id": "160",
+  "slug": "intersection-of-two-linked-lists",
+  "source_url": "https://leetcode.cn/problems/intersection-of-two-linked-lists/",
+  "language": "python3",
+  "source_sha256": "1e30584cd3a8afc59e73e561c1cbdd025b09bdbb65eaaefb158b11e854f74c1e",
+  "snapshot_sha256": "c52e0dd74ae1a9dd98a2f2ac6077770c15e11e7ced3c24ccab14d421569bce50",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027811,
+  "runtimePercentile": 69.8618,
+  "memoryPercentile": 9.881300000000053,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:35:37.591387+00:00",
+  "submission_url": "https://leetcode.cn/problems/intersection-of-two-linked-lists/submissions/764027811/",
+  "runtimeDisplay": "122 ms",
+  "memoryDisplay": "37.7 MB",
+  "passedTestCaseCnt": 41,
+  "totalTestCaseCnt": 41,
+  "timestamp": 1797402936,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1e30584cd3a8afc59e73e561c1cbdd025b09bdbb65eaaefb158b11e854f74c1e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027811"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/intersection-of-two-linked-lists/submissions/764027811/",
+    "testCases": 41,
+    "runtime": 69.8618,
+    "memory": 9.881300000000053,
+    "runtimeDisplay": "122 ms",
+    "memoryDisplay": "37.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:35:37.591387+00:00"
+  }
+}

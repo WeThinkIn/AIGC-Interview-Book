@@ -1,0 +1,21 @@
+{
+  "question_id": "1129",
+  "internal_id": "1229",
+  "slug": "shortest-path-with-alternating-colors",
+  "source_url": "https://leetcode.cn/problems/shortest-path-with-alternating-colors/",
+  "language": "python3",
+  "source_sha256": "8920502836e5db8a64a32f4f2de52259341a334a3801e87d428a5e76a121c37a",
+  "snapshot_sha256": "33b18e3370c9505519425dc28d3adaa39ce0ad9237031652b886d07502de9b9d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "f171ae40979b8b67d9c0901fd84aed82ef2af0f09e8a16f7f9e4fd034d2f4f9e"
+  }
+}

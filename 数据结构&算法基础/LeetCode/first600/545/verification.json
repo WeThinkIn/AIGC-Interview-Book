@@ -1,0 +1,62 @@
+{
+  "number": 545,
+  "title": "二叉树的边界",
+  "slug": "boundary-of-binary-tree",
+  "url": "https://leetcode.cn/problems/boundary-of-binary-tree/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "545",
+      "internal_id": "545",
+      "slug": "boundary-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/boundary-of-binary-tree/",
+      "file": "solution.py",
+      "source_sha256": "70c8338d85e4a604ae994d148857ca72a38a3a0e867c2f1e283ff7701a7496a2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "545",
+      "internal_id": "545",
+      "slug": "boundary-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/boundary-of-binary-tree/",
+      "file": "solution.cpp",
+      "source_sha256": "25a8600a45ea82c65a07a672637ed354a85d197f5ca78ae68fcad7a388b4d64c",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2947dcb9658cab00903506f93497a102c8a34d1b9aaf2eed1ab453b67d298c8f"
+    },
+    {
+      "question_id": "545",
+      "internal_id": "545",
+      "slug": "boundary-of-binary-tree",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/boundary-of-binary-tree/",
+      "file": "Solution.java",
+      "source_sha256": "b66b9d8d61c6a67fd9b8ba8093c24ec6f365fae9e14ba36f1c110e67d857952c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2947dcb9658cab00903506f93497a102c8a34d1b9aaf2eed1ab453b67d298c8f"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0545.Boundary%20of%20Binary%20Tree/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

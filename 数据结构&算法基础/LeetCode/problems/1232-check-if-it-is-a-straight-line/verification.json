@@ -1,0 +1,21 @@
+{
+  "question_id": "1232",
+  "internal_id": "1349",
+  "slug": "check-if-it-is-a-straight-line",
+  "source_url": "https://leetcode.cn/problems/check-if-it-is-a-straight-line/",
+  "language": "python3",
+  "source_sha256": "8a1459cb52d899627d7241280b8c9e8025ae835f7906c88da80afb20698890f7",
+  "snapshot_sha256": "0c80a6196cc9f9f79ebbef96f39ec5ab1bbfaf37412a56babe09ee14edbdbb7b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "5c6502fee83d1690f571f91d03d83a716ad6f14ecd5329b7b93e4ef28423ffe6"
+  }
+}

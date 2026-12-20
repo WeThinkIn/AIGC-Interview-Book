@@ -1,0 +1,50 @@
+{
+  "question_id": "209",
+  "internal_id": "209",
+  "slug": "minimum-size-subarray-sum",
+  "source_url": "https://leetcode.cn/problems/minimum-size-subarray-sum/",
+  "language": "python3",
+  "source_sha256": "e17635a210fefb0ed05f0d8bf11f910bdba021a7d3300665a2f811a137414acb",
+  "snapshot_sha256": "9df47271072d336d034f96fa566969be5bbf895d2157586f72a02ff29dde6bab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039657,
+  "runtimePercentile": 73.573,
+  "memoryPercentile": 12.609999999999975,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:49:48.612014+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-size-subarray-sum/submissions/764039657/",
+  "runtimeDisplay": "17 ms",
+  "memoryDisplay": "30.3 MB",
+  "passedTestCaseCnt": 23,
+  "totalTestCaseCnt": 23,
+  "timestamp": 1797407388,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "261e31e8d04d3737b0135b1204bc275d7027c905d15a8535057dd2e9a85e92ab"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e17635a210fefb0ed05f0d8bf11f910bdba021a7d3300665a2f811a137414acb",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039657"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-size-subarray-sum/submissions/764039657/",
+    "testCases": 23,
+    "runtime": 73.573,
+    "memory": 12.609999999999975,
+    "runtimeDisplay": "17 ms",
+    "memoryDisplay": "30.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:49:48.612014+00:00"
+  }
+}

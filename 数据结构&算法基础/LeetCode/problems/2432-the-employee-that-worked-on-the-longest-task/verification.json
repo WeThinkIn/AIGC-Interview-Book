@@ -1,0 +1,21 @@
+{
+  "question_id": "2432",
+  "internal_id": "2518",
+  "slug": "the-employee-that-worked-on-the-longest-task",
+  "source_url": "https://leetcode.cn/problems/the-employee-that-worked-on-the-longest-task/",
+  "language": "python3",
+  "source_sha256": "acc76091a564e7ebf6a507f9a59fcf221d966227eba4c62bfc9c3ca166c6bf6d",
+  "snapshot_sha256": "0d996620fa0f7b69fdcae09b185f115193c5ea5bec7599a00bbece5acea9db68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9b09e8e61724166dc0d118608dc4a89b47ac03ad7835982ef2fd47cebf8f1eff"
+  }
+}

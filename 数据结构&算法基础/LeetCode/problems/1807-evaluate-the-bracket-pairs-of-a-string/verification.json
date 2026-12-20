@@ -1,0 +1,21 @@
+{
+  "question_id": "1807",
+  "internal_id": "1934",
+  "slug": "evaluate-the-bracket-pairs-of-a-string",
+  "source_url": "https://leetcode.cn/problems/evaluate-the-bracket-pairs-of-a-string/",
+  "language": "python3",
+  "source_sha256": "ff563da09d824033b7295c5444e2225376a781a682775cd39a17e787d8a6d14e",
+  "snapshot_sha256": "e02c193ab4c94e37aceb961790eb153faf6d4433e5ab0e7d1c2318747d4ad6c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "75e4a09d680cce994ca0f5b08249dca94f82b116816f2c023e3ddd682712a2a8"
+  }
+}

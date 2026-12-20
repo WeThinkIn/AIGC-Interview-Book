@@ -1,0 +1,21 @@
+{
+  "question_id": "1961",
+  "internal_id": "2093",
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "source_url": "https://leetcode.cn/problems/check-if-string-is-a-prefix-of-array/",
+  "language": "python3",
+  "source_sha256": "33de8a8df68a4693f3f4e64c2c8e6d2fcf04d6faf840beb31bbb701f8458c948",
+  "snapshot_sha256": "c063e57ed241890190d3c429fc857560686432bc68d30b29e7673a05dda0a5be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "efcb1d15ffbf8bf1fd21d2df81f8f441faa8e268bcff06e384d93f83feb0a8c2"
+  }
+}

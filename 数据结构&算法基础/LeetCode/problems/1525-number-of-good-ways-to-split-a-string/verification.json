@@ -1,0 +1,21 @@
+{
+  "question_id": "1525",
+  "internal_id": "1632",
+  "slug": "number-of-good-ways-to-split-a-string",
+  "source_url": "https://leetcode.cn/problems/number-of-good-ways-to-split-a-string/",
+  "language": "python3",
+  "source_sha256": "f17f91b478cb853d71e3b0cdf3dd36fdf37849696c1d28525e2d1cce85521ef7",
+  "snapshot_sha256": "86bf1e2dfb911be526d5742a3d123168d0f3e8a33ffdedffbd814d9b07c1a274",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "90c546d39f71150a801b50ecd3865d825230e9e38b29a0600ff75a9793499aa2"
+  }
+}

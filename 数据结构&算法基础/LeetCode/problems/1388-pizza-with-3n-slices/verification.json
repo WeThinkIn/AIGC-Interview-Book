@@ -1,0 +1,21 @@
+{
+  "question_id": "1388",
+  "internal_id": "1489",
+  "slug": "pizza-with-3n-slices",
+  "source_url": "https://leetcode.cn/problems/pizza-with-3n-slices/",
+  "language": "python3",
+  "source_sha256": "5f813db212158baf827c104da5039567f8a58c5005a842c6717a37096c5e1961",
+  "snapshot_sha256": "00c0418e97851ede68777bc4be50b5f97df3c473ead9b5c92c1cc3a25bc8e137",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "566fbbde6c72dfd0575c7b5d740fd2b40b2b47dcb93756f11e773fc98abb33c9"
+  }
+}

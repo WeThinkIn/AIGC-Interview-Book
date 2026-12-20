@@ -1,0 +1,62 @@
+{
+  "number": 271,
+  "title": "字符串的编码与解码",
+  "slug": "encode-and-decode-strings",
+  "url": "https://leetcode.cn/problems/encode-and-decode-strings/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "271",
+      "internal_id": "271",
+      "slug": "encode-and-decode-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-and-decode-strings/",
+      "file": "solution.py",
+      "source_sha256": "f3aa80c752daf33f6776d8ca208ea149dff35042005ba9f2e834aa6ea8ebbfca",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "271",
+      "internal_id": "271",
+      "slug": "encode-and-decode-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-and-decode-strings/",
+      "file": "solution.cpp",
+      "source_sha256": "9957fac567abe919c7b95e522f09786cf27866187f04e3bfe1e6cf64cccc8c5a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "4d04df9a2401557cd21e2df2c63041bc2df1bc4e139f4f984161cf5c8cdfe639"
+    },
+    {
+      "question_id": "271",
+      "internal_id": "271",
+      "slug": "encode-and-decode-strings",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/encode-and-decode-strings/",
+      "file": "Solution.java",
+      "source_sha256": "377ec9e9f2439be247fc450be39272a8b355a941d45e9d65e247b99b2aa4ab06",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "4d04df9a2401557cd21e2df2c63041bc2df1bc4e139f4f984161cf5c8cdfe639"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0271.Encode%20and%20Decode%20Strings/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

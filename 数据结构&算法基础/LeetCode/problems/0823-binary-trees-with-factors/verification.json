@@ -1,0 +1,21 @@
+{
+  "question_id": "823",
+  "internal_id": "843",
+  "slug": "binary-trees-with-factors",
+  "source_url": "https://leetcode.cn/problems/binary-trees-with-factors/",
+  "language": "python3",
+  "source_sha256": "ef197dd59fcbd070eb15359a9dc3df2e4fc95217c9e7d6856d585d0f2cf0906c",
+  "snapshot_sha256": "eeb911ca59ff0ea618e146efc43fb965fc5d2f3d002c80352f9d36b31abf1bd0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7a77fe48d826a5929a5fc6dd38a986891e586ded7610007444c3516697d5d793"
+  }
+}

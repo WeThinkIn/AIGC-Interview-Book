@@ -1,0 +1,21 @@
+{
+  "question_id": "1261",
+  "internal_id": "1387",
+  "slug": "find-elements-in-a-contaminated-binary-tree",
+  "source_url": "https://leetcode.cn/problems/find-elements-in-a-contaminated-binary-tree/",
+  "language": "python3",
+  "source_sha256": "1baaa9cc98ed9c2764db0a6d827d4fee58398134cd7f3e503ada554aedc8b6d4",
+  "snapshot_sha256": "124d274ac5998ed619f4eea6c19c83ec44efa1eef53617ded0dc91969b05c0f7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "d81838c830c7a1176d12b478f13c162d812f9e6c8f5c8403c02cb12065e81437"
+  }
+}

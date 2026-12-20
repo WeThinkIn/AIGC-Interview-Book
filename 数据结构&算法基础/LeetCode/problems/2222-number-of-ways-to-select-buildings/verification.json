@@ -1,0 +1,21 @@
+{
+  "question_id": "2222",
+  "internal_id": "2325",
+  "slug": "number-of-ways-to-select-buildings",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-select-buildings/",
+  "language": "python3",
+  "source_sha256": "bef40485a7af0b79ad2fb6c369cc5428999a7e463c088f6bd238bfa34dd78f19",
+  "snapshot_sha256": "5dc3b9e9d5a2846f58f6bc2055018d3ecb9a478a8c98689bb08674db4770dfca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "97f3e6cdf993582da05968ed93e800be38003995be7d1ff7d2b9cdd5872250f6"
+  }
+}

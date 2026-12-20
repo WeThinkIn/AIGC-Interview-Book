@@ -1,0 +1,50 @@
+{
+  "question_id": "746",
+  "internal_id": "747",
+  "slug": "min-cost-climbing-stairs",
+  "source_url": "https://leetcode.cn/problems/min-cost-climbing-stairs/",
+  "language": "python3",
+  "source_sha256": "56cfe3b96295ad2c8d4c7d48b1b48509a5c1cbf6f87fce810219fb1cff90d0f3",
+  "snapshot_sha256": "2af26ad2ae2cd5fa61f7a2af7c10fff6830d6a011ea95d0e151a89d53b80c065",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156408,
+  "runtimePercentile": 79.3245,
+  "memoryPercentile": 53.05219999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:15:36.483892+00:00",
+  "submission_url": "https://leetcode.cn/problems/min-cost-climbing-stairs/submissions/764156408/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 286,
+  "totalTestCaseCnt": 286,
+  "timestamp": 1797495332,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "6caff29a174a37df24d54e5fb4a8543e382ba07477bc009880c9c3f90f283b59"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "56cfe3b96295ad2c8d4c7d48b1b48509a5c1cbf6f87fce810219fb1cff90d0f3",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156408"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/min-cost-climbing-stairs/submissions/764156408/",
+    "testCases": 286,
+    "runtime": 79.3245,
+    "memory": 53.05219999999995,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:15:36.483892+00:00"
+  }
+}

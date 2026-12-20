@@ -1,0 +1,21 @@
+{
+  "question_id": "1466",
+  "internal_id": "1576",
+  "slug": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+  "source_url": "https://leetcode.cn/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/",
+  "language": "python3",
+  "source_sha256": "16681eff80417780ccfeeb97386ae7bbb7106d349580fcfcfb8b48b7a2c2a27c",
+  "snapshot_sha256": "b288d4df7ab1312f675325ac8d99d4bdff8890092d0c08e653cd54d187eb185b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2f76c0c43801d09b759267a587bfb072a7c47524b6f5873bba3e21393d3a59dc"
+  }
+}

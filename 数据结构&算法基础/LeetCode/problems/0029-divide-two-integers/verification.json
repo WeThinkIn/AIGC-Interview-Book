@@ -1,0 +1,50 @@
+{
+  "question_id": "29",
+  "internal_id": "29",
+  "slug": "divide-two-integers",
+  "source_url": "https://leetcode.cn/problems/divide-two-integers/",
+  "language": "python3",
+  "source_sha256": "0a4f45d6482a65311ff5ef196e2f090b67cf336af5a9d937c487b71a67b4265f",
+  "snapshot_sha256": "83a0c32da9b0c9b32d3ff68a1fbecd0d7723b9c353bdcb3e3e8da7e64a62fbc8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764033685,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 97.39660000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:14:26.836340+00:00",
+  "submission_url": "https://leetcode.cn/problems/divide-two-integers/submissions/764033685/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 994,
+  "totalTestCaseCnt": 994,
+  "timestamp": 1797405267,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 148,
+    "examples_sha256": "3c2bd11e3b5d3b7e1367681f59e70c8c327dd6dc9dc2d74a4ad51030ee909fc8"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0a4f45d6482a65311ff5ef196e2f090b67cf336af5a9d937c487b71a67b4265f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764033685"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/divide-two-integers/submissions/764033685/",
+    "testCases": 994,
+    "runtime": 100.0,
+    "memory": 97.39660000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:14:26.836340+00:00"
+  }
+}

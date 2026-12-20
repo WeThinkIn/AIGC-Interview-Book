@@ -1,0 +1,21 @@
+{
+  "question_id": "2212",
+  "internal_id": "2318",
+  "slug": "maximum-points-in-an-archery-competition",
+  "source_url": "https://leetcode.cn/problems/maximum-points-in-an-archery-competition/",
+  "language": "python3",
+  "source_sha256": "f1b646b85b1e7fa49e64a95ca8f3f61c92e4d4296ed97c6fc46e7827a4e846de",
+  "snapshot_sha256": "94f3f29ab32b0f96aed42e523b74b2256c1278c622d55f62ab0cb7c1f77a14a2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "71de1c09a0def2c3e1787a9d910e64d8c93438c791ef6f2d1d2e137a8821b830"
+  }
+}

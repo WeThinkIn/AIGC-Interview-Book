@@ -1,0 +1,21 @@
+{
+  "question_id": "1330",
+  "internal_id": "1255",
+  "slug": "reverse-subarray-to-maximize-array-value",
+  "source_url": "https://leetcode.cn/problems/reverse-subarray-to-maximize-array-value/",
+  "language": "python3",
+  "source_sha256": "05c919721d5fd492f317fa53326909225925f6dc3d8b37c9adb96d9fa77ab00f",
+  "snapshot_sha256": "80b05667e66c1f212feb37e2b6a0084b2e3cb4703a2e760e1d2526f5dc4c6464",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "068eb7e5bbf12f67148336c0d918b3cfb76305181fb5f685cbf866b367ae0b60"
+  }
+}

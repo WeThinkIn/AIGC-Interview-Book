@@ -1,0 +1,21 @@
+{
+  "question_id": "1840",
+  "internal_id": "1968",
+  "slug": "maximum-building-height",
+  "source_url": "https://leetcode.cn/problems/maximum-building-height/",
+  "language": "python3",
+  "source_sha256": "16c3ed77a2a204767d053a7e1d6a35f2c52d6c2ee0b03ab9c25ff90115092c9b",
+  "snapshot_sha256": "6364ab178d5e0c813964fcfcd2dd8078acbacc486760485d494b1a3effc834b7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "26285ba2975400119e0d2602c93067c14445be0faa63d72c885ba21db2637c34"
+  }
+}

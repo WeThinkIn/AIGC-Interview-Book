@@ -1,0 +1,50 @@
+{
+  "question_id": "318",
+  "internal_id": "318",
+  "slug": "maximum-product-of-word-lengths",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-word-lengths/",
+  "language": "python3",
+  "source_sha256": "12121ae099a1ffdb7971dc5e31bbb085862c53d32093130fcbb5b07283d0cba7",
+  "snapshot_sha256": "052e2bdafa7e6217fed98c6e718f515055b6afdcfc98d560354ba374fbce3b12",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764040562,
+  "runtimePercentile": 99.2366,
+  "memoryPercentile": 90.83949999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:55:36.107168+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-product-of-word-lengths/submissions/764040562/",
+  "runtimeDisplay": "56 ms",
+  "memoryDisplay": "21.9 MB",
+  "passedTestCaseCnt": 168,
+  "totalTestCaseCnt": 168,
+  "timestamp": 1797407736,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 90,
+    "examples_sha256": "bfa777a11489a8aae90dc0c1354fd231fe0faf0c14f22d3a8345d80fca9e078e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "12121ae099a1ffdb7971dc5e31bbb085862c53d32093130fcbb5b07283d0cba7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764040562"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-product-of-word-lengths/submissions/764040562/",
+    "testCases": 168,
+    "runtime": 99.2366,
+    "memory": 90.83949999999997,
+    "runtimeDisplay": "56 ms",
+    "memoryDisplay": "21.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:55:36.107168+00:00"
+  }
+}

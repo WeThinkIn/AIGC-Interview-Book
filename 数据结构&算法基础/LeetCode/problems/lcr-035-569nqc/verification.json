@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 035",
+  "internal_id": "1000278",
+  "slug": "569nqc",
+  "source_url": "https://leetcode.cn/problems/569nqc/",
+  "language": "python3",
+  "source_sha256": "fbd04acd4b6d1a4294fb1556fbacf4c56bb145545ceef6bd465bbfe4d82cbf71",
+  "snapshot_sha256": "c421909c63fea087d8139cec0c4fab4a0c60875a3e1d473dcfe7ace3d958af2a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "33ffea5cb7488076ef12cc3c6bb96b73a1fe04f7c811a631ab5af012361607ff"
+  }
+}

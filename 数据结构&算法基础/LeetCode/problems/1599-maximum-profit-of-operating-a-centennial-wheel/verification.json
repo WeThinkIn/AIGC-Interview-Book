@@ -1,0 +1,21 @@
+{
+  "question_id": "1599",
+  "internal_id": "1721",
+  "slug": "maximum-profit-of-operating-a-centennial-wheel",
+  "source_url": "https://leetcode.cn/problems/maximum-profit-of-operating-a-centennial-wheel/",
+  "language": "python3",
+  "source_sha256": "d08e8b93a0b234e6ebc06a79a63ee744592a613ed9828212217c514de35be20f",
+  "snapshot_sha256": "44c629ae6609fc88a3af33e09c2ab129d3ba58be00900d690c46964670c20b7c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e6d52fd4fe1610e8698188db6185208fbef1fbfd1608c0d1b104ba920c45773a"
+  }
+}

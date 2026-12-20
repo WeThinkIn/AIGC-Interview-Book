@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 46",
+  "internal_id": "1000373",
+  "slug": "05ZEDJ",
+  "source_url": "https://leetcode.cn/problems/05ZEDJ/",
+  "language": "python3",
+  "source_sha256": "648e303b3032810b93966cbd53c17d2ed692a76b410437d375e11fa40bf2d634",
+  "snapshot_sha256": "772b281a7e688871266c697895e2fbd65f73f24a3ad71e7f869c842a0c63826f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 114,
+    "examples_sha256": "c37444bc5a9f0ffd80b2b2ceecf7b42d9b0a07112a2d25686e8c719fe48739e6"
+  }
+}

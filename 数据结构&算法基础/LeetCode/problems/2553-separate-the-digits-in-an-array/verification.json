@@ -1,0 +1,21 @@
+{
+  "question_id": "2553",
+  "internal_id": "2639",
+  "slug": "separate-the-digits-in-an-array",
+  "source_url": "https://leetcode.cn/problems/separate-the-digits-in-an-array/",
+  "language": "python3",
+  "source_sha256": "aa126c809e131ebd16a04ea940c0aa8ebc765b78ab06066a79628e40aca7cbd0",
+  "snapshot_sha256": "4285aba4a3f379157408bef46c00fae0eb4dc00c2dbf4b28d2e91210bfa27f4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "32cf696f6d758b508ec0aecf9b2981c5da86a7a8a65b3bb2d45c1a20e6a00f17"
+  }
+}

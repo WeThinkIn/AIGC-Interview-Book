@@ -1,0 +1,62 @@
+{
+  "number": 253,
+  "title": "会议室 II",
+  "slug": "meeting-rooms-ii",
+  "url": "https://leetcode.cn/problems/meeting-rooms-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "253",
+      "internal_id": "253",
+      "slug": "meeting-rooms-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms-ii/",
+      "file": "solution.py",
+      "source_sha256": "8735f83ffdbbfb6a5ce3adef618869653fb902688d4524e2084de006132c7222",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 200,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "253",
+      "internal_id": "253",
+      "slug": "meeting-rooms-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "3cd754c4baf1f8455d427d1da16c815532272e647eabbda0f71b3632d9038d18",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "48c56663b18a301451725996e678a9d802e42e175f7cb94adba93df6de1185d1"
+    },
+    {
+      "question_id": "253",
+      "internal_id": "253",
+      "slug": "meeting-rooms-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/meeting-rooms-ii/",
+      "file": "Solution.java",
+      "source_sha256": "5686117af2ee9265f5209230f33c154f5dcdc35151b2c5ad80c7d5f452785d8a",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "48c56663b18a301451725996e678a9d802e42e175f7cb94adba93df6de1185d1"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0253.Meeting%20Rooms%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

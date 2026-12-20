@@ -1,0 +1,21 @@
+{
+  "question_id": "1316",
+  "internal_id": "1244",
+  "slug": "distinct-echo-substrings",
+  "source_url": "https://leetcode.cn/problems/distinct-echo-substrings/",
+  "language": "python3",
+  "source_sha256": "c9935638c5ef3b7e4e1a0f212d9e026e46cd5fa3592cc93f6529f78032adbb7b",
+  "snapshot_sha256": "ec5f8e67b39ea6655bc15b2f0be5386456ae75ed3ebd35445304d75d9057088a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "c4e0d94a17cd889e46d0756b4d469d21e3147cba381d9eebaf4e8559add3d985"
+  }
+}

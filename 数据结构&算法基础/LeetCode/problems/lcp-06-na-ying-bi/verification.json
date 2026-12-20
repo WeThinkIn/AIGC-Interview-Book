@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 06",
+  "internal_id": "1000056",
+  "slug": "na-ying-bi",
+  "source_url": "https://leetcode.cn/problems/na-ying-bi/",
+  "language": "python3",
+  "source_sha256": "fcb9dee3db5dd0e182cc8c99424b5a49cdc87079e5dfca6b50b0ac2007b7fa2f",
+  "snapshot_sha256": "1bd4fa1f844c70dd1020f66b28491c193f5920af1d7d0f04bcb4235745809ddd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "396124d74e1191d5cc8cc9fbe0d44bf614121ff978a77123ad6a0cce5ee3a98e"
+  }
+}

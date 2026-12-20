@@ -1,0 +1,50 @@
+{
+  "question_id": "599",
+  "internal_id": "599",
+  "slug": "minimum-index-sum-of-two-lists",
+  "source_url": "https://leetcode.cn/problems/minimum-index-sum-of-two-lists/",
+  "language": "python3",
+  "source_sha256": "2a1e19cc1c04a9b12fb862400562e5c8574a16d9c039d9e6b85152a158a56c49",
+  "snapshot_sha256": "c7b2cd1b1f609d1a6b10c30e987100cb384f0f6a5825de39bb8f9e884ccdc41d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149152,
+  "runtimePercentile": 90.45649999999999,
+  "memoryPercentile": 84.6475,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:32:52.254042+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-index-sum-of-two-lists/submissions/764149152/",
+  "runtimeDisplay": "4 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 137,
+  "totalTestCaseCnt": 137,
+  "timestamp": 1797492768,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 50,
+    "examples_sha256": "4dae74c7006ab6ae966e7d806ce3997b14c6192f2084e1674f91d7bca3794faf"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2a1e19cc1c04a9b12fb862400562e5c8574a16d9c039d9e6b85152a158a56c49",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149152"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-index-sum-of-two-lists/submissions/764149152/",
+    "testCases": 137,
+    "runtime": 90.45649999999999,
+    "memory": 84.6475,
+    "runtimeDisplay": "4 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:32:52.254042+00:00"
+  }
+}

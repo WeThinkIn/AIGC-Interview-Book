@@ -1,0 +1,21 @@
+{
+  "question_id": "2370",
+  "internal_id": "2444",
+  "slug": "longest-ideal-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-ideal-subsequence/",
+  "language": "python3",
+  "source_sha256": "b69e0e9784c5555b95e433b3ea82b46cc1b162c5ac60a37caedbad4cb3143fda",
+  "snapshot_sha256": "f2d563f6de2267ef6c7945dc250388556eb74efccdd8faf9f52967981180a738",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0602e7455e9902171fea1996c84d98420b79311f8eab104991ab0509e4dc8c86"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2104",
+  "internal_id": "2227",
+  "slug": "sum-of-subarray-ranges",
+  "source_url": "https://leetcode.cn/problems/sum-of-subarray-ranges/",
+  "language": "python3",
+  "source_sha256": "bedffc1bb400c1d1e06943a1ec6ab7d73c12fa549af146c6cf00bf668e1b33da",
+  "snapshot_sha256": "452015da2293441bad10e0332b40eda509079ead7f9fa73463903de958008337",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c724dfa64e324c78521d2c8d1b4cde336e7431c86401b186b7a14221f786f60c"
+  }
+}

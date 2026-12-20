@@ -1,0 +1,21 @@
+{
+  "question_id": "1911",
+  "internal_id": "2022",
+  "slug": "maximum-alternating-subsequence-sum",
+  "source_url": "https://leetcode.cn/problems/maximum-alternating-subsequence-sum/",
+  "language": "python3",
+  "source_sha256": "22bfc8a14e2dcb7c10371e3eed1b528ddb4af1adada26dc7e1ace97888e5424c",
+  "snapshot_sha256": "14b369f59f0c61ce90b3425e5f68190451b59cecff8ae0deab047aedf37705d2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "624c4c92d090aa5aa2a9f6de285f8638269f1d9cebfa9c55f49b49f1f1bf094d"
+  }
+}

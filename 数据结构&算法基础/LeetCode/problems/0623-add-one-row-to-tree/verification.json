@@ -1,0 +1,50 @@
+{
+  "question_id": "623",
+  "internal_id": "623",
+  "slug": "add-one-row-to-tree",
+  "source_url": "https://leetcode.cn/problems/add-one-row-to-tree/",
+  "language": "python3",
+  "source_sha256": "5b87e48c69f9de021d5a9f216c9c04868dc44eb9aa72c84221aa36b39465c3e0",
+  "snapshot_sha256": "8cbb970f1b0f4bae71546e7489dcd5f3b84224778e0182605245db8684c94960",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149824,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 89.28580000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:36:28.554908+00:00",
+  "submission_url": "https://leetcode.cn/problems/add-one-row-to-tree/submissions/764149824/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 109,
+  "totalTestCaseCnt": 109,
+  "timestamp": 1797492984,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "daea421530d9b2867f9dbdab787750c8492d429edfd6539c1fec71152ade6a32"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5b87e48c69f9de021d5a9f216c9c04868dc44eb9aa72c84221aa36b39465c3e0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149824"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/add-one-row-to-tree/submissions/764149824/",
+    "testCases": 109,
+    "runtime": 100.0,
+    "memory": 89.28580000000005,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:36:28.554908+00:00"
+  }
+}

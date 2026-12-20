@@ -1,0 +1,21 @@
+{
+  "question_id": "1519",
+  "internal_id": "1643",
+  "slug": "number-of-nodes-in-the-sub-tree-with-the-same-label",
+  "source_url": "https://leetcode.cn/problems/number-of-nodes-in-the-sub-tree-with-the-same-label/",
+  "language": "python3",
+  "source_sha256": "b0c9bafbec7d1c2b7e93652af0ded0a18cecbb963f2165861d44b3800bc28c99",
+  "snapshot_sha256": "dbc84acea5c50bf77e0dee49e45b782fdb8e5f7e1cfe1a2c2f164ba2c103b3f4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0dcc932c5e9a49460f1ab75578737032bf2b3e8e29b2269a27bb3bef8a77cdba"
+  }
+}

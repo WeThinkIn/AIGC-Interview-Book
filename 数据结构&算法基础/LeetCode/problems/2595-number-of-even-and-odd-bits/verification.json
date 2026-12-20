@@ -1,0 +1,21 @@
+{
+  "question_id": "2595",
+  "internal_id": "2659",
+  "slug": "number-of-even-and-odd-bits",
+  "source_url": "https://leetcode.cn/problems/number-of-even-and-odd-bits/",
+  "language": "python3",
+  "source_sha256": "ba6aac9415d1ab85dfeb362449c4d4baf15fe6633c8bfa7263ffd519341da8e6",
+  "snapshot_sha256": "08c801bd271c46b9074d373dc87171f4268d85b9ec46ce1aadee47804d5f77b4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "39d6533b2f764912105a0aad806d0ac4a00954eeab5b23e53f122d7f9dfbee5a"
+  }
+}

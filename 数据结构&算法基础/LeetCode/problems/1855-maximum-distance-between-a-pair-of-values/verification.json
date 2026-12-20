@@ -1,0 +1,21 @@
+{
+  "question_id": "1855",
+  "internal_id": "1984",
+  "slug": "maximum-distance-between-a-pair-of-values",
+  "source_url": "https://leetcode.cn/problems/maximum-distance-between-a-pair-of-values/",
+  "language": "python3",
+  "source_sha256": "116579d1c4549098f8dda6cd0d7a8841e4d122fe16c90970912df049a99102e5",
+  "snapshot_sha256": "dd3157efa5a787574a97efadd43c22f9269df506320f563ecf7d7dd39da80223",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "15d0ba9f9739113607c6bd0ba624afd040e8457543cb9634951e6f74c15ed4ec"
+  }
+}

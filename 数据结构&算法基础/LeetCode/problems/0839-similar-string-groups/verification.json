@@ -1,0 +1,21 @@
+{
+  "question_id": "839",
+  "internal_id": "869",
+  "slug": "similar-string-groups",
+  "source_url": "https://leetcode.cn/problems/similar-string-groups/",
+  "language": "python3",
+  "source_sha256": "268a383df4f63d388b7ac0d8af7ee47ea7940acf0f9fb7cf0745b504357d8baa",
+  "snapshot_sha256": "4687ddabfcfd03bae293d32d27d1311eb8263fdc27a5b783b7e47bb2b3d1203f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "5345d598e1ad5bd7c127308850e8b8ff7547ad4e163b7a92f7cdeb3e5c0d2bd6"
+  }
+}

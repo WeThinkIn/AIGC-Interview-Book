@@ -1,0 +1,21 @@
+{
+  "question_id": "2006",
+  "internal_id": "2116",
+  "slug": "count-number-of-pairs-with-absolute-difference-k",
+  "source_url": "https://leetcode.cn/problems/count-number-of-pairs-with-absolute-difference-k/",
+  "language": "python3",
+  "source_sha256": "bc50d59ed657694665b56248bb0f471783eff1a9db3ab1731557883224e317f4",
+  "snapshot_sha256": "84b7f7c3232556dd2ba334feeaf48c4c2e3a7c9f988794035f62f3930978ec43",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5a83fa2eccff1b334390ac49ee6cac3ec3737efe48377eabcdeeca05a6b4457e"
+  }
+}

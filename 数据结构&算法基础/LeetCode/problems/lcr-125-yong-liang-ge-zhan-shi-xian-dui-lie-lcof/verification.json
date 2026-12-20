@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 125",
+  "internal_id": "100273",
+  "slug": "yong-liang-ge-zhan-shi-xian-dui-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/yong-liang-ge-zhan-shi-xian-dui-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "c814145b80dd18351a150a35d1c70d052e7f8f453bb4018c4c7f54d44c1f8e98",
+  "snapshot_sha256": "da48dd0db81ba9e51452ef2b01d8bfbf011a7b65f0dc1348551db2ab19317df1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "3096519876da1dfdfa6cf9088e63df5cd148a7c39b1d62f79fdec59cbeda4db2"
+  }
+}

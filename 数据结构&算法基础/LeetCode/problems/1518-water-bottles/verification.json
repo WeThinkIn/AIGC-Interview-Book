@@ -1,0 +1,21 @@
+{
+  "question_id": "1518",
+  "internal_id": "1642",
+  "slug": "water-bottles",
+  "source_url": "https://leetcode.cn/problems/water-bottles/",
+  "language": "python3",
+  "source_sha256": "d7884a93256daeb8f52ad53fdf6d8d8a30d843d8774a5f5ef20ff53716e7a509",
+  "snapshot_sha256": "b0d38bd2eebd58aee1c60dc7c7efb74ad199d1e0611bd5c4b0de5cfe9b97e658",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c8e3166bbf2f70150d993214c354c82fce9425bb858c8d0e7616f497b189cc3e"
+  }
+}

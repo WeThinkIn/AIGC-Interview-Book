@@ -1,0 +1,21 @@
+{
+  "question_id": "1125",
+  "internal_id": "1220",
+  "slug": "smallest-sufficient-team",
+  "source_url": "https://leetcode.cn/problems/smallest-sufficient-team/",
+  "language": "python3",
+  "source_sha256": "b0743169964321bb47154ecee61be9c67660aa1f1a627a4b820657901aec2ee5",
+  "snapshot_sha256": "de93c07e65f01897115d6ee0da8fd938300857c432b103fe68bb4896447c3021",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "654db455d50fdf49dec80ed5d623d3f950773edf6394b5c9335fd90c61c2d9d5"
+  }
+}

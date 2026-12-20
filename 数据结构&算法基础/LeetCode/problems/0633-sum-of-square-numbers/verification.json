@@ -1,0 +1,50 @@
+{
+  "question_id": "633",
+  "internal_id": "633",
+  "slug": "sum-of-square-numbers",
+  "source_url": "https://leetcode.cn/problems/sum-of-square-numbers/",
+  "language": "python3",
+  "source_sha256": "e7d14dfd746a19b5144b4f5231a28930abe45318000c03d36fadd342341a176f",
+  "snapshot_sha256": "82a77e6a2b61afa21ff4da0a3260890b261be8f2ccac323f78524858431a6fa2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150261,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 61.73179999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:38:52.819473+00:00",
+  "submission_url": "https://leetcode.cn/problems/sum-of-square-numbers/submissions/764150261/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 127,
+  "totalTestCaseCnt": 127,
+  "timestamp": 1797493128,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "1739f028e1f88a7216e6736a245dd2f59b7c9b422627d7c69956f25740943f7d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e7d14dfd746a19b5144b4f5231a28930abe45318000c03d36fadd342341a176f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150261"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sum-of-square-numbers/submissions/764150261/",
+    "testCases": 127,
+    "runtime": 100.0,
+    "memory": 61.73179999999998,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:38:52.819473+00:00"
+  }
+}

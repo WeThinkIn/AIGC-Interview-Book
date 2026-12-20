@@ -1,0 +1,21 @@
+{
+  "question_id": "1957",
+  "internal_id": "1302",
+  "slug": "delete-characters-to-make-fancy-string",
+  "source_url": "https://leetcode.cn/problems/delete-characters-to-make-fancy-string/",
+  "language": "python3",
+  "source_sha256": "2cd727d4d023d772dafaca3d3b34890af666d1c63eef5ec691db3edf04c6f8fc",
+  "snapshot_sha256": "af9555c1e3cdedcae3488055ad5c2375c90dd6a07c7f2253ed8bedc1d530255f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "7895667b2528368910418dea489168d43092843c6c55f5096f8ecc9202fec766"
+  }
+}

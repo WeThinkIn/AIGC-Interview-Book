@@ -1,0 +1,21 @@
+{
+  "question_id": "2270",
+  "internal_id": "2358",
+  "slug": "number-of-ways-to-split-array",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-split-array/",
+  "language": "python3",
+  "source_sha256": "87574a538353b3c8df1f41214144e2ffc369507da51df4422aab8ada45c9c1d9",
+  "snapshot_sha256": "952cddd76da4029f40dbb342306c20daa26dbf628c62e11fda35ed81006512c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dfdb314548b34a9bd43b9d1bb22438d02cee3cd226ed32fa53edfd2b3efb126b"
+  }
+}

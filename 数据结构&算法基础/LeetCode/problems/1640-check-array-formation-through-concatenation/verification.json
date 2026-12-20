@@ -1,0 +1,21 @@
+{
+  "question_id": "1640",
+  "internal_id": "1760",
+  "slug": "check-array-formation-through-concatenation",
+  "source_url": "https://leetcode.cn/problems/check-array-formation-through-concatenation/",
+  "language": "python3",
+  "source_sha256": "6928b0da3c6eee2f540057eff3070a6a908edf1597ca392411d00c00bc6dd8e4",
+  "snapshot_sha256": "18f6a71b1698e2f0218c925d519d09c8096a6666f227e2bc11cf697a131a9f54",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "02c498c3ffc0b5bf825b8efaedd5153199cfc93d60cddd590453504030d09e46"
+  }
+}

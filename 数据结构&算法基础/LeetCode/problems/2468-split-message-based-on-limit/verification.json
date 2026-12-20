@@ -1,0 +1,21 @@
+{
+  "question_id": "2468",
+  "internal_id": "2563",
+  "slug": "split-message-based-on-limit",
+  "source_url": "https://leetcode.cn/problems/split-message-based-on-limit/",
+  "language": "python3",
+  "source_sha256": "b65698b12e32512e8bbc22b4e47af198e17dec77df9f46cd8a31682039531449",
+  "snapshot_sha256": "a27173e3ca0c95759134128cbd48a789ef2786b6e71a0a2e3f47b7ce45780475",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fbc12369cef28ccd1aa18a10524f23ba1389682115a5baab22d180f0f52b49c8"
+  }
+}

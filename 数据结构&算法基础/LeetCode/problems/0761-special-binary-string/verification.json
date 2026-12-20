@@ -1,0 +1,21 @@
+{
+  "question_id": "761",
+  "internal_id": "763",
+  "slug": "special-binary-string",
+  "source_url": "https://leetcode.cn/problems/special-binary-string/",
+  "language": "python3",
+  "source_sha256": "6ef636b85d104eeffbbdf517eb7af7f48db8704ea930837e97d53c3f1f23840e",
+  "snapshot_sha256": "69e64cc7a626a20127dd456597942c8e828c99ac6e867a7e2d62862b8d0d9f44",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 22,
+    "examples_sha256": "70cc7fed9791f992d2a08d8fc39ab8c02812d1b3a84076d0c234e0285fcb27d0"
+  }
+}

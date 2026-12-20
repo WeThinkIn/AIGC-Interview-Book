@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 191",
+  "internal_id": "100338",
+  "slug": "gou-jian-cheng-ji-shu-zu-lcof",
+  "source_url": "https://leetcode.cn/problems/gou-jian-cheng-ji-shu-zu-lcof/",
+  "language": "python3",
+  "source_sha256": "080e70f296f1141165fd7525d227d9a3f42a0e432be6fb5501dd3031734b4b1a",
+  "snapshot_sha256": "143037701244a6f9484c436d2f8872cac744c21c05e9b5f060fb4433e04b0e17",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "a2a55dcdd2f3521c68c5d8ad2e4a8a176b453631ae7d8a554bb9c48ed95bfeda"
+  }
+}

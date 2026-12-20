@@ -1,0 +1,21 @@
+{
+  "question_id": "3943",
+  "internal_id": "4076",
+  "slug": "number-of-pairs-after-increment",
+  "source_url": "https://leetcode.cn/problems/number-of-pairs-after-increment/",
+  "language": "python3",
+  "source_sha256": "c0fda0982a4666d6271434b9b52b93aa80b8c05a5de3836d419a20536b7b9d45",
+  "snapshot_sha256": "716e51ad0605420feae2f8f0eabd6217e85d28573f63ff695a45a39ddf24b301",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "9ad7170f0fbf1443bc6304b28b96c9da3263770851aad45c0502cd857e44a032"
+  }
+}

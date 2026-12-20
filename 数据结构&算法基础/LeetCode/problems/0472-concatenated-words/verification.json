@@ -1,0 +1,50 @@
+{
+  "question_id": "472",
+  "internal_id": "472",
+  "slug": "concatenated-words",
+  "source_url": "https://leetcode.cn/problems/concatenated-words/",
+  "language": "python3",
+  "source_sha256": "51e00966596e8342c66d9e8fa8025df6fe85fdc272145fc8ba5f479dcf5189ec",
+  "snapshot_sha256": "51e600707cfaf1052dbae10965d6e622a99a7118070edd606b2a78dcf7435a3f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051219,
+  "runtimePercentile": 97.1428,
+  "memoryPercentile": 88.57139999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:58:16.476397+00:00",
+  "submission_url": "https://leetcode.cn/problems/concatenated-words/submissions/764051219/",
+  "runtimeDisplay": "118 ms",
+  "memoryDisplay": "21.1 MB",
+  "passedTestCaseCnt": 43,
+  "totalTestCaseCnt": 43,
+  "timestamp": 1797411494,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "f4868efa15e1fab9136af6597140a0ac693def2df8e7d6cb9e21b40c955f1341"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "51e00966596e8342c66d9e8fa8025df6fe85fdc272145fc8ba5f479dcf5189ec",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051219"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/concatenated-words/submissions/764051219/",
+    "testCases": 43,
+    "runtime": 97.1428,
+    "memory": 88.57139999999998,
+    "runtimeDisplay": "118 ms",
+    "memoryDisplay": "21.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:58:16.476397+00:00"
+  }
+}

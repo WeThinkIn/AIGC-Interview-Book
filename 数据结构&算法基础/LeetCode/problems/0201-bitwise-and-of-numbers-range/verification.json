@@ -1,0 +1,50 @@
+{
+  "question_id": "201",
+  "internal_id": "201",
+  "slug": "bitwise-and-of-numbers-range",
+  "source_url": "https://leetcode.cn/problems/bitwise-and-of-numbers-range/",
+  "language": "python3",
+  "source_sha256": "c8cf11cac80c82ca132e304973b62e8a02793769491a1bc8201e1e08023b7833",
+  "snapshot_sha256": "20c12f70843e17b34e06907823c5d309326b56dcf7035823dc9dd9dd6a2644ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764042130,
+  "runtimePercentile": 80.4651,
+  "memoryPercentile": 43.56589999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:04:58.312027+00:00",
+  "submission_url": "https://leetcode.cn/problems/bitwise-and-of-numbers-range/submissions/764042130/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 8272,
+  "totalTestCaseCnt": 8272,
+  "timestamp": 1797408299,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "8173ce113c8cd8eddd5fd597510ae00fbf27c3ed16af840cb4ea5384afbd9300"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c8cf11cac80c82ca132e304973b62e8a02793769491a1bc8201e1e08023b7833",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764042130"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/bitwise-and-of-numbers-range/submissions/764042130/",
+    "testCases": 8272,
+    "runtime": 80.4651,
+    "memory": 43.56589999999998,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:04:58.312027+00:00"
+  }
+}

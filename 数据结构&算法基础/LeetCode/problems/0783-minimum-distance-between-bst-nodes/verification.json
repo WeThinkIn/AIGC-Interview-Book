@@ -1,0 +1,21 @@
+{
+  "question_id": "783",
+  "internal_id": "799",
+  "slug": "minimum-distance-between-bst-nodes",
+  "source_url": "https://leetcode.cn/problems/minimum-distance-between-bst-nodes/",
+  "language": "python3",
+  "source_sha256": "fcc54f54ec78e3d1dd27a2e6bf951995c03e1d5b852bf58297ce3725f18467e6",
+  "snapshot_sha256": "ab5d6d46e2820e8fbf1302eb17753f8506a54f6890b2b94f7464a1f8269501d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "b8cd6a59ecb3d5abb9b38aef0149cc9c50249a43548087265905e8a9b386beac"
+  }
+}

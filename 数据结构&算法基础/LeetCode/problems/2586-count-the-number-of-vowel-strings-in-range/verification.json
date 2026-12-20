@@ -1,0 +1,21 @@
+{
+  "question_id": "2586",
+  "internal_id": "2654",
+  "slug": "count-the-number-of-vowel-strings-in-range",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-vowel-strings-in-range/",
+  "language": "python3",
+  "source_sha256": "9368ad02b2fa0df29bf6dec8ced9bca961b297517a928c2773957a98b9a0db15",
+  "snapshot_sha256": "b605e2e0d67a812ccee4ed6d5e5cd651aa20e81d46822b0e44c031b7a7156907",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3e8be8933c98a06dfc6fc68903bc8a297cc4330055f0a8d9b551cb8a05899d6c"
+  }
+}

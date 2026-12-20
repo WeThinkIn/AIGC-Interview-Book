@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 139",
+  "internal_id": "100291",
+  "slug": "diao-zheng-shu-zu-shun-xu-shi-qi-shu-wei-yu-ou-shu-qian-mian-lcof",
+  "source_url": "https://leetcode.cn/problems/diao-zheng-shu-zu-shun-xu-shi-qi-shu-wei-yu-ou-shu-qian-mian-lcof/",
+  "language": "python3",
+  "source_sha256": "c44ac0db4b3ad33fb43ed1721485352a52edfac69b06113e44e6dd8fed508d9f",
+  "snapshot_sha256": "a843d1e67bea3d69c8c0f73728aed85b47e69b8935dcfbc2ba3c1409335fb63f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "570c62a510fff14e0cdbd69fac39e71d18fd32c1565ae9a9834629db25f9a66d"
+  }
+}

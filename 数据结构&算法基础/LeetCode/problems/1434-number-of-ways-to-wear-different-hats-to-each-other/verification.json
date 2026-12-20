@@ -1,0 +1,21 @@
+{
+  "question_id": "1434",
+  "internal_id": "1531",
+  "slug": "number-of-ways-to-wear-different-hats-to-each-other",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-wear-different-hats-to-each-other/",
+  "language": "python3",
+  "source_sha256": "663cead9a279ce21a323ac4d2c7305a59e9c8f5132eaa3d63529f154d857f708",
+  "snapshot_sha256": "34066aeb57a8eba2295aae7e78795ff6c76a94381f94e3416488bdec9b8aba7f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2dd623e2679d80289b062310ba54cda399e6e5272db90475b041155ae1d9bbb5"
+  }
+}

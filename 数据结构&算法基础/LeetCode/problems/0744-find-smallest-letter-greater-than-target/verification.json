@@ -1,0 +1,50 @@
+{
+  "question_id": "744",
+  "internal_id": "745",
+  "slug": "find-smallest-letter-greater-than-target",
+  "source_url": "https://leetcode.cn/problems/find-smallest-letter-greater-than-target/",
+  "language": "python3",
+  "source_sha256": "93b65ea3ab682208e364b7db31313a281fa6e63f5aa43125605400f9ffa12e02",
+  "snapshot_sha256": "300b27df7bbcc0fdad15409946c7b8b9b6e54b911da4365ed832f89e5442f0b3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156268,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.23809999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:14:48.091763+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-smallest-letter-greater-than-target/submissions/764156268/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.3 MB",
+  "passedTestCaseCnt": 167,
+  "totalTestCaseCnt": 167,
+  "timestamp": 1797495283,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "82587df26531e828be75b7b818995245de75b3102ac947467236ab673dfc4235"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "93b65ea3ab682208e364b7db31313a281fa6e63f5aa43125605400f9ffa12e02",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156268"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-smallest-letter-greater-than-target/submissions/764156268/",
+    "testCases": 167,
+    "runtime": 100.0,
+    "memory": 85.23809999999996,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:14:48.091763+00:00"
+  }
+}

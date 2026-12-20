@@ -1,0 +1,21 @@
+{
+  "question_id": "1888",
+  "internal_id": "2017",
+  "slug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/",
+  "language": "python3",
+  "source_sha256": "29da84a4ed9e02c57fd8a5f9f60350ca1af0bf5bd0369af9adb1b7941b7981c1",
+  "snapshot_sha256": "ca88c32be5a95f68f4b9b0cde54905f0c349beee8f72ac73cbd4264e5ebffaf5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3385c74cfa2e21b425558ef077b3f3b6baa6317ad48699117d87c76ec00766ec"
+  }
+}

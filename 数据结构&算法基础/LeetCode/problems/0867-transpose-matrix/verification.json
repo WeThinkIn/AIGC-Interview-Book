@@ -1,0 +1,21 @@
+{
+  "question_id": "867",
+  "internal_id": "898",
+  "slug": "transpose-matrix",
+  "source_url": "https://leetcode.cn/problems/transpose-matrix/",
+  "language": "python3",
+  "source_sha256": "1c0173dce92857294f0853b8ff6649853818c788b5fad6d4a3f7480b85839fec",
+  "snapshot_sha256": "5cefae8b4010c2e4abe76fd298bc86f4e99d081575e5c33061144275d8ee31ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b5101f3a1a4ca4a90fb6483bc725b24decf5e588371c73477952b25b8e9c65c5"
+  }
+}

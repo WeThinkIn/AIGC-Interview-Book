@@ -1,0 +1,21 @@
+{
+  "question_id": "2011",
+  "internal_id": "2137",
+  "slug": "final-value-of-variable-after-performing-operations",
+  "source_url": "https://leetcode.cn/problems/final-value-of-variable-after-performing-operations/",
+  "language": "python3",
+  "source_sha256": "7ed3c493dc817a7c9a6e3d2ecc7985b7adc723cf4f82d2029fe262cf7a5a8d22",
+  "snapshot_sha256": "45a430c002e32c3cc585d3c1274d99053f5a6f1d8b28691f978be918c53637bf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6a2a233ca82b0abd2c0cab5e16dbc7281992bf77a07c6cd1b7eedc30392e628a"
+  }
+}

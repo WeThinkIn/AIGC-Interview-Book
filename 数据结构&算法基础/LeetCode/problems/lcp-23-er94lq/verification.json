@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 23",
+  "internal_id": "1000058",
+  "slug": "er94lq",
+  "source_url": "https://leetcode.cn/problems/er94lq/",
+  "language": "python3",
+  "source_sha256": "5b4d3d52c64073b26557a987ed50f4f2413c6baa4455a927d047237ed2104536",
+  "snapshot_sha256": "3f25a08631e3d8f5978f3747a54e17411ae42f56661e9e05c8e95419d9bfa00a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 6153,
+    "examples_sha256": "adef59b7e3f78c72cc1fa1356f3bfe678bf792b6b5414f9c9d64d61625bc4a77"
+  }
+}

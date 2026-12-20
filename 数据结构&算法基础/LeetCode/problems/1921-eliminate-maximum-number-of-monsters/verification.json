@@ -1,0 +1,21 @@
+{
+  "question_id": "1921",
+  "internal_id": "2049",
+  "slug": "eliminate-maximum-number-of-monsters",
+  "source_url": "https://leetcode.cn/problems/eliminate-maximum-number-of-monsters/",
+  "language": "python3",
+  "source_sha256": "4f5baeb93b216cb688901c98d2379730fcaa018e5114b3a345330f97bdff9e83",
+  "snapshot_sha256": "db8c80f67b79e4627be480358404e416071b93cd5c84b3048766382d5c6d15a5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7b18ccf0ec6d681d899781a21c2c80053a97f334f7e74bb05fe89e371a84a30b"
+  }
+}

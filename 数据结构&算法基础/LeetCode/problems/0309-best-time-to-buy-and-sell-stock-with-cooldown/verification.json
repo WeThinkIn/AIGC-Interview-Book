@@ -1,0 +1,50 @@
+{
+  "question_id": "309",
+  "internal_id": "309",
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "source_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+  "language": "python3",
+  "source_sha256": "dfb49be8029efbb65b47217e9f88bbf15c9678a719289c12786f50603e603b03",
+  "snapshot_sha256": "1fd0ae70ea95e238a415ec7d93be95db0c66ca856a6b4a425680a4b513a468ac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044109,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 95.3442,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:17:02.376787+00:00",
+  "submission_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/submissions/764044109/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 210,
+  "totalTestCaseCnt": 210,
+  "timestamp": 1797409022,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "f87d5134178ca9dc5aa28a354be81bb4b3ba229ec655577a1607c7f67eab3385"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "dfb49be8029efbb65b47217e9f88bbf15c9678a719289c12786f50603e603b03",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044109"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/submissions/764044109/",
+    "testCases": 210,
+    "runtime": 100.0,
+    "memory": 95.3442,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:17:02.376787+00:00"
+  }
+}

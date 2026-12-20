@@ -1,0 +1,21 @@
+{
+  "question_id": "2455",
+  "internal_id": "2542",
+  "slug": "average-value-of-even-numbers-that-are-divisible-by-three",
+  "source_url": "https://leetcode.cn/problems/average-value-of-even-numbers-that-are-divisible-by-three/",
+  "language": "python3",
+  "source_sha256": "012c7687a33583dc6de5b785ccc615d7f34e471e4b6ff6f64497de41e66b475c",
+  "snapshot_sha256": "5b7fe4cac30d168746fb446933a6af96fb4eadd129a77fbece95cd1be2ecff93",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "854a120e6eee3d677db7d0d7a5c7efca96623ec81f4ec966a8a7320f404835ea"
+  }
+}

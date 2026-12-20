@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 72",
+  "internal_id": "1000560",
+  "slug": "hqCnmP",
+  "source_url": "https://leetcode.cn/problems/hqCnmP/",
+  "language": "python3",
+  "source_sha256": "35d8bf86af3f5b95f5b9ad4fc4cd0757c2655cc2b6743bf6dbb83138573a8048",
+  "snapshot_sha256": "a187d7aa52a5a46aebb981933e4e033debae0fbb8a23ef07f46b67ff5ba4268d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 203,
+    "examples_sha256": "ce402579aaed745dbb9e9d2064d608f5445793f9f029533642e7b16c34a2b146"
+  }
+}

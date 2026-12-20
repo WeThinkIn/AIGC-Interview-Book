@@ -1,0 +1,21 @@
+{
+  "question_id": "2103",
+  "internal_id": "2226",
+  "slug": "rings-and-rods",
+  "source_url": "https://leetcode.cn/problems/rings-and-rods/",
+  "language": "python3",
+  "source_sha256": "b773892a2a294ae375210510bde904f55bfe2544c4520e4713dc88979c1e4d0c",
+  "snapshot_sha256": "b30037aed31d37ef1dc9688d7ff55b4eee8659564f97d9573277d2d988e76cb8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a10845dc5c5c915dd21a7c41f3502912529e02616017a8264e689817ea11211d"
+  }
+}

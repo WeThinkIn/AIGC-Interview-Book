@@ -1,0 +1,21 @@
+{
+  "question_id": "812",
+  "internal_id": "830",
+  "slug": "largest-triangle-area",
+  "source_url": "https://leetcode.cn/problems/largest-triangle-area/",
+  "language": "python3",
+  "source_sha256": "ed4e09fb8e4f9ef91608aa373a5821548121f422d0868a27c9210e5fc970459d",
+  "snapshot_sha256": "24899a134262f0aae8a0335081d154100c46f8a3df78a69bdab304aafe1feb07",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "88201a707ec759398895243f4a2c9f8e6b85bf94aa7f0dada25a01ca586cf407"
+  }
+}

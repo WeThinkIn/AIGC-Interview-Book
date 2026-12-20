@@ -1,0 +1,21 @@
+{
+  "question_id": "2073",
+  "internal_id": "2195",
+  "slug": "time-needed-to-buy-tickets",
+  "source_url": "https://leetcode.cn/problems/time-needed-to-buy-tickets/",
+  "language": "python3",
+  "source_sha256": "dcc5610fdf8d015eb89c33830d1294a6e7b2e6f32122e86e2314c3b11f52bee4",
+  "snapshot_sha256": "d9231f00c70c5cf18dce62692aba93228d0a83cf59cd7779d33c4dd42f844431",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "dfe68621fb27056afd73dde79074c3e0dc5c5963d1add5d811232be81bcc9b98"
+  }
+}

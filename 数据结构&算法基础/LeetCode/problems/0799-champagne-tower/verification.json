@@ -1,0 +1,21 @@
+{
+  "question_id": "799",
+  "internal_id": "815",
+  "slug": "champagne-tower",
+  "source_url": "https://leetcode.cn/problems/champagne-tower/",
+  "language": "python3",
+  "source_sha256": "85b9c865e7f0f8d154f11d0a514848e99dcef30422979eff7063d2bdd7e8fb90",
+  "snapshot_sha256": "c80f02b967696f1213df9e311d7864c51094e0e13f52c3793b4546e03d2e3a2c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 46,
+    "examples_sha256": "719011abaea3875f68b3815eaa891f46020737c4c2bcaef5288864b74b946856"
+  }
+}

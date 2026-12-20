@@ -1,0 +1,49 @@
+{
+  "question_id": "226",
+  "internal_id": "226",
+  "slug": "invert-binary-tree",
+  "source_url": "https://leetcode.cn/problems/invert-binary-tree/",
+  "language": "python3",
+  "source_sha256": "7c12ee05ddda6af016334d1b5f538b3b819596107300e2a3a7304b5916627dc8",
+  "snapshot_sha256": "635ac5d8369785a7b97727c3bf8f2c3a21d835a701badde74d1c90e2b4836dbf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028448,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 20.36089999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:40:19.674620+00:00",
+  "submission_url": "https://leetcode.cn/problems/invert-binary-tree/submissions/764028448/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 77,
+  "totalTestCaseCnt": 77,
+  "timestamp": 1797403218,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7c12ee05ddda6af016334d1b5f538b3b819596107300e2a3a7304b5916627dc8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028448"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/invert-binary-tree/submissions/764028448/",
+    "testCases": 77,
+    "runtime": 100.0,
+    "memory": 20.36089999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:40:19.674620+00:00"
+  }
+}

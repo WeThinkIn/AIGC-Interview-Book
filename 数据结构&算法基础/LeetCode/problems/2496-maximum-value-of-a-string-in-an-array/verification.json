@@ -1,0 +1,21 @@
+{
+  "question_id": "2496",
+  "internal_id": "2589",
+  "slug": "maximum-value-of-a-string-in-an-array",
+  "source_url": "https://leetcode.cn/problems/maximum-value-of-a-string-in-an-array/",
+  "language": "python3",
+  "source_sha256": "9844d3f701f3633c476e108f0316818313f3da1aefcfaa16e3e4ce90fe8878f7",
+  "snapshot_sha256": "0c4c4cdac0f6c9c80f5e6ed362304b7d5855f52f17ad6228ede218bdc0e66329",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4f3d03236247813fe49ba9998c3c0b2259b5a7f6b0671ac82462afeed961a6e2"
+  }
+}

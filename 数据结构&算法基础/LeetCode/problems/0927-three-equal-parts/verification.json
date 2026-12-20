@@ -1,0 +1,21 @@
+{
+  "question_id": "927",
+  "internal_id": "963",
+  "slug": "three-equal-parts",
+  "source_url": "https://leetcode.cn/problems/three-equal-parts/",
+  "language": "python3",
+  "source_sha256": "7441893145ffb3eecf23f27aaf9038aa91c851b2598e55c0ff4ef432fbbac05c",
+  "snapshot_sha256": "0de7910d2fe56b0a7cce419954a97782328744215bbbf51140b4ec99d081d9f4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "0022dbf8e6ab30c1f3580d376ec35e4568a854cb7d53126f13905e6b0ca151db"
+  }
+}

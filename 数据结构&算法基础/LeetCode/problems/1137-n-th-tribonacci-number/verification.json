@@ -1,0 +1,21 @@
+{
+  "question_id": "1137",
+  "internal_id": "1236",
+  "slug": "n-th-tribonacci-number",
+  "source_url": "https://leetcode.cn/problems/n-th-tribonacci-number/",
+  "language": "python3",
+  "source_sha256": "fd10520f3d7df1af844ff17573a7276d35fc894e73fc26c2bbee72a4bd6ca77d",
+  "snapshot_sha256": "4c1c5134e602d1a57578bbb01b6553502c569772b306d78eb166cca42c87bc80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "02c9675012ea9775684e034c9a1ad35d5f7e0475bbadff2b3127c6d605d3e9ec"
+  }
+}

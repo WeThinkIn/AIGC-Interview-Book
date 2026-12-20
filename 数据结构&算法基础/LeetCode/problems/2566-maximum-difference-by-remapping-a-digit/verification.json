@@ -1,0 +1,21 @@
+{
+  "question_id": "2566",
+  "internal_id": "2704",
+  "slug": "maximum-difference-by-remapping-a-digit",
+  "source_url": "https://leetcode.cn/problems/maximum-difference-by-remapping-a-digit/",
+  "language": "python3",
+  "source_sha256": "4b19a3b4604168b15a3488b062b3e0ade0a7aabfdae2d77e93fba32f4dab3af9",
+  "snapshot_sha256": "734045f7a7278c9efbc70ea9a8fbebeee5a7a1bb1cd1f3c55f61e27023b1d5b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f5e1fce6c45ef54930dd1226b9c76f6296f8637b22ab5257604f8b81b346dd83"
+  }
+}

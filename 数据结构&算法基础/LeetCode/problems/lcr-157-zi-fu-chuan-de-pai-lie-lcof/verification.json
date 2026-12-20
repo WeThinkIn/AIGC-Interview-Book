@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 157",
+  "internal_id": "100308",
+  "slug": "zi-fu-chuan-de-pai-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/zi-fu-chuan-de-pai-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "ac5c8e40658ced862c04b3b56ec6f939fc03d77410fdc123df970249acaa618b",
+  "snapshot_sha256": "521425797bfaa734c37310909b4b758baa40284d9cf057495aeb812a738e81c4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "5ab06b4a4b5c98aeab3806d3153e59253002ea7b183f7ca98816c495fd160780"
+  }
+}

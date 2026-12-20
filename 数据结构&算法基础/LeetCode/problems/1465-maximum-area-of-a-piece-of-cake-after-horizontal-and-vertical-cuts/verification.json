@@ -1,0 +1,21 @@
+{
+  "question_id": "1465",
+  "internal_id": "1575",
+  "slug": "maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts",
+  "source_url": "https://leetcode.cn/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/",
+  "language": "python3",
+  "source_sha256": "284f2fba5043a6793d581f00721d16ea656230e1fa9cfea4ea93257ed9d07564",
+  "snapshot_sha256": "58ada4cc4fe4ab62bc42685ad3e6717fc7929d9f5c4df25ccb8960f2ae5f9cf3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "1639504ccc41eb97068d1a05bfa3ac33481da4a993e0c6a74fcc56cbec08265f"
+  }
+}

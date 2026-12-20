@@ -1,0 +1,21 @@
+{
+  "question_id": "2353",
+  "internal_id": "2429",
+  "slug": "design-a-food-rating-system",
+  "source_url": "https://leetcode.cn/problems/design-a-food-rating-system/",
+  "language": "python3",
+  "source_sha256": "3d4b2924150e90b1c0bafa217b6e40d401624976bba1c953c200ee9ee8ad22e6",
+  "snapshot_sha256": "efcf8fd8071cb25abdff4208cee483bb5b80988a100ef5be577c6dd2220afd65",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "e7d7fc919d458d6b0e509c1ad26ce7ed9547bea8cd7c011c42ea14323101abdd"
+  }
+}

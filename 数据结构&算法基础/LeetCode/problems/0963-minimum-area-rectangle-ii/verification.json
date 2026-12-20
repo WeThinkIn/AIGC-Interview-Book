@@ -1,0 +1,21 @@
+{
+  "question_id": "963",
+  "internal_id": "1003",
+  "slug": "minimum-area-rectangle-ii",
+  "source_url": "https://leetcode.cn/problems/minimum-area-rectangle-ii/",
+  "language": "python3",
+  "source_sha256": "1d4c7d45b0ea275ae9d48b2c89653a97e560dfcf1f618282c6bf34eda6982768",
+  "snapshot_sha256": "f24d9a2b33c0f5fa54cd685cc7cff365f9a834e2215949356d5c24693865c1eb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "38db6307a83aaf06b1245be18ab57ede4750a964372b340946da4551efd1d2b0"
+  }
+}

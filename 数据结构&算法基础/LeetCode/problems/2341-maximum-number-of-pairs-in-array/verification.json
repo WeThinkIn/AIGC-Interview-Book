@@ -1,0 +1,21 @@
+{
+  "question_id": "2341",
+  "internal_id": "2421",
+  "slug": "maximum-number-of-pairs-in-array",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-pairs-in-array/",
+  "language": "python3",
+  "source_sha256": "67ca91570361b3eb5f14b77ba08feffdcd6e1851b0b95125bd442d8ba2b09005",
+  "snapshot_sha256": "471c91ca525cd545c2e33da74de64e90068f73514d19572549683bd61cdc98d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e665cced456c1ffb5d3e2078c9231724fdc2263e865b9b536ebefb94b2e01056"
+  }
+}

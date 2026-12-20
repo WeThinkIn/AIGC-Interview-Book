@@ -1,0 +1,21 @@
+{
+  "question_id": "2544",
+  "internal_id": "2630",
+  "slug": "alternating-digit-sum",
+  "source_url": "https://leetcode.cn/problems/alternating-digit-sum/",
+  "language": "python3",
+  "source_sha256": "72ca8e3a01b28743b4c6b24ace549cb12775a84cabcc4ceb8c3e1f45d4c6a0e5",
+  "snapshot_sha256": "fb0aae9682f33f5fe3b6b90f8b9568ef874613a3a4090f2a82462ecd2debde15",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1974911753d5c3dfbb9e85a9f1ea82031a943d8b91ce2bfeea5d6f84b282d0f8"
+  }
+}

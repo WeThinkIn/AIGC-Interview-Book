@@ -1,0 +1,21 @@
+{
+  "question_id": "2488",
+  "internal_id": "2574",
+  "slug": "count-subarrays-with-median-k",
+  "source_url": "https://leetcode.cn/problems/count-subarrays-with-median-k/",
+  "language": "python3",
+  "source_sha256": "d19a64a8bb95da66f9fa00ca209e9468b1a87a897bf0c87d94d698d37a6e30af",
+  "snapshot_sha256": "601916d4a24cdc030c2c88ae552ef6631ce72fbbdc86137a1721c06e4040574c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "62c2117d8731ca40558b4743622f5cc718884ae4ee554df5555ade1500428383"
+  }
+}

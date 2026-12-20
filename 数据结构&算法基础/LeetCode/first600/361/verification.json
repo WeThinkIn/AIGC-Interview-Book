@@ -1,0 +1,62 @@
+{
+  "number": 361,
+  "title": "轰炸敌人",
+  "slug": "bomb-enemy",
+  "url": "https://leetcode.cn/problems/bomb-enemy/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "361",
+      "internal_id": "361",
+      "slug": "bomb-enemy",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/bomb-enemy/",
+      "file": "solution.py",
+      "source_sha256": "8b707eb07bcbc0db975c29855f9f5b0b3a33a9ed41ee30457c8e083e5cdb61fd",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 200,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "361",
+      "internal_id": "361",
+      "slug": "bomb-enemy",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/bomb-enemy/",
+      "file": "solution.cpp",
+      "source_sha256": "cd66445472d5cf49aa2037a30dd649eb644453801cecb198b40b0b9c7cfca7f8",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "35becbe949488ba1414235bcb13dc903d0e61a850850d481b3f4f572680c9948"
+    },
+    {
+      "question_id": "361",
+      "internal_id": "361",
+      "slug": "bomb-enemy",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/bomb-enemy/",
+      "file": "Solution.java",
+      "source_sha256": "af22b7bce672fc4dd74cdb2c62c81f61957d45ad2b97f6e32e9bf3f0cb4a7ccf",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "35becbe949488ba1414235bcb13dc903d0e61a850850d481b3f4f572680c9948"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0361.Bomb%20Enemy/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

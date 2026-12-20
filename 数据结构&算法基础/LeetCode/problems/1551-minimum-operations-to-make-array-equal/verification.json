@@ -1,0 +1,21 @@
+{
+  "question_id": "1551",
+  "internal_id": "1674",
+  "slug": "minimum-operations-to-make-array-equal",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-array-equal/",
+  "language": "python3",
+  "source_sha256": "35669af996f722dc1b0c5982a2060a0a0e33351ce8292d2dea29156b8d41cbd8",
+  "snapshot_sha256": "2d1a9dab218229ca6fdd346d4d755342682bfb83ebdd4f4466a5f0046a25efd1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5432a99077a61ed7ed7448298a971b9f39825f5308f667b62bc1dad63f2ff185"
+  }
+}

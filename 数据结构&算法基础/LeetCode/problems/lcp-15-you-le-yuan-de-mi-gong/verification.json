@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 15",
+  "internal_id": "1000088",
+  "slug": "you-le-yuan-de-mi-gong",
+  "source_url": "https://leetcode.cn/problems/you-le-yuan-de-mi-gong/",
+  "language": "python3",
+  "source_sha256": "b6a175d3c8bcd1c7c502186dd7f8847e77c93d568d8efaeb8617a10f25cdf19c",
+  "snapshot_sha256": "11410c1da7dd25d9f6805c8f78a816a28f53c80fa9006b8b11fb1dbed9cc5007",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "94bc3b78dcd9ac82a256db1a19a7d2b67771b48839f23f098e6a5f95299c01fd"
+  }
+}

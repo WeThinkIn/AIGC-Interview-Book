@@ -1,0 +1,21 @@
+{
+  "question_id": "2089",
+  "internal_id": "2210",
+  "slug": "find-target-indices-after-sorting-array",
+  "source_url": "https://leetcode.cn/problems/find-target-indices-after-sorting-array/",
+  "language": "python3",
+  "source_sha256": "320983c5cad54dcbbda125e6fa94e2ec99ff6dc31bd07625efcdc29fbf80b8c3",
+  "snapshot_sha256": "5edb9063d47a57259f55cdc621df4c59c2589746959c682337450eef61383fc3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "93b65e2181660b3a7de89c2ba12e38fa07edac9dd00a80e3c197bb812b7645a8"
+  }
+}

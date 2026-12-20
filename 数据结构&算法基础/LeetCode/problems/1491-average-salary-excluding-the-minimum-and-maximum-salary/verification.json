@@ -1,0 +1,21 @@
+{
+  "question_id": "1491",
+  "internal_id": "1584",
+  "slug": "average-salary-excluding-the-minimum-and-maximum-salary",
+  "source_url": "https://leetcode.cn/problems/average-salary-excluding-the-minimum-and-maximum-salary/",
+  "language": "python3",
+  "source_sha256": "164d0a2cc128785d34e050beab256d58a05704d661fddbb38fce07785dd3fd4d",
+  "snapshot_sha256": "7156b4ab4a8c1e32bb5641ae55d900b7f843314765409877318b0ece85b17205",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "46e6b94c982987e467634cfb48f645ab69876e450a99d0d09acec7b23fede56b"
+  }
+}

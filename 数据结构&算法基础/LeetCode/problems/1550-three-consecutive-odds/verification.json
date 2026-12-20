@@ -1,0 +1,21 @@
+{
+  "question_id": "1550",
+  "internal_id": "1293",
+  "slug": "three-consecutive-odds",
+  "source_url": "https://leetcode.cn/problems/three-consecutive-odds/",
+  "language": "python3",
+  "source_sha256": "31b2c9875563eaae38c09a0bfa398f682a8d1e879600dc346d14081dd4238246",
+  "snapshot_sha256": "51e3895a3ea63573f36ac623f398aea98de1c7cf3bbb541d70d4f22610a3e01b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "991e00c650b58866e153520c9916b5138de4a7ba4fe7c79afcb5a5c54a85c30a"
+  }
+}

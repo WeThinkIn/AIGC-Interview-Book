@@ -1,0 +1,21 @@
+{
+  "question_id": "1998",
+  "internal_id": "2125",
+  "slug": "gcd-sort-of-an-array",
+  "source_url": "https://leetcode.cn/problems/gcd-sort-of-an-array/",
+  "language": "python3",
+  "source_sha256": "24319696424972876cc76354a09284931eb7e87677f4bee2c0ea99c20018b2b9",
+  "snapshot_sha256": "7bfd28fb49f6a89a6849966decb24badc3dce8f54e84fd2d9466830871fb620b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "21108a29392d6f6bfe165bdc2845dff57998478621dc7b355a333ca589b7afa0"
+  }
+}

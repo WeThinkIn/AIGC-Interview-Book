@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 05",
+  "internal_id": "100094",
+  "slug": "coin-bonus",
+  "source_url": "https://leetcode.cn/problems/coin-bonus/",
+  "language": "python3",
+  "source_sha256": "6e073b982aaa6918088884b4b502a6f0213addaee1604a8a843dacd956daa60d",
+  "snapshot_sha256": "ecd43c42e72eb33085be3ab87c3469ddbce14341861d6cb77cf8dabafcb6f1f6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "5c899f470b92425420cfffe5cd83ad0356817bcfe2d69f53ff5f75440d34b9cd"
+  }
+}

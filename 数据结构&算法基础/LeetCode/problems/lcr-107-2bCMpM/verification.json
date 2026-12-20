@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 107",
+  "internal_id": "1000296",
+  "slug": "2bCMpM",
+  "source_url": "https://leetcode.cn/problems/2bCMpM/",
+  "language": "python3",
+  "source_sha256": "f54b530a9f544ef37edd5ae7811a8e3e12d633d815b2435db9402af85616250f",
+  "snapshot_sha256": "2e06c8bb6481781d932e510732e14f41df484741c98d4df9facc3c0dc6b42ee4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 150,
+    "examples_sha256": "00b206303913c655bc228a6aed8634ac7b40b01aa6da70e1183e6de1e3c4f017"
+  }
+}

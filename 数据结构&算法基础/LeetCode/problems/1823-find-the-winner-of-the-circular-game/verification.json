@@ -1,0 +1,21 @@
+{
+  "question_id": "1823",
+  "internal_id": "1951",
+  "slug": "find-the-winner-of-the-circular-game",
+  "source_url": "https://leetcode.cn/problems/find-the-winner-of-the-circular-game/",
+  "language": "python3",
+  "source_sha256": "3a95d6f42e7fcb78795b60cf45bf92d1fc4abc5403dcb51d66b44a3857a73535",
+  "snapshot_sha256": "3a32783dad56e480bd2bca48983c0e0f78248af1fe980b26969bf1cda4dcd3d7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d259cd4ad4f6033542a782f717491a5a9428edc29def94c453f8ef4edd92806c"
+  }
+}

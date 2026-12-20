@@ -1,0 +1,50 @@
+{
+  "question_id": "682",
+  "internal_id": "682",
+  "slug": "baseball-game",
+  "source_url": "https://leetcode.cn/problems/baseball-game/",
+  "language": "python3",
+  "source_sha256": "ae89e662f0d0a07c37b138b5287f9271518e3a0728d21ddd4553b449b8c4930b",
+  "snapshot_sha256": "29939e6dbc31b9338318b3f3103faafabc69d34f92ba38050838a2f3c58e1966",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152968,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 20.48669999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:54:39.135473+00:00",
+  "submission_url": "https://leetcode.cn/problems/baseball-game/submissions/764152968/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 39,
+  "totalTestCaseCnt": 39,
+  "timestamp": 1797494074,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "757abba1c786938ffd0173d5eb17d234377aa1e1de21ad98da1a8f15ea1db7e6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ae89e662f0d0a07c37b138b5287f9271518e3a0728d21ddd4553b449b8c4930b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152968"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/baseball-game/submissions/764152968/",
+    "testCases": 39,
+    "runtime": 100.0,
+    "memory": 20.48669999999992,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:54:39.135473+00:00"
+  }
+}

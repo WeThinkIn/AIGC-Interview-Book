@@ -1,0 +1,21 @@
+{
+  "question_id": "2363",
+  "internal_id": "2447",
+  "slug": "merge-similar-items",
+  "source_url": "https://leetcode.cn/problems/merge-similar-items/",
+  "language": "python3",
+  "source_sha256": "18341bed1e22e5d4858c568859b0c3260c2fc5245501adfc3b6bce4086a9d5ce",
+  "snapshot_sha256": "9ee71c55e50fe792f1700726c96a1273fd55811e7ed69202313cf3af60954980",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "6301ebcc4fb7ae1ee5f000f8d46e92f736884588cf18b4e2b73ae667f507c591"
+  }
+}

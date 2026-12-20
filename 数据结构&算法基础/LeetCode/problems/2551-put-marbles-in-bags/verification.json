@@ -1,0 +1,21 @@
+{
+  "question_id": "2551",
+  "internal_id": "2681",
+  "slug": "put-marbles-in-bags",
+  "source_url": "https://leetcode.cn/problems/put-marbles-in-bags/",
+  "language": "python3",
+  "source_sha256": "b2e96ca189bf179c0210b7668e61e13926f2f6368e4f6ceb9d9ff417f5472c84",
+  "snapshot_sha256": "80eea2e88880d375b9cd3ddf81e1514f76a494c918972c9c72871bf9a27a759c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "90a55307f5e769f66d09b3d72bbfe8cd6fd39d30a2eda9003e001e9c61acfb1a"
+  }
+}

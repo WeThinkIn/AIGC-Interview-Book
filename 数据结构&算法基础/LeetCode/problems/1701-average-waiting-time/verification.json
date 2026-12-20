@@ -1,0 +1,21 @@
+{
+  "question_id": "1701",
+  "internal_id": "1803",
+  "slug": "average-waiting-time",
+  "source_url": "https://leetcode.cn/problems/average-waiting-time/",
+  "language": "python3",
+  "source_sha256": "03efb5591bc2fc879c486a76ffe292205a3e3fb81dc81e3d9ab38eb45a2e25b2",
+  "snapshot_sha256": "9aca588618a1f1bf4dab36145897f54ea3eebbb45b5d89e6f3ef9832d4520305",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1ac07c26fa978b0263189eb05ea9af09c195af41cddf37ac679a07fa6969a136"
+  }
+}

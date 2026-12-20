@@ -1,0 +1,21 @@
+{
+  "question_id": "1291",
+  "internal_id": "1212",
+  "slug": "sequential-digits",
+  "source_url": "https://leetcode.cn/problems/sequential-digits/",
+  "language": "python3",
+  "source_sha256": "4956da160fce823bf5be3251863c2f6c38c65dffe7120910eaabfb7e72cf7793",
+  "snapshot_sha256": "b6839d012e10da03319fddb26b5ed65ce1f66f8ed3eab2201c89d0f07bd1413c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "e6325c573deee371ebc92f908d7ce5953467e2d83dd5adeb5da088794f2ae83f"
+  }
+}

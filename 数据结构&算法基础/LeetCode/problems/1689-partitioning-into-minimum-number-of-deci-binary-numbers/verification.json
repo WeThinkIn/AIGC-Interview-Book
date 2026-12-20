@@ -1,0 +1,21 @@
+{
+  "question_id": "1689",
+  "internal_id": "1807",
+  "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+  "source_url": "https://leetcode.cn/problems/partitioning-into-minimum-number-of-deci-binary-numbers/",
+  "language": "python3",
+  "source_sha256": "a68b42319bebdacff4008761ff7341a09e76738df3a770f67c0bc17955ed09cd",
+  "snapshot_sha256": "d69bf75271e21a51ca4b29ed9d5d534eb96e55eb1a1cd0be7f619f8153b83eee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "ccea2cd66b4f768cbc5ccb5c605ee08b4a3b68e3596c93706a3032ced8a04b5c"
+  }
+}

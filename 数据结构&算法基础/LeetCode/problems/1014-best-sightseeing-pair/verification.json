@@ -1,0 +1,21 @@
+{
+  "question_id": "1014",
+  "internal_id": "1063",
+  "slug": "best-sightseeing-pair",
+  "source_url": "https://leetcode.cn/problems/best-sightseeing-pair/",
+  "language": "python3",
+  "source_sha256": "68789ff2a227b84b0c3f4262f901da17c0ce5cabecb76c8ce9f2d76338979230",
+  "snapshot_sha256": "07bf29009aba5b169633dcf0534b560552f48d2b340365b88179021ed3c9bd4b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "be78b19637e06ef11fdbaaa60b1f144dd8839df327d89d10f856bbe7d8dee420"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1947",
+  "internal_id": "2078",
+  "slug": "maximum-compatibility-score-sum",
+  "source_url": "https://leetcode.cn/problems/maximum-compatibility-score-sum/",
+  "language": "python3",
+  "source_sha256": "8a068fb320d18f8b3fa0b38567be09b012d4a500277fe37c496ab316655922d8",
+  "snapshot_sha256": "c09183a3ef8f226534919a30ca94870332f213c0e20088b3b084cbf4ed10f9d2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "74ae8e0cad351217a0e7b69b7b1b2848306b6dbfc54f1875333b05c162869a97"
+  }
+}

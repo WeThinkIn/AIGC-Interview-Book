@@ -1,0 +1,21 @@
+{
+  "question_id": "LCS 03",
+  "internal_id": "1000227",
+  "slug": "YesdPw",
+  "source_url": "https://leetcode.cn/problems/YesdPw/",
+  "language": "python3",
+  "source_sha256": "728a80d800fac1124a76707c103271ef05e07086ce22bca84e48bde24a8c75d3",
+  "snapshot_sha256": "7a221a2eaf123a83e1ca622fce5f66f463203353efea81d041125b01d56cb636",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 102,
+    "examples_sha256": "3645a82e281959d4c0e55b5e8e13ef63a997f8b5766f33d33f07473058972c48"
+  }
+}

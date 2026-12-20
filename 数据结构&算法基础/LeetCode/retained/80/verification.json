@@ -1,0 +1,11 @@
+{
+  "number": 80,
+  "title": "删除有序数组中的重复项 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "1300ec53fd39917b52068dfa323a859762974a02dc32a05d0f2db79fdc990c49",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1418",
+  "internal_id": "1533",
+  "slug": "display-table-of-food-orders-in-a-restaurant",
+  "source_url": "https://leetcode.cn/problems/display-table-of-food-orders-in-a-restaurant/",
+  "language": "python3",
+  "source_sha256": "0e348232b8d2387e4284202acd63e7bb922d34175c143bc65c42c6fdab9b2f62",
+  "snapshot_sha256": "60891a7e384a7d9f5c630438a73d05656a90cdc87d0866304f60027133a9b6b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "2fcdea26f4f4bafa2852b71bdd29faadf884c4087e0a92125ab124cfd16ba4b2"
+  }
+}

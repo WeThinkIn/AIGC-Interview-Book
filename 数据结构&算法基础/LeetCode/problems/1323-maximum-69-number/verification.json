@@ -1,0 +1,21 @@
+{
+  "question_id": "1323",
+  "internal_id": "1448",
+  "slug": "maximum-69-number",
+  "source_url": "https://leetcode.cn/problems/maximum-69-number/",
+  "language": "python3",
+  "source_sha256": "acfc1aebe5ff87b60beb7ed9e7dd0bea7ea70141a65bf46ff08ff96eff022c79",
+  "snapshot_sha256": "17fda2f67db72de45b63c465fdc2a900999a5866902a6a1317820e4fda4e5803",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "5cab5e8c8dffd5c81eac0e11bc8517aa8c31cbae4f490e6cf2c3caf75b2ef9d2"
+  }
+}

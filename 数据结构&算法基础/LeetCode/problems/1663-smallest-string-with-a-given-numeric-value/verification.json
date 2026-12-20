@@ -1,0 +1,21 @@
+{
+  "question_id": "1663",
+  "internal_id": "1782",
+  "slug": "smallest-string-with-a-given-numeric-value",
+  "source_url": "https://leetcode.cn/problems/smallest-string-with-a-given-numeric-value/",
+  "language": "python3",
+  "source_sha256": "e3d36e570fb9ce005bdd0ac247ff9ea1286671bd359957245b601fd746031e2e",
+  "snapshot_sha256": "c2b9f4e065d933e782ade6a49b13c5f544cee64d39e384d9ebcceaa0305bca83",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "80ea20d414febe3dc4043c63cd5cf4ecd5f7bea9fca32ceab292a7d122d75379"
+  }
+}

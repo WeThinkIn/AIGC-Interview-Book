@@ -1,0 +1,21 @@
+{
+  "question_id": "3474",
+  "internal_id": "3770",
+  "slug": "lexicographically-smallest-generated-string",
+  "source_url": "https://leetcode.cn/problems/lexicographically-smallest-generated-string/",
+  "language": "python3",
+  "source_sha256": "02cd6189cc1ad43cd7c91d9bbe28ef4a8a93a8f8340aaa1637f00e76ea04e82c",
+  "snapshot_sha256": "e913de7bad36b68b4c0e22955c8ddd06de560b4e68f9a5cce647547846f50d08",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 948,
+    "examples_sha256": "fa0a704a44fb577236dc2caf73b5f82cd0141072cd4ac9c6a39d83d765b92b16"
+  }
+}

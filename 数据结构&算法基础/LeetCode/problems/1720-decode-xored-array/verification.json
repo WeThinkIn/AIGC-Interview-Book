@@ -1,0 +1,21 @@
+{
+  "question_id": "1720",
+  "internal_id": "1839",
+  "slug": "decode-xored-array",
+  "source_url": "https://leetcode.cn/problems/decode-xored-array/",
+  "language": "python3",
+  "source_sha256": "88073d681a45001e7fe6dac0ad93a45b2a6444b4391c00bdec86c8d980ae6ab6",
+  "snapshot_sha256": "fd22d27e93038443daad91712ca51ad13bd56ce6f03af3296d3554b35386efd7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "036296633fa54f08a9c6ca0c6d9b22f13f1cbcb6e7fe60375b8e03e5172461e8"
+  }
+}

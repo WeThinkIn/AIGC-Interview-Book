@@ -1,0 +1,21 @@
+{
+  "question_id": "1801",
+  "internal_id": "1928",
+  "slug": "number-of-orders-in-the-backlog",
+  "source_url": "https://leetcode.cn/problems/number-of-orders-in-the-backlog/",
+  "language": "python3",
+  "source_sha256": "740b9a6230a6d951013f9f6f6606c97353cfbe0a861f88c81b715b3d4dafa4a3",
+  "snapshot_sha256": "ed31ae0763466bdd5aa90b0e6a530c66a838457f35b2b0e315372257bf8e81f3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6a4161b02eb09294772584838061454d208c7a944e45d596305444036ef90224"
+  }
+}

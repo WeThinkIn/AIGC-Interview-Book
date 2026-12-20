@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 168",
+  "internal_id": "100334",
+  "slug": "chou-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/chou-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "56711a56eb3341187566a1890d6fe77248caed21de578a18ad2305252d9d0069",
+  "snapshot_sha256": "a103390a4e1d7f544f321d33fe5fa4fbee8b0418f047c3dbf9e0604f332703c5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 11,
+    "examples_sha256": "51defd6e50485478d380aec9fe9b9c233bdf6ca3fa8752b4da76ea817558227a"
+  }
+}

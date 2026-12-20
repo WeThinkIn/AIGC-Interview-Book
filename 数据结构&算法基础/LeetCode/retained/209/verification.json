@@ -1,0 +1,11 @@
+{
+  "number": 209,
+  "title": "长度最小的子数组",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "bc7b30a986da5f932aac3a7430a2af01f8b9109a2d0defe23c0d15be6b4cc6e3",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

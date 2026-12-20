@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 031",
+  "internal_id": "1000270",
+  "slug": "OrIXps",
+  "source_url": "https://leetcode.cn/problems/OrIXps/",
+  "language": "python3",
+  "source_sha256": "40320c286f985c46d475f3f68a38a7d6e29553cbba2c38c840056557cb4fb728",
+  "snapshot_sha256": "a6a37bafd6e27ed118f96b683618f0e9734487ba2666b61b35c528157b617318",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 45,
+    "examples_sha256": "fccb534969ce136b4c5f66b5a4e06d1df619f6491672b721fb0ade68e18c8bae"
+  }
+}

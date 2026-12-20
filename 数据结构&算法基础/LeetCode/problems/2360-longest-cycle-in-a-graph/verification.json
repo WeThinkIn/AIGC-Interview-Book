@@ -1,0 +1,21 @@
+{
+  "question_id": "2360",
+  "internal_id": "2439",
+  "slug": "longest-cycle-in-a-graph",
+  "source_url": "https://leetcode.cn/problems/longest-cycle-in-a-graph/",
+  "language": "python3",
+  "source_sha256": "5d830c384a055e33bce8da6689b31434a12ac75716bd5584ea62536dae74bb70",
+  "snapshot_sha256": "8a7f5fc092014b8c65c6b81926431a2f5c1c4799298c6e0dec14a34370e22deb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b51d06d4c609c4d121986c1f854eecc2663b70cb5a08a9c55f9d3cd5c668371d"
+  }
+}

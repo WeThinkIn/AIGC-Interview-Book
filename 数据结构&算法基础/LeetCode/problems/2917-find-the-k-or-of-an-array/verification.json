@@ -1,0 +1,21 @@
+{
+  "question_id": "2917",
+  "internal_id": "3183",
+  "slug": "find-the-k-or-of-an-array",
+  "source_url": "https://leetcode.cn/problems/find-the-k-or-of-an-array/",
+  "language": "python3",
+  "source_sha256": "1d8cb7d00c84bbb63c01c4f62948afd925bee322128543629ac2720c769e7fb0",
+  "snapshot_sha256": "835c6ddfd3263c743048bf6678a6bd2ff3d6981c6ec9556125156b9d291467d9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 85,
+    "examples_sha256": "1c5859aec41a6f6b80ea3fe30198fee12c7db90ffa76d66303c4904a1ab0b7c5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1818",
+  "internal_id": "1946",
+  "slug": "minimum-absolute-sum-difference",
+  "source_url": "https://leetcode.cn/problems/minimum-absolute-sum-difference/",
+  "language": "python3",
+  "source_sha256": "e540bf392e8d3e5631902221dc6386be8fba3e11b8cc9e5280b5e513e760a24c",
+  "snapshot_sha256": "4a56d629ceb6f19b5932dd171d0e07b5b28c3af284048e6cde5fe1fb4503eeb0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "bb527aa9d0896a6fd77316db6e18bc2233a728b7795fe5214be8c34536fe8883"
+  }
+}

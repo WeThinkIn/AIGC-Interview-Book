@@ -1,0 +1,62 @@
+{
+  "number": 280,
+  "title": "摆动排序",
+  "slug": "wiggle-sort",
+  "url": "https://leetcode.cn/problems/wiggle-sort/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "280",
+      "internal_id": "280",
+      "slug": "wiggle-sort",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/wiggle-sort/",
+      "file": "solution.py",
+      "source_sha256": "70c53e6e756a30c94d0f7ae722d1bdaadba01f828911511b23f3e27782f77196",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1093,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "280",
+      "internal_id": "280",
+      "slug": "wiggle-sort",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/wiggle-sort/",
+      "file": "solution.cpp",
+      "source_sha256": "bd706498ed169bcaca38acdc51ff6ff93cf3b9b1aeaafc15b62c23a9b427e569",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8290bd8fdf54339e638df3c39eeebb01eeb7e6659f71cfcb3ccd6d57de429a29"
+    },
+    {
+      "question_id": "280",
+      "internal_id": "280",
+      "slug": "wiggle-sort",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/wiggle-sort/",
+      "file": "Solution.java",
+      "source_sha256": "e82354a6771010021d8f0e0454bebfd79913531280e534270667a51d47e6495b",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "8290bd8fdf54339e638df3c39eeebb01eeb7e6659f71cfcb3ccd6d57de429a29"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0280.Wiggle%20Sort/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

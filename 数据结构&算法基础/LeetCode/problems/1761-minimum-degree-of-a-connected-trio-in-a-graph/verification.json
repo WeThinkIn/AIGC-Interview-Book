@@ -1,0 +1,21 @@
+{
+  "question_id": "1761",
+  "internal_id": "1887",
+  "slug": "minimum-degree-of-a-connected-trio-in-a-graph",
+  "source_url": "https://leetcode.cn/problems/minimum-degree-of-a-connected-trio-in-a-graph/",
+  "language": "python3",
+  "source_sha256": "35512c2f144cf793a9134cb79a0752e67807771ac21d28adbcaa53d325ee0311",
+  "snapshot_sha256": "d6d37136d9c2faa88f9a5a0e6f5c7ea98e8000598967f6125ceae7a6501d4bff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f3816dfce82535546e5d221109fae24741ad29cad12ca4bc779e56f1042eecf4"
+  }
+}

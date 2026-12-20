@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 084",
+  "internal_id": "1000235",
+  "slug": "7p8L0Z",
+  "source_url": "https://leetcode.cn/problems/7p8L0Z/",
+  "language": "python3",
+  "source_sha256": "0c49c056935c0fed8aa51c7af0336aca57a075a4b74f889ce3605a44827114a4",
+  "snapshot_sha256": "af02078bb8d3686a4e2fcf77cb68982e68189dfc8c2fa22edbdc714a14ca6a90",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 32,
+    "examples_sha256": "6f337adf38e05d7f9c4423b556bda1ce6b0974502bc250caf47e2b6b0a67bd38"
+  }
+}

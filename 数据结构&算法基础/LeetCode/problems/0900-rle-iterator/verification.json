@@ -1,0 +1,21 @@
+{
+  "question_id": "900",
+  "internal_id": "936",
+  "slug": "rle-iterator",
+  "source_url": "https://leetcode.cn/problems/rle-iterator/",
+  "language": "python3",
+  "source_sha256": "25e51c3bcc7b091b38df38998f95de64b232811e25d5f2fabc4363409f3858ff",
+  "snapshot_sha256": "b1f9f744940474d7a41947a935dcb4be2bc5de0e2d7038f3f84ce4742fb997b4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "caeda62d6c38b63ad1827713ea7e68385adf3181712dd7ee2767a208b6c627d5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "779",
+  "internal_id": "795",
+  "slug": "k-th-symbol-in-grammar",
+  "source_url": "https://leetcode.cn/problems/k-th-symbol-in-grammar/",
+  "language": "python3",
+  "source_sha256": "8644571cea4860ae54403e401dae5ca8934af00ad9aa35c5eb8dbe5eece682ee",
+  "snapshot_sha256": "54fe23f4682866b5846f2b5e207a13872746a72a13044d642661181a79b8033b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "38349db09e06c59c23168043eb06d5e3d5a4864a6eb7af5b9da36c052724cb47"
+  }
+}

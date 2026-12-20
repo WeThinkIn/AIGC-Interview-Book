@@ -1,0 +1,21 @@
+{
+  "question_id": "932",
+  "internal_id": "968",
+  "slug": "beautiful-array",
+  "source_url": "https://leetcode.cn/problems/beautiful-array/",
+  "language": "python3",
+  "source_sha256": "e47243466a6aca2c53100ad04b32df8d73dbd6104e1f114f8dd87754b454eec9",
+  "snapshot_sha256": "1637f816cf0087334f269392aa55e07eb1b36da9b7e1e8069d227f57121d2790",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "5acccf6d52707c41e6c8933f042794066e6f048a70f19af18d7ea5e4bc6f570f"
+  }
+}

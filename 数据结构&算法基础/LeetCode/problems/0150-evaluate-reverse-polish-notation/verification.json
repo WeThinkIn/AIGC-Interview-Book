@@ -1,0 +1,50 @@
+{
+  "question_id": "150",
+  "internal_id": "150",
+  "slug": "evaluate-reverse-polish-notation",
+  "source_url": "https://leetcode.cn/problems/evaluate-reverse-polish-notation/",
+  "language": "python3",
+  "source_sha256": "ee085f3c525347877931238d0cbfd48a404fc8f13000ca5d7a448a5f14d25335",
+  "snapshot_sha256": "c25890b088847a3464629fa22af57b4bc98c55a3614f1b898f84b666a3a28ca2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038424,
+  "runtimePercentile": 71.9104,
+  "memoryPercentile": 79.1958999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:42:49.272138+00:00",
+  "submission_url": "https://leetcode.cn/problems/evaluate-reverse-polish-notation/submissions/764038424/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "20.3 MB",
+  "passedTestCaseCnt": 24,
+  "totalTestCaseCnt": 24,
+  "timestamp": 1797406969,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 100,
+    "examples_sha256": "75a84838a0310a0fd55760a533d6775be920c8c0a709b7ffbb0faec7625df640"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ee085f3c525347877931238d0cbfd48a404fc8f13000ca5d7a448a5f14d25335",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038424"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/evaluate-reverse-polish-notation/submissions/764038424/",
+    "testCases": 24,
+    "runtime": 71.9104,
+    "memory": 79.1958999999999,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "20.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:42:49.272138+00:00"
+  }
+}

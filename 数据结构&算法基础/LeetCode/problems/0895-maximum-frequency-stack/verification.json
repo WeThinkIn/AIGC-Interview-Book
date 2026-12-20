@@ -1,0 +1,21 @@
+{
+  "question_id": "895",
+  "internal_id": "931",
+  "slug": "maximum-frequency-stack",
+  "source_url": "https://leetcode.cn/problems/maximum-frequency-stack/",
+  "language": "python3",
+  "source_sha256": "b47f6f02928b2ffde5c5424e37da99d4c6c5d188e9b089c759f685d861b3cda8",
+  "snapshot_sha256": "fccc5542491833cdfa09e7b089586789a1bc17b02e9a6697a74404f48a3e3bd9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "44b222ecf0e5150a52ddcc824a257fcc9e6834177e21aad8b69354907a47e0c8"
+  }
+}

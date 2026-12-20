@@ -1,0 +1,21 @@
+{
+  "question_id": "2334",
+  "internal_id": "2419",
+  "slug": "subarray-with-elements-greater-than-varying-threshold",
+  "source_url": "https://leetcode.cn/problems/subarray-with-elements-greater-than-varying-threshold/",
+  "language": "python3",
+  "source_sha256": "e57155c1c9cc55b4a63081ecf4f3c7aee59a5a5bd2c384bbc876baee5e1f80b5",
+  "snapshot_sha256": "ed354fd4633094da585bc0072ec5730890d48eade346fc8f76bb87e9072fc7b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "17a4d38570c9f96cf9e536f0d88d6dde983d2a999fd847be25956b60ce993ed5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1161",
+  "internal_id": "1116",
+  "slug": "maximum-level-sum-of-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/maximum-level-sum-of-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "49e71a22a9480c6e674afff99d62957e8d2244bade756a2f608d23caa2a7241c",
+  "snapshot_sha256": "fe9f29c221f653d7b0aa65e096ac659463dfd77ea0b3972b73cd57c2d75cc28c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "c620e5f37566647a38ea21f103e1de2253653a56bc5a3488fb48234ea9e56a6a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1022",
+  "internal_id": "1079",
+  "slug": "sum-of-root-to-leaf-binary-numbers",
+  "source_url": "https://leetcode.cn/problems/sum-of-root-to-leaf-binary-numbers/",
+  "language": "python3",
+  "source_sha256": "4f320df560d0ab36c0afd44fbf6bd8b8cb35c0b6ffa9a9b597d5f5bdcc5aec43",
+  "snapshot_sha256": "dad7c78780da7f4bab345d80e80137ddd0f81144fa33a7a8df04d2e7f7dd5f30",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "2e34749d4506ce82d4f30691ab78e7f7aac77818b8dcbb17f1017688add7bb8e"
+  }
+}

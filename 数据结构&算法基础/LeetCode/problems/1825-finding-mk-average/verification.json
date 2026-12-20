@@ -1,0 +1,21 @@
+{
+  "question_id": "1825",
+  "internal_id": "1953",
+  "slug": "finding-mk-average",
+  "source_url": "https://leetcode.cn/problems/finding-mk-average/",
+  "language": "python3",
+  "source_sha256": "fbcf5a9c686d5f0088069ae57f517d175a5ce65043f06420e49dd7a8b4ad6012",
+  "snapshot_sha256": "f6317589b04a02974a34a33bde7f8b90b5a28abf9b47af4d19c0a37247a15521",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "76af7e41bf86538d186f9d552a5c6000386970a59f323d824bb1fe2dbd6bdd88"
+  }
+}

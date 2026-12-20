@@ -1,0 +1,21 @@
+{
+  "question_id": "2506",
+  "internal_id": "2594",
+  "slug": "count-pairs-of-similar-strings",
+  "source_url": "https://leetcode.cn/problems/count-pairs-of-similar-strings/",
+  "language": "python3",
+  "source_sha256": "477109d7cf0b60ab18af13ef6badc31f4cee36df9a9c844f47cefd64009cbfa7",
+  "snapshot_sha256": "78a02ba96adfa7db4f4517fe622f44f11c6bc684c8db101687ffdafc233f87bf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "edb7e1698798e6c86ca8ae28a875d146f1b4b2fe2c811557feddb67d0bed6011"
+  }
+}

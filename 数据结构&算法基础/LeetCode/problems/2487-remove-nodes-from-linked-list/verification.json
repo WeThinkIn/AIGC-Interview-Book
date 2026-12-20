@@ -1,0 +1,21 @@
+{
+  "question_id": "2487",
+  "internal_id": "2573",
+  "slug": "remove-nodes-from-linked-list",
+  "source_url": "https://leetcode.cn/problems/remove-nodes-from-linked-list/",
+  "language": "python3",
+  "source_sha256": "d5d8bda7186a8e7d0558a115620074c6d34686e9a3c5ead1e94ac33831570fe3",
+  "snapshot_sha256": "1f41d1f1a504c1769ae2f91948325e5569bee529ee000335090ee6fcfb1e603e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9f881f58a83472f521ee8beda481f99bb7e0d56e678dd9dfceabf777170009b0"
+  }
+}

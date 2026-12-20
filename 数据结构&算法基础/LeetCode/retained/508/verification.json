@@ -1,0 +1,11 @@
+{
+  "number": 508,
+  "title": "出现次数最多的子树元素和",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "a43cc30a4a18ad5ef14338086aa1b143ed99d96f5d0d5fe7ffee3907ea7a741b",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 50,
+  "official_status": "not_submitted"
+}

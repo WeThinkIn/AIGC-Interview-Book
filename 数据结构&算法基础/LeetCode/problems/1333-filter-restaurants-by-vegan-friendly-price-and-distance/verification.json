@@ -1,0 +1,21 @@
+{
+  "question_id": "1333",
+  "internal_id": "1455",
+  "slug": "filter-restaurants-by-vegan-friendly-price-and-distance",
+  "source_url": "https://leetcode.cn/problems/filter-restaurants-by-vegan-friendly-price-and-distance/",
+  "language": "python3",
+  "source_sha256": "4d091d77878a8a970680fac4fe2377e49a4814aa4eeab50ac5f775084f84a697",
+  "snapshot_sha256": "85c303710fb5321aa3380620d4c3a7ef6054c3ff3e0e89555255379dc1d3f8d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "a3af2fc1881f859bd715afc37c6fb554b222e5ff9eff4bdcf2fa347a0c06b854"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "978",
+  "internal_id": "1020",
+  "slug": "longest-turbulent-subarray",
+  "source_url": "https://leetcode.cn/problems/longest-turbulent-subarray/",
+  "language": "python3",
+  "source_sha256": "1ed16ef053cb3846a6e0f3e09cc646384dddf299e2f8825f6b3ae8e6e89e0e70",
+  "snapshot_sha256": "0735ac47eb97eddc4f869e5595ad104076bbb7b788dedf81828e17163b8cfa5d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "2f0a6e190f9f0190fa255c25e2a69661d5974fba3513c45f54cde92656a619ca"
+  }
+}

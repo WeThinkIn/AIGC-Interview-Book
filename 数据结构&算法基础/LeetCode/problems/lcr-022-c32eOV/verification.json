@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 022",
+  "internal_id": "1000258",
+  "slug": "c32eOV",
+  "source_url": "https://leetcode.cn/problems/c32eOV/",
+  "language": "python3",
+  "source_sha256": "b2c211df0a7071f2776c79b56d000d1fdf8c58c9ed99316a6b463e05cfc20c64",
+  "snapshot_sha256": "14d106b3d46e34600fe8cf78581b8c2bac1559f1d1585ecbd911736031641391",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "9598f1c9db782511f29bf810715165647e86efb6c0c31232f961ed65424b4529"
+  }
+}

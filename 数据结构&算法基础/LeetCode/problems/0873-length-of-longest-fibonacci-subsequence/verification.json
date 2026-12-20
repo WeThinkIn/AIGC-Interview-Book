@@ -1,0 +1,21 @@
+{
+  "question_id": "873",
+  "internal_id": "905",
+  "slug": "length-of-longest-fibonacci-subsequence",
+  "source_url": "https://leetcode.cn/problems/length-of-longest-fibonacci-subsequence/",
+  "language": "python3",
+  "source_sha256": "b8437097409879098a9a13bf4e9621fad2167f419721be98aae3006dcbe37a7c",
+  "snapshot_sha256": "67fc672dfaca8c70db941d2e9fd4c5515fbfb8c3887ec281653af39a718ec3d7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "3046532104ece26d97a79006767dec8d5a4da961b8dbfdd1781fa61bc02dc88c"
+  }
+}

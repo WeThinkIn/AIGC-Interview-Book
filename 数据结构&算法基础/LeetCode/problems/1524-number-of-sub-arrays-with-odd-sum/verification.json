@@ -1,0 +1,21 @@
+{
+  "question_id": "1524",
+  "internal_id": "1631",
+  "slug": "number-of-sub-arrays-with-odd-sum",
+  "source_url": "https://leetcode.cn/problems/number-of-sub-arrays-with-odd-sum/",
+  "language": "python3",
+  "source_sha256": "b112cfe0aeb082bb74b52bc56902f9c94d65a8ab8e282462f77b5aa6ba926297",
+  "snapshot_sha256": "7146a205e3bd689543d2849604fa1752276d35ebc423a80742dd0e4ea6afe946",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "18e6b816458a3cccb6a20fdfd04337fed4a8e2fa81612ef933dc04ab4d5ef2bb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "880",
+  "internal_id": "916",
+  "slug": "decoded-string-at-index",
+  "source_url": "https://leetcode.cn/problems/decoded-string-at-index/",
+  "language": "python3",
+  "source_sha256": "06357f9ce9fe9d17952c69487e2502eaaba76d9547c0b6b7c1e66ae3106639a7",
+  "snapshot_sha256": "35cda541c3e95dc784de2e16fcad18fdbcadf0001ddc821c4a4b19715fff9016",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d3c5802dced86bfa6f585121359e8feb132dbfa568c4f16567e74ba7f5b445ea"
+  }
+}

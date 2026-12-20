@@ -1,0 +1,21 @@
+{
+  "question_id": "1993",
+  "internal_id": "2104",
+  "slug": "operations-on-tree",
+  "source_url": "https://leetcode.cn/problems/operations-on-tree/",
+  "language": "python3",
+  "source_sha256": "79f23b4ee82f33e99318f67c6e5501df721b6c16d997b186a9eb3a517b451b00",
+  "snapshot_sha256": "8d159a633fb1a0287bebc6f37c0defcf0e68d14c99269481a85fb39709226403",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "16e58b541389284b692fc2ce9662be77e218db98fce77b7a5b532a34761400ad"
+  }
+}

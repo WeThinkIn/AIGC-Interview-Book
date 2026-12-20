@@ -1,0 +1,49 @@
+{
+  "question_id": "295",
+  "internal_id": "295",
+  "slug": "find-median-from-data-stream",
+  "source_url": "https://leetcode.cn/problems/find-median-from-data-stream/",
+  "language": "python3",
+  "source_sha256": "24c732f057a0b30a8e373b14f78f5ec647a8c142fd72c59590e476bde5981c70",
+  "snapshot_sha256": "68944959e17ba0759cc1186129a94fcaf3d4530267da4c4ea6b56d838911619b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030133,
+  "runtimePercentile": 93.42500000000004,
+  "memoryPercentile": 15.96180000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:51:43.863171+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-median-from-data-stream/submissions/764030133/",
+  "runtimeDisplay": "128 ms",
+  "memoryDisplay": "42.2 MB",
+  "passedTestCaseCnt": 22,
+  "totalTestCaseCnt": 22,
+  "timestamp": 1797403902,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "24c732f057a0b30a8e373b14f78f5ec647a8c142fd72c59590e476bde5981c70",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030133"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-median-from-data-stream/submissions/764030133/",
+    "testCases": 22,
+    "runtime": 93.42500000000004,
+    "memory": 15.96180000000003,
+    "runtimeDisplay": "128 ms",
+    "memoryDisplay": "42.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:51:43.863171+00:00"
+  }
+}

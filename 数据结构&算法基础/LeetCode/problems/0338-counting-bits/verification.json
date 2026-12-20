@@ -1,0 +1,50 @@
+{
+  "question_id": "338",
+  "internal_id": "338",
+  "slug": "counting-bits",
+  "source_url": "https://leetcode.cn/problems/counting-bits/",
+  "language": "python3",
+  "source_sha256": "4f173c4218b184dd9fddcd913d7872131029979020ad37a27f9e328f6f3fbdfe",
+  "snapshot_sha256": "73cdcb5e441f1a953a2207ce90d0aa7b81a15805da91e01b1d29c608f85d695e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764040941,
+  "runtimePercentile": 99.1651,
+  "memoryPercentile": 25.432899999999908,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:57:57.276754+00:00",
+  "submission_url": "https://leetcode.cn/problems/counting-bits/submissions/764040941/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "20.1 MB",
+  "passedTestCaseCnt": 15,
+  "totalTestCaseCnt": 15,
+  "timestamp": 1797407878,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "fbde9534642e83f424f73d0403a7082d6eecb77e37130b1dfccf314f07f03f37"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "4f173c4218b184dd9fddcd913d7872131029979020ad37a27f9e328f6f3fbdfe",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764040941"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/counting-bits/submissions/764040941/",
+    "testCases": 15,
+    "runtime": 99.1651,
+    "memory": 25.432899999999908,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "20.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:57:57.276754+00:00"
+  }
+}

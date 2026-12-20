@@ -1,0 +1,21 @@
+{
+  "question_id": "1512",
+  "internal_id": "1635",
+  "slug": "number-of-good-pairs",
+  "source_url": "https://leetcode.cn/problems/number-of-good-pairs/",
+  "language": "python3",
+  "source_sha256": "ef39f569f3c934a5b61d0b986d8716aea448c41f3e4de7f98d808af1cec8f187",
+  "snapshot_sha256": "737bad6febbd603b8e8c90bffae3529b4d3fe8055ebb4ccdae4f77f537724c5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a5eefac1e69553e2789cc934cf16135e77366f2efaf3a7ac44dadb81d609eca8"
+  }
+}

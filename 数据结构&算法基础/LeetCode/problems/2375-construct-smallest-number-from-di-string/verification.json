@@ -1,0 +1,21 @@
+{
+  "question_id": "2375",
+  "internal_id": "2456",
+  "slug": "construct-smallest-number-from-di-string",
+  "source_url": "https://leetcode.cn/problems/construct-smallest-number-from-di-string/",
+  "language": "python3",
+  "source_sha256": "e0a140652bdd33a42df16b068a9d0557f39e8fdcceb0ad1bf53fe68f304a2c29",
+  "snapshot_sha256": "41fe7a9307e39a56d2d97380be3fd62edb641d4187a1116d77cc27be51d8ad8b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1d779f15df3dc5c268dcc08958a4fe093b50a45a1d60d7cb92af6854baa36b66"
+  }
+}

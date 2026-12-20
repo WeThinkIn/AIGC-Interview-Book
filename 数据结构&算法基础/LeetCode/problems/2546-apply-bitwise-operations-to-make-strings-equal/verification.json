@@ -1,0 +1,21 @@
+{
+  "question_id": "2546",
+  "internal_id": "2632",
+  "slug": "apply-bitwise-operations-to-make-strings-equal",
+  "source_url": "https://leetcode.cn/problems/apply-bitwise-operations-to-make-strings-equal/",
+  "language": "python3",
+  "source_sha256": "9f1e32a831d4bd06f92a40f31c91e40dc7eae3b5ee2ed767d8c182e6f3676f6f",
+  "snapshot_sha256": "4c445c14c5b5f726115e3a3c1f1b67b6dbafdb305a18fc38d4dd1d3fe1b860f1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "711801f2d3b00313dd79a79fb4d388c96e6023aaa385489c8f41547d84d61f59"
+  }
+}

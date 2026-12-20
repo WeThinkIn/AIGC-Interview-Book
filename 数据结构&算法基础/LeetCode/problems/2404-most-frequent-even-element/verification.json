@@ -1,0 +1,21 @@
+{
+  "question_id": "2404",
+  "internal_id": "2486",
+  "slug": "most-frequent-even-element",
+  "source_url": "https://leetcode.cn/problems/most-frequent-even-element/",
+  "language": "python3",
+  "source_sha256": "8cfa1eb4d36666359533324289cefc66941736982b5230df291bd7e45db540e2",
+  "snapshot_sha256": "bb831a27f0ef0bd7f3ac6128af7f5c6faa37d371d185a3410ecb2ada2379b1db",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8c08123ab88497d50fc2edb98501fc052f2a5929143fbd7bebd13df80ee812e4"
+  }
+}

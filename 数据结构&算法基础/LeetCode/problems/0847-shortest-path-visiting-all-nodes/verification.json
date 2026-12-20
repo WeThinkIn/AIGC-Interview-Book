@@ -1,0 +1,21 @@
+{
+  "question_id": "847",
+  "internal_id": "877",
+  "slug": "shortest-path-visiting-all-nodes",
+  "source_url": "https://leetcode.cn/problems/shortest-path-visiting-all-nodes/",
+  "language": "python3",
+  "source_sha256": "303ec12e50aef320712c4771d8c59becbbe514bf545703645bbaaed76afb4ee4",
+  "snapshot_sha256": "ddec192c7717e0fd4949450d0b5454cbe540a397ee58052d303ba409ac4eabbd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3bf9317f77fbddbc38ff3969992dcb9a16b1d4c9c3e9358d8355d3143709693b"
+  }
+}

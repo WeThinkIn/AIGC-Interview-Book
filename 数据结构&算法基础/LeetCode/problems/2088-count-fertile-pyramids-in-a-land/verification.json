@@ -1,0 +1,21 @@
+{
+  "question_id": "2088",
+  "internal_id": "2193",
+  "slug": "count-fertile-pyramids-in-a-land",
+  "source_url": "https://leetcode.cn/problems/count-fertile-pyramids-in-a-land/",
+  "language": "python3",
+  "source_sha256": "901fe65ef9680f705279e88b10eb20a875f867814a24ffbae79650477cf70445",
+  "snapshot_sha256": "756f998bec317df8c684eef02850a3f048646720181eb62d270c65bee4233492",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "72f3563b69b2f6b1c0817e9b4846ee6e1f965f1560e7640388bcc5de12f9cfc4"
+  }
+}

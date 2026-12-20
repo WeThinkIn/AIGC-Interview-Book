@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 024",
+  "internal_id": "1000260",
+  "slug": "UHnkqh",
+  "source_url": "https://leetcode.cn/problems/UHnkqh/",
+  "language": "python3",
+  "source_sha256": "2d857893d2894a5e494905d355601531d279f3bcefde863869725531744c4ff5",
+  "snapshot_sha256": "e89b69aef6b889e011022885b2425f1587e4fedf836fa5e5051269e7e7cb7240",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "26f03937d7444dd287c6fdd5c9b2617ab80f10c464d29aa579368a8ba95a6333"
+  }
+}

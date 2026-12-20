@@ -1,0 +1,49 @@
+{
+  "question_id": "287",
+  "internal_id": "287",
+  "slug": "find-the-duplicate-number",
+  "source_url": "https://leetcode.cn/problems/find-the-duplicate-number/",
+  "language": "python3",
+  "source_sha256": "a0377a58cf71abee8b9c1ae0fd9548279d102f3502315a0288249cde90b7c65a",
+  "snapshot_sha256": "c76066fdc79396ed7defdb59f1bc1b209490c710c954ef4a101fef358f51558c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764031328,
+  "runtimePercentile": 60.3531,
+  "memoryPercentile": 68.34020000000042,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:59:36.003895+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-the-duplicate-number/submissions/764031328/",
+  "runtimeDisplay": "30 ms",
+  "memoryDisplay": "32.9 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797404374,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "a0377a58cf71abee8b9c1ae0fd9548279d102f3502315a0288249cde90b7c65a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764031328"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-the-duplicate-number/submissions/764031328/",
+    "testCases": 59,
+    "runtime": 60.3531,
+    "memory": 68.34020000000042,
+    "runtimeDisplay": "30 ms",
+    "memoryDisplay": "32.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:59:36.003895+00:00"
+  }
+}

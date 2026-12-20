@@ -1,0 +1,21 @@
+{
+  "question_id": "804",
+  "internal_id": "822",
+  "slug": "unique-morse-code-words",
+  "source_url": "https://leetcode.cn/problems/unique-morse-code-words/",
+  "language": "python3",
+  "source_sha256": "508a42b1f858ec09020974efadd04e491114cda1d2200a46fa1e023f9cb2fa0d",
+  "snapshot_sha256": "20acd721028ae46b742d2c6acd2a3e117298bb6e32bac496db1e40d5fa2b5d24",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4fe02e2d24784c96a89dfdd6814ae616db8839fce8047593333616f453741af2"
+  }
+}

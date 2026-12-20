@@ -1,0 +1,21 @@
+{
+  "question_id": "3639",
+  "internal_id": "3944",
+  "slug": "minimum-time-to-activate-string",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-activate-string/",
+  "language": "python3",
+  "source_sha256": "a46b0ebcc87bbd68e24130f80235954bc265e7fc746fd8ef5dfcffe82d349e58",
+  "snapshot_sha256": "398689fc5993034b9dee061998aecb839b4dd48523743eebc32d9c3e5d260700",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "c7e9e5b07ddd6e74befc0f7ce9b6a12b01761ffdc9748f1179f9e8d747eb91a5"
+  }
+}

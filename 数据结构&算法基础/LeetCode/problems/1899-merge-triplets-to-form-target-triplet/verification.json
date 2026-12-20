@@ -1,0 +1,21 @@
+{
+  "question_id": "1899",
+  "internal_id": "2026",
+  "slug": "merge-triplets-to-form-target-triplet",
+  "source_url": "https://leetcode.cn/problems/merge-triplets-to-form-target-triplet/",
+  "language": "python3",
+  "source_sha256": "dddab14d8333082af7c278f89a7b5aaa61eb2841ff02303a750a18aa1863ee1a",
+  "snapshot_sha256": "3404a5c525af2dae8e93872e58e01d23fa775082464b84ac981933b1baaa9c39",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9096fa408c3f15729de2636ce66e5b3d0ac2e0f7cff8803cc6596fb8482c710c"
+  }
+}

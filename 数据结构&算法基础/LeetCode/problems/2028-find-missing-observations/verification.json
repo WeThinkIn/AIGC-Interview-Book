@@ -1,0 +1,21 @@
+{
+  "question_id": "2028",
+  "internal_id": "2155",
+  "slug": "find-missing-observations",
+  "source_url": "https://leetcode.cn/problems/find-missing-observations/",
+  "language": "python3",
+  "source_sha256": "6870d0fba6743addc4fa1bc2811b4c358fa74762995c64c2da39603b3208ae55",
+  "snapshot_sha256": "29963f43afd62f8b9abd297642e83df5aa893324d57331402f3e932c24998e3f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "c7de1984e8881a5f72bc3a6d94b886b6cabcb888ba9d7533aa5971b736926444"
+  }
+}

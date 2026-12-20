@@ -1,0 +1,21 @@
+{
+  "question_id": "1467",
+  "internal_id": "1577",
+  "slug": "probability-of-a-two-boxes-having-the-same-number-of-distinct-balls",
+  "source_url": "https://leetcode.cn/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/",
+  "language": "python3",
+  "source_sha256": "264a4943d881c78483912e110e88ee32691b7fb0ae1ec49932ce73d4d85416d3",
+  "snapshot_sha256": "2ffd67d2cf6b616ffba40b36394d735d4b96d94a100751dc38be68da0bb569f4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "b232ac0b3a3be40984ba1d23a31585ae51d3471e9d2234f08273511be23017b4"
+  }
+}

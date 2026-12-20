@@ -1,0 +1,21 @@
+{
+  "question_id": "834",
+  "internal_id": "863",
+  "slug": "sum-of-distances-in-tree",
+  "source_url": "https://leetcode.cn/problems/sum-of-distances-in-tree/",
+  "language": "python3",
+  "source_sha256": "c64c6510a3cb2a86008c938ab339154c13dd693209e47922ccacbd5bdbaa44f6",
+  "snapshot_sha256": "8014dd99e4c3c1bef4b947780c34111fd7c88d5a48545a99b632c6fa062c3938",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1fcf51e47fc7ada9eefe89e779f5e3051214e84dcf73bbf54bc87f0ce44b749d"
+  }
+}

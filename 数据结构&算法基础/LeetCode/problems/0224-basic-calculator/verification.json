@@ -1,0 +1,50 @@
+{
+  "question_id": "224",
+  "internal_id": "224",
+  "slug": "basic-calculator",
+  "source_url": "https://leetcode.cn/problems/basic-calculator/",
+  "language": "python3",
+  "source_sha256": "c5941256039ad79d4616f2940a8af2545ed27258666921d4c29260e27e7a698a",
+  "snapshot_sha256": "bd2f201bc97be5a95a31614ce2bb4de13df2b06a85ed6337c50bbd684fd9902b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764042801,
+  "runtimePercentile": 96.53359999999999,
+  "memoryPercentile": 96.08099999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:09:07.089078+00:00",
+  "submission_url": "https://leetcode.cn/problems/basic-calculator/submissions/764042801/",
+  "runtimeDisplay": "34 ms",
+  "memoryDisplay": "19.8 MB",
+  "passedTestCaseCnt": 49,
+  "totalTestCaseCnt": 49,
+  "timestamp": 1797408547,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 104,
+    "examples_sha256": "ee3942c9b901024d80fa0acb77cf275b6463fc192b73899968b8d7e01c2359b9"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c5941256039ad79d4616f2940a8af2545ed27258666921d4c29260e27e7a698a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764042801"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/basic-calculator/submissions/764042801/",
+    "testCases": 49,
+    "runtime": 96.53359999999999,
+    "memory": 96.08099999999996,
+    "runtimeDisplay": "34 ms",
+    "memoryDisplay": "19.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:09:07.089078+00:00"
+  }
+}

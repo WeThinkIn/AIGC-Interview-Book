@@ -1,0 +1,21 @@
+{
+  "question_id": "2294",
+  "internal_id": "2387",
+  "slug": "partition-array-such-that-maximum-difference-is-k",
+  "source_url": "https://leetcode.cn/problems/partition-array-such-that-maximum-difference-is-k/",
+  "language": "python3",
+  "source_sha256": "3f43e1522bb81dbdd179f4246f5e195a3dd181a5119fe00fb799996c129de72d",
+  "snapshot_sha256": "8c69d8bfadfe8d07f2ac8b63e3691b11975b80125c0c7807e6df4821b6d63293",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "090c2a9390ff9226625d38ec8eb8a8b0683e3c4570e2bc8b01a03dd63798742e"
+  }
+}

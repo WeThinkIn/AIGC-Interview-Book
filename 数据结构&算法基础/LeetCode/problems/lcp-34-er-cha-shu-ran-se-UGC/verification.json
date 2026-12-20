@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 34",
+  "internal_id": "1000089",
+  "slug": "er-cha-shu-ran-se-UGC",
+  "source_url": "https://leetcode.cn/problems/er-cha-shu-ran-se-UGC/",
+  "language": "python3",
+  "source_sha256": "965cbfece45d584b7bcd2c921e53e5c659e05c93e878e529759719b18e4cd43c",
+  "snapshot_sha256": "bcd67a54d524aa7bd9f46ef27c68d2aaa8ea72b2afb9be95adb798acb6701f1a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "9ae91a881c8c1cab1bf1d7d85a4242dd841c3213976a5394be6015f08835b799"
+  }
+}

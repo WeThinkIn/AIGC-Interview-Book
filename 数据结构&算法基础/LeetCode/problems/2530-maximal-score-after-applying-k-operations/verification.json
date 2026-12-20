@@ -1,0 +1,21 @@
+{
+  "question_id": "2530",
+  "internal_id": "2616",
+  "slug": "maximal-score-after-applying-k-operations",
+  "source_url": "https://leetcode.cn/problems/maximal-score-after-applying-k-operations/",
+  "language": "python3",
+  "source_sha256": "20ffc4513437838b1cdeac489288a76bb2c954559f8d0724a94c81a2af0d66be",
+  "snapshot_sha256": "79cea329d73139205b7c90d563294a90b8338e04523b0ee1df917fbfd170c3a5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d5cc165ccceb78faa951fc73bca81aaa52b28567585e973eab530cd4deb25421"
+  }
+}

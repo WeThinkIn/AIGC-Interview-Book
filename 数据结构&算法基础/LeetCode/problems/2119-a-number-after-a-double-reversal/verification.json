@@ -1,0 +1,21 @@
+{
+  "question_id": "2119",
+  "internal_id": "2238",
+  "slug": "a-number-after-a-double-reversal",
+  "source_url": "https://leetcode.cn/problems/a-number-after-a-double-reversal/",
+  "language": "python3",
+  "source_sha256": "83c39f2b4a13ba74b94808ffee4f5b6516e30fdc6212a41a9195e2bb761a1491",
+  "snapshot_sha256": "3a29212e589bf837c47b0662dbfeb9660527e01b48b7318e6653bb1fe3d093fd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "38866a165eb9da8afc12f84f598f62d458b54a80f829577fd56d2efbfae89054"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2048",
+  "internal_id": "2174",
+  "slug": "next-greater-numerically-balanced-number",
+  "source_url": "https://leetcode.cn/problems/next-greater-numerically-balanced-number/",
+  "language": "python3",
+  "source_sha256": "3f03b755ab57269f9e9c6e44b6d383eff3b773b0e21498daf85dad43336bdf67",
+  "snapshot_sha256": "18f5836dc5f0559ec6b708256e491c18c5553f5957880fc7285be4746a5dedbb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1fa6d6e7fc1cddfbd34f44070e329ee47cccba5309346f2629aa0d0e059692ab"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2285",
+  "internal_id": "2379",
+  "slug": "maximum-total-importance-of-roads",
+  "source_url": "https://leetcode.cn/problems/maximum-total-importance-of-roads/",
+  "language": "python3",
+  "source_sha256": "639e8ad4855b59259913285f5bbb6ea9dae1c5261647a8a66b656073699acdfe",
+  "snapshot_sha256": "d5d9213c8a10b5d1e43b7e9a3796b5958d19fd806adc89211ca132f3d8114ff8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1a2e3424a7b4b43f2469a7d1f059d25d5a03c75f52962bd9a89f3974e1fce1b3"
+  }
+}

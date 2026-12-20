@@ -1,0 +1,21 @@
+{
+  "question_id": "2500",
+  "internal_id": "2585",
+  "slug": "delete-greatest-value-in-each-row",
+  "source_url": "https://leetcode.cn/problems/delete-greatest-value-in-each-row/",
+  "language": "python3",
+  "source_sha256": "6d2ae63c1b87bf8ea746267864a02cf1a092a3a6d5c8db722b2eda00996577fb",
+  "snapshot_sha256": "329a01a71dfb6d5a62ec2286a4eb623249581af3e18340e5cf21d8471971c713",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "29d2e6312c9bc1190e138884059b103455a6cec58dbdbb1684c8b87a86130dc5"
+  }
+}

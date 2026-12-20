@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 054",
+  "internal_id": "1000315",
+  "slug": "w6cpku",
+  "source_url": "https://leetcode.cn/problems/w6cpku/",
+  "language": "python3",
+  "source_sha256": "f626654b7fadb86e9b47d0b5680a77c5645cd2523c9fc5e3e5eef48e02635206",
+  "snapshot_sha256": "0ce027bc50392ec78a618a2ace31a770753432d23ba7eac1b00b4c65b40a4b3c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 90,
+    "examples_sha256": "99b1748b32622c176ab05f6f5e255bdd4a2ff6d6bbdb466e4adbd84792a7f31e"
+  }
+}

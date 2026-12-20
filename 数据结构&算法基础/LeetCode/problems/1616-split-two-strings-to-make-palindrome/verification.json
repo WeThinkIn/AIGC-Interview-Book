@@ -1,0 +1,21 @@
+{
+  "question_id": "1616",
+  "internal_id": "1739",
+  "slug": "split-two-strings-to-make-palindrome",
+  "source_url": "https://leetcode.cn/problems/split-two-strings-to-make-palindrome/",
+  "language": "python3",
+  "source_sha256": "2738af6a09b95711267ddd89384d60d4098d35c73a3cd710c67f13c84551cd71",
+  "snapshot_sha256": "57acb16509722f01c43f7c02a12e825312ed0b281e95f62fb16c91510020bc9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "a72b0e8143978102a2c939256629d4d5623d51741702c3a05b3045cccf8cf606"
+  }
+}

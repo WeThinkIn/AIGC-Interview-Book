@@ -1,0 +1,21 @@
+{
+  "question_id": "830",
+  "internal_id": "857",
+  "slug": "positions-of-large-groups",
+  "source_url": "https://leetcode.cn/problems/positions-of-large-groups/",
+  "language": "python3",
+  "source_sha256": "f6d2b1626a78bee0ab29f4f764972317a4f8a405ff231425a3fba8b207a81cbf",
+  "snapshot_sha256": "aac0344a4b0469dfbcc5d5e059a11439b0184c207415d696a425cb0a67adb9cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "48597eaa8befba8e4564e4075ecad4bfe79c0a6cc360e56eaf4d1c9425bd8186"
+  }
+}

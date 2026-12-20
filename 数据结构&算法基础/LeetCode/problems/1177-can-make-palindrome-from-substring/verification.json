@@ -1,0 +1,21 @@
+{
+  "question_id": "1177",
+  "internal_id": "1281",
+  "slug": "can-make-palindrome-from-substring",
+  "source_url": "https://leetcode.cn/problems/can-make-palindrome-from-substring/",
+  "language": "python3",
+  "source_sha256": "e33e2e8d6b6199addd32b15fbcd630ba618bd85410b21f04cb8591adaf58dae9",
+  "snapshot_sha256": "7bc00810ab3b050d0a9528187b72fb5e5607eab7c62f74eef4a7403035e879e1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "175cf30aaf8c564004eaa3c0558e2ab67360af90bc747d7d05e98c4fed932968"
+  }
+}

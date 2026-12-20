@@ -1,0 +1,21 @@
+{
+  "question_id": "2207",
+  "internal_id": "2309",
+  "slug": "maximize-number-of-subsequences-in-a-string",
+  "source_url": "https://leetcode.cn/problems/maximize-number-of-subsequences-in-a-string/",
+  "language": "python3",
+  "source_sha256": "c5528aa878bd3ebe84d947dd590a99906b5543266c04bfe87fdec000ea7a6876",
+  "snapshot_sha256": "2b1a5aaab288f4404834e109fe4f0f09a88d0e2ca70f0522f587db0016fc2175",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "09832ffe9d8cef8262042c27a1624f1aec391c83147f7a4ff3ca6879300e7262"
+  }
+}

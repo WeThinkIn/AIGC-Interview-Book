@@ -1,0 +1,21 @@
+{
+  "question_id": "1433",
+  "internal_id": "1530",
+  "slug": "check-if-a-string-can-break-another-string",
+  "source_url": "https://leetcode.cn/problems/check-if-a-string-can-break-another-string/",
+  "language": "python3",
+  "source_sha256": "df5f4d61d2116d5c4e2c54a1344bd72fc50820ef7f8ea578a4ba6ff255a2dbfa",
+  "snapshot_sha256": "134842e696cadfdc8a6810eaa107c3cb6f3c4ba5fd11a9c1499f359e25fc76cd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "5f994738ede5a8c2c235667cd24205c61fed8b1063a685fd5ea6a7e58451ed2f"
+  }
+}

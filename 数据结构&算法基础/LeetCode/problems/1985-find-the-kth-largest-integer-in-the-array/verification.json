@@ -1,0 +1,21 @@
+{
+  "question_id": "1985",
+  "internal_id": "2113",
+  "slug": "find-the-kth-largest-integer-in-the-array",
+  "source_url": "https://leetcode.cn/problems/find-the-kth-largest-integer-in-the-array/",
+  "language": "python3",
+  "source_sha256": "f2feb744d3fe401f8e3a655324aa7aeeaae1305835a45cdace86e15d3b78080d",
+  "snapshot_sha256": "598bf21b6973908fb36d15fa6bf939884fe79edcf9eceb1c67b997a5ea27edec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "314bb8818d3ce8af45078b2ba43448794dca7ad6ae5806a07da5114e0507aa88"
+  }
+}

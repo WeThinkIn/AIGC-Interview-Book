@@ -1,0 +1,21 @@
+{
+  "question_id": "2565",
+  "internal_id": "2701",
+  "slug": "subsequence-with-the-minimum-score",
+  "source_url": "https://leetcode.cn/problems/subsequence-with-the-minimum-score/",
+  "language": "python3",
+  "source_sha256": "1f4ae41a7d4ed30e3871ebf38179cd89d3ec6705ab43e5d7434408fa0ecd263b",
+  "snapshot_sha256": "89a571fb04ca895edf62a08fcdc56c35c35ebbe4f8c55046b200527ad38ab134",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "04da000cb4817a287c73b7d2686f5f4869664988f8c10d664ab76e753498c144"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2462",
+  "internal_id": "2553",
+  "slug": "total-cost-to-hire-k-workers",
+  "source_url": "https://leetcode.cn/problems/total-cost-to-hire-k-workers/",
+  "language": "python3",
+  "source_sha256": "b8168e6b71513ef61fe414ddb56f89875d64966fe95e215b0b2f8770c7693a78",
+  "snapshot_sha256": "94704cd6cc15471e13e87b9dc67e1fdcb190bfd65f6f9a2ea09f1cebed954f5d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "de75c554a470bab6a8239b886880918a1cf39b4e16e44c67324147e0f0b8eac5"
+  }
+}

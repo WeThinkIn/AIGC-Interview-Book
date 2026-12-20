@@ -1,0 +1,21 @@
+{
+  "question_id": "1798",
+  "internal_id": "1930",
+  "slug": "maximum-number-of-consecutive-values-you-can-make",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-consecutive-values-you-can-make/",
+  "language": "python3",
+  "source_sha256": "02acbe1bff7d9af8d520cd91eabcc22c925e970bd7a6baec24568ffca488bb5e",
+  "snapshot_sha256": "5b40afb5d2c8ff3e8f25f333cc96b8b7de6850c4c04e44af7b052bc690cb3e87",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4c4aa6f0c5565fb53834a93caf261b40a793a840567c340fb483428ae558d776"
+  }
+}

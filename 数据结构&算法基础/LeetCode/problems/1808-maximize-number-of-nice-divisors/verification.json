@@ -1,0 +1,21 @@
+{
+  "question_id": "1808",
+  "internal_id": "1936",
+  "slug": "maximize-number-of-nice-divisors",
+  "source_url": "https://leetcode.cn/problems/maximize-number-of-nice-divisors/",
+  "language": "python3",
+  "source_sha256": "3d494693efcd0e396d5d9c86802640bd5738e7b71496c9781dcb8ea732d9eec8",
+  "snapshot_sha256": "12f15331ba89bca908efc02877ff2ed108cf0862499de8ef491213173c9a1b59",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d64d89d49694629e0c6873a158a9aa29bc2727c24e90d005cedcc159a358095d"
+  }
+}

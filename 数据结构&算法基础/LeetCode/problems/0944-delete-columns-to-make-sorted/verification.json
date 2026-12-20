@@ -1,0 +1,21 @@
+{
+  "question_id": "944",
+  "internal_id": "981",
+  "slug": "delete-columns-to-make-sorted",
+  "source_url": "https://leetcode.cn/problems/delete-columns-to-make-sorted/",
+  "language": "python3",
+  "source_sha256": "978d86d10d3febf7038663e9754dfcd0502de486651c84256c779a15ccb63bbc",
+  "snapshot_sha256": "d56d744139fa50eb0fee55d03dcd80656fbe9e84e162ff352d7e095d68a8f11c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "9da162c83cdb02e367cca6076ceb031489b78d4bf7035df3f1eeba31dfcb4c7e"
+  }
+}

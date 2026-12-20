@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 014",
+  "internal_id": "1000250",
+  "slug": "MPnaiL",
+  "source_url": "https://leetcode.cn/problems/MPnaiL/",
+  "language": "python3",
+  "source_sha256": "bcd3d952723d50ab09c61d9e4d14ccf88480ba6f7de6ad6ad5860d6a263e1771",
+  "snapshot_sha256": "6575ba662e46b55efcd64c58d78aff25168e1683a9a7093d2a6998738c5dee2b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "0dc53a4712ca516a24db6760d2e1ac0979950a3aebc2ed8824739e71d3648b02"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 62",
+  "internal_id": "1000477",
+  "slug": "D9PW8w",
+  "source_url": "https://leetcode.cn/problems/D9PW8w/",
+  "language": "python3",
+  "source_sha256": "97d66051a627da4185ab63954723b0649f5a17602a0a3615faf2958510df6269",
+  "snapshot_sha256": "add6795f4b546195687d95c77736c5ae8e9a5c9c6681fb7391a6f53acc4c4bef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "a38386adce10f18cb678ffcd894cbd9a267e24b6d4314410b03676c317c11b62"
+  }
+}

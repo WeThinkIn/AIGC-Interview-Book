@@ -1,0 +1,21 @@
+{
+  "question_id": "837",
+  "internal_id": "867",
+  "slug": "new-21-game",
+  "source_url": "https://leetcode.cn/problems/new-21-game/",
+  "language": "python3",
+  "source_sha256": "fa0bd943e11d7458236d880468dd1f23013b53e7aeaa174b42315d630c943a08",
+  "snapshot_sha256": "d949b2e67dce2251dbcfcdff632c0d608eb7586a74b30dac8715a14560cba145",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "acc75c9d870dbd6dd397e2e89953daaa5bd67826d5b606ac3631c3d1c6a05e71"
+  }
+}

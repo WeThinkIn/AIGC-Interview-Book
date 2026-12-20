@@ -1,0 +1,21 @@
+{
+  "question_id": "1797",
+  "internal_id": "1905",
+  "slug": "design-authentication-manager",
+  "source_url": "https://leetcode.cn/problems/design-authentication-manager/",
+  "language": "python3",
+  "source_sha256": "06bf6324837cfdc520cec7bf3406083c77df8428f93b5c45d6747041487236cc",
+  "snapshot_sha256": "bc161436fb84dcfb7dacadd4ea6a210c0628cc7bfd78dfba66a7cadc71a6daaf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 65,
+    "examples_sha256": "eb9fe97c83eff8022ca09b10f566299d8adeb070ab5c477b21f1234a6d0af31f"
+  }
+}

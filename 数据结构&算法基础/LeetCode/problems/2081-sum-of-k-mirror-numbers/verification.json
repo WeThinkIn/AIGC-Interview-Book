@@ -1,0 +1,21 @@
+{
+  "question_id": "2081",
+  "internal_id": "2202",
+  "slug": "sum-of-k-mirror-numbers",
+  "source_url": "https://leetcode.cn/problems/sum-of-k-mirror-numbers/",
+  "language": "python3",
+  "source_sha256": "ce0f9025240a5218dcdc21c1febc162c21fbb22d78e039ecc0f71b411dc95b71",
+  "snapshot_sha256": "4d6379f7aedb399042935556d1ab19c0d060d93bcebdb83e0bc67382d07bc5d8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8acddfb074b6570acbd8185fc06aa8e711ec28df772165e13ddde5bca5dd1719"
+  }
+}

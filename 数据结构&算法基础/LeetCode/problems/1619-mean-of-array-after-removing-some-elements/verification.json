@@ -1,0 +1,21 @@
+{
+  "question_id": "1619",
+  "internal_id": "1210",
+  "slug": "mean-of-array-after-removing-some-elements",
+  "source_url": "https://leetcode.cn/problems/mean-of-array-after-removing-some-elements/",
+  "language": "python3",
+  "source_sha256": "cc38c83b3c22058550fa00d19d2717d07ab9b38a3329cb4305c07358e684a13c",
+  "snapshot_sha256": "a8e740eb4bf878fec7e5b28e6ba4bba4ce4ba613b2f1444738da0208ceed42c2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "e5e7df534687f24c86f7f8ada2f066ef8d8524622475a9822f68c178b0b5df1d"
+  }
+}

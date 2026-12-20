@@ -1,0 +1,21 @@
+{
+  "question_id": "2156",
+  "internal_id": "2275",
+  "slug": "find-substring-with-given-hash-value",
+  "source_url": "https://leetcode.cn/problems/find-substring-with-given-hash-value/",
+  "language": "python3",
+  "source_sha256": "636233e1b5d762b65a2857f045ec78c799f7253f66b7ba9c4ca4c35e46a3abc3",
+  "snapshot_sha256": "b0ebdacbe7af46e808e1790a4f0cd2a0db29301a5e043e01ef652edeac7f8ded",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e4fefa8225531599196b25ab4c61035f07c1bc5fbe1f71f0702561583f9d8f5d"
+  }
+}

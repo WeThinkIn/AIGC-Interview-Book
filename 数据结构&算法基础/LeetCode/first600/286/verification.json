@@ -1,0 +1,62 @@
+{
+  "number": 286,
+  "title": "墙与门",
+  "slug": "walls-and-gates",
+  "url": "https://leetcode.cn/problems/walls-and-gates/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "286",
+      "internal_id": "286",
+      "slug": "walls-and-gates",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/walls-and-gates/",
+      "file": "solution.py",
+      "source_sha256": "82563a5eb4da45bed0af085db134a82abbee9766f1f8106cc39d15c0806d7a30",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "286",
+      "internal_id": "286",
+      "slug": "walls-and-gates",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/walls-and-gates/",
+      "file": "solution.cpp",
+      "source_sha256": "4d06fb0e4edee290c3bb644b178e51176ae4d5f7e43f6fdeec008ee6fd11c568",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "38eadac1f304ed0ae18e2a1d660c7545ef49a925f775ede4dc921191916afee1"
+    },
+    {
+      "question_id": "286",
+      "internal_id": "286",
+      "slug": "walls-and-gates",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/walls-and-gates/",
+      "file": "Solution.java",
+      "source_sha256": "773c0ee861bf5aededab1c3d4acea21f137cb5320b6124f233aa1cc4e3577b22",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "38eadac1f304ed0ae18e2a1d660c7545ef49a925f775ede4dc921191916afee1"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0286.Walls%20and%20Gates/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

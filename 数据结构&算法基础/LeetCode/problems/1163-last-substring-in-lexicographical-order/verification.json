@@ -1,0 +1,21 @@
+{
+  "question_id": "1163",
+  "internal_id": "1133",
+  "slug": "last-substring-in-lexicographical-order",
+  "source_url": "https://leetcode.cn/problems/last-substring-in-lexicographical-order/",
+  "language": "python3",
+  "source_sha256": "5795c53aebdf79cf7cc4d9b196fa860661a7826a617c9b48e9a1d6dfac5f7621",
+  "snapshot_sha256": "ea79a33e9cf8229976c7e17b737995387b396858dcb44469fdd11c93e82276ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "6aa8c7a8e5bd9cb39a0c33da167164da3484fcf0b2824ee3697113654a747804"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2211",
+  "internal_id": "2317",
+  "slug": "count-collisions-on-a-road",
+  "source_url": "https://leetcode.cn/problems/count-collisions-on-a-road/",
+  "language": "python3",
+  "source_sha256": "f53f584c270794caef524700645448a55e8c750c5d4366075f80568d7ba5f1a0",
+  "snapshot_sha256": "81886895b6a017cfa1a7ca626e74d241ca048b5ea1851db8669e56a0acbeddc1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "22d4f81396bec89377289d452c5cfcd0c555772bb3a8198b9271d1e23734738c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2165",
+  "internal_id": "2284",
+  "slug": "smallest-value-of-the-rearranged-number",
+  "source_url": "https://leetcode.cn/problems/smallest-value-of-the-rearranged-number/",
+  "language": "python3",
+  "source_sha256": "823498f57be6ef258de88f456e2388c1dc3d5b2df29497bb0a9749a1e961d3d7",
+  "snapshot_sha256": "cc6821de1a091daef48b16782e07001b813db4d7a2b2f86d4b98ed21100e4643",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0ba66f018be87f254d9d1801d91505fb3b05fcec5b3ebdab7640a36833bc784c"
+  }
+}

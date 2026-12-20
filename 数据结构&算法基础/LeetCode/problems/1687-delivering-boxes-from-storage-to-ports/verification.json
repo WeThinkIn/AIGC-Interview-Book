@@ -1,0 +1,21 @@
+{
+  "question_id": "1687",
+  "internal_id": "1789",
+  "slug": "delivering-boxes-from-storage-to-ports",
+  "source_url": "https://leetcode.cn/problems/delivering-boxes-from-storage-to-ports/",
+  "language": "python3",
+  "source_sha256": "1b76b3c846b27c8c111e6bc4f96a63f824cd2cd490e86493892af5149ffef06f",
+  "snapshot_sha256": "228b2753728c9c855ec4ed08b8e23365b4d3c00d74b49a3f1a87d8bbb0bd2b2d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "345babcedff694713cbc22e0cfb49a4b52daf5828df58d16a18a2555d6abd295"
+  }
+}

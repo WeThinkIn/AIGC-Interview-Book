@@ -1,0 +1,21 @@
+{
+  "question_id": "1793",
+  "internal_id": "1918",
+  "slug": "maximum-score-of-a-good-subarray",
+  "source_url": "https://leetcode.cn/problems/maximum-score-of-a-good-subarray/",
+  "language": "python3",
+  "source_sha256": "1e8e07f6ec8a82d4bd74fb01691740fc1e1f265919d68e163d15063f289a5c2b",
+  "snapshot_sha256": "9a53f70a8dc26bf045cd56254729dc3e3f3d828454e8434520428c5eca522d03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "09b5ca2d89802c9469505203b90d5dce573785c4e6a75437934673ab8bc90623"
+  }
+}

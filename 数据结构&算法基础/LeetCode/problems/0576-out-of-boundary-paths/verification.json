@@ -1,0 +1,50 @@
+{
+  "question_id": "576",
+  "internal_id": "576",
+  "slug": "out-of-boundary-paths",
+  "source_url": "https://leetcode.cn/problems/out-of-boundary-paths/",
+  "language": "python3",
+  "source_sha256": "dca9004c0b91c3268c5005f3f94735c4dd04c8e251d99e93f949837cceab85f4",
+  "snapshot_sha256": "010f36b7d26713bc1bedb21869df574a7992b8c30e91174da56611285422117b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148441,
+  "runtimePercentile": 91.66659999999999,
+  "memoryPercentile": 32.290399999999956,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:28:32.056237+00:00",
+  "submission_url": "https://leetcode.cn/problems/out-of-boundary-paths/submissions/764148441/",
+  "runtimeDisplay": "35 ms",
+  "memoryDisplay": "27.1 MB",
+  "passedTestCaseCnt": 94,
+  "totalTestCaseCnt": 94,
+  "timestamp": 1797492508,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "c53d903a5870dd73dfe3bb58cfe3f768211ee6a077909fb4c9a6ea3cd05771a3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "dca9004c0b91c3268c5005f3f94735c4dd04c8e251d99e93f949837cceab85f4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148441"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/out-of-boundary-paths/submissions/764148441/",
+    "testCases": 94,
+    "runtime": 91.66659999999999,
+    "memory": 32.290399999999956,
+    "runtimeDisplay": "35 ms",
+    "memoryDisplay": "27.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:28:32.056237+00:00"
+  }
+}

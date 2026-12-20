@@ -1,0 +1,21 @@
+{
+  "question_id": "2433",
+  "internal_id": "2519",
+  "slug": "find-the-original-array-of-prefix-xor",
+  "source_url": "https://leetcode.cn/problems/find-the-original-array-of-prefix-xor/",
+  "language": "python3",
+  "source_sha256": "2735835c0a200ae47ca7b823a31eb207f414a839860deab07d961c628dafce70",
+  "snapshot_sha256": "30dde3e705e0a5dc95e7990f8de7599aeea8ade59cfec6528390fa1c93837bc7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6733264c0ec05e3f5a56375af05fb0e20920c64f970e7c5f2476276badac8123"
+  }
+}

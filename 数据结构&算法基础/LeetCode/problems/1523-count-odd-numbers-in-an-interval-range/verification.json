@@ -1,0 +1,21 @@
+{
+  "question_id": "1523",
+  "internal_id": "1630",
+  "slug": "count-odd-numbers-in-an-interval-range",
+  "source_url": "https://leetcode.cn/problems/count-odd-numbers-in-an-interval-range/",
+  "language": "python3",
+  "source_sha256": "61a9931b4038c9aeb9fb5ddaef2ee8fa98c74b64ca6a24c47302dc3933e96ec9",
+  "snapshot_sha256": "9c6c0b9123d320d6120ce2abd77f35de777c1252b6a12c1bc3e161f827aac1b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "39cac28f75831773f5ce9e51aae53eae06cbf11d9374ab6743cdd7fd6307e9d5"
+  }
+}

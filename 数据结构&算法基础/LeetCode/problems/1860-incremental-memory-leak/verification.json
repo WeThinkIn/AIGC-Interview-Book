@@ -1,0 +1,21 @@
+{
+  "question_id": "1860",
+  "internal_id": "1971",
+  "slug": "incremental-memory-leak",
+  "source_url": "https://leetcode.cn/problems/incremental-memory-leak/",
+  "language": "python3",
+  "source_sha256": "4a957d87e36d7ecd5957238d0f093d116a6fbb9e0ed77c4364bca0e9472322d5",
+  "snapshot_sha256": "b5ae8d355fb3937571b97644975d984274795e5a6d347185566de26f7178b809",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "6fe22c626a0f6e0fcbf76e6d49ab78ba320bb2a3abfde04e96da569ed74067ca"
+  }
+}

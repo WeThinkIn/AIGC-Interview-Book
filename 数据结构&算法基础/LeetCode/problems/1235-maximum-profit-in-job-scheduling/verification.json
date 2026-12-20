@@ -1,0 +1,21 @@
+{
+  "question_id": "1235",
+  "internal_id": "1352",
+  "slug": "maximum-profit-in-job-scheduling",
+  "source_url": "https://leetcode.cn/problems/maximum-profit-in-job-scheduling/",
+  "language": "python3",
+  "source_sha256": "6568c2cd9d2f1ced48e2edda17879c9c84c3ca7bf540332f0f411c26424d1d96",
+  "snapshot_sha256": "c15081068284aaa008a9361332081c9ae680294ca5af6fe2efa494d914ffe111",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "014db2cbf6bc03d727677d380183d141646e84036e75e15b5443a4b2b06cd969"
+  }
+}

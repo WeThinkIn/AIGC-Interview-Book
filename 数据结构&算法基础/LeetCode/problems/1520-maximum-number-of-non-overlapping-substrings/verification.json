@@ -1,0 +1,21 @@
+{
+  "question_id": "1520",
+  "internal_id": "1644",
+  "slug": "maximum-number-of-non-overlapping-substrings",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-non-overlapping-substrings/",
+  "language": "python3",
+  "source_sha256": "a2639272acf0f8089d601da520e7f144ac91e11d2db7f217fc42c69689562fc8",
+  "snapshot_sha256": "8898fe1e668349c6bea132f777f0179f447923e8f74316edfb210d7e47947390",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "9afeb9574f34783adeb17b43ec3266c6a1a20d11ca62b7decb38dadb6f1dfb45"
+  }
+}

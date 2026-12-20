@@ -1,0 +1,21 @@
+{
+  "question_id": "2085",
+  "internal_id": "2190",
+  "slug": "count-common-words-with-one-occurrence",
+  "source_url": "https://leetcode.cn/problems/count-common-words-with-one-occurrence/",
+  "language": "python3",
+  "source_sha256": "ee67c96280c8beaa9c9dae68999f1a7cbded2495520b0f6ec582acc34dbc2a75",
+  "snapshot_sha256": "189ea202c81cea3a4e2284227b3e1cb9725da9f2f1194be3395e25afcfbc531e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a59f907dec6cef60b497e2ec0adc8b29802aa0d059a79e32975a11db7d211190"
+  }
+}

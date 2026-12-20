@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 127",
+  "internal_id": "100277",
+  "slug": "qing-wa-tiao-tai-jie-wen-ti-lcof",
+  "source_url": "https://leetcode.cn/problems/qing-wa-tiao-tai-jie-wen-ti-lcof/",
+  "language": "python3",
+  "source_sha256": "309f77c93d5b1ae2c0a70889f92509ca037dbe482dfb3651f31e10d3d22e8194",
+  "snapshot_sha256": "943cd5c2f55fb08dea5a9cf947d2c3af80f04c46c615a1432ed9214a010f686d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "2affa4a239f363ede9f11277a34ac8143cf28563413f264d7df6015726d38e10"
+  }
+}

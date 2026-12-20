@@ -1,0 +1,21 @@
+{
+  "question_id": "1349",
+  "internal_id": "1471",
+  "slug": "maximum-students-taking-exam",
+  "source_url": "https://leetcode.cn/problems/maximum-students-taking-exam/",
+  "language": "python3",
+  "source_sha256": "dd6acb88d861f767ae1f1d1e78ebfd6806282802ee01ffed539c6faf58a7d67d",
+  "snapshot_sha256": "edb83fcd0a4f8e474eab7669f8965710e01599ac73d70c737c937f2b038954de",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "e826d3ba3a3f47122ce03adf42ec85c034f25dda33f7402bce902b2c585abacd"
+  }
+}

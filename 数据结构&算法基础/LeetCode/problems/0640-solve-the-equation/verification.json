@@ -1,0 +1,50 @@
+{
+  "question_id": "640",
+  "internal_id": "640",
+  "slug": "solve-the-equation",
+  "source_url": "https://leetcode.cn/problems/solve-the-equation/",
+  "language": "python3",
+  "source_sha256": "0564c24d598895adc15dc33d9fc9d5d218af1f530b8009ebf9291604a90438d2",
+  "snapshot_sha256": "27e07c1c793027c06996caccd1136719deb9d35bfdc8536cf60fae085e268f81",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150596,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 61.70159999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:40:51.070381+00:00",
+  "submission_url": "https://leetcode.cn/problems/solve-the-equation/submissions/764150596/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 59,
+  "totalTestCaseCnt": 59,
+  "timestamp": 1797493247,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "6465a863c6752882ca2833f7f8441be4f60690c36b2d9e7520ccc820d9ca4074"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0564c24d598895adc15dc33d9fc9d5d218af1f530b8009ebf9291604a90438d2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150596"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/solve-the-equation/submissions/764150596/",
+    "testCases": 59,
+    "runtime": 100.0,
+    "memory": 61.70159999999996,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:40:51.070381+00:00"
+  }
+}

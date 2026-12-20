@@ -1,0 +1,50 @@
+{
+  "question_id": "474",
+  "internal_id": "474",
+  "slug": "ones-and-zeroes",
+  "source_url": "https://leetcode.cn/problems/ones-and-zeroes/",
+  "language": "python3",
+  "source_sha256": "6f04efc57a0721d2357b4b8680d136999a00f11e9d13f3e0cf5d3741480db6aa",
+  "snapshot_sha256": "6d56d02381692a8ea2796f22eaf4f139728a3df7dca802e088ea5045fe5f89f0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051340,
+  "runtimePercentile": 99.8486,
+  "memoryPercentile": 63.134100000000046,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:58:58.536487+00:00",
+  "submission_url": "https://leetcode.cn/problems/ones-and-zeroes/submissions/764051340/",
+  "runtimeDisplay": "379 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 77,
+  "totalTestCaseCnt": 77,
+  "timestamp": 1797411536,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "9135373bd1f08ffb00c0d78afaaf609356bf281c32d7698c91dccb3030dd30ed"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6f04efc57a0721d2357b4b8680d136999a00f11e9d13f3e0cf5d3741480db6aa",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051340"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/ones-and-zeroes/submissions/764051340/",
+    "testCases": 77,
+    "runtime": 99.8486,
+    "memory": 63.134100000000046,
+    "runtimeDisplay": "379 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:58:58.536487+00:00"
+  }
+}

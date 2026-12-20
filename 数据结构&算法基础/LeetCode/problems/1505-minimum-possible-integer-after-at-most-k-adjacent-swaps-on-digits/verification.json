@@ -1,0 +1,21 @@
+{
+  "question_id": "1505",
+  "internal_id": "1629",
+  "slug": "minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits",
+  "source_url": "https://leetcode.cn/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/",
+  "language": "python3",
+  "source_sha256": "3803df41fb824c557ef8ee8179f791b66e2a7c23b24f02c0578eee5b3f736c92",
+  "snapshot_sha256": "459a3c0730f15aa2698d4b88f7b332519a639198dc22e943bb76c2d5b67fa601",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7d39c9a8ab07564400fd3ff1849133a7d47dd70147fc2ee6a3cb711d24713117"
+  }
+}

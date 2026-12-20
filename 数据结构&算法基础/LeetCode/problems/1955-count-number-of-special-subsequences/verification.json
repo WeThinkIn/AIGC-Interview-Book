@@ -1,0 +1,21 @@
+{
+  "question_id": "1955",
+  "internal_id": "2086",
+  "slug": "count-number-of-special-subsequences",
+  "source_url": "https://leetcode.cn/problems/count-number-of-special-subsequences/",
+  "language": "python3",
+  "source_sha256": "90de6ee29e05030b600cd7de9f0ad95ee5165b82dfc4b5ea7f029829530b60d6",
+  "snapshot_sha256": "7c7f738535e997d0ea43e73d6e620690982bd5b90ab2ee3b17728b196742e329",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c33dd4dd3a34ebcc3611e89588e916c9a35c2f2600a36e12b54a70826578560d"
+  }
+}

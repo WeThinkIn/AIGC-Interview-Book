@@ -1,0 +1,1130 @@
+{
+  "questions": [
+    {
+      "question_id": "1",
+      "slug": "two-sum",
+      "source_sha256": "2d369df29b3f2ff37ebac05423a22a5b8842cff816d93435b989f4fed311e343",
+      "snapshot_sha256": "62b9f32eef62e9e481f3ca0bb074af0eeaf0b05ddd34783b1bd9e41576e6f63c",
+      "tests": {
+        "metaData": "{\"name\": \"twoSum\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[2,7,11,15]\n9\n[3,2,4]\n6\n[3,3]\n6"
+      },
+      "tests_sha256": "62f3a1a68d058488f80f3e9f6d763757299dc383925eb607e208a0b4d947446a"
+    },
+    {
+      "question_id": "49",
+      "slug": "group-anagrams",
+      "source_sha256": "dd23cec07dc0a9feeea9b10c97624eab410a7ad214099eced75896f1bb19581d",
+      "snapshot_sha256": "fc3f1e891a0f59236ab7948789b7a4697d1ebc4fb99dfa9e6a6006095e1a83be",
+      "optimized_sha256": "f9b19416548911851a5c5829705eb9832ff5cc7ce7bbeae8340b5b5a66ed9339",
+      "tests": {
+        "metaData": "{\"name\": \"groupAnagrams\", \"params\": [{}]}",
+        "exampleTestcases": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]\n[\"\"]\n[\"a\"]"
+      },
+      "tests_sha256": "e87b3b9b58d932bdb9b0473c242a93ccedcf75f9f52ce9dc2d6a6fff34c7f4ff"
+    },
+    {
+      "question_id": "128",
+      "slug": "longest-consecutive-sequence",
+      "source_sha256": "5daaad4a0bf81a4814d241551335656830790c67b931f724c2d3f344318df176",
+      "snapshot_sha256": "ff3a6da38ff0caac14d3e4473d0b5aef8e06713699709543fc10b167d5d0633a",
+      "tests": {
+        "metaData": "{\"name\": \"longestConsecutive\", \"params\": [{}]}",
+        "exampleTestcases": "[100,4,200,1,3,2]\n[0,3,7,2,5,8,4,6,0,1]\n[1,0,1,2]"
+      },
+      "tests_sha256": "6d91615567a3b08babbe0b5e303210b45c1fed9b4b3f74c4a016d9ea8fb2145c"
+    },
+    {
+      "question_id": "283",
+      "slug": "move-zeroes",
+      "source_sha256": "a7af28cf9df1e1d6fb9bb67726c3aea945f0f4d7b57e90f99c477ef350d26b01",
+      "snapshot_sha256": "1e22375b66ae1695e10635f5b029de58fa7c5ee536b674bb954b4c551aa9e942",
+      "optimized_sha256": "1d32878518ad10ac05dbca20beac9e02286f8730fbcb25ed676d785909d67adb",
+      "tests": {
+        "metaData": "{\"name\": \"moveZeroes\", \"params\": [{}]}",
+        "exampleTestcases": "[0,1,0,3,12]\n[0]"
+      },
+      "tests_sha256": "41d871866820fa1f5899bdae50e33d749c42d2c8c7bfa7a09c1c345c9a6a193e"
+    },
+    {
+      "question_id": "11",
+      "slug": "container-with-most-water",
+      "source_sha256": "78722be3e2270851d253c1a48fff65044e76500983779d78953d0036480dab39",
+      "snapshot_sha256": "245447fa171883aa76005e1a931d9a03636057082f4ac8bf3ae8cb0ff7c0c1ab",
+      "tests": {
+        "metaData": "{\"name\": \"maxArea\", \"params\": [{}]}",
+        "exampleTestcases": "[1,8,6,2,5,4,8,3,7]\n[1,1]"
+      },
+      "tests_sha256": "c0f675c5c3dbeb92cbfa076dca30da6a0e9b0e64561fb98b659707514d8a7246"
+    },
+    {
+      "question_id": "15",
+      "slug": "3sum",
+      "source_sha256": "50e594a0a40e3a08b8b461e17606c2edebffe7245b16438614064904aadebacc",
+      "snapshot_sha256": "a206d5c7df6dde888435b06344cc2bdc53b70b05d08984d1ff7e3db775f71adc",
+      "optimized_sha256": "2b38e5367266f54a335e056e408784a4b9d15affaa71361cce30bd861f46dca1",
+      "tests": {
+        "metaData": "{\"name\": \"threeSum\", \"params\": [{}]}",
+        "exampleTestcases": "[-1,0,1,2,-1,-4]\n[0,1,1]\n[0,0,0]"
+      },
+      "tests_sha256": "c2a6d5a19064e61974afc5f495de6fee0dab7fb61b6bdbf4ab88ad7166768170"
+    },
+    {
+      "question_id": "42",
+      "slug": "trapping-rain-water",
+      "source_sha256": "d058d8afa896bc248c93eb0d6a74178fcac4258815504326bdb780d1e22eac25",
+      "snapshot_sha256": "a0a3958c77ba7b76e22cb440396cdb0c04fa3cfcf67dff35ca381576dabea6d0",
+      "tests": {
+        "metaData": "{\"name\": \"trap\", \"params\": [{}]}",
+        "exampleTestcases": "[0,1,0,2,1,0,1,3,2,1,2,1]\n[4,2,0,3,2,5]"
+      },
+      "tests_sha256": "c3d7498b43c243e972bf0ba224f573d95204d6f9d5b0309a35f4c0c6a7c9aef4"
+    },
+    {
+      "question_id": "3",
+      "slug": "longest-substring-without-repeating-characters",
+      "source_sha256": "7da0a180336838441d0ecbf59dad0c484805f10f23e35baa40eb9f87d4c95450",
+      "snapshot_sha256": "bf8c5256828bc228f1eaa4d44c958100edd7b008df1570a95425aa4ed88188f8",
+      "tests": {
+        "metaData": "{\"name\": \"lengthOfLongestSubstring\", \"params\": [{}]}",
+        "exampleTestcases": "\"abcabcbb\"\n\"bbbbb\"\n\"pwwkew\""
+      },
+      "tests_sha256": "087770a3b4aaf4e77484792cae26ad07d65599ae588de63f427e900aeb2d9add"
+    },
+    {
+      "question_id": "438",
+      "slug": "find-all-anagrams-in-a-string",
+      "source_sha256": "79e46425304b40188ee46a30897cfaad2e1de96ea155c4c0304070b10792a8ed",
+      "snapshot_sha256": "24d9f1fa3b2ccb03f8d5f3a10129ccd34656384d05d784755c8f7edc2d95369b",
+      "tests": {
+        "metaData": "{\"name\": \"findAnagrams\", \"params\": [{}, {}]}",
+        "exampleTestcases": "\"cbaebabacd\"\n\"abc\"\n\"abab\"\n\"ab\""
+      },
+      "tests_sha256": "d6a9b42fb1a98c38b38d84f06669ff4d49d4f9abb173287646620c927da6345e"
+    },
+    {
+      "question_id": "560",
+      "slug": "subarray-sum-equals-k",
+      "source_sha256": "210d98749af007b1505075682abd6168c0c752f83555b95f6fac9d528cbeeb0a",
+      "snapshot_sha256": "f4fe79d827d0b064b6d80000e9054c534e64ce3aa90fcaba4e799958340822ec",
+      "tests": {
+        "metaData": "{\"name\": \"subarraySum\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,1,1]\n2\n[1,2,3]\n3"
+      },
+      "tests_sha256": "eeba89839bc02fc106c61dfc131ff3dd77d5ad2c29408b3398c628f7a7e2a52c"
+    },
+    {
+      "question_id": "239",
+      "slug": "sliding-window-maximum",
+      "source_sha256": "ffccf96eabe0e0721d9f05b596c6c82ece65add6cd58c1f37ffe0d8593918afc",
+      "snapshot_sha256": "87d9bb6e01aa50a2ce0966c25b5d26960e8c05a49cb912ea01a50bcddab88141",
+      "optimized_sha256": "16312349cfcbaf90afeaedf856afc8a3b000b27c13f168ed82272f0c5625a670",
+      "tests": {
+        "metaData": "{\"name\": \"maxSlidingWindow\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,3,-1,-3,5,3,6,7]\n3\n[1]\n1"
+      },
+      "tests_sha256": "0bbcbd2d8112e893f45b4e211b2b717a2f7c2cf7c5a24d23d34f5283d523c715"
+    },
+    {
+      "question_id": "76",
+      "slug": "minimum-window-substring",
+      "source_sha256": "aecef05d5219bf84b050c7619f68eabfc0c7b3f63501cb84a50b09a7d1fea7d7",
+      "snapshot_sha256": "9f11bf12aeb45faef728fc01b4270020beb51b8b34cfffd0bc4f39ecd344d0f8",
+      "optimized_sha256": "5ff9e769955af43bec4bd9a3dfa06ca8121d302c5884168c88ba5ad88e4b62ad",
+      "tests": {
+        "metaData": "{\"name\": \"minWindow\", \"params\": [{}, {}]}",
+        "exampleTestcases": "\"ADOBECODEBANC\"\n\"ABC\"\n\"a\"\n\"a\"\n\"a\"\n\"aa\""
+      },
+      "tests_sha256": "2c9c527a80e0929180cb943585f41cf8cb9a27ca312ce2f2b4cd919ab9970fe4"
+    },
+    {
+      "question_id": "53",
+      "slug": "maximum-subarray",
+      "source_sha256": "cfe3dc766b048087671043dc62f902602350ea01b5de0eba333c3036e5767916",
+      "snapshot_sha256": "218e57d1d4a0e87b8ba3bca03875b785d50de820eca5a002b62435542947395f",
+      "tests": {
+        "metaData": "{\"name\": \"maxSubArray\", \"params\": [{}]}",
+        "exampleTestcases": "[-2,1,-3,4,-1,2,1,-5,4]\n[1]\n[5,4,-1,7,8]"
+      },
+      "tests_sha256": "d35e816cab65f094cb4e7f15f49e52bb9f6427d70b098c6380d276e40da542f3"
+    },
+    {
+      "question_id": "56",
+      "slug": "merge-intervals",
+      "source_sha256": "c8929e005b3947b7fd5cb1c85bb9030dc77b116cfc7433372c3e3ee3e34c69af",
+      "snapshot_sha256": "35d3ef2b365ab6a5a9fc23b67d2c53fedf21a39ec7e8cb3804e19e631334bf31",
+      "optimized_sha256": "7e63485524bed8bf347d807dbb0a3a676c6e1d6da13663773364b959be87d136",
+      "tests": {
+        "metaData": "{\"name\": \"merge\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,3],[2,6],[8,10],[15,18]]\n[[1,4],[4,5]]\n[[4,7],[1,4]]"
+      },
+      "tests_sha256": "4df6c35dce822ce0f66f37a27ecdcbe2c22254988af98f92288a5d9562396292"
+    },
+    {
+      "question_id": "189",
+      "slug": "rotate-array",
+      "source_sha256": "93b7550b9ba7dfb17d32723e2fcee98f5b7b70b3f63826e1be3297594a0fae1c",
+      "snapshot_sha256": "387213f6b744630b8109cdfc4ff3e57c7eb4b18a52352975ec77545e211a1603",
+      "tests": {
+        "metaData": "{\"name\": \"rotate\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,2,3,4,5,6,7]\n3\n[-1,-100,3,99]\n2"
+      },
+      "tests_sha256": "af8a766698a49bdc82398298e590641806091afc556c6a4022235ebc4ff541de"
+    },
+    {
+      "question_id": "238",
+      "slug": "product-of-array-except-self",
+      "source_sha256": "54f0831c65b4e977976c4be049c50f5261f9ee86e8e58cc0ebf3810b853446e1",
+      "snapshot_sha256": "1f32d3131d9d5b1135fa48a0a53669a8ea7e72b2472f97964487971dd95254e5",
+      "tests": {
+        "metaData": "{\"name\": \"productExceptSelf\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,4]\n[-1,1,0,-3,3]"
+      },
+      "tests_sha256": "3c5c70816eaead1188b9f9a2dce1a2582e03277e2c5ad65b3f0ac9073ba6d0ae"
+    },
+    {
+      "question_id": "41",
+      "slug": "first-missing-positive",
+      "source_sha256": "3dfa2ddefce909605bd9eea3490613e49d728a06861078aae09ed2df5a998700",
+      "snapshot_sha256": "4c305139fd52f642c8744c6fd10c1e78fb499f32114d6148d951b610c855cbc5",
+      "optimized_sha256": "8efb1b369004c7228ef1aee4d64a599529b44b1414bb5a516876009a1a027e01",
+      "tests": {
+        "metaData": "{\"name\": \"firstMissingPositive\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,0]\n[3,4,-1,1]\n[7,8,9,11,12]"
+      },
+      "tests_sha256": "530ad6e7fb5590bda83d021cbcf2083ba65acd442e5b4e063310d6f775b3826e"
+    },
+    {
+      "question_id": "73",
+      "slug": "set-matrix-zeroes",
+      "source_sha256": "9746f97c71a7f70bd9760d6cf0a92d7a1fbaa3734ab646ce422d5f0543ab55fd",
+      "snapshot_sha256": "96523a06158223e77a2a5ba731c9fca38d8d02908a5c2dce69a3b9455621f770",
+      "tests": {
+        "metaData": "{\"name\": \"setZeroes\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,1,1],[1,0,1],[1,1,1]]\n[[0,1,2,0],[3,4,5,2],[1,3,1,5]]"
+      },
+      "tests_sha256": "d3c1c4413e01acba90bbd401cc60bb27edf75bbb2e77f9a7536133f1014d7914"
+    },
+    {
+      "question_id": "54",
+      "slug": "spiral-matrix",
+      "source_sha256": "ab147839cb55d8720e6c348603e2c7e7ae00fbcf501239df2557e70654662b04",
+      "snapshot_sha256": "0436529ebcc33eaed1a19dbc5674755c79b40f666332332028c1d39cb37eb043",
+      "optimized_sha256": "4f36ca4be965e491628092c2b4df15f3b70f4418d79f4cef61182581c2609478",
+      "tests": {
+        "metaData": "{\"name\": \"spiralOrder\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,2,3],[4,5,6],[7,8,9]]\n[[1,2,3,4],[5,6,7,8],[9,10,11,12]]"
+      },
+      "tests_sha256": "0638664abdfb69efdcb995511f15d1b5d6d24efbaa25a43ac538645a7110e20b"
+    },
+    {
+      "question_id": "48",
+      "slug": "rotate-image",
+      "source_sha256": "b59170f24ac11abf562401e289c314c5b5e2a9e87fd5349166a87a3d22383a83",
+      "snapshot_sha256": "144798c4fcb9ba684e914828186545f57245fd2a1afee470bd3051670214fb3d",
+      "tests": {
+        "metaData": "{\"name\": \"rotate\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,2,3],[4,5,6],[7,8,9]]\n[[5,1,9,11],[2,4,8,10],[13,3,6,7],[15,14,12,16]]"
+      },
+      "tests_sha256": "d4b735658d8a9b3040fb6ef6256f682badfb02973b59d4b160ad4947de61d7d9"
+    },
+    {
+      "question_id": "240",
+      "slug": "search-a-2d-matrix-ii",
+      "source_sha256": "11bf06afbaf2adc6cc339fd8ad27ef31395292b5dbcd2eb6022439cb05b5deb0",
+      "snapshot_sha256": "6eee5d7cba4068b6ecdc4911e473c18f6e1c7648e57cca22def145cef9df47ba",
+      "optimized_sha256": "40d78fa2db7945a18fc1e57620b34fc3a4f07405e60294337375ec62963ce0a5",
+      "tests": {
+        "metaData": "{\"name\": \"searchMatrix\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[[1,4,7,11,15],[2,5,8,12,19],[3,6,9,16,22],[10,13,14,17,24],[18,21,23,26,30]]\n5\n[[1,4,7,11,15],[2,5,8,12,19],[3,6,9,16,22],[10,13,14,17,24],[18,21,23,26,30]]\n20"
+      },
+      "tests_sha256": "f204a1b9b40264f376c68e0e0821bb70fbd73f8cb2245c6fae8e3c759516fa04"
+    },
+    {
+      "question_id": "160",
+      "slug": "intersection-of-two-linked-lists",
+      "source_sha256": "1e30584cd3a8afc59e73e561c1cbdd025b09bdbb65eaaefb158b11e854f74c1e",
+      "snapshot_sha256": "c52e0dd74ae1a9dd98a2f2ac6077770c15e11e7ced3c24ccab14d421569bce50",
+      "tests": {
+        "metaData": "{\"name\": \"getIntersectionNode\", \"params\": [{}, {}, {}, {}, {}]}",
+        "exampleTestcases": "8\n[4,1,8,4,5]\n[5,6,1,8,4,5]\n2\n3\n2\n[1,9,1,2,4]\n[3,2,4]\n3\n1\n0\n[2,6,4]\n[1,5]\n3\n2"
+      },
+      "tests_sha256": "14d3f5eb4e6fd09effc60311d4902a092cddf0b16467d82a411cee5473bd4522"
+    },
+    {
+      "question_id": "206",
+      "slug": "reverse-linked-list",
+      "source_sha256": "2d857893d2894a5e494905d355601531d279f3bcefde863869725531744c4ff5",
+      "snapshot_sha256": "f0b6f068171bbe7abe8b36974e408026cce8a97fa88df203dd3a54da3c129d7b",
+      "tests": {
+        "metaData": "{\"name\": \"reverseList\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,4,5]\n[1,2]\n[]"
+      },
+      "tests_sha256": "9723e56ebe99d05c063189fd932c2c98119012a540a976d6a0f84cca16f1ef30"
+    },
+    {
+      "question_id": "234",
+      "slug": "palindrome-linked-list",
+      "source_sha256": "b81e75c6d04c72ffece6fa0b80011d1a50d749d1c7fb4718f78b1cecdff08160",
+      "snapshot_sha256": "9cd351c6681a4433c349e907132a939bc54db3fb7c881538705b43ac5e8485a2",
+      "tests": {
+        "metaData": "{\"name\": \"isPalindrome\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,2,1]\n[1,2]"
+      },
+      "tests_sha256": "39f1eb9b719ecef6ba82bfe70275aae70076ccc29521de49c0da29de05875018"
+    },
+    {
+      "question_id": "141",
+      "slug": "linked-list-cycle",
+      "source_sha256": "b4e6851c11c1be6a9ac4bc2e7aa44121a34db3fa1dc1e1cb8c8bb83eb9e7282c",
+      "snapshot_sha256": "55226b93688d6811b08a2af94401b7603f645588fd3150914f844f802213157c",
+      "tests": {
+        "metaData": "{\"name\": \"hasCycle\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[3,2,0,-4]\n1\n[1,2]\n0\n[1]\n-1"
+      },
+      "tests_sha256": "e769049b23f5b2165e4db26f00b06abc7b8efb13a80464d66ccf0a7002559764"
+    },
+    {
+      "question_id": "142",
+      "slug": "linked-list-cycle-ii",
+      "source_sha256": "b2c211df0a7071f2776c79b56d000d1fdf8c58c9ed99316a6b463e05cfc20c64",
+      "snapshot_sha256": "6d0e266d829cca04b769581bad278f7c23fea00cb51c7941f6343563c466c315",
+      "tests": {
+        "metaData": "{\"name\": \"detectCycle\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[3,2,0,-4]\n1\n[1,2]\n0\n[1]\n-1"
+      },
+      "tests_sha256": "2c727e49a84e39526ad247a90eec13e149007ed1d0f802afcd337d4a98772a3b"
+    },
+    {
+      "question_id": "21",
+      "slug": "merge-two-sorted-lists",
+      "source_sha256": "226c7146d404e33e6a1bfedb2d9fab84bf69ac0f0299573393374da042708d42",
+      "snapshot_sha256": "0f109e1b7046384db6d8801dd3bebc87fae47084df812ad9824593279028d422",
+      "tests": {
+        "metaData": "{\"name\": \"mergeTwoLists\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,2,4]\n[1,3,4]\n[]\n[]\n[]\n[0]"
+      },
+      "tests_sha256": "6dfea5d4126c9f290a3d7b199846e91db0a20b4eaf4e3153ac37969d76f21ed5"
+    },
+    {
+      "question_id": "2",
+      "slug": "add-two-numbers",
+      "source_sha256": "35d964e4737f4f1143c3fe25124970edd9566e63afe4ee2b17de621dfb130004",
+      "snapshot_sha256": "eea14243d9257750b145a60e0b2c2192cef962b6afe7ad5fb571ca58fe64a86c",
+      "optimized_sha256": "bd60548489e4974e18bbfaa27f30086ddc82f5e39ed35110b4bc536bd7fdfe1e",
+      "tests": {
+        "metaData": "{\"name\": \"addTwoNumbers\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[2,4,3]\n[5,6,4]\n[0]\n[0]\n[9,9,9,9,9,9,9]\n[9,9,9,9]"
+      },
+      "tests_sha256": "7d6bce8a8e3f4903689b0bbb25ee519255bf83c8f51070b4ab57e63a47d813e4"
+    },
+    {
+      "question_id": "19",
+      "slug": "remove-nth-node-from-end-of-list",
+      "source_sha256": "1c06127dc9086669d1aecd61cca430e8b731b921d3283496e51911d12e7de3bc",
+      "snapshot_sha256": "92096670fd9c43a3c6b1284d9a0fef66861c33b3b4dc067283bd0893e2f1d4f4",
+      "tests": {
+        "metaData": "{\"name\": \"removeNthFromEnd\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,2,3,4,5]\n2\n[1]\n1\n[1,2]\n1"
+      },
+      "tests_sha256": "03f598a65286e3199a31156a8f1abe6644103a314a2cbd935d682ccbfe900374"
+    },
+    {
+      "question_id": "24",
+      "slug": "swap-nodes-in-pairs",
+      "source_sha256": "09501e01ae60a1592234696b8e240da9f64957cfec1ba4f8895925e6671591e6",
+      "snapshot_sha256": "c109e1ab00f786843c0a6a86dfb9aac7b29894c432f1afc13559dcc58d3c6998",
+      "optimized_sha256": "f5505d03a99669e3d616468ecbf4086c81e0a08d168d70e43e574f9a316372a0",
+      "tests": {
+        "metaData": "{\"name\": \"swapPairs\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,4]\n[]\n[1]\n[1,2,3]"
+      },
+      "tests_sha256": "59eec1d23c9f405e7be7a1f5af89e06bcc94797d13c3a9d68f37783716bffcfd"
+    },
+    {
+      "question_id": "25",
+      "slug": "reverse-nodes-in-k-group",
+      "source_sha256": "f04a9c4ecad0d53015cc10025d5d24bc0d95bc6a20cb79b2e57309d2bc014f75",
+      "snapshot_sha256": "36b072fc524ce2edf11789109563cc234e892d715c573fe1b8c65cde7e5f531b",
+      "optimized_sha256": "7834c828d7101ca872dafad5798da1ba41ff599e33aa097a06823317e6030d5e",
+      "tests": {
+        "metaData": "{\"name\": \"reverseKGroup\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,2,3,4,5]\n2\n[1,2,3,4,5]\n3"
+      },
+      "tests_sha256": "ed11e79e3b297d87d4b0478bf4221895b9da708d7f3041b3883573ec6130cfe6"
+    },
+    {
+      "question_id": "138",
+      "slug": "copy-list-with-random-pointer",
+      "source_sha256": "f4d74843fe8fd8b2c57a137f6d5ad460ca9ca3fe5cebbfe8f32767a885e4b127",
+      "snapshot_sha256": "feac706c1e20065208af93a2ac5fe4b2b123ed366b32c9354784d38e8a22567e",
+      "optimized_sha256": "26244ff01437ee5e7e72a43f25c3103628c5c138146597d6ed016abf695211d5",
+      "tests": {
+        "metaData": "{\"name\": \"copyRandomList\", \"params\": [{}]}",
+        "exampleTestcases": "[[7,null],[13,0],[11,4],[10,2],[1,0]]\n[[1,1],[2,1]]\n[[3,null],[3,0],[3,null]]"
+      },
+      "tests_sha256": "e11f258ff6ae729cfa811887f28d6516e8c07808167d06691a611be5c386127f"
+    },
+    {
+      "question_id": "148",
+      "slug": "sort-list",
+      "source_sha256": "7af89d1554b0561c9f8c639f6c200ed1b6543c5c8405b3143c6c3670a4eaaff1",
+      "snapshot_sha256": "5f88467d23837835c3579d9cae8f00326d4f94c0d1a7383761e9a44c29094cf3",
+      "optimized_sha256": "f4c0142214266f7683257a85db2b24a8fe366564c45275f1156adbf068477ff4",
+      "tests": {
+        "metaData": "{\"name\": \"sortList\", \"params\": [{}]}",
+        "exampleTestcases": "[4,2,1,3]\n[-1,5,3,4,0]\n[]"
+      },
+      "tests_sha256": "169cd3f626d9e8bc4ae931eb57304321af9ab5df568bf713beeec591787371a7"
+    },
+    {
+      "question_id": "23",
+      "slug": "merge-k-sorted-lists",
+      "source_sha256": "79b405a751979a53cb9bab64d47c9ab4575b4efbc0dfbce487e428b611b64c94",
+      "snapshot_sha256": "d06ca21e32072ae61b3df34da77fbcc4f9b0899b482ffa4bb01914f45f600c68",
+      "tests": {
+        "metaData": "{\"name\": \"mergeKLists\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,4,5],[1,3,4],[2,6]]\n[]\n[[]]"
+      },
+      "tests_sha256": "c3f20096d03cdf3625ee183a826dc62529bd1b7ab3da37b7e79b37bb83c83c7a"
+    },
+    {
+      "question_id": "146",
+      "slug": "lru-cache",
+      "source_sha256": "40320c286f985c46d475f3f68a38a7d6e29553cbba2c38c840056557cb4fb728",
+      "snapshot_sha256": "8a7cbb6ec2872853ddd128a4461c9016d3f9f398db5c783d7ab3c53d9954b8f9",
+      "tests": {
+        "metaData": "{\"name\": \"\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[\"LRUCache\",\"put\",\"put\",\"get\",\"put\",\"get\",\"put\",\"get\",\"get\",\"get\"]\n[[2],[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]"
+      },
+      "tests_sha256": "8cf558cd4422ad3346807b2baaea40c5834cb8093c235050a9d88d642194dc1e"
+    },
+    {
+      "question_id": "94",
+      "slug": "binary-tree-inorder-traversal",
+      "source_sha256": "54d2636db6eda0e8ca140a1a2b6775da4c050c3d3939a76e888d2be54f972d80",
+      "snapshot_sha256": "e3d83f31ee7757419d134ecdf4de68bafc20d1e19e0eb8df992b221c9be74b0a",
+      "tests": {
+        "metaData": "{\"name\": \"inorderTraversal\", \"params\": [{}]}",
+        "exampleTestcases": "[1,null,2,3]\n[1,2,3,4,5,null,8,null,null,6,7,9]\n[]\n[1]"
+      },
+      "tests_sha256": "3a75f7de6b731acd899eeb10111b958e70623dc1ab35dbe71cae104f2b77dc61"
+    },
+    {
+      "question_id": "104",
+      "slug": "maximum-depth-of-binary-tree",
+      "source_sha256": "83ecfe76d6e5f87d80639339cd9becfaac4d53defb786044655078dadd5d7205",
+      "snapshot_sha256": "f022ee92a72b600064c771321ee8e19145f11fd6c6a2c78264329f7d25b29d60",
+      "tests": {
+        "metaData": "{\"name\": \"maxDepth\", \"params\": [{}]}",
+        "exampleTestcases": "[3,9,20,null,null,15,7]\n[1,null,2]"
+      },
+      "tests_sha256": "bda2a1e6a847767c1c9f051e0d1150338517862bf8b58722b99d357be6d1aeb6"
+    },
+    {
+      "question_id": "226",
+      "slug": "invert-binary-tree",
+      "source_sha256": "7c12ee05ddda6af016334d1b5f538b3b819596107300e2a3a7304b5916627dc8",
+      "snapshot_sha256": "635ac5d8369785a7b97727c3bf8f2c3a21d835a701badde74d1c90e2b4836dbf",
+      "tests": {
+        "metaData": "{\"name\": \"invertTree\", \"params\": [{}]}",
+        "exampleTestcases": "[4,2,7,1,3,6,9]\n[2,1,3]\n[]"
+      },
+      "tests_sha256": "160ffd59bb6290fef670766857f53497281d887ab27f362e52acc5fd63de121e"
+    },
+    {
+      "question_id": "101",
+      "slug": "symmetric-tree",
+      "source_sha256": "2b848cadf472879d90fd76eadc811737c5b4be05d1e7a55c11d7c570c0380f01",
+      "snapshot_sha256": "00b098f3aef4f88ff402d12cf2f328f8e233357c07276cc0086fe73bfac7698e",
+      "tests": {
+        "metaData": "{\"name\": \"isSymmetric\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,2,3,4,4,3]\n[1,2,2,null,3,null,3]"
+      },
+      "tests_sha256": "413f09715ace250c5eb2e5443cedca4ad13e310143d5d452cf6f7e92acb37de0"
+    },
+    {
+      "question_id": "543",
+      "slug": "diameter-of-binary-tree",
+      "source_sha256": "41a8a0bf0ef1971a2d38f0ea92143b18be9d8696abda26fc24c9fdab9ba61f30",
+      "snapshot_sha256": "02fb0e61be1e3323fe7cde618214a67cca26e7649fb1f778571cde1fdc3ff998",
+      "optimized_sha256": "9879c222b1268a921048757327f9132eb39453e7b87bd416fa684df33306c3da",
+      "tests": {
+        "metaData": "{\"name\": \"diameterOfBinaryTree\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,4,5]\n[1,2]"
+      },
+      "tests_sha256": "1d36a58cc7bd5c108bb126a7e40da8c5a9e3c6b63c4ecd32745eab39e2ea3eb5"
+    },
+    {
+      "question_id": "102",
+      "slug": "binary-tree-level-order-traversal",
+      "source_sha256": "76b838dda6e5c6bef8ee65eeb94b4764a59fd17b14c4ffa167033a19bb6244ad",
+      "snapshot_sha256": "35b8dab7fbc9649367ce335bada381c26dce397cd3f72a869dd016b85e1226b7",
+      "tests": {
+        "metaData": "{\"name\": \"levelOrder\", \"params\": [{}]}",
+        "exampleTestcases": "[3,9,20,null,null,15,7]\n[1]\n[]"
+      },
+      "tests_sha256": "7d39e78406a91fb41026e0dfb0892a808ced92627c7f6d12c74e71169f705381"
+    },
+    {
+      "question_id": "108",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "source_sha256": "55de78614c0c5218589328c842f1f17b6e245dd7562b872f98bb3a204c85bfa0",
+      "snapshot_sha256": "3eee7a003035640618fb27216909cdb10dece86e3f6e803c38e735929a20d6fd",
+      "tests": {
+        "metaData": "{\"name\": \"sortedArrayToBST\", \"params\": [{}]}",
+        "exampleTestcases": "[-10,-3,0,5,9]\n[1,3]"
+      },
+      "tests_sha256": "8eb19ec02c88a2eb754526ae971b4b076391b736c43cccfd824139d105036350"
+    },
+    {
+      "question_id": "98",
+      "slug": "validate-binary-search-tree",
+      "source_sha256": "8e6f47820934d544f3af67ef917d04fe9d9d9ecd7ed87800a632004af80d3549",
+      "snapshot_sha256": "5a4a453a07759ca569e036373748735ad34854eb07f3abfe1bbad9cece460ff8",
+      "optimized_sha256": "cf2e161b6cf5129ffacd060ab94848c2905bac40ee8ea486bbd03730ebfddbc3",
+      "tests": {
+        "metaData": "{\"name\": \"isValidBST\", \"params\": [{}]}",
+        "exampleTestcases": "[2,1,3]\n[5,1,4,null,null,3,6]"
+      },
+      "tests_sha256": "bc44b29b04201f6b5d4121035f9c0cc1efa68152c5ca107a1b7b6d58366915b9"
+    },
+    {
+      "question_id": "230",
+      "slug": "kth-smallest-element-in-a-bst",
+      "source_sha256": "7bb53e6d9ff82a04e2737478937b4f30dd9ce7e22bf9c20ab390718867ef53d0",
+      "snapshot_sha256": "74f1f275adc32da21b17ddae52568a5b52f1b53e317be3569cd6429a5afd2ddb",
+      "tests": {
+        "metaData": "{\"name\": \"kthSmallest\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[3,1,4,null,2]\n1\n[5,3,6,2,4,null,null,1]\n3"
+      },
+      "tests_sha256": "8dfa382162601851b8dce0d1c7fd50eeb25ac35a8ecb3e90bead662e85855581"
+    },
+    {
+      "question_id": "199",
+      "slug": "binary-tree-right-side-view",
+      "source_sha256": "f8c08ba6d22031e9dab0e329c0ec14507ea79431f417e9073aa720a8aae1c9f6",
+      "snapshot_sha256": "c15c495efa479d55542c1edbb333cedfc0b5115a10bab4e5c00fc94e0e3cfb34",
+      "tests": {
+        "metaData": "{\"name\": \"rightSideView\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,null,5,null,4]\n[1,2,3,4,null,null,null,5]\n[1,null,3]\n[]"
+      },
+      "tests_sha256": "17410dbada4d611804e20700a008f3fcb2f6def39ea14237307ad7ed8a2da4f6"
+    },
+    {
+      "question_id": "114",
+      "slug": "flatten-binary-tree-to-linked-list",
+      "source_sha256": "978a4c255128417c33e7c37a687388a3a3b5d8cb6ecae65e568560255d702a76",
+      "snapshot_sha256": "0d0442a6c5c77c8d33c6ebc03ce17a96069b29eec5618575095b2be193951f44",
+      "tests": {
+        "metaData": "{\"name\": \"flatten\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,5,3,4,null,6]\n[]\n[0]"
+      },
+      "tests_sha256": "a6c13fc05c0265096c50cc7b519722e5ea80a124cb86f044080f55f0e86be0a9"
+    },
+    {
+      "question_id": "105",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "source_sha256": "447af47f2a6749cb36d9ec807283a49db50483bf3b249f995acb51ce3fbf09f8",
+      "snapshot_sha256": "209fe42d0efa5a80a75eaf55dec1b8d9e16529c50260f437e51bb5dc285fe628",
+      "tests": {
+        "metaData": "{\"name\": \"buildTree\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[3,9,20,15,7]\n[9,3,15,20,7]\n[-1]\n[-1]"
+      },
+      "tests_sha256": "81933d32b804a7bfd3fe888b29be80f5b67f18a9c202c867206a05f44566b9df"
+    },
+    {
+      "question_id": "437",
+      "slug": "path-sum-iii",
+      "source_sha256": "5dcff6bbc0d66a443084b9cec3d299cfbfd8e65d6b08775064dd446889e94fe6",
+      "snapshot_sha256": "106b30afc99e500606a081780296adee9b0050be916a55d820cbaedb677e44a2",
+      "tests": {
+        "metaData": "{\"name\": \"pathSum\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[10,5,-3,3,2,null,11,3,-2,null,1]\n8\n[5,4,8,11,null,13,4,7,2,null,null,5,1]\n22"
+      },
+      "tests_sha256": "4e1580639bfb440c68ae5222b4035f0f68e77ce2afc8e12e36ee46ef70d28a12"
+    },
+    {
+      "question_id": "236",
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "source_sha256": "d71226bf44f15b28fa52c4b9592c93b534852b3a688bc16a40f236240a304557",
+      "snapshot_sha256": "c4687edbf5b315b65f9ea67c38506c71871017c12d66929ba941b28829d9fec2",
+      "optimized_sha256": "2db4f6ced5e7d76ab8491ce258f71b40f769870b2ce17dac3ddc990bf94460c3",
+      "tests": {
+        "metaData": "{\"name\": \"lowestCommonAncestor\", \"params\": [{}, {}, {}]}",
+        "exampleTestcases": "[3,5,1,6,2,0,8,null,null,7,4]\n5\n1\n[3,5,1,6,2,0,8,null,null,7,4]\n5\n4\n[1,2]\n1\n2"
+      },
+      "tests_sha256": "34eea5ff28491e70bc1731f334e732232f5730044cd41abcbefe047e237e5dbd"
+    },
+    {
+      "question_id": "124",
+      "slug": "binary-tree-maximum-path-sum",
+      "source_sha256": "a9169334708246f10b2247a57fdf076438e5dbeb00a53996cb7c1680063f6397",
+      "snapshot_sha256": "f74bfc2e578edcc967d90b51a9c796e170239ca6571e1b1c88566f834ad45d5b",
+      "optimized_sha256": "8dbc2ebdafd02aa01ae17e7ac6f501f8d8a9262b5ac983177db0953b9bcacc07",
+      "tests": {
+        "metaData": "{\"name\": \"maxPathSum\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3]\n[-10,9,20,null,null,15,7]"
+      },
+      "tests_sha256": "5ba1d41271cf6d051eb0cee42b3b909e9133a91589b1d37bebf13545be63912a"
+    },
+    {
+      "question_id": "200",
+      "slug": "number-of-islands",
+      "source_sha256": "1d2a10cf707ca53b5366877018693c085943a4db032355e36b58b69de12d2b93",
+      "snapshot_sha256": "3443947870afb4b3a5db0268a800debbfef266df6dfdf0ed03be28b82a01eba9",
+      "tests": {
+        "metaData": "{\"name\": \"numIslands\", \"params\": [{}]}",
+        "exampleTestcases": "[[\"1\",\"1\",\"1\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\"]]\n[[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"1\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"1\",\"1\"]]"
+      },
+      "tests_sha256": "13c8f3950581998c978395659df629d5c6071af525d2ffdc4a6bebc769f22c3e"
+    },
+    {
+      "question_id": "994",
+      "slug": "rotting-oranges",
+      "source_sha256": "5a0e58ebcc093e9cdc61f5fc970db30e6bb543718cd625f33e1c8af87a508724",
+      "snapshot_sha256": "9cb3f5dc01ce94d8bff4046fc9aff4b59167af01674ef870451ad6b61e150664",
+      "tests": {
+        "metaData": "{\"name\": \"orangesRotting\", \"params\": [{}]}",
+        "exampleTestcases": "[[2,1,1],[1,1,0],[0,1,1]]\n[[2,1,1],[0,1,1],[1,0,1]]\n[[0,2]]"
+      },
+      "tests_sha256": "e5ee6937d7ec1fbe0364fc2b8ab4b9fedc51d4ce2c55a7582b7e57ce29f3466c"
+    },
+    {
+      "question_id": "207",
+      "slug": "course-schedule",
+      "source_sha256": "fdf287b46916c74cbbeaffd51402834036246b89210c940517b51a933f65146c",
+      "snapshot_sha256": "3d80893913854b5d830e329a03ff342cbc315ffb073665ce7a37a609b8a08516",
+      "tests": {
+        "metaData": "{\"name\": \"canFinish\", \"params\": [{}, {}]}",
+        "exampleTestcases": "2\n[[1,0]]\n2\n[[1,0],[0,1]]"
+      },
+      "tests_sha256": "757b9923f421fb69c260aab79adcd8a7d63877ee1cdfdace22ae85dfb1a722e7"
+    },
+    {
+      "question_id": "208",
+      "slug": "implement-trie-prefix-tree",
+      "source_sha256": "dee1d6cbe692efe7b1c3c02c163f49f09a12d90306c909dd382566b1de3207eb",
+      "snapshot_sha256": "6255e19658b3500e0600d2bc412ea5df1c95c6966a1e07725130429a1d4fc787",
+      "tests": {
+        "metaData": "{\"name\": \"\", \"params\": []}",
+        "exampleTestcases": "[\"Trie\",\"insert\",\"search\",\"search\",\"startsWith\",\"insert\",\"search\"]\n[[],[\"apple\"],[\"apple\"],[\"app\"],[\"app\"],[\"app\"],[\"app\"]]"
+      },
+      "tests_sha256": "9bd813ef6adf75bee195df060333fcfab4e98704c68f0d9d14b3e062103a4844"
+    },
+    {
+      "question_id": "46",
+      "slug": "permutations",
+      "source_sha256": "e946945f11b1e716c9f24130a0ce891b8f15ecf2acde88ff530d77b1071cdf3b",
+      "snapshot_sha256": "ef36257b7ee5a4384c304cad1e027799f099a2145ddce57077186b9623a01ca5",
+      "tests": {
+        "metaData": "{\"name\": \"permute\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3]\n[0,1]\n[1]"
+      },
+      "tests_sha256": "5a4f9a2a1a9b4096ffd5493ac0b4d745a12b6480fd3799acda4180ebf83c1fda"
+    },
+    {
+      "question_id": "78",
+      "slug": "subsets",
+      "source_sha256": "a328cb36ef4d262187e8c0237b8ad062d89ae0c2415284358ebeb68a59d8fb3e",
+      "snapshot_sha256": "7b889abdc752c74830c24647542badda11c358c8ccd63c341c2230e8b21bfba2",
+      "optimized_sha256": "b3f7f6ce5efc19f750e34417dbb5ce8ac82f8a86ff0ac169b1e823e8a6f284d8",
+      "tests": {
+        "metaData": "{\"name\": \"subsets\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3]\n[0]"
+      },
+      "tests_sha256": "423c4ae0425435bff0e86a9bde840a740907e1be5258702129e46ccc66c6a14f"
+    },
+    {
+      "question_id": "17",
+      "slug": "letter-combinations-of-a-phone-number",
+      "source_sha256": "5181e10bfb3bb9781114e6092264becd92b23343ac98486b31f4fb20d39d80ff",
+      "snapshot_sha256": "4f07acd7feed5a162a8cb028f96f3d451842e23fbe637334be25fa1d07334e91",
+      "tests": {
+        "metaData": "{\"name\": \"letterCombinations\", \"params\": [{}]}",
+        "exampleTestcases": "\"23\"\n\"2\""
+      },
+      "tests_sha256": "975dfcb6b7210a58af71b8e08e66cf93e7d913ae5082d4368b7d5b7c625f60b9"
+    },
+    {
+      "question_id": "39",
+      "slug": "combination-sum",
+      "source_sha256": "fc12d4d7a940a9e2fdefe7b12876d9523d82d571cd2119963a0931b5fc5668d1",
+      "snapshot_sha256": "4cd3b180556a97475d884f4fe1bd9eda950765402c37fe652d64ca3ff2eac2b3",
+      "tests": {
+        "metaData": "{\"name\": \"combinationSum\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[2,3,6,7]\n7\n[2,3,5]\n8\n[2]\n1"
+      },
+      "tests_sha256": "4e1f81bc4f8932c6b9bf620573d580641105575587da30533d138214460b0539"
+    },
+    {
+      "question_id": "22",
+      "slug": "generate-parentheses",
+      "source_sha256": "625aaf580fcda61ddcc2a6ad7f27fb7b75e7c6b20e4d7675d8b348cdc508a7ff",
+      "snapshot_sha256": "48156e3d1be2f5fd422285d733a7af87034c382822410137deda8eb02b16ed1d",
+      "tests": {
+        "metaData": "{\"name\": \"generateParenthesis\", \"params\": [{}]}",
+        "exampleTestcases": "3\n1"
+      },
+      "tests_sha256": "c6be0afbe22d2721579b0ed3f9d98de91a60450755cb6a0f9d4c8b5b4d7ed07b"
+    },
+    {
+      "question_id": "79",
+      "slug": "word-search",
+      "source_sha256": "5db0e89f7fb1bd28bf233a56abfa6967524fc2f57d75e8696716d1772375eed7",
+      "snapshot_sha256": "e2dde83c8f27339549a6100209e6da6a7ee13cf16102c0eee7876a7536149c5d",
+      "tests": {
+        "metaData": "{\"name\": \"exist\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[[\"A\",\"B\",\"C\",\"E\"],[\"S\",\"F\",\"C\",\"S\"],[\"A\",\"D\",\"E\",\"E\"]]\n\"ABCCED\"\n[[\"A\",\"B\",\"C\",\"E\"],[\"S\",\"F\",\"C\",\"S\"],[\"A\",\"D\",\"E\",\"E\"]]\n\"SEE\"\n[[\"A\",\"B\",\"C\",\"E\"],[\"S\",\"F\",\"C\",\"S\"],[\"A\",\"D\",\"E\",\"E\"]]\n\"ABCB\""
+      },
+      "tests_sha256": "78cdb8226aa85b4656d77ec0806aef73790ebcbd769602f7ab073e1839c8b53f"
+    },
+    {
+      "question_id": "131",
+      "slug": "palindrome-partitioning",
+      "source_sha256": "ad8abcaa6d5d34e7a01670089f23df20afd86994da7134b138560bdb49f49731",
+      "snapshot_sha256": "1d8dc555b2975dd6c7222b0c9dd6499b707ec7ef6a9954f2f81b350116626ab3",
+      "tests": {
+        "metaData": "{\"name\": \"partition\", \"params\": [{}]}",
+        "exampleTestcases": "\"aab\"\n\"a\""
+      },
+      "tests_sha256": "d300217ff6ef2f2020dbbcfc03008b2972c0c43b50b686da390d87f99b86f01c"
+    },
+    {
+      "question_id": "51",
+      "slug": "n-queens",
+      "source_sha256": "0fb1d10b00ab667b00bf8131f3b04705ff41334a47178000a394751c349b6114",
+      "snapshot_sha256": "c14943aae4792a966addb3dc98a33e2b7e2f9e83645bbf5abb2d88c3b9fab478",
+      "tests": {
+        "metaData": "{\"name\": \"solveNQueens\", \"params\": [{}]}",
+        "exampleTestcases": "4\n1"
+      },
+      "tests_sha256": "36bcafccd9aef4753df4a817b0e495ef223072b50867d92e6a9851a3dafed12f"
+    },
+    {
+      "question_id": "35",
+      "slug": "search-insert-position",
+      "source_sha256": "3cb362655a512c1c70ddde0c63429450302a6fae7e3a0e1b558e6bcb1adfc17b",
+      "snapshot_sha256": "4be20e9ca8958d8559e3c683c9b86c0de46678c3dee55b403da26c83b8e75163",
+      "tests": {
+        "metaData": "{\"name\": \"searchInsert\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,3,5,6]\n5\n[1,3,5,6]\n2\n[1,3,5,6]\n7"
+      },
+      "tests_sha256": "ffea1c31df0a4f89b90d8481724fcd2da8dc17798c4d60bace71a21f5bcc3504"
+    },
+    {
+      "question_id": "74",
+      "slug": "search-a-2d-matrix",
+      "source_sha256": "7c6aaa315968df581c6141a1d582c5f5cc62d50745fe411c87beb4644936b227",
+      "snapshot_sha256": "908e046ba9035469e4a4c7a1cf8a0c92f02953466c5a66ae6c39774a906fb2ee",
+      "tests": {
+        "metaData": "{\"name\": \"searchMatrix\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[[1,3,5,7],[10,11,16,20],[23,30,34,60]]\n3\n[[1,3,5,7],[10,11,16,20],[23,30,34,60]]\n13"
+      },
+      "tests_sha256": "37cc794ce2ac8387132a50fcba905f9c642a1c1daaa756fa89dd167320da3989"
+    },
+    {
+      "question_id": "34",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "source_sha256": "c75d081be1bef168f7b52f3a8521926c355847b9309ca8d061e004c1e4e2e0d5",
+      "snapshot_sha256": "a94b68f35d59a1125caa85434dae68279ca2de204aea4c7d6c8d06145d3d1d80",
+      "tests": {
+        "metaData": "{\"name\": \"searchRange\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[5,7,7,8,8,10]\n8\n[5,7,7,8,8,10]\n6\n[]\n0"
+      },
+      "tests_sha256": "879ffa82dc644c7c9f978dfe67b10f534a126c5cb90129860ba4e0ddf32ece58"
+    },
+    {
+      "question_id": "33",
+      "slug": "search-in-rotated-sorted-array",
+      "source_sha256": "8e640e63404bcb59bf71cb9476f31511cc0478cc8c5f0d16882b1b647797f487",
+      "snapshot_sha256": "9d77c2f1bdfcbe51aada941bc585fea58d60d64f32f4a1a99397c741baca2f2a",
+      "tests": {
+        "metaData": "{\"name\": \"search\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[4,5,6,7,0,1,2]\n0\n[4,5,6,7,0,1,2]\n3\n[1]\n0"
+      },
+      "tests_sha256": "f90aab3ca9db1c05c9158fdad49dd83e8ddd510098fe3f5c059d0b920bb57ddc"
+    },
+    {
+      "question_id": "153",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "source_sha256": "6535993d63c14271419c1dc6089d99e4812ebcecfddcf736ad36e92b47c43df6",
+      "snapshot_sha256": "8f2e968cf086e4bc9cc2abac4e478a3dba8191880c642caa2ffffb802c543d20",
+      "tests": {
+        "metaData": "{\"name\": \"findMin\", \"params\": [{}]}",
+        "exampleTestcases": "[3,4,5,1,2]\n[4,5,6,7,0,1,2]\n[11,13,15,17]"
+      },
+      "tests_sha256": "9a17ce05077584d46f67bab75f2c0656facbe00afcee4bbaab1fafefd61f8c77"
+    },
+    {
+      "question_id": "4",
+      "slug": "median-of-two-sorted-arrays",
+      "source_sha256": "1db3a954e4b61f24aab85ca58e19869c1fcffbc377f0a0f90b78dd40d7a135df",
+      "snapshot_sha256": "64a5694584021b13b3f90974e2af3ae08459159e22718cd71b0856a83d9f8028",
+      "tests": {
+        "metaData": "{\"name\": \"findMedianSortedArrays\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,3]\n[2]\n[1,2]\n[3,4]"
+      },
+      "tests_sha256": "fac3f8ab8a0a64571c5568ec877a37282c567033a42d534efa8bfd17d3789472"
+    },
+    {
+      "question_id": "20",
+      "slug": "valid-parentheses",
+      "source_sha256": "4aae96b99ea65e137b4d93fbc6de423a2d1a7a78de890deb66427938e58fc699",
+      "snapshot_sha256": "e9ec973e4f8c94a53cba36ad31ca69058e50989fb63fe5035c8bdcbc0f5e14d7",
+      "tests": {
+        "metaData": "{\"name\": \"isValid\", \"params\": [{}]}",
+        "exampleTestcases": "\"()\"\n\"()[]{}\"\n\"(]\"\n\"([])\"\n\"([)]\""
+      },
+      "tests_sha256": "b6adcb5f78688ff0491c6d50df42bb14bd6fbcb2f6deb58bac661d80699bdc7b"
+    },
+    {
+      "question_id": "155",
+      "slug": "min-stack",
+      "source_sha256": "b6e73190a2ca663903349e6faaf439f72bf7322fdb22791e5a24a110679d639e",
+      "snapshot_sha256": "ed087c95338a13c9800fba785ddf25116d70b35886e28ae7c3d4a8a8e118bd8c",
+      "tests": {
+        "metaData": "{\"name\": \"\", \"params\": []}",
+        "exampleTestcases": "[\"MinStack\",\"push\",\"push\",\"push\",\"getMin\",\"pop\",\"top\",\"getMin\"]\n[[],[-2],[0],[-3],[],[],[],[]]"
+      },
+      "tests_sha256": "4991ac54831989cb465fc72a7e3d97acb3c2191365f7ff5a9905db8f125eb594"
+    },
+    {
+      "question_id": "394",
+      "slug": "decode-string",
+      "source_sha256": "ce16fb1fab5a39f61a2fe022351ed29097a576391d990312679cb49da8d12dd4",
+      "snapshot_sha256": "7069316431a9bbb52f7acce57a5a99d20f729e116123a36556860f1875dc50e2",
+      "tests": {
+        "metaData": "{\"name\": \"decodeString\", \"params\": [{}]}",
+        "exampleTestcases": "\"3[a]2[bc]\"\n\"3[a2[c]]\"\n\"2[abc]3[cd]ef\""
+      },
+      "tests_sha256": "9b57dd0bac518dfe5a8d8b27d18f57c29f297b850896668198d2c8b92409db9e"
+    },
+    {
+      "question_id": "739",
+      "slug": "daily-temperatures",
+      "source_sha256": "c81fb86d2444ac35b1b686ef64eee8d5673da87469e81027db033d89bfed470a",
+      "snapshot_sha256": "74bbd179b9b3a28f4c7544f342cd658c0d400ac0e241a251bb7bd7026370b6ca",
+      "tests": {
+        "metaData": "{\"name\": \"dailyTemperatures\", \"params\": [{}]}",
+        "exampleTestcases": "[73,74,75,71,69,72,76,73]\n[30,40,50,60]\n[30,60,90]"
+      },
+      "tests_sha256": "87a1c2592784d5d3a3c16092a8d6199c0bccf57edbd18b6c81a26f6baffc0417"
+    },
+    {
+      "question_id": "84",
+      "slug": "largest-rectangle-in-histogram",
+      "source_sha256": "236fee8be715338ac36f9cbc9971d4387583ac7cfd1e054294d53253d3d98ccd",
+      "snapshot_sha256": "3d0a95dbf80a74060ae3dee2852035a293990259ac8c18a5c03d86b69719a949",
+      "optimized_sha256": "c58c3f8f8c1e87e480733f340f7c3c7ec22a56d2117aa2576a43ff7e5ece2efd",
+      "tests": {
+        "metaData": "{\"name\": \"largestRectangleArea\", \"params\": [{}]}",
+        "exampleTestcases": "[2,1,5,6,2,3]\n[2,4]"
+      },
+      "tests_sha256": "114aba9d044bee1ba06ff660432e1afcb25e3255ce4c011f9ac47c1d68660619"
+    },
+    {
+      "question_id": "215",
+      "slug": "kth-largest-element-in-an-array",
+      "source_sha256": "f8c052da196a215e52d37efd590e3f84d53112d589ebb2f017281f4860584fdd",
+      "snapshot_sha256": "a9c13a951b52930fac1e59f837ff35b22f62a6ef0c36e03a94c72341a43c9c37",
+      "tests": {
+        "metaData": "{\"name\": \"findKthLargest\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[3,2,1,5,6,4]\n2\n[3,2,3,1,2,4,5,5,6]\n4"
+      },
+      "tests_sha256": "38644e92d680acee0fba66914f065b9c345d95e7062648ecec9fcbc837af4a6a"
+    },
+    {
+      "question_id": "347",
+      "slug": "top-k-frequent-elements",
+      "source_sha256": "59e70e64f46cfa5108bbf326b63e7d8811d40994f455ba9d2e3db3e928051975",
+      "snapshot_sha256": "8eebb4275072f83d10e2c23903d5c3babdad49130eedcd40c6fabfa5b522810b",
+      "tests": {
+        "metaData": "{\"name\": \"topKFrequent\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,1,1,2,2,3]\n2\n[1]\n1\n[1,2,1,2,1,2,3,1,3,2]\n2"
+      },
+      "tests_sha256": "a18b14faa41c9950575260ba05bdd64ffc502d61a62126eefebd2620a65e0dec"
+    },
+    {
+      "question_id": "295",
+      "slug": "find-median-from-data-stream",
+      "source_sha256": "24c732f057a0b30a8e373b14f78f5ec647a8c142fd72c59590e476bde5981c70",
+      "snapshot_sha256": "68944959e17ba0759cc1186129a94fcaf3d4530267da4c4ea6b56d838911619b",
+      "tests": {
+        "metaData": "{\"name\": \"\", \"params\": []}",
+        "exampleTestcases": "[\"MedianFinder\",\"addNum\",\"addNum\",\"findMedian\",\"addNum\",\"findMedian\"]\n[[],[1],[2],[],[3],[]]"
+      },
+      "tests_sha256": "8201f6d29d9f7bb9d512dde70bb9e4b15683ad4d3baf6fe612a9e51793aeae87"
+    },
+    {
+      "question_id": "121",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "source_sha256": "01a8e40eb1fa389ae0c36f5e1d95ac5887adfc7f9e198d05e0cca142ed8d660c",
+      "snapshot_sha256": "d62f0bb69c586c73e16b33bbdc3b790df2f9dd8434b717ba97f2736797b317ea",
+      "tests": {
+        "metaData": "{\"name\": \"maxProfit\", \"params\": [{}]}",
+        "exampleTestcases": "[7,1,5,3,6,4]\n[7,6,4,3,1]"
+      },
+      "tests_sha256": "abf12c32ecbac0950eb688f261fd5731f8428749a12140e6cfe61cd1a60be22c"
+    },
+    {
+      "question_id": "55",
+      "slug": "jump-game",
+      "source_sha256": "db7c2a2a8d46155efc344e9d7ab5ab41db4e0e9bda6e8aae2b7e2af839e596ce",
+      "snapshot_sha256": "006fd3175312d5c9db54fd9f2f73579056fc457711f57055c7d8bc934b7fa2c8",
+      "optimized_sha256": "ac91f64aaaab71c10a28e5006a85cc0fec5321fddde3d80328b55ee2a7c9b442",
+      "tests": {
+        "metaData": "{\"name\": \"canJump\", \"params\": [{}]}",
+        "exampleTestcases": "[2,3,1,1,4]\n[3,2,1,0,4]"
+      },
+      "tests_sha256": "7bab6a10294356d3167e01d76b659c33fdbdaa3876ebb700bac5fac8800fa529"
+    },
+    {
+      "question_id": "45",
+      "slug": "jump-game-ii",
+      "source_sha256": "941dd25623a18eeb9556510372304a94c953f6fdec4df9d13d0c67ae8efef9f4",
+      "snapshot_sha256": "7397469b163606d47fce7539d38d9ebf7cb88a20093bc43797934095fde7be24",
+      "tests": {
+        "metaData": "{\"name\": \"jump\", \"params\": [{}]}",
+        "exampleTestcases": "[2,3,1,1,4]\n[2,3,0,1,4]"
+      },
+      "tests_sha256": "09d44a71978a5dc4cfae10c2d87758325a1125ea1545bf8bce76b5be2d124371"
+    },
+    {
+      "question_id": "763",
+      "slug": "partition-labels",
+      "source_sha256": "5cd18404d15407d24fd71e67c53ec677f1206ea1a7b172e0caa9b96e5c50e5f6",
+      "snapshot_sha256": "e2ac41bcb42c2f5321365658ddd9ea797c5881ce5a272b73d18bacbb91adb6a0",
+      "optimized_sha256": "b0b8646f43c9f60b56a2180b6058804f52bc087a5c5462fca212e8437372adfc",
+      "tests": {
+        "metaData": "{\"name\": \"partitionLabels\", \"params\": [{}]}",
+        "exampleTestcases": "\"ababcbacadefegdehijhklij\"\n\"eccbbbbdec\""
+      },
+      "tests_sha256": "12a9ed624d3aa2e8b87d6d0ac0f577bdbc84354f73e97905795f7c088fa9e106"
+    },
+    {
+      "question_id": "70",
+      "slug": "climbing-stairs",
+      "source_sha256": "942ea481d82d50b3fb55a4b0fda6276fefc58068cccd143701659c496acddba8",
+      "snapshot_sha256": "dcc665ff1769e41fe33688864968265b2182f05925adc0a4ef5bd90d54dc8edf",
+      "tests": {
+        "metaData": "{\"name\": \"climbStairs\", \"params\": [{}]}",
+        "exampleTestcases": "2\n3"
+      },
+      "tests_sha256": "525dbbcce6ca755dc472e1169691a4fda1cfccd8974b74a12c43b5d402380c21"
+    },
+    {
+      "question_id": "118",
+      "slug": "pascals-triangle",
+      "source_sha256": "0f38b5e810dc30a319af95cabaaade60c7c217756c9410e376ad915372d982ee",
+      "snapshot_sha256": "63efa26a229d47a8478af5149d6fcd0f62ea68eb5dd12058aace79b7ef3c1648",
+      "tests": {
+        "metaData": "{\"name\": \"generate\", \"params\": [{}]}",
+        "exampleTestcases": "5\n1"
+      },
+      "tests_sha256": "1e8b6973a8d98cdbc557af1f3e3ae43a2a7d3cfd5f321446b7bb970261c0d4ab"
+    },
+    {
+      "question_id": "198",
+      "slug": "house-robber",
+      "source_sha256": "a35c8304dcc7bee742cdab76e853c0d8a76c17c6325d3404cd5dc9ab7b3a7f32",
+      "snapshot_sha256": "1fc1ce9ebcaa6f88b04439a11973516b2d981cd693c42f61ef8e19e619ce3696",
+      "tests": {
+        "metaData": "{\"name\": \"rob\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3,1]\n[2,7,9,3,1]"
+      },
+      "tests_sha256": "c687d9d05f707c8878acb386114d9ae2e133db16fb10103c4b5d7ffb44c3f781"
+    },
+    {
+      "question_id": "279",
+      "slug": "perfect-squares",
+      "source_sha256": "e58777404d913a936732bc2c824f2887cb40138ef9c6db8fb87f55919866f129",
+      "snapshot_sha256": "ef8e56ef693ec65477a18363513ec2d96c487abbaca9ed04b2e525173a823119",
+      "tests": {
+        "metaData": "{\"name\": \"numSquares\", \"params\": [{}]}",
+        "exampleTestcases": "12\n13"
+      },
+      "tests_sha256": "9b628a52767758b49a6434f762eb210f854dc527cde2a58ae8d2f54aeb990128"
+    },
+    {
+      "question_id": "322",
+      "slug": "coin-change",
+      "source_sha256": "bfcd9904b54cef3682275dda82f433a82c04bd2862fbf61469310c3be7ea1759",
+      "snapshot_sha256": "275b3257aa0ebf211dcad6c1dc702cf327c5d67429c9abc87818ac618fab9550",
+      "tests": {
+        "metaData": "{\"name\": \"coinChange\", \"params\": [{}, {}]}",
+        "exampleTestcases": "[1,2,5]\n11\n[2]\n3\n[1]\n0"
+      },
+      "tests_sha256": "24bcf59a992fb45038b7790635658cb07a8c17221d566b5f0796a49ef84205e8"
+    },
+    {
+      "question_id": "139",
+      "slug": "word-break",
+      "source_sha256": "8973706408f49502bbd04e997cc28e2fc6e4688b90f30d397bd053981e0a769b",
+      "snapshot_sha256": "73d068cc5a75f2add56efe69884eec269fe33170efb3cec41266ef1c8b0e3a44",
+      "tests": {
+        "metaData": "{\"name\": \"wordBreak\", \"params\": [{}, {}]}",
+        "exampleTestcases": "\"leetcode\"\n[\"leet\",\"code\"]\n\"applepenapple\"\n[\"apple\",\"pen\"]\n\"catsandog\"\n[\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]"
+      },
+      "tests_sha256": "716e712451f3ae38590bc29b074ebf61a5767b66adabddd78be9f166266150ac"
+    },
+    {
+      "question_id": "300",
+      "slug": "longest-increasing-subsequence",
+      "source_sha256": "e884300c4f2a37ffa0a0c8e81d244b7bb7492983af448038d6293247964cd146",
+      "snapshot_sha256": "9f053ca0f4b4f94261f634abc3f70502abb8215098170e280ac811fdc99daf5a",
+      "tests": {
+        "metaData": "{\"name\": \"lengthOfLIS\", \"params\": [{}]}",
+        "exampleTestcases": "[10,9,2,5,3,7,101,18]\n[0,1,0,3,2,3]\n[7,7,7,7,7,7,7]"
+      },
+      "tests_sha256": "da8a8df68b887ef1dd20c70dbb6d3b49c880bdc4cd17e0afec0eea36bee42fef"
+    },
+    {
+      "question_id": "152",
+      "slug": "maximum-product-subarray",
+      "source_sha256": "f3671b20d9c29ae1f71285c3f4c150acbd1acc8677f84d5bae6bf1da80caf6d5",
+      "snapshot_sha256": "b0e2a34c9ebe3095cd8458007617e0dfcb38fadbc0df64dc223dc34b5a9f5b29",
+      "tests": {
+        "metaData": "{\"name\": \"maxProduct\", \"params\": [{}]}",
+        "exampleTestcases": "[2,3,-2,4]\n[-2,0,-1]"
+      },
+      "tests_sha256": "cd0c5f4284b9abe0c144385e2e9c393b82d5b0e64729d93944ae648137060416"
+    },
+    {
+      "question_id": "416",
+      "slug": "partition-equal-subset-sum",
+      "source_sha256": "35656827fed3cd2db8bb84ec8d4ce2651363ae702d5be7f59c5209b14a7e0154",
+      "snapshot_sha256": "4d429f893b89aab390793504547a118ef26fb5c15b27674a7b926fba1d5e0bce",
+      "tests": {
+        "metaData": "{\"name\": \"canPartition\", \"params\": [{}]}",
+        "exampleTestcases": "[1,5,11,5]\n[1,2,3,5]"
+      },
+      "tests_sha256": "906e767afc3180a38fa567af1ebae900ee3bf531904b799383827b20e88311bf"
+    },
+    {
+      "question_id": "32",
+      "slug": "longest-valid-parentheses",
+      "source_sha256": "70c2ff9fc4c9b1ab2d587ead29b0eb90777726d47965bc2b01a95b6594eaf141",
+      "snapshot_sha256": "4046e3ef6baa02f4343197e4aea87d3bb79e73f46352ebd4e9afaefb1643130b",
+      "optimized_sha256": "6ab7a8564a31d2c1a6d0c922ef2a19ef9c3acd70057054b947f959c3f7c55705",
+      "tests": {
+        "metaData": "{\"name\": \"longestValidParentheses\", \"params\": [{}]}",
+        "exampleTestcases": "\"(()\"\n\")()())\"\n\"\""
+      },
+      "tests_sha256": "9e87e50c9c09ea5084304db63006c98fd4c0eb83a22611d1dff1018ce2cd7061"
+    },
+    {
+      "question_id": "62",
+      "slug": "unique-paths",
+      "source_sha256": "e6c1cc2fad10b298c7d67f1682c5a0543b72e83bb0ed332ca0d4b6ca4381a355",
+      "snapshot_sha256": "7c30f9e16d10a05adeca7527459bdecafdb23ef2cb3f08b607e1c888fd0129c2",
+      "tests": {
+        "metaData": "{\"name\": \"uniquePaths\", \"params\": [{}, {}]}",
+        "exampleTestcases": "3\n7\n3\n2"
+      },
+      "tests_sha256": "504268beeaaed272d0f4923c57e6d2ab2d828b190506dc51ce211e1cf6c3d431"
+    },
+    {
+      "question_id": "64",
+      "slug": "minimum-path-sum",
+      "source_sha256": "7d1a83f82bac85532bccc3c32b0bbf95fc740b582bd33bbcd3f9132ee827ff24",
+      "snapshot_sha256": "002b3e8f37b8d85d5d7bc7add46e18467b662e08c7769caed22ce8aa24cb9b9d",
+      "optimized_sha256": "3d5b39bb483535e7fb63f79b826e5e7bdb2ba3783865ad9622443d1e6d55554a",
+      "tests": {
+        "metaData": "{\"name\": \"minPathSum\", \"params\": [{}]}",
+        "exampleTestcases": "[[1,3,1],[1,5,1],[4,2,1]]\n[[1,2,3],[4,5,6]]"
+      },
+      "tests_sha256": "92eafeca3444385a9f9f811e5d79dee3ea68d6129de0dece1fb93e235d17d428"
+    },
+    {
+      "question_id": "5",
+      "slug": "longest-palindromic-substring",
+      "source_sha256": "1abb6761d2b331fbf1bc9796816e91fe1fa3cdbe586a964f297dbe8ed1fbc5f3",
+      "snapshot_sha256": "7c23f3e9954d3d62d8b50efdcb1e757a1e3e43dc655152a91cfdf9f32b36b074",
+      "tests": {
+        "metaData": "{\"name\": \"longestPalindrome\", \"params\": [{}]}",
+        "exampleTestcases": "\"babad\"\n\"cbbd\""
+      },
+      "tests_sha256": "186d6c2db74a02d02d4aa565d7117e2e43cd61ade095ec0d895b4c7e203c8b2e"
+    },
+    {
+      "question_id": "1143",
+      "slug": "longest-common-subsequence",
+      "source_sha256": "d1ccee94fcb4966cc7f9d6f6c3d4a638369e68741674003c204d187de05b800c",
+      "snapshot_sha256": "8604e42b7e7a3f40be68e02e979ee1042ac8da9f806adb1be67bffc04281ff1e",
+      "tests": {
+        "metaData": "{\"name\": \"longestCommonSubsequence\", \"params\": [{}, {}]}",
+        "exampleTestcases": "\"abcde\"\n\"ace\"\n\"abc\"\n\"abc\"\n\"abc\"\n\"def\""
+      },
+      "tests_sha256": "89c7adb91b7d25d24b70cd6f24eb3ed47404283e61c82eec31f149adc0015f7e"
+    },
+    {
+      "question_id": "72",
+      "slug": "edit-distance",
+      "source_sha256": "a1dd0dd137b20a7aec1c942a0a0c913aa2e69a4a2d2d8391db92eddec4a8411c",
+      "snapshot_sha256": "4c066aae1a8101e35ba3aebe806161ca19ab6afadb1cd0610bb5da02a49fa1bb",
+      "tests": {
+        "metaData": "{\"name\": \"minDistance\", \"params\": [{}, {}]}",
+        "exampleTestcases": "\"horse\"\n\"ros\"\n\"intention\"\n\"execution\""
+      },
+      "tests_sha256": "64becd1343ea93ea9df4ded887b2b75c074b50de1b07c3c5c4ec12d7e9701713"
+    },
+    {
+      "question_id": "136",
+      "slug": "single-number",
+      "source_sha256": "dd4f8466b126509bc4a162feb93f5c8181b24e2a0a7b10f59942a4b74573ff0a",
+      "snapshot_sha256": "c0104efa98ad37f1ecb7387ed509bb6cc10cdaa21ad687dafdce3bfe690d43d9",
+      "optimized_sha256": "869d9687dae511c0b4cb6635dbb639ee886927cf13553fa9d0ce891d85832670",
+      "tests": {
+        "metaData": "{\"name\": \"singleNumber\", \"params\": [{}]}",
+        "exampleTestcases": "[2,2,1]\n[4,1,2,1,2]\n[1]"
+      },
+      "tests_sha256": "660a5b2f7a3354ed28e9e5cabd69e6101b2ec77b23779782739489ae13b51861"
+    },
+    {
+      "question_id": "169",
+      "slug": "majority-element",
+      "source_sha256": "a39fd4c239e43cb9e609780ef613a3c1fad033cf960da110d284e0e7e1f30afc",
+      "snapshot_sha256": "2fa94593035b586cd76f1fa3c1a2d0543779e2df6775ef8370d31a2827de98f8",
+      "optimized_sha256": "0517f8b5f6a806c209f0eb002a769033d250a84758a5cdde19a35e9095e8ec22",
+      "tests": {
+        "metaData": "{\"name\": \"majorityElement\", \"params\": [{}]}",
+        "exampleTestcases": "[3,2,3]\n[2,2,1,1,1,2,2]"
+      },
+      "tests_sha256": "4a19844ad245c4a3f4b5dddb124efd06d296d41e317e992bb35e786aafbb78f7"
+    },
+    {
+      "question_id": "75",
+      "slug": "sort-colors",
+      "source_sha256": "14cc04bf23905d8198647d4e13272df44f5ef6eb56675be4dd2e2da03a6aedc8",
+      "snapshot_sha256": "5a9f71441ca3a3ea2ef485bf78a17ba4b9160eb192e89d8b285cc4df3a25cb69",
+      "tests": {
+        "metaData": "{\"name\": \"sortColors\", \"params\": [{}]}",
+        "exampleTestcases": "[2,0,2,1,1,0]\n[2,0,1]"
+      },
+      "tests_sha256": "c0cbd7e4a07cd71ae05fa2a1bab28ac0a877a88e64089576a254781a6118c5c7"
+    },
+    {
+      "question_id": "31",
+      "slug": "next-permutation",
+      "source_sha256": "65537830cb3fda97320c0286943b77685550a736294508c7c1108ad0f00ea124",
+      "snapshot_sha256": "d0deb16f559fcc6c067a50db5feab544d5506036a27cb1587a6b427556f857b1",
+      "tests": {
+        "metaData": "{\"name\": \"nextPermutation\", \"params\": [{}]}",
+        "exampleTestcases": "[1,2,3]\n[3,2,1]\n[1,1,5]"
+      },
+      "tests_sha256": "a53aa07328c20b635996e04482b86c8f5285361c3a4ae15ed19940ed6291a87d"
+    },
+    {
+      "question_id": "287",
+      "slug": "find-the-duplicate-number",
+      "source_sha256": "a0377a58cf71abee8b9c1ae0fd9548279d102f3502315a0288249cde90b7c65a",
+      "snapshot_sha256": "c76066fdc79396ed7defdb59f1bc1b209490c710c954ef4a101fef358f51558c",
+      "tests": {
+        "metaData": "{\"name\": \"findDuplicate\", \"params\": [{}]}",
+        "exampleTestcases": "[1,3,4,2,2]\n[3,1,3,4,2]\n[3,3,3,3,3]"
+      },
+      "tests_sha256": "eb858ba81029daa599ed550611fee3870ec0ecebe09251b052b72b6b4af70b6f"
+    }
+  ]
+}

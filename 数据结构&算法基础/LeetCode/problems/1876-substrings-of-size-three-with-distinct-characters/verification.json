@@ -1,0 +1,21 @@
+{
+  "question_id": "1876",
+  "internal_id": "1987",
+  "slug": "substrings-of-size-three-with-distinct-characters",
+  "source_url": "https://leetcode.cn/problems/substrings-of-size-three-with-distinct-characters/",
+  "language": "python3",
+  "source_sha256": "8c32e576ba953c4d58168e886a19edf172d893101c442e68ea1f156fd340b28b",
+  "snapshot_sha256": "7cbc85d34d922afa7bb132d28d611d5963eac108bba887471d4f09a0a465aff2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a3579b43bef7e432ec93659b800814eeef243ba85a099ba21e81d819ef46063f"
+  }
+}

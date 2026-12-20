@@ -1,0 +1,21 @@
+{
+  "question_id": "780",
+  "internal_id": "796",
+  "slug": "reaching-points",
+  "source_url": "https://leetcode.cn/problems/reaching-points/",
+  "language": "python3",
+  "source_sha256": "3a5e6a90748c157e950c1d9fac146278d689c12e935f8c354dde448e029219cc",
+  "snapshot_sha256": "9423289757a55f9a4835dc349f55df719cc77492f96d8948838f887c35df0af0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "0091412656299c984f2490089c97d6d759c3d8f794bb653685ae2e2a02970c2b"
+  }
+}

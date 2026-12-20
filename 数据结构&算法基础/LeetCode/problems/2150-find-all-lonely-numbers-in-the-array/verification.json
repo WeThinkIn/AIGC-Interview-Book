@@ -1,0 +1,21 @@
+{
+  "question_id": "2150",
+  "internal_id": "2270",
+  "slug": "find-all-lonely-numbers-in-the-array",
+  "source_url": "https://leetcode.cn/problems/find-all-lonely-numbers-in-the-array/",
+  "language": "python3",
+  "source_sha256": "102c0f7a1f902f0317239273f7bb58af5899d11e2158ffc2d6b7b7b92f8a7b77",
+  "snapshot_sha256": "cc83725a500a009bfee7e5000706f92dc4056cbe8bd1561fbd143555c4e23307",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b9fd0cd3d98c124d4626670fb77f79ed5829d18f4190530fe34a1144e42d64d1"
+  }
+}

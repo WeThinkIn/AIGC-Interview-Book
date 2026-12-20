@@ -1,0 +1,21 @@
+{
+  "question_id": "1719",
+  "internal_id": "1820",
+  "slug": "number-of-ways-to-reconstruct-a-tree",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-reconstruct-a-tree/",
+  "language": "python3",
+  "source_sha256": "49d93a2facee6af64568ef6cab0166c371592df99aa4cd2db53d69e5aaced4c8",
+  "snapshot_sha256": "edd51adb837c2d03b23fa8bd087c2a33d9826e6e0d4880878f668ddcb3fdf11e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a3a6276d895a89946d160e9958e3a9361f071219502fd7067374696044c240ea"
+  }
+}

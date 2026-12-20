@@ -1,0 +1,21 @@
+{
+  "question_id": "2600",
+  "internal_id": "2715",
+  "slug": "k-items-with-the-maximum-sum",
+  "source_url": "https://leetcode.cn/problems/k-items-with-the-maximum-sum/",
+  "language": "python3",
+  "source_sha256": "c063d13747b50e665463bf1dd45c06a46455d42a0f15646d44bf39480b98ba40",
+  "snapshot_sha256": "1a71ef1939774a4a064fa67e2695edb7b70c2006a474d60b5bbaf29541296d4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "263f2fe9828f4250bcaad56617941df9c7cb17c9b05453214cdd30fa8f4ef8d7"
+  }
+}

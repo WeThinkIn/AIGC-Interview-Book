@@ -1,0 +1,21 @@
+{
+  "question_id": "1611",
+  "internal_id": "1732",
+  "slug": "minimum-one-bit-operations-to-make-integers-zero",
+  "source_url": "https://leetcode.cn/problems/minimum-one-bit-operations-to-make-integers-zero/",
+  "language": "python3",
+  "source_sha256": "f3fc73f5abcddeb46af1adc00075b1e0e2b6ec111f5b38829093722c35d95811",
+  "snapshot_sha256": "d4b25843369038140a292dc0aa767d665fb874ccc08594576fccf5c7fa83aca5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "e890ccd51dc6a3e1dcc448d7f7a13c0cd6f26f000d06feb76dfc3d6d51e4f4db"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "number": 179,
+  "title": "最大数",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "c67a6e2714a28a4b86e41a28108773a6aac71c16afcf79264ddb2ffbcaf63f96",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 102,
+  "official_status": "not_submitted"
+}

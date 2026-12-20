@@ -1,0 +1,21 @@
+{
+  "question_id": "1727",
+  "internal_id": "1845",
+  "slug": "largest-submatrix-with-rearrangements",
+  "source_url": "https://leetcode.cn/problems/largest-submatrix-with-rearrangements/",
+  "language": "python3",
+  "source_sha256": "44eaa2208ecde10306b228b3ee635fb85e869130a028f5ddbab63fa03ce30d47",
+  "snapshot_sha256": "9a782f57d7f0383ca41876771d5515b654bbeb6ce67d22d9ecb6b7fb080b58c3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0d3e30c2b5364d709b8feaef48717373388e5d102d3bd1dc7e1c12ebc9695c08"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "797",
+  "internal_id": "813",
+  "slug": "all-paths-from-source-to-target",
+  "source_url": "https://leetcode.cn/problems/all-paths-from-source-to-target/",
+  "language": "python3",
+  "source_sha256": "47f0de69ee45711d451eede9e35be6ac956c8e5a9eaf3a7a1183b8c92f71dd63",
+  "snapshot_sha256": "9025dda41a561fabced303864efa8d39e322fd6043bbad662c5061155e7bff9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "5f62042093b241412f0d21c622f9cf7a94276f114dfe1440f698deec048cc052"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "962",
+  "internal_id": "1002",
+  "slug": "maximum-width-ramp",
+  "source_url": "https://leetcode.cn/problems/maximum-width-ramp/",
+  "language": "python3",
+  "source_sha256": "d40843ae909b2fa8fa622b54cbc78750b4fbcab93377c99da4aa7ba869de72a3",
+  "snapshot_sha256": "be13022c84c81d2dc536a3b8f40f7eb326be9ee20f13e1d29a18b8de6b17aa75",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "46681d2dca3ec15da781f86a6c1e420c01cd632e837c8cab322941235b4aa651"
+  }
+}

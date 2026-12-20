@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 019",
+  "internal_id": "1000255",
+  "slug": "RQku0D",
+  "source_url": "https://leetcode.cn/problems/RQku0D/",
+  "language": "python3",
+  "source_sha256": "03699920b15e43832ba2de467ee6505a72ff53bd68930e144d02f890d6249abc",
+  "snapshot_sha256": "c5553f0accaa10fa790d5abfef128ab4d0205a075a41cc195ecd59231908baa1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 1022,
+    "examples_sha256": "c72094deb0d28a44db29dfae072c990464467769e725c76060872f9435c22229"
+  }
+}

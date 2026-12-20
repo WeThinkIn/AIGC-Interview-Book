@@ -1,0 +1,21 @@
+{
+  "question_id": "1021",
+  "internal_id": "1078",
+  "slug": "remove-outermost-parentheses",
+  "source_url": "https://leetcode.cn/problems/remove-outermost-parentheses/",
+  "language": "python3",
+  "source_sha256": "7d8bb5893ca8310bf746b5590b58c05273d264b94e2011c8236652df85457360",
+  "snapshot_sha256": "76d8355015502ee59ee2f8a6e1f9dbfa871cf295dc5d02be6628fc63b4c32b51",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "8b365ed998fd2d8ba5e24f7944add6e967c364f07922fd9247d64952a11902bd"
+  }
+}

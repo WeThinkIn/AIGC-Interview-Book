@@ -1,0 +1,21 @@
+{
+  "question_id": "784",
+  "internal_id": "800",
+  "slug": "letter-case-permutation",
+  "source_url": "https://leetcode.cn/problems/letter-case-permutation/",
+  "language": "python3",
+  "source_sha256": "1ece0152e6bc614e5a6f0fc8ac06360f7352f6f242c6a247d3b2ad64ba80a88b",
+  "snapshot_sha256": "44273f903a6f6fabf722c8b1b9b5f07cb85230011338fbee3f4e894c9f3b1563",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 46,
+    "examples_sha256": "e00cade9d43786b33ea5f6a3d220dd5edcce830355ea600ae1eb9f871a1c2993"
+  }
+}

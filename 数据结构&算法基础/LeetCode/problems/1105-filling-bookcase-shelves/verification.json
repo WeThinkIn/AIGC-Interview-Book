@@ -1,0 +1,21 @@
+{
+  "question_id": "1105",
+  "internal_id": "1196",
+  "slug": "filling-bookcase-shelves",
+  "source_url": "https://leetcode.cn/problems/filling-bookcase-shelves/",
+  "language": "python3",
+  "source_sha256": "a6771f762d6aec9d43669e6f460c83dd8ffa696c690b7aff5e84838c8913f4d1",
+  "snapshot_sha256": "16f9a5215eb3ff77629497f66528b5bb0eebb4bdceef0fd2fa360bcf01847e2a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "13852237d7310800072cddeb98ff5e3293f1b5fabec2d50fe589190126e989a2"
+  }
+}

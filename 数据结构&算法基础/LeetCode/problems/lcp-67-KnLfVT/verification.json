@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 67",
+  "internal_id": "1000482",
+  "slug": "KnLfVT",
+  "source_url": "https://leetcode.cn/problems/KnLfVT/",
+  "language": "python3",
+  "source_sha256": "e3972378ba0fcfcf9e79e3d8a341707060e00a49d513720a18ef9037066e8349",
+  "snapshot_sha256": "134ef6ac6da226871f838b1e2eb1ae43e0c9af22df29f10bf9ce0e274f4ae072",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "ab0cc84b18f1bef82c644288687ed2e8e7f30e2da4ccb9781a4daa559c074965"
+  }
+}

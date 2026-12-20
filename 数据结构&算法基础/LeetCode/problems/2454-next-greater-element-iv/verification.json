@@ -1,0 +1,21 @@
+{
+  "question_id": "2454",
+  "internal_id": "2549",
+  "slug": "next-greater-element-iv",
+  "source_url": "https://leetcode.cn/problems/next-greater-element-iv/",
+  "language": "python3",
+  "source_sha256": "85bedc4130e36228445dc24ede7e9a513ae9c9765a80dcb388c1acefe1f2e8dd",
+  "snapshot_sha256": "e55d86c09e65edc7e8b2950b4a1d83f332cebf6cb864dcbb3acc4fb4e95a0105",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "78633a6f1c42b8e7e0abbaf886eaba50f185acf305a36560f924bda4a62645e4"
+  }
+}

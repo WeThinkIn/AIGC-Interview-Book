@@ -1,0 +1,21 @@
+{
+  "question_id": "2576",
+  "internal_id": "2712",
+  "slug": "find-the-maximum-number-of-marked-indices",
+  "source_url": "https://leetcode.cn/problems/find-the-maximum-number-of-marked-indices/",
+  "language": "python3",
+  "source_sha256": "2e29875e3adbaeefd6a44f7d65723e0fc0ae3e040d9bb84597a92e773f44a9e3",
+  "snapshot_sha256": "1f081865368a7dcb899d39cdca9d8e24204b52f4881317115e07a7cb00bdeca1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "99a252c0782aa90d4d6470f3eebd6e5836ebe7c2fd9e7873867866aebc451d4d"
+  }
+}

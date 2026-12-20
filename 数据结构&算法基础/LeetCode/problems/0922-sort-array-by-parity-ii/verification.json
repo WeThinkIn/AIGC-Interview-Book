@@ -1,0 +1,21 @@
+{
+  "question_id": "922",
+  "internal_id": "958",
+  "slug": "sort-array-by-parity-ii",
+  "source_url": "https://leetcode.cn/problems/sort-array-by-parity-ii/",
+  "language": "python3",
+  "source_sha256": "3d8685afdf73559b97b39a8f87a562a268c21d2227a49927a9601978c636c857",
+  "snapshot_sha256": "bcd2091bd0b6f77776e584c263937617bd1b11bcb3b06bff458c0d7299617fa4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "fba3aabaf8f6f254ccada2c88dc169900dd1f3e677448fbf36c90e47f49b78cb"
+  }
+}

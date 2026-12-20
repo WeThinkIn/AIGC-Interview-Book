@@ -1,0 +1,21 @@
+{
+  "question_id": "3222",
+  "internal_id": "3511",
+  "slug": "find-the-winning-player-in-coin-game",
+  "source_url": "https://leetcode.cn/problems/find-the-winning-player-in-coin-game/",
+  "language": "python3",
+  "source_sha256": "9ba86d6efaae759ff7cd8d46736192e2b44dc41d1537fbc4eb2d5406b1875ae1",
+  "snapshot_sha256": "c34e61af37d449c4cc36c11d414b52270c698ea8d32c3990daf989d2206b6a9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "4876bc1ba8440897f50e4e9a9ca7ee7c79c559590fafd97469ad58e25b1ccde3"
+  }
+}

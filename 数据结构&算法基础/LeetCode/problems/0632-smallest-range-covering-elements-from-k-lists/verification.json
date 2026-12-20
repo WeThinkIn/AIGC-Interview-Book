@@ -1,0 +1,50 @@
+{
+  "question_id": "632",
+  "internal_id": "632",
+  "slug": "smallest-range-covering-elements-from-k-lists",
+  "source_url": "https://leetcode.cn/problems/smallest-range-covering-elements-from-k-lists/",
+  "language": "python3",
+  "source_sha256": "a94fe0b8cfa380a830ce0175f00dc2d27136daf6370de9c8d6836fab226ed2b0",
+  "snapshot_sha256": "3bc561a2c0ba55cae5466e6327e56712da6b6658503d15c0b044e163f5e50f2c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150197,
+  "runtimePercentile": 92.03200000000001,
+  "memoryPercentile": 82.4704000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:38:28.553449+00:00",
+  "submission_url": "https://leetcode.cn/problems/smallest-range-covering-elements-from-k-lists/submissions/764150197/",
+  "runtimeDisplay": "203 ms",
+  "memoryDisplay": "41.3 MB",
+  "passedTestCaseCnt": 95,
+  "totalTestCaseCnt": 95,
+  "timestamp": 1797493104,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "62d78115309ec1d4faff04751c15df4748b5f462fcda516583efa8bfb199102a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "a94fe0b8cfa380a830ce0175f00dc2d27136daf6370de9c8d6836fab226ed2b0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150197"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/smallest-range-covering-elements-from-k-lists/submissions/764150197/",
+    "testCases": 95,
+    "runtime": 92.03200000000001,
+    "memory": 82.4704000000001,
+    "runtimeDisplay": "203 ms",
+    "memoryDisplay": "41.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:38:28.553449+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "695",
+  "internal_id": "695",
+  "slug": "max-area-of-island",
+  "source_url": "https://leetcode.cn/problems/max-area-of-island/",
+  "language": "python3",
+  "source_sha256": "058487cac73a46ae64b99c959ac7279a888c615cfe33a050de98034704d5639c",
+  "snapshot_sha256": "d1e701513a8acc9c9f31cd2be916a4b78ee615a551c59596c90ac938e219f623",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153733,
+  "runtimePercentile": 86.5371,
+  "memoryPercentile": 93.24869999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:59:16.430614+00:00",
+  "submission_url": "https://leetcode.cn/problems/max-area-of-island/submissions/764153733/",
+  "runtimeDisplay": "14 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 728,
+  "totalTestCaseCnt": 728,
+  "timestamp": 1797494352,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "48374be625220bb25929d5c7a186fb0bc897f30d1636951581116be9894d88fd"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "058487cac73a46ae64b99c959ac7279a888c615cfe33a050de98034704d5639c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153733"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/max-area-of-island/submissions/764153733/",
+    "testCases": 728,
+    "runtime": 86.5371,
+    "memory": 93.24869999999999,
+    "runtimeDisplay": "14 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:59:16.430614+00:00"
+  }
+}

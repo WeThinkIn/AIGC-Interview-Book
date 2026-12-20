@@ -1,0 +1,11 @@
+{
+  "number": 563,
+  "title": "二叉树的坡度",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "04d5a2759d9a6ff1afadb138ef4423edda27b180b69aa3f5dc4fbd395aed9cde",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 50,
+  "official_status": "not_submitted"
+}

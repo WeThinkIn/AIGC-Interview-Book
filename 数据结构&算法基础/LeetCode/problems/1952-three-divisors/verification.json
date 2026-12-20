@@ -1,0 +1,21 @@
+{
+  "question_id": "1952",
+  "internal_id": "2083",
+  "slug": "three-divisors",
+  "source_url": "https://leetcode.cn/problems/three-divisors/",
+  "language": "python3",
+  "source_sha256": "d80a8b9ae8f292977a9e269924327f0bc7ccf5b8ef074823824d5d59ad558210",
+  "snapshot_sha256": "d2ac008d4be39629bfe262adc1c80371b49fe5f348ec85df226123446ba35587",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e9544fdf6835c047ebe38518742afa5c034909ade0f482d60cd060981811082b"
+  }
+}

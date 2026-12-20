@@ -1,0 +1,11 @@
+{
+  "number": 127,
+  "title": "单词接龙",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "ff67fb320cb500f79b5448afae0596895d212dc612877c89f8d9ab5e43994258",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 85,
+  "official_status": "not_submitted"
+}

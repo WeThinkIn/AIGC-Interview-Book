@@ -1,0 +1,21 @@
+{
+  "question_id": "1941",
+  "internal_id": "2053",
+  "slug": "check-if-all-characters-have-equal-number-of-occurrences",
+  "source_url": "https://leetcode.cn/problems/check-if-all-characters-have-equal-number-of-occurrences/",
+  "language": "python3",
+  "source_sha256": "5b40b5049cb7ed40234613464739bf332995a69bd6eaef742ec60078d6f4a663",
+  "snapshot_sha256": "8d6641818921ed875e3638220e5330e22583058036d00bfbf224e1f6a649c487",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "025aa52eb4d7a5369c6c401054775c1286a9923724da720d64329c0aa9c3ac1a"
+  }
+}

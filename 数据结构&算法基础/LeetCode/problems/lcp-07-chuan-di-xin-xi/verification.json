@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 07",
+  "internal_id": "1000063",
+  "slug": "chuan-di-xin-xi",
+  "source_url": "https://leetcode.cn/problems/chuan-di-xin-xi/",
+  "language": "python3",
+  "source_sha256": "d70fc5eba1344d6703b285a82ed1b0302a214ace4e4ff8ebfc4fa68c279d706c",
+  "snapshot_sha256": "f47cbd29948075b33b1f4d53f1061c45a4803771842ddbb8d5ac5fa654eb066a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "5d7eb45686c8faf3d0825338d83106346345c315757871ba20a5cc94bf0bcf17"
+  }
+}

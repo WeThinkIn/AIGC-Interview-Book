@@ -1,0 +1,21 @@
+{
+  "question_id": "1598",
+  "internal_id": "1720",
+  "slug": "crawler-log-folder",
+  "source_url": "https://leetcode.cn/problems/crawler-log-folder/",
+  "language": "python3",
+  "source_sha256": "cf018e4bbfa3eb72328832fbe9e14383628562ce834171188473b330f4c906d1",
+  "snapshot_sha256": "da093c316adf8a2c4daff7426edb79e5c05a2f7ec09d51c69350eb47ef35d446",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "c64ab00ddf1432f79760fb87411ae3fb3c4fead6904c2373f270068fc6c274ab"
+  }
+}

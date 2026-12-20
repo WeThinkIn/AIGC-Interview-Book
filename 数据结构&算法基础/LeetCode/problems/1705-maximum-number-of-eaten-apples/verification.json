@@ -1,0 +1,21 @@
+{
+  "question_id": "1705",
+  "internal_id": "1824",
+  "slug": "maximum-number-of-eaten-apples",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-eaten-apples/",
+  "language": "python3",
+  "source_sha256": "4720ea9526832e18f6051bcef0eb87a8ee87b4236353e353420d1938f084a978",
+  "snapshot_sha256": "84ccf690c07a6390898cdf14fe77d8164556191ea4dc4281a5181b0b83b2fc92",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "80fee6db20e067bc97a3e9d6e96511b17edea3f01d189f23576847bd1d48bd8b"
+  }
+}

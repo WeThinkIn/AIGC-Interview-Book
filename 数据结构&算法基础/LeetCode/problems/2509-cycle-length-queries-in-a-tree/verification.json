@@ -1,0 +1,21 @@
+{
+  "question_id": "2509",
+  "internal_id": "2597",
+  "slug": "cycle-length-queries-in-a-tree",
+  "source_url": "https://leetcode.cn/problems/cycle-length-queries-in-a-tree/",
+  "language": "python3",
+  "source_sha256": "37efa26df91bf7a3d499a9abca21e1b0716bf9a50a2704be03daf5bfc120f84d",
+  "snapshot_sha256": "8729392f70766ad9398ab16a38735eb0cc2bb3b4f960f81086a84b54a4c26f13",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "509a635ad4cdab40c8498f695f6ea98863c77fad15622a63e4ead345314a01fb"
+  }
+}

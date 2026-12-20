@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 22",
+  "internal_id": "1000140",
+  "slug": "ccw6C7",
+  "source_url": "https://leetcode.cn/problems/ccw6C7/",
+  "language": "python3",
+  "source_sha256": "ab43f80cf27356876cfef7a0d8e1f5764deafb5ca996e81e7c3881c9bdf8cd82",
+  "snapshot_sha256": "1c0f13e00ead0767a59335b6920b4cc8b4d42791724e03fc802c44dc42f839ad",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 34,
+    "examples_sha256": "df6fc02af263488185700c36d27d94eb3ce970c01905b44157f806e9a2a0f361"
+  }
+}

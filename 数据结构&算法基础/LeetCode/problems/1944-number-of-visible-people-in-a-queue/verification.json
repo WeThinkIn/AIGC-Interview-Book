@@ -1,0 +1,21 @@
+{
+  "question_id": "1944",
+  "internal_id": "1305",
+  "slug": "number-of-visible-people-in-a-queue",
+  "source_url": "https://leetcode.cn/problems/number-of-visible-people-in-a-queue/",
+  "language": "python3",
+  "source_sha256": "e7588c73c4879c6c217d89e2b503753f6ff9271ac3c0556f1a0cd3374dc26ca7",
+  "snapshot_sha256": "dc5ca7441c5204e808eaccf1b01d3c57a1f5108821181c6b18b863d1491bac34",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bb5b19da335600d881668c080f54f76f9c3767ee6a714232f8a979512788e54e"
+  }
+}

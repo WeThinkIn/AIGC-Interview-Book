@@ -1,0 +1,21 @@
+{
+  "question_id": "1184",
+  "internal_id": "1287",
+  "slug": "distance-between-bus-stops",
+  "source_url": "https://leetcode.cn/problems/distance-between-bus-stops/",
+  "language": "python3",
+  "source_sha256": "eef35e54012b6e9ce2bce735036cf5816d8c34268f06be75fc4eaaafbcb9a52f",
+  "snapshot_sha256": "8773c5ccd007cc546d70eedfe3a3e4aca9a82ae87b20d9bb61ee51125132f932",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "e2c995447ea883b2e68887c2c07df506b3351c550029fd27d5fb593f644ca53f"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "424",
+  "internal_id": "424",
+  "slug": "longest-repeating-character-replacement",
+  "source_url": "https://leetcode.cn/problems/longest-repeating-character-replacement/",
+  "language": "python3",
+  "source_sha256": "7e5b390b7b0556d0c4e68e52d86fcb5302301abb6fdd45d4bc289f15378b15e9",
+  "snapshot_sha256": "80cd3b2c07efb3865ee057bebc07b618b273643b5f4c7c901296560d514d5bb6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048958,
+  "runtimePercentile": 97.26049999999998,
+  "memoryPercentile": 98.63029999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:45:11.377755+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-repeating-character-replacement/submissions/764048958/",
+  "runtimeDisplay": "64 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 54,
+  "totalTestCaseCnt": 54,
+  "timestamp": 1797410709,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "4cdf04590f1e2c65f7484b636069e2db182ab29ff7dda649c015931fa8c90120"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7e5b390b7b0556d0c4e68e52d86fcb5302301abb6fdd45d4bc289f15378b15e9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048958"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-repeating-character-replacement/submissions/764048958/",
+    "testCases": 54,
+    "runtime": 97.26049999999998,
+    "memory": 98.63029999999999,
+    "runtimeDisplay": "64 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:45:11.377755+00:00"
+  }
+}

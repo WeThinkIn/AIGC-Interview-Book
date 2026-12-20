@@ -1,0 +1,50 @@
+{
+  "question_id": "677",
+  "internal_id": "677",
+  "slug": "map-sum-pairs",
+  "source_url": "https://leetcode.cn/problems/map-sum-pairs/",
+  "language": "python3",
+  "source_sha256": "1664ebe903cb65de6b042eedc91643454c069a306818c43d83480ae5082f16de",
+  "snapshot_sha256": "b7c9c3b7ba3b81769770a4bd252e7d3b9107e36950edd743b608bb0ab6725bfb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152680,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:52:59.634487+00:00",
+  "submission_url": "https://leetcode.cn/problems/map-sum-pairs/submissions/764152680/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 35,
+  "totalTestCaseCnt": 35,
+  "timestamp": 1797493975,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "767dcb1a7034170a990a793a49ea1f9159d4cc3e43b4c6293a8d15a4d11fbaf0"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1664ebe903cb65de6b042eedc91643454c069a306818c43d83480ae5082f16de",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152680"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/map-sum-pairs/submissions/764152680/",
+    "testCases": 35,
+    "runtime": 100.0,
+    "memory": 100.0,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:52:59.634487+00:00"
+  }
+}

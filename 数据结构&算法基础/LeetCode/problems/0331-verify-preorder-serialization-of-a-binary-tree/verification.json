@@ -1,0 +1,50 @@
+{
+  "question_id": "331",
+  "internal_id": "331",
+  "slug": "verify-preorder-serialization-of-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/verify-preorder-serialization-of-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "09c8e5d9329e7b5ea60153751378716b7cbc08a25662890278195c54ac2871b9",
+  "snapshot_sha256": "29049a3690651175eecca4beb865ad9b01db85777200bc37bf8f28dbd91060e2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044870,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 82.93660000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:21:34.611919+00:00",
+  "submission_url": "https://leetcode.cn/problems/verify-preorder-serialization-of-a-binary-tree/submissions/764044870/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 152,
+  "totalTestCaseCnt": 152,
+  "timestamp": 1797409295,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "ce4f87ddbaddfa0a827babeaf3255ecb9a2cc48db3e07c554a696242f5d92dfd"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "09c8e5d9329e7b5ea60153751378716b7cbc08a25662890278195c54ac2871b9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044870"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/verify-preorder-serialization-of-a-binary-tree/submissions/764044870/",
+    "testCases": 152,
+    "runtime": 100.0,
+    "memory": 82.93660000000001,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:21:34.611919+00:00"
+  }
+}

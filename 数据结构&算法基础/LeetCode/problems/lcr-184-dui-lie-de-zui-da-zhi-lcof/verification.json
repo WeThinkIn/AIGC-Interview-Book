@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 184",
+  "internal_id": "100337",
+  "slug": "dui-lie-de-zui-da-zhi-lcof",
+  "source_url": "https://leetcode.cn/problems/dui-lie-de-zui-da-zhi-lcof/",
+  "language": "python3",
+  "source_sha256": "8f8ec13328bef209aff83af69eb49c866624c34dfb717ba740008bbfaa2f9600",
+  "snapshot_sha256": "e211482da7cd464e8e53b9d3bed06f529636a0fa7bc2a2c310dbd9638eb5fe82",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "5a4d27b3c7972c80be5d28d65907fa0b2c89d2995333f9aacdb8f5bebc70ef9f"
+  }
+}

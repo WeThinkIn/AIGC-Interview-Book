@@ -1,0 +1,21 @@
+{
+  "question_id": "1997",
+  "internal_id": "2124",
+  "slug": "first-day-where-you-have-been-in-all-the-rooms",
+  "source_url": "https://leetcode.cn/problems/first-day-where-you-have-been-in-all-the-rooms/",
+  "language": "python3",
+  "source_sha256": "c65661d78fc9849644499c9cf81b8834ef433bdd7fa2200ca3a067737f4d4c29",
+  "snapshot_sha256": "e5bd10a2687e9baf3d192265cca1d8b8aae7668789802de300fc2963e2b78ca4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "add1ceefd31124e574ac259bfd5d8e61e18d53528be0ae5aac4db710c74c3d37"
+  }
+}

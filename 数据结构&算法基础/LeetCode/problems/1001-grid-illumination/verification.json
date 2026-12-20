@@ -1,0 +1,21 @@
+{
+  "question_id": "1001",
+  "internal_id": "1043",
+  "slug": "grid-illumination",
+  "source_url": "https://leetcode.cn/problems/grid-illumination/",
+  "language": "python3",
+  "source_sha256": "a30fc7d5677a37e422bf2249bfa6ac41ec077431e64b9cc354f2fe73c806b16b",
+  "snapshot_sha256": "038e204ceeecea28507a40f281a50bbba94a1e9e2a4ffee8652f6e60c8bc8e84",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "a594e2d44003cf7123e39255ece03946a62550a27d4dcddc9d17ec88f454eca9"
+  }
+}

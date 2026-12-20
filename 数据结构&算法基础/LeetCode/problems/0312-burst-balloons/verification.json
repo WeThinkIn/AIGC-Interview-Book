@@ -1,0 +1,50 @@
+{
+  "question_id": "312",
+  "internal_id": "312",
+  "slug": "burst-balloons",
+  "source_url": "https://leetcode.cn/problems/burst-balloons/",
+  "language": "python3",
+  "source_sha256": "fda4ccc1ea327271eeac612c9a9b293f8f00e05e2ddd07cd7fd7cbe9675ffe85",
+  "snapshot_sha256": "f5abedfc46cb0136ccf8b6ef33731355a293c5a9fade137ce54dafcbc46cf12c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044254,
+  "runtimePercentile": 99.5156,
+  "memoryPercentile": 61.985000000000035,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:17:45.830448+00:00",
+  "submission_url": "https://leetcode.cn/problems/burst-balloons/submissions/764044254/",
+  "runtimeDisplay": "1069 ms",
+  "memoryDisplay": "21.9 MB",
+  "passedTestCaseCnt": 73,
+  "totalTestCaseCnt": 73,
+  "timestamp": 1797409066,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "1c06e904b069b0f148e1ac360eb4ad9d773e1e8c3de4dbea9bf47439f767c582"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "fda4ccc1ea327271eeac612c9a9b293f8f00e05e2ddd07cd7fd7cbe9675ffe85",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044254"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/burst-balloons/submissions/764044254/",
+    "testCases": 73,
+    "runtime": 99.5156,
+    "memory": 61.985000000000035,
+    "runtimeDisplay": "1069 ms",
+    "memoryDisplay": "21.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:17:45.830448+00:00"
+  }
+}

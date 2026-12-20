@@ -1,0 +1,21 @@
+{
+  "question_id": "948",
+  "internal_id": "985",
+  "slug": "bag-of-tokens",
+  "source_url": "https://leetcode.cn/problems/bag-of-tokens/",
+  "language": "python3",
+  "source_sha256": "945e83054d6632d49a187fd713ae27aeda81d2639c71805a0b74748c2c001daa",
+  "snapshot_sha256": "dcfada5a6a699fcdf35bf8f7bc6cb628aa540b882f1cd8f45a05dc99435c2857",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "35b3fa98f0a3e5c11f075c5f39014735f0e3fd4a47470bffc018742ed39510b8"
+  }
+}

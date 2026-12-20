@@ -1,0 +1,21 @@
+{
+  "question_id": "2573",
+  "internal_id": "2708",
+  "slug": "find-the-string-with-lcp",
+  "source_url": "https://leetcode.cn/problems/find-the-string-with-lcp/",
+  "language": "python3",
+  "source_sha256": "265e2ad3f7e697f9c5be1a48e8762aed34e531e6856f4631d935375f792c7e62",
+  "snapshot_sha256": "c931360347ddcc3c074084d2c59bf9667e89d8a29b2e0ddeba4b424844b34946",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "11b543e5e08f302c79d99f7cd2b267b971682e3255308281ff61f145ca98cf24"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2232",
+  "internal_id": "2328",
+  "slug": "minimize-result-by-adding-parentheses-to-expression",
+  "source_url": "https://leetcode.cn/problems/minimize-result-by-adding-parentheses-to-expression/",
+  "language": "python3",
+  "source_sha256": "580a74735135a55b906e673fdc7d3c22ba0d4403c4306a2d9de3568ef24a4872",
+  "snapshot_sha256": "21b0f346c3e6b25812ca93da946a30f18b4dc9406a3b3816454efaa162383a27",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3536c3ae2e794e6e7ab0a343ecd6d1238a556545c90ca02ebc4ed0761729a06b"
+  }
+}

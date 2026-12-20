@@ -1,0 +1,21 @@
+{
+  "question_id": "2044",
+  "internal_id": "2170",
+  "slug": "count-number-of-maximum-bitwise-or-subsets",
+  "source_url": "https://leetcode.cn/problems/count-number-of-maximum-bitwise-or-subsets/",
+  "language": "python3",
+  "source_sha256": "88173183f4ae1b15ff3fe9d2a2a0f0491a605f3b37dab4d2f959548d96111cbb",
+  "snapshot_sha256": "46d05d4e304807cc506aff96bae57013758c3d1718bac547fb4637a0d7b8cf1a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "5973f854729c925a6b44f59d5f021e6e25649a91f3286143736d2bcf8a4109c9"
+  }
+}

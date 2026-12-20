@@ -1,0 +1,21 @@
+{
+  "question_id": "1879",
+  "internal_id": "1989",
+  "slug": "minimum-xor-sum-of-two-arrays",
+  "source_url": "https://leetcode.cn/problems/minimum-xor-sum-of-two-arrays/",
+  "language": "python3",
+  "source_sha256": "204a0f02be9eb289e1769e8869f13703795f36eff5e776b6f957a05b673b7ee3",
+  "snapshot_sha256": "44192926b40e974d4ed0c51d9efc46c1eaebcd08b5552edc177adb393ef000da",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "8e32ecf6b9d34f38feecd297cd8399ae39cc786175169945f584b6e8c3de19b8"
+  }
+}

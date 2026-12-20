@@ -1,0 +1,21 @@
+{
+  "question_id": "1621",
+  "internal_id": "1725",
+  "slug": "number-of-sets-of-k-non-overlapping-line-segments",
+  "source_url": "https://leetcode.cn/problems/number-of-sets-of-k-non-overlapping-line-segments/",
+  "language": "python3",
+  "source_sha256": "cf510b7eaf95d65f5c25d74c4193ccd591e33f5090b5a461ca1495873a20ea3c",
+  "snapshot_sha256": "3bcd18b0a21e0e1d3c1d08bcb2e4504c1e57623edbb83b636b870021648b533d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "f8b4aa7c80a353de3eb040ec5e23148e9c694938b0e1323eb2653e3a7217ae24"
+  }
+}

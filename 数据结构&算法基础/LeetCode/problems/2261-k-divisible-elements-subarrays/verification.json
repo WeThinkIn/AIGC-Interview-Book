@@ -1,0 +1,21 @@
+{
+  "question_id": "2261",
+  "internal_id": "2339",
+  "slug": "k-divisible-elements-subarrays",
+  "source_url": "https://leetcode.cn/problems/k-divisible-elements-subarrays/",
+  "language": "python3",
+  "source_sha256": "0060042248e36eb40364477c99804fd6cd305cf6dd9f4be91cd893038082d6fd",
+  "snapshot_sha256": "82aab6825fa8e225fb8d5b1cffaf656c53629a08fe7ad6ab51e1988bc03b7eac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cec4152d8d88a48801950bc86028059a54e5317d267f0b903a20740015a5138f"
+  }
+}

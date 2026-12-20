@@ -1,0 +1,21 @@
+{
+  "question_id": "1331",
+  "internal_id": "1256",
+  "slug": "rank-transform-of-an-array",
+  "source_url": "https://leetcode.cn/problems/rank-transform-of-an-array/",
+  "language": "python3",
+  "source_sha256": "7c91d54fbd120289a5dd9cdcc5a3074673659bb1cdd1e6757716f1805eee6353",
+  "snapshot_sha256": "d575a2a254b2674ff8da10be335db2c16ee6d9cfc10ce40059f89ac545b582d7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "a788c2c7d45f4e609e8a6af27965575a223324c75dc61e5dedca9aed851b0f93"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1962",
+  "internal_id": "2094",
+  "slug": "remove-stones-to-minimize-the-total",
+  "source_url": "https://leetcode.cn/problems/remove-stones-to-minimize-the-total/",
+  "language": "python3",
+  "source_sha256": "e77002c7985ac25eeb9be49797d8b72e697ff7a8e97261c00e0f9394039d93dd",
+  "snapshot_sha256": "7fbf29992ab4b6b96bb7f301d543b6573fe1a0bd18019e9db050111b96455c19",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fa67be29b5a2c9eda05472dd11ae08ac14dfd8ebeba69a7b728d098917cdecbb"
+  }
+}

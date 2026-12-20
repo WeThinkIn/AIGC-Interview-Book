@@ -1,0 +1,21 @@
+{
+  "question_id": "1092",
+  "internal_id": "1170",
+  "slug": "shortest-common-supersequence",
+  "source_url": "https://leetcode.cn/problems/shortest-common-supersequence/",
+  "language": "python3",
+  "source_sha256": "a7d8ac4e382ec1995659185ab0f41814e74be4dc2df4f6eabdb3e1d44f0d3109",
+  "snapshot_sha256": "d490ff8bebbcd1ad059b880c229e2fe557dfc73df3f4d45baf33e286cb4114be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "3121f4ff079f9eb64dded31ad7030f841f4197c09bb80397bc4fb108b7063517"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2521",
+  "internal_id": "2609",
+  "slug": "distinct-prime-factors-of-product-of-array",
+  "source_url": "https://leetcode.cn/problems/distinct-prime-factors-of-product-of-array/",
+  "language": "python3",
+  "source_sha256": "28c1b5aba89647c532fa46e9dd3c133af2f29d79ae879e761478485c93acfeed",
+  "snapshot_sha256": "3c711bc5ad0509b3ead21448181f659c4b22274f667b92d2ef5252ed20475c65",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "aaa676efd1a79f3e7737d54ad17b4764946b45cbb30ada901ce5bbe24f4ff7af"
+  }
+}

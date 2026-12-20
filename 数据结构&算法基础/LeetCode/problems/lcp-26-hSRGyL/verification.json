@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 26",
+  "internal_id": "1000132",
+  "slug": "hSRGyL",
+  "source_url": "https://leetcode.cn/problems/hSRGyL/",
+  "language": "python3",
+  "source_sha256": "1e8445f7df3bc98186c178bbd38c673dc6bd580a0543c00f068fce2780cc6b40",
+  "snapshot_sha256": "e8c3ad84d168717d986ef6a9b6704ff4a8ca864987d91fd05cf3cbb0a3c94469",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "689f74685d80d936e8179f10f16987e313651bebe6e710f53ed0b818782cc156"
+  }
+}

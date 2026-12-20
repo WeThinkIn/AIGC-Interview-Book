@@ -1,0 +1,50 @@
+{
+  "question_id": "524",
+  "internal_id": "524",
+  "slug": "longest-word-in-dictionary-through-deleting",
+  "source_url": "https://leetcode.cn/problems/longest-word-in-dictionary-through-deleting/",
+  "language": "python3",
+  "source_sha256": "5ad7d4c5cdfa91484dfcf53c4bd02d3eaa99afbd504a8199dd0f004de760a427",
+  "snapshot_sha256": "fcdf8db02906c274007cbd6b789b39ff7601484fffbb51a5a083f609ca54aa30",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053708,
+  "runtimePercentile": 94.64299999999997,
+  "memoryPercentile": 5.953099999999903,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:13:11.285863+00:00",
+  "submission_url": "https://leetcode.cn/problems/longest-word-in-dictionary-through-deleting/submissions/764053708/",
+  "runtimeDisplay": "45 ms",
+  "memoryDisplay": "21.2 MB",
+  "passedTestCaseCnt": 31,
+  "totalTestCaseCnt": 31,
+  "timestamp": 1797412389,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "d0797aa430bf284d790fc17d439d59cc320ec0b251b1d1bda21e3af46952f753"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5ad7d4c5cdfa91484dfcf53c4bd02d3eaa99afbd504a8199dd0f004de760a427",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053708"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/longest-word-in-dictionary-through-deleting/submissions/764053708/",
+    "testCases": 31,
+    "runtime": 94.64299999999997,
+    "memory": 5.953099999999903,
+    "runtimeDisplay": "45 ms",
+    "memoryDisplay": "21.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:13:11.285863+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 064",
+  "internal_id": "1000328",
+  "slug": "US1pGT",
+  "source_url": "https://leetcode.cn/problems/US1pGT/",
+  "language": "python3",
+  "source_sha256": "de786e6dfee747905368f8d3c1d38303ddfddb67ab4ba534206c4d7996c9619d",
+  "snapshot_sha256": "72f01b506f367bbb32a782b38d2cc7eab1731851d3ee6f59a94f17dbe2d4250c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "7a648b783151e9d1cc5345a2e8edffa6c2801c583a25cb0e178fd461c644b58a"
+  }
+}

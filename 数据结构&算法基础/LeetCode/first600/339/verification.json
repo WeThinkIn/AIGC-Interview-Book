@@ -1,0 +1,62 @@
+{
+  "number": 339,
+  "title": "嵌套列表加权和",
+  "slug": "nested-list-weight-sum",
+  "url": "https://leetcode.cn/problems/nested-list-weight-sum/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "339",
+      "internal_id": "339",
+      "slug": "nested-list-weight-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/nested-list-weight-sum/",
+      "file": "solution.py",
+      "source_sha256": "ec6abb8db81fe0205da98e6a0ecf18a2dbe3a0e116932420519403bb815bbe8d",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "339",
+      "internal_id": "339",
+      "slug": "nested-list-weight-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/nested-list-weight-sum/",
+      "file": "solution.cpp",
+      "source_sha256": "d8055aab5ce4521b5bfda9ecf02bab8c00267893dc749cc5fdee7561782ee55a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "693c7c9ccf3ed5f3a5d78532e54419295a8991e26646ff5a804648373ad7b648"
+    },
+    {
+      "question_id": "339",
+      "internal_id": "339",
+      "slug": "nested-list-weight-sum",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/nested-list-weight-sum/",
+      "file": "Solution.java",
+      "source_sha256": "4a5752dec1944e49cb8712848a9e5e785c9d12d3f4775a2d5b5d2d2cc3ba279e",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "693c7c9ccf3ed5f3a5d78532e54419295a8991e26646ff5a804648373ad7b648"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0339.Nested%20List%20Weight%20Sum/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

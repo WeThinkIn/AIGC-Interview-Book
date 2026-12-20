@@ -1,0 +1,62 @@
+{
+  "number": 265,
+  "title": "粉刷房子 II",
+  "slug": "paint-house-ii",
+  "url": "https://leetcode.cn/problems/paint-house-ii/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "265",
+      "internal_id": "265",
+      "slug": "paint-house-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house-ii/",
+      "file": "solution.py",
+      "source_sha256": "173af055335fe29a7b48e5564e432a54808a5e84606cc7df20b596823951d20e",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 180,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "265",
+      "internal_id": "265",
+      "slug": "paint-house-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "13e617d3b701d900d73762106bb0934f6c4e9f4ed52c67a664980e8420ad24b5",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d0180e4ce47f18ab431116a4ffa12cff5fb787591d3bf152c95bc48a7d0a9a1e"
+    },
+    {
+      "question_id": "265",
+      "internal_id": "265",
+      "slug": "paint-house-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/paint-house-ii/",
+      "file": "Solution.java",
+      "source_sha256": "0462d343418695d9f42df12bde48d2a0785b6196c75be122d2b88ff3099811dd",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "d0180e4ce47f18ab431116a4ffa12cff5fb787591d3bf152c95bc48a7d0a9a1e"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0265.Paint%20House%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

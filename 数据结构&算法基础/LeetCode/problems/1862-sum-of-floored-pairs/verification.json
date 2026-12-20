@@ -1,0 +1,21 @@
+{
+  "question_id": "1862",
+  "internal_id": "1326",
+  "slug": "sum-of-floored-pairs",
+  "source_url": "https://leetcode.cn/problems/sum-of-floored-pairs/",
+  "language": "python3",
+  "source_sha256": "abe9ed977fce95f444139a90c974cccc4f8812f808b0ecf948db2b3b33061040",
+  "snapshot_sha256": "70d288c01222c22cf2ca244e3794d03eaef7e0a96d4815196eb0093d8ce9eb37",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "112b7195a9790ad9eb44a6698cf13ecafe243482fd299a54a85333da0258859a"
+  }
+}

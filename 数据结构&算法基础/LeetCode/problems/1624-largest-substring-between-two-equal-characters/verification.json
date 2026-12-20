@@ -1,0 +1,21 @@
+{
+  "question_id": "1624",
+  "internal_id": "1746",
+  "slug": "largest-substring-between-two-equal-characters",
+  "source_url": "https://leetcode.cn/problems/largest-substring-between-two-equal-characters/",
+  "language": "python3",
+  "source_sha256": "bad438c90fb9dab9435a31bc98a1ea2e08fbb4f9fee0fe48802870c303d0726e",
+  "snapshot_sha256": "7349d3ba85c5194b9e3688de36d2ea0a24d93fa37ff4f024f9b017197fcadd51",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "57cba2f9b91e6e91fbead99507f1e86abdbaad79de38c8372d7698b1bbd2f628"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1351",
+  "internal_id": "1476",
+  "slug": "count-negative-numbers-in-a-sorted-matrix",
+  "source_url": "https://leetcode.cn/problems/count-negative-numbers-in-a-sorted-matrix/",
+  "language": "python3",
+  "source_sha256": "b3259fd349e068ea5259b6929d323d5193034d39f111c39bd519321327ac30b0",
+  "snapshot_sha256": "b9f63abadcc5487eb9d800bf868146db1678842578ef5023c3bafeeb4b101e9f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "0f5a9e224ddd981bc98af52261ab6e82e794ac3806e8b59206e56e3a7b3ae8b1"
+  }
+}

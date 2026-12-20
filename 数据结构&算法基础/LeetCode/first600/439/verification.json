@@ -1,0 +1,62 @@
+{
+  "number": 439,
+  "title": "三元表达式解析器",
+  "slug": "ternary-expression-parser",
+  "url": "https://leetcode.cn/problems/ternary-expression-parser/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "439",
+      "internal_id": "439",
+      "slug": "ternary-expression-parser",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/ternary-expression-parser/",
+      "file": "solution.py",
+      "source_sha256": "7d71bf5b8ea690f7f114e2ba79ee3fb392f047737d972b3adc1b6d31f91dc39a",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 120,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "439",
+      "internal_id": "439",
+      "slug": "ternary-expression-parser",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/ternary-expression-parser/",
+      "file": "solution.cpp",
+      "source_sha256": "783567ee79676efbe9e5063f5b01705af65efb319c54f351bcbf15d373c7b856",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "0f45cb6000d31adca56a8b58eb00739018930dce14a630bf4017524dc911651a"
+    },
+    {
+      "question_id": "439",
+      "internal_id": "439",
+      "slug": "ternary-expression-parser",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/ternary-expression-parser/",
+      "file": "Solution.java",
+      "source_sha256": "e26791ed1cff13147b21afff8ad36e6f1dad6f6b6e98be4f3f3fd5bdb7e87664",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "0f45cb6000d31adca56a8b58eb00739018930dce14a630bf4017524dc911651a"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0439.Ternary%20Expression%20Parser/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

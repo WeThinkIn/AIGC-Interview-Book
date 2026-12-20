@@ -1,0 +1,21 @@
+{
+  "question_id": "2358",
+  "internal_id": "2437",
+  "slug": "maximum-number-of-groups-entering-a-competition",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-groups-entering-a-competition/",
+  "language": "python3",
+  "source_sha256": "6f74e980354b8fb468856b01e40c0c6ec3af8cae36a7d7c73153de83a0c829d8",
+  "snapshot_sha256": "1b667871a3968d346e5aadfaa0749ddd5e9079c6cc7b169d677c03f57300e08a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "47469189a09d3e39c8ae03c80d33fc4dd6b2b4ec212a16f7eb39c1a6037613a7"
+  }
+}

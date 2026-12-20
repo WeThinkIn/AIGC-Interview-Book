@@ -1,0 +1,21 @@
+{
+  "question_id": "2317",
+  "internal_id": "2402",
+  "slug": "maximum-xor-after-operations",
+  "source_url": "https://leetcode.cn/problems/maximum-xor-after-operations/",
+  "language": "python3",
+  "source_sha256": "17153148ea03a5c9feb170c89e70516a07890ddf701c123d2a96f39a496ebd94",
+  "snapshot_sha256": "dcc7040728e3d6f32491c2a6d52113f7361394912ade3eb1ad9f9f8b2160adce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "68a640e8511b763c0ec93d1a0b2914f46912b309a154917efdbd3c8f276e0100"
+  }
+}

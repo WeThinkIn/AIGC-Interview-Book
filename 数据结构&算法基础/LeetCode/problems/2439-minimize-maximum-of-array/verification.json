@@ -1,0 +1,21 @@
+{
+  "question_id": "2439",
+  "internal_id": "2530",
+  "slug": "minimize-maximum-of-array",
+  "source_url": "https://leetcode.cn/problems/minimize-maximum-of-array/",
+  "language": "python3",
+  "source_sha256": "6f366e625d919f31aa36c28d673ad29296f0f922b870b35de180e9a95d390212",
+  "snapshot_sha256": "ec34af6d9802d222a20a1a5f011d4bd13d2453dbac6bbcf14e466eca0e954c36",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "14a801ff993f455291a56d714731c1c3fb0281ecbaf45bc0edcb4df13c7a50f8"
+  }
+}

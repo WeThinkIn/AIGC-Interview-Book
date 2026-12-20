@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 57",
+  "internal_id": "1000440",
+  "slug": "ZbAuEH",
+  "source_url": "https://leetcode.cn/problems/ZbAuEH/",
+  "language": "python3",
+  "source_sha256": "9481d37b57636c49d6cf04f51ae398ddf4584f62b8dae07a3ac1950bd509929a",
+  "snapshot_sha256": "8279b753d9310d55dc442277f5a6e1957e599ba47d9f4b4050922dc9c961ad1a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 121,
+    "examples_sha256": "e7613cd1359f2c5b61b0c523f06c4a1c3103347aa68ca82ecb070edcd4f93628"
+  }
+}

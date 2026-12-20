@@ -1,0 +1,21 @@
+{
+  "question_id": "2582",
+  "internal_id": "2645",
+  "slug": "pass-the-pillow",
+  "source_url": "https://leetcode.cn/problems/pass-the-pillow/",
+  "language": "python3",
+  "source_sha256": "114e3232171dc2cd0c270c557b40b3a23c619bf92d4ffee9ae09eed4c5536423",
+  "snapshot_sha256": "85f61825a171ed4e206af6003021dad65872fb43b1b3cb2a7e9724424456fd02",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "288371e4aaa25f66ecbe9edf45b44a2d22f15d6f9b80e170e532d25bfb2749ee"
+  }
+}

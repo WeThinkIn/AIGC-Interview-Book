@@ -1,0 +1,21 @@
+{
+  "question_id": "1572",
+  "internal_id": "1677",
+  "slug": "matrix-diagonal-sum",
+  "source_url": "https://leetcode.cn/problems/matrix-diagonal-sum/",
+  "language": "python3",
+  "source_sha256": "a2e6997710af653e0124ddb83f3bc761caecbab2089537509e4a798570149192",
+  "snapshot_sha256": "5bc6f26ca9356acbcb8e597423570a02a047fe631594a08176c880f91280a2b5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "10ceed9aca8f0525b26252c83f17bc360692dca32bfd3e3b3b85a85d1dbea012"
+  }
+}

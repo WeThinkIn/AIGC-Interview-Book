@@ -1,0 +1,21 @@
+{
+  "question_id": "1963",
+  "internal_id": "2095",
+  "slug": "minimum-number-of-swaps-to-make-the-string-balanced",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-swaps-to-make-the-string-balanced/",
+  "language": "python3",
+  "source_sha256": "3e4ded9c23a4435b1017df2a8c12312a9516f2eb509c7946f200da5e86faa73b",
+  "snapshot_sha256": "cdb70a9156babd4630c1f5cf04608bf5d29a3d93d67621ed2a881ee2f2079458",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "dfbc5a780d206e78aeaff5a72162ff78466212e7f2c63ecb7dce23e911b77045"
+  }
+}

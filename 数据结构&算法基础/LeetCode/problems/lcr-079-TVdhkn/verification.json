@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 079",
+  "internal_id": "1000343",
+  "slug": "TVdhkn",
+  "source_url": "https://leetcode.cn/problems/TVdhkn/",
+  "language": "python3",
+  "source_sha256": "a328cb36ef4d262187e8c0237b8ad062d89ae0c2415284358ebeb68a59d8fb3e",
+  "snapshot_sha256": "fc75453c6ec43e0702b35ec408c4f479211a7e63bc5c39c9494b49a4eded2237",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "5642f9628bc82d0232aedcbd904292a11fee3183732f3f640572ff57be644e23"
+  }
+}

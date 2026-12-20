@@ -1,0 +1,21 @@
+{
+  "question_id": "1458",
+  "internal_id": "1569",
+  "slug": "max-dot-product-of-two-subsequences",
+  "source_url": "https://leetcode.cn/problems/max-dot-product-of-two-subsequences/",
+  "language": "python3",
+  "source_sha256": "c35c6f21f2457212abb5f44c9b22a3169f0fc3ba7fbb0f5f2457f2b33848b441",
+  "snapshot_sha256": "df019d56b8c92ab4a811bf9fd3abaa8a23470b7742231ae1afa55805848c1f8c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "11105688a66e173d1128ba3ed2b7bbf943ad6662f0723fa05f03d38481008d30"
+  }
+}

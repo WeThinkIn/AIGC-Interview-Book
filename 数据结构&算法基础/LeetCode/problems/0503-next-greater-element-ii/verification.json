@@ -1,0 +1,50 @@
+{
+  "question_id": "503",
+  "internal_id": "503",
+  "slug": "next-greater-element-ii",
+  "source_url": "https://leetcode.cn/problems/next-greater-element-ii/",
+  "language": "python3",
+  "source_sha256": "73d1b4d3cbedfd0edf1a3899b5f5fc3fa082b8c7dd9074c0f7cc36e211732a51",
+  "snapshot_sha256": "a6e1308f60f388ee0da2a574761af74faab3e0b6a599e1e06d1dfdeeb2a90f97",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052750,
+  "runtimePercentile": 95.57320000000001,
+  "memoryPercentile": 68.57780000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:07:22.885525+00:00",
+  "submission_url": "https://leetcode.cn/problems/next-greater-element-ii/submissions/764052750/",
+  "runtimeDisplay": "15 ms",
+  "memoryDisplay": "20.9 MB",
+  "passedTestCaseCnt": 223,
+  "totalTestCaseCnt": 223,
+  "timestamp": 1797412041,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "ba600ea0cfc5d97a3a8919c7b56ed35df1a1633ada7399ba47635a33f4f50921"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "73d1b4d3cbedfd0edf1a3899b5f5fc3fa082b8c7dd9074c0f7cc36e211732a51",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052750"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/next-greater-element-ii/submissions/764052750/",
+    "testCases": 223,
+    "runtime": 95.57320000000001,
+    "memory": 68.57780000000014,
+    "runtimeDisplay": "15 ms",
+    "memoryDisplay": "20.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:07:22.885525+00:00"
+  }
+}

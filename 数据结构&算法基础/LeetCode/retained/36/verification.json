@@ -1,0 +1,11 @@
+{
+  "number": 36,
+  "title": "有效的数独",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "29653751fee8451cb486e527df30004778c98a0e00d3fc4ad4e81fbd8ea70151",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

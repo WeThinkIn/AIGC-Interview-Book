@@ -1,0 +1,21 @@
+{
+  "question_id": "925",
+  "internal_id": "961",
+  "slug": "long-pressed-name",
+  "source_url": "https://leetcode.cn/problems/long-pressed-name/",
+  "language": "python3",
+  "source_sha256": "ef46388b4888d2a75040d2a47d9e584ab68979583b451601f7006c38ce9052aa",
+  "snapshot_sha256": "b479c4283fa01a927c8146ac63f9c362e52b6ead291c2c687013c9ff8284a326",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "456ebc4535d20fdadfeef5d79d861edac7d71092494821332e52eeb0b5f39145"
+  }
+}

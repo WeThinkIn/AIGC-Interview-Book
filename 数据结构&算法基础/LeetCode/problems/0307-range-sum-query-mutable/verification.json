@@ -1,0 +1,50 @@
+{
+  "question_id": "307",
+  "internal_id": "307",
+  "slug": "range-sum-query-mutable",
+  "source_url": "https://leetcode.cn/problems/range-sum-query-mutable/",
+  "language": "python3",
+  "source_sha256": "6b96338508695b0e173fa75749551d5d6d8616ec71e322ad0a16d069db7626c0",
+  "snapshot_sha256": "3cf24de78513493975efa614a75f75df22edc7ceba573544a2b128aa94c5d1b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044054,
+  "runtimePercentile": 90.66600000000001,
+  "memoryPercentile": 73.59910000000006,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:16:41.159043+00:00",
+  "submission_url": "https://leetcode.cn/problems/range-sum-query-mutable/submissions/764044054/",
+  "runtimeDisplay": "294 ms",
+  "memoryDisplay": "37.5 MB",
+  "passedTestCaseCnt": 16,
+  "totalTestCaseCnt": 16,
+  "timestamp": 1797409001,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "8c67b7f15112a06e521d4e9afc10191075395d49dec2556e0f0964f2f9dfa19a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6b96338508695b0e173fa75749551d5d6d8616ec71e322ad0a16d069db7626c0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044054"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/range-sum-query-mutable/submissions/764044054/",
+    "testCases": 16,
+    "runtime": 90.66600000000001,
+    "memory": 73.59910000000006,
+    "runtimeDisplay": "294 ms",
+    "memoryDisplay": "37.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:16:41.159043+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 114",
+  "internal_id": "1000312",
+  "slug": "Jf1JuT",
+  "source_url": "https://leetcode.cn/problems/Jf1JuT/",
+  "language": "python3",
+  "source_sha256": "4c5213524f96310766cda60e67e63e6b70b6d830d92518de0fa2a1f89af16e49",
+  "snapshot_sha256": "30c089ee896970a6b210c302b4d12f8d19289ccc59d5c337f23194e73306eec5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "490dca8a4ca1c21d951f18ad667de5eef6d1e72d627b151bdef8d171f5debd19"
+  }
+}

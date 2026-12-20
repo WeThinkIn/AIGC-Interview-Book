@@ -1,0 +1,21 @@
+{
+  "question_id": "2572",
+  "internal_id": "2709",
+  "slug": "count-the-number-of-square-free-subsets",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-square-free-subsets/",
+  "language": "python3",
+  "source_sha256": "896813804cb79c099ecec5b9beae6a4cef021c8deb49e5b464c6d8bb507d6c9f",
+  "snapshot_sha256": "2f400d1bfc0b5ed2ba7b092016e8f3a5121f90fcfe45ffbe96697fbba284715a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "aa26d5a0e36d83344c26fdfa8efc141a32c4a3be8d9a2236d2834853e9c454c0"
+  }
+}

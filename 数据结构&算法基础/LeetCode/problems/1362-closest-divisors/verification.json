@@ -1,0 +1,21 @@
+{
+  "question_id": "1362",
+  "internal_id": "1276",
+  "slug": "closest-divisors",
+  "source_url": "https://leetcode.cn/problems/closest-divisors/",
+  "language": "python3",
+  "source_sha256": "97b3e0ec5c702c0aff4c1ebc0bf2c77f71eaf73a624c30ca3f80851a7cebc839",
+  "snapshot_sha256": "edc4e8f43c060404e6f9a02da9bd5c58405587ed983603953879c398b8dd81b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "03f843bc884a2526d4709a44fb8810eda836a64f6af4eba8a0da2922bb3854d0"
+  }
+}

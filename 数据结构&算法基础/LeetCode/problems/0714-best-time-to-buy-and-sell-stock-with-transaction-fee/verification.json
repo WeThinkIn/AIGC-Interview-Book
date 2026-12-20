@@ -1,0 +1,50 @@
+{
+  "question_id": "714",
+  "internal_id": "714",
+  "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "source_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+  "language": "python3",
+  "source_sha256": "901137421aea88c601c5668819e46096d948a108106097b82e6865334615dca7",
+  "snapshot_sha256": "1b8ef522b43b74522eec819ca45a06594f1adc9256d19c5b4a1a7137f619f316",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764154709,
+  "runtimePercentile": 92.50199999999994,
+  "memoryPercentile": 79.16289999999991,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:05:38.993251+00:00",
+  "submission_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/submissions/764154709/",
+  "runtimeDisplay": "48 ms",
+  "memoryDisplay": "25.8 MB",
+  "passedTestCaseCnt": 45,
+  "totalTestCaseCnt": 45,
+  "timestamp": 1797494735,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "c6f5dc19e154dbbbec647a831ec687e1b757eec930a0f5252096df73cbed8685"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "901137421aea88c601c5668819e46096d948a108106097b82e6865334615dca7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764154709"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/submissions/764154709/",
+    "testCases": 45,
+    "runtime": 92.50199999999994,
+    "memory": 79.16289999999991,
+    "runtimeDisplay": "48 ms",
+    "memoryDisplay": "25.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:05:38.993251+00:00"
+  }
+}

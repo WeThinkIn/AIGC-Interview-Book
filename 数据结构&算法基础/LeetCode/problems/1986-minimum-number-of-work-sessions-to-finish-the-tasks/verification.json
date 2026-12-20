@@ -1,0 +1,21 @@
+{
+  "question_id": "1986",
+  "internal_id": "2114",
+  "slug": "minimum-number-of-work-sessions-to-finish-the-tasks",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-work-sessions-to-finish-the-tasks/",
+  "language": "python3",
+  "source_sha256": "6c166ccc73fb5cd6379b0cd31804d5f24f1e008a10daf78bf5011215247c79ee",
+  "snapshot_sha256": "4999a820a4693bcfb7202d032a0ff40699d8c4bd5505e54ff23ceb2b0536f948",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b3db5d791198068ca7869e863bb4608c47bcfae5af302fe3e1ed9d2ceb78bc3b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1004",
+  "internal_id": "1046",
+  "slug": "max-consecutive-ones-iii",
+  "source_url": "https://leetcode.cn/problems/max-consecutive-ones-iii/",
+  "language": "python3",
+  "source_sha256": "c711bf339529802f1ccf740b81a57034429680a014cbecd279a9207e63b1dd82",
+  "snapshot_sha256": "15d49545f5b9ec8622d451f7cb3497513113e4bc42f9d39a2d2ba099f1c7cb4f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "5b52ab23fbe074224ddfe7b2927f622a60ebcd83df49f7c67012cbe8123e5949"
+  }
+}

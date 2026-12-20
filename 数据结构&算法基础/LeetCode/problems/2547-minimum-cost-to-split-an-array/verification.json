@@ -1,0 +1,21 @@
+{
+  "question_id": "2547",
+  "internal_id": "2633",
+  "slug": "minimum-cost-to-split-an-array",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-split-an-array/",
+  "language": "python3",
+  "source_sha256": "a2cb5c5b46a15efe8f7aa7d24e67d8337619926192ab3c10052f3af6b09e79dc",
+  "snapshot_sha256": "e30bb08947b0a8eb942ec0e1c2d2dea01010b17471daea0e2a266fcdc8aeff51",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0d0f4bee5987532adfc3a42d3af728afd829ce430fc47137c08369b9a1dba36b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 045",
+  "internal_id": "1000298",
+  "slug": "LwUNpT",
+  "source_url": "https://leetcode.cn/problems/LwUNpT/",
+  "language": "python3",
+  "source_sha256": "35847eecc0ad4ba65b3b17fb35750febd86bccf67f05af608adaa3cda4f80f24",
+  "snapshot_sha256": "fb5625245c48ef00ae9cac06e716a0178bf8fda43b32620983a9b0a934959f39",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "13350e178db00fdc044c795adecc03e5ffd762321e1c7c656ed4edecb8aa850e"
+  }
+}

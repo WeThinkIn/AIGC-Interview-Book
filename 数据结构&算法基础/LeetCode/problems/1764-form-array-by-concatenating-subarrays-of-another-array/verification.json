@@ -1,0 +1,21 @@
+{
+  "question_id": "1764",
+  "internal_id": "1874",
+  "slug": "form-array-by-concatenating-subarrays-of-another-array",
+  "source_url": "https://leetcode.cn/problems/form-array-by-concatenating-subarrays-of-another-array/",
+  "language": "python3",
+  "source_sha256": "0316f22c2bcc7ec71bc3d5406d7a328a60328a5f627e45266eca8b1df31bdb50",
+  "snapshot_sha256": "d568cf8bb52d77245fde2e3db0b2f8bc02c34f163afd96dbb4ab35614f69644b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "abe33b49115b7b01548677d23e6689a1365fa1f079da083f26c76d5f4496a90b"
+  }
+}

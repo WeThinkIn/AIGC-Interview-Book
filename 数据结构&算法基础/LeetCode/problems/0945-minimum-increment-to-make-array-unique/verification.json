@@ -1,0 +1,21 @@
+{
+  "question_id": "945",
+  "internal_id": "982",
+  "slug": "minimum-increment-to-make-array-unique",
+  "source_url": "https://leetcode.cn/problems/minimum-increment-to-make-array-unique/",
+  "language": "python3",
+  "source_sha256": "93a649485800808ed6b680609b71f541f78f04e4ab64040c013a0b901b720e21",
+  "snapshot_sha256": "18617d0554739f7c6a5b48e632df20a905be32ffe1e45e8f585fac5494057806",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "b6fe2680071cae240aa136b432c930fff67eee3a96678c12807fb0801d65ac99"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1202",
+  "internal_id": "1308",
+  "slug": "smallest-string-with-swaps",
+  "source_url": "https://leetcode.cn/problems/smallest-string-with-swaps/",
+  "language": "python3",
+  "source_sha256": "af0bd489aa143d28abcfb06488bf820e26e1e073c0dfdcb7a970dfefef961c59",
+  "snapshot_sha256": "50651cde6dbb1691cfa55cdb7ab2b81979bc85754a9b4ec462f75cbb57053ae9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "9b16cb279a40fe78768487b70343bd4bc441bf5a25b267b9e33e383357654587"
+  }
+}

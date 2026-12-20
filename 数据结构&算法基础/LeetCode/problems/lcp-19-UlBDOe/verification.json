@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 19",
+  "internal_id": "1000130",
+  "slug": "UlBDOe",
+  "source_url": "https://leetcode.cn/problems/UlBDOe/",
+  "language": "python3",
+  "source_sha256": "1ed7fc46a42ddc2c6dde7fa52cb7b6cfbd107a422d4c510c26b5104ffe2f9916",
+  "snapshot_sha256": "4e4232c6661accdac9d5272d7dc8b36da282af30807826872d428ae7fe3cb07e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "eb0679c740bd0adffb73a7a2e8f3245b785cd909fec3332a9fba48f3f2f56584"
+  }
+}

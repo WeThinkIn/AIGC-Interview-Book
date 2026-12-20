@@ -1,0 +1,50 @@
+{
+  "question_id": "151",
+  "internal_id": "151",
+  "slug": "reverse-words-in-a-string",
+  "source_url": "https://leetcode.cn/problems/reverse-words-in-a-string/",
+  "language": "python3",
+  "source_sha256": "b0a4514254973b2deb265c523e431c35e89af8d6b13e6ca854c4513b8533eed4",
+  "snapshot_sha256": "906b63508681939764e3bc88bc62e871b93826c076173e6d2b7f2c19ba0205a9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764038490,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 41.75409999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:43:09.734985+00:00",
+  "submission_url": "https://leetcode.cn/problems/reverse-words-in-a-string/submissions/764038490/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 62,
+  "totalTestCaseCnt": 62,
+  "timestamp": 1797406990,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "65becc3145d61e3920fbf4242b6ad8d600bebc1c56b326c04e938c318e4b9b30"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b0a4514254973b2deb265c523e431c35e89af8d6b13e6ca854c4513b8533eed4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764038490"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/reverse-words-in-a-string/submissions/764038490/",
+    "testCases": 62,
+    "runtime": 100.0,
+    "memory": 41.75409999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:43:09.734985+00:00"
+  }
+}

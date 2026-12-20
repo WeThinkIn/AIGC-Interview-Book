@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 18",
+  "internal_id": "1000146",
+  "slug": "2vYnGI",
+  "source_url": "https://leetcode.cn/problems/2vYnGI/",
+  "language": "python3",
+  "source_sha256": "8796da0cde9bd5a160879bae32fce58685e4010675c502afc7b8e1fa3a9e96a7",
+  "snapshot_sha256": "aac4983c7f48654b0f671c136b2197f5b6c30708a8df21b762af33488433f011",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "90e5c77002e4a2456b290398d818137b8106fd467fad8436a868e4973202f36a"
+  }
+}

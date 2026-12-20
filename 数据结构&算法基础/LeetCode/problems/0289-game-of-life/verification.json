@@ -1,0 +1,50 @@
+{
+  "question_id": "289",
+  "internal_id": "289",
+  "slug": "game-of-life",
+  "source_url": "https://leetcode.cn/problems/game-of-life/",
+  "language": "python3",
+  "source_sha256": "9e3af5b19629ce6ce06866bcf5e564d2142adec35bb79acda21249ecdea74ee9",
+  "snapshot_sha256": "48ca219c1653a5f8c242b6d5f5fce9d76e9d299f6f8b1c4ff40b023045431dbc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764043631,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 56.19809999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:14:14.009567+00:00",
+  "submission_url": "https://leetcode.cn/problems/game-of-life/submissions/764043631/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 23,
+  "totalTestCaseCnt": 23,
+  "timestamp": 1797408854,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "1b3c4a2caf5a901330959b0bc7a3b9538e84f672a6f4767220fd84cd073eaadf"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9e3af5b19629ce6ce06866bcf5e564d2142adec35bb79acda21249ecdea74ee9",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764043631"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/game-of-life/submissions/764043631/",
+    "testCases": 23,
+    "runtime": 100.0,
+    "memory": 56.19809999999994,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:14:14.009567+00:00"
+  }
+}

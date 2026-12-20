@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 154",
+  "internal_id": "100300",
+  "slug": "fu-za-lian-biao-de-fu-zhi-lcof",
+  "source_url": "https://leetcode.cn/problems/fu-za-lian-biao-de-fu-zhi-lcof/",
+  "language": "python3",
+  "source_sha256": "f4d74843fe8fd8b2c57a137f6d5ad460ca9ca3fe5cebbfe8f32767a885e4b127",
+  "snapshot_sha256": "4768793df450b4ca98b0ec4d19287a422cd1b59c0d25de9a53cf3c910e9be9bf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 70,
+    "examples_sha256": "28255aabbbc38b9cdf488b7494b4d643aa7c1f1d19e3641b6e79f3aa5495f14a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1396",
+  "internal_id": "1512",
+  "slug": "design-underground-system",
+  "source_url": "https://leetcode.cn/problems/design-underground-system/",
+  "language": "python3",
+  "source_sha256": "52433288f1938d7390874d33cd7fd39bea072d1efa02cbc4d46110d8ffd68c2e",
+  "snapshot_sha256": "5bbb25c2c087dc03a6b373d1c85d727d6291e320afce6c4afb26671f853d7fd6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "aa6ba9518783eecf65e7b681ba8745cc8af35ab158721f115f60be37870e9ca5"
+  }
+}

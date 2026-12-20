@@ -1,0 +1,21 @@
+{
+  "question_id": "917",
+  "internal_id": "953",
+  "slug": "reverse-only-letters",
+  "source_url": "https://leetcode.cn/problems/reverse-only-letters/",
+  "language": "python3",
+  "source_sha256": "6b1ad9782c518c2d1f4f4ec5ab580d31760be192fc97c5c873f91eacaffbbc28",
+  "snapshot_sha256": "1173b9df34961c64e6272307df577a5543aed69ae7ac067f484874c7af19a6c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "4689d51edc9a4cbe0447a7fc89e8b9b2db367812c5b7618ed4874c93252fd7c7"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1493",
+  "internal_id": "1586",
+  "slug": "longest-subarray-of-1s-after-deleting-one-element",
+  "source_url": "https://leetcode.cn/problems/longest-subarray-of-1s-after-deleting-one-element/",
+  "language": "python3",
+  "source_sha256": "1cf88dbaebd18481d3a93831176a8daa7b73538e85e0b19a562503d0bd2c1497",
+  "snapshot_sha256": "75160f37cd2792c2c023e74b4c582a1ffa227b09f55d0f119fa1836d149cd984",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "6cc7781ebf5eb13975f8ba3b83fdb2f2500c0304ee870f986b66d688cea72b35"
+  }
+}

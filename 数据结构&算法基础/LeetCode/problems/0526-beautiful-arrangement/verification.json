@@ -1,0 +1,50 @@
+{
+  "question_id": "526",
+  "internal_id": "526",
+  "slug": "beautiful-arrangement",
+  "source_url": "https://leetcode.cn/problems/beautiful-arrangement/",
+  "language": "python3",
+  "source_sha256": "2366a9a2c0eedf17de3814940ce7067a1c045ddc6a37871f4d6cb92a63dc7053",
+  "snapshot_sha256": "2180d3cddd7334cbe4026af9cb7896bbf6770f270d9813937e07203e24673738",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053819,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 34.82729999999983,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:13:56.028751+00:00",
+  "submission_url": "https://leetcode.cn/problems/beautiful-arrangement/submissions/764053819/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.8 MB",
+  "passedTestCaseCnt": 15,
+  "totalTestCaseCnt": 15,
+  "timestamp": 1797412433,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 8,
+    "examples_sha256": "664f5181b04824473fe9ba92d9df3e35fc8e25b5686d46f717c1f721efc125ba"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2366a9a2c0eedf17de3814940ce7067a1c045ddc6a37871f4d6cb92a63dc7053",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053819"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/beautiful-arrangement/submissions/764053819/",
+    "testCases": 15,
+    "runtime": 100.0,
+    "memory": 34.82729999999983,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:13:56.028751+00:00"
+  }
+}

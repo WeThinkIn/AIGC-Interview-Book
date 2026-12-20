@@ -1,0 +1,21 @@
+{
+  "question_id": "2215",
+  "internal_id": "1392",
+  "slug": "find-the-difference-of-two-arrays",
+  "source_url": "https://leetcode.cn/problems/find-the-difference-of-two-arrays/",
+  "language": "python3",
+  "source_sha256": "3059e41cd47ae87a055ff4ef375528845d62a637d9aa07061bff896a472cd234",
+  "snapshot_sha256": "81462ef5812198c31290a5bace72d3f44bfc9e5bd07e998cbb412c6c4aed850e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0b6cd83f878b7ef403656903c101f7e6985f0ec7c0044533766be143586f8abb"
+  }
+}

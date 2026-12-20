@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 36",
+  "internal_id": "1000222",
+  "slug": "Up5XYM",
+  "source_url": "https://leetcode.cn/problems/Up5XYM/",
+  "language": "python3",
+  "source_sha256": "849e792dfa922993bf9a3f1ec132e633c7e829b9236c5ad63969e9a6b847ceaa",
+  "snapshot_sha256": "3ebc1660d020af56886345d4fc161a1aeffd6d3f768df9dc7bf62001e2f1f4d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 240,
+    "examples_sha256": "6f2e3e52904229d7546737a69f064911bf2b35281283e43c3d172fae39b47a35"
+  }
+}

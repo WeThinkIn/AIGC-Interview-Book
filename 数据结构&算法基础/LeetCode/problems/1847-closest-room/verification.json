@@ -1,0 +1,21 @@
+{
+  "question_id": "1847",
+  "internal_id": "1957",
+  "slug": "closest-room",
+  "source_url": "https://leetcode.cn/problems/closest-room/",
+  "language": "python3",
+  "source_sha256": "2c75c9e1f3cbc5fe6436f2af0406aab113ab2538fb6dce131deb29ea5976ed1f",
+  "snapshot_sha256": "398423d376c7de22b1788a43c4b840ec205ffd4b337a8ad5e5ae8c31fc2e62f9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2c3ec5b31835f8960256f708ab694626090c0418fe4f50affd42258db85a5e04"
+  }
+}

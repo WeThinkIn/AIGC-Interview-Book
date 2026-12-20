@@ -1,0 +1,21 @@
+{
+  "question_id": "1959",
+  "internal_id": "2081",
+  "slug": "minimum-total-space-wasted-with-k-resizing-operations",
+  "source_url": "https://leetcode.cn/problems/minimum-total-space-wasted-with-k-resizing-operations/",
+  "language": "python3",
+  "source_sha256": "c36900f9d0360e737046f96130e3ded809c7faa0b77671a2bc7afcf173d08f7f",
+  "snapshot_sha256": "aed9ee5c6a4cf5640b921e077f23bef939d7c33040a4cc3ce0e2eeb597b6c976",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9b83d22ddc74cbbdf91114dae2a7a074f149577367dee18569dfe0dba61113ad"
+  }
+}

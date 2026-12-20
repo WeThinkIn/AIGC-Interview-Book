@@ -1,0 +1,21 @@
+{
+  "question_id": "1334",
+  "internal_id": "1456",
+  "slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+  "source_url": "https://leetcode.cn/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+  "language": "python3",
+  "source_sha256": "c47afcc254f9dfff0ab07a2015c8e0d34809bb101061aab89a388c1790643920",
+  "snapshot_sha256": "925e8f48de3fdbafb9f88f64bd444cd7c881fff20194c9c6639217dc5085d258",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "3a90f96f8fde8f8df9190f77ccee06dc33d03088e245de1fedb6f43b87fe0b94"
+  }
+}

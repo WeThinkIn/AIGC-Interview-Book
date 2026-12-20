@@ -1,0 +1,21 @@
+{
+  "question_id": "1706",
+  "internal_id": "1324",
+  "slug": "where-will-the-ball-fall",
+  "source_url": "https://leetcode.cn/problems/where-will-the-ball-fall/",
+  "language": "python3",
+  "source_sha256": "6924aa941839a547b42b1a8f9d3cdf0d6cf6eaa97038568e712c69567a86eedb",
+  "snapshot_sha256": "9c2c897b0fac99452b5a5b6d5d203817fd5689f6ca8612a5121d0595b9db86e9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e9179925a4fa22f78dee85b16263669c9be85e5dccce2c1324571bfca745ebe8"
+  }
+}

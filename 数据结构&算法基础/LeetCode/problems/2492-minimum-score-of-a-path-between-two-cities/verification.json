@@ -1,0 +1,21 @@
+{
+  "question_id": "2492",
+  "internal_id": "2582",
+  "slug": "minimum-score-of-a-path-between-two-cities",
+  "source_url": "https://leetcode.cn/problems/minimum-score-of-a-path-between-two-cities/",
+  "language": "python3",
+  "source_sha256": "1a89825a4f619120986da68ffe7dee6cc3862678f14bd51aa2d1f929c7914de9",
+  "snapshot_sha256": "c7a718682fa56b58b1c63b63976d04e163717e39a69ce8a2bf178c6109060ad1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e8c85d83b45fbb768173bcbec8247eeb54940ed63d8a7de47fbb56142d13faa6"
+  }
+}

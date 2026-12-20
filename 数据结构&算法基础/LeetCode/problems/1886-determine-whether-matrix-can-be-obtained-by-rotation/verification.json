@@ -1,0 +1,21 @@
+{
+  "question_id": "1886",
+  "internal_id": "2015",
+  "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+  "source_url": "https://leetcode.cn/problems/determine-whether-matrix-can-be-obtained-by-rotation/",
+  "language": "python3",
+  "source_sha256": "bab80f09289be00ada32c9fc9784939247876b5cf95cfc989a8b81055881ef82",
+  "snapshot_sha256": "0494b24fe354a1613fda9e4cf52a5c1bd0b0179e2ae3f69926241d48c6021ce4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d68c571333d86275de831f2aac24a3c2c6e039439a69ca020ac9276792c2fec0"
+  }
+}

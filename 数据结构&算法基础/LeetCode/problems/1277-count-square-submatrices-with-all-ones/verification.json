@@ -1,0 +1,21 @@
+{
+  "question_id": "1277",
+  "internal_id": "1402",
+  "slug": "count-square-submatrices-with-all-ones",
+  "source_url": "https://leetcode.cn/problems/count-square-submatrices-with-all-ones/",
+  "language": "python3",
+  "source_sha256": "7e0f3dcdd18bb9688fa0555809f5ec0583cae5a928c6ccc1c417d44ff1613e7f",
+  "snapshot_sha256": "cfa545e649a79a3f2559ebd420d09e2d290c5c792cdbc4be0a2cc482b4732d9f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 68,
+    "examples_sha256": "5074fe595223cedf7528a01e2baa66fd6b2181392fd22eb224f13e8fc508a94d"
+  }
+}

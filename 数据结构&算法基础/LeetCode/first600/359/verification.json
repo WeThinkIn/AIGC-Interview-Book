@@ -1,0 +1,62 @@
+{
+  "number": 359,
+  "title": "日志速率限制器",
+  "slug": "logger-rate-limiter",
+  "url": "https://leetcode.cn/problems/logger-rate-limiter/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "359",
+      "internal_id": "359",
+      "slug": "logger-rate-limiter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/logger-rate-limiter/",
+      "file": "solution.py",
+      "source_sha256": "6e5984639fd3657c1ea747b1aea6efccda0c9e84e5111472ee582fc9ca9273b7",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "359",
+      "internal_id": "359",
+      "slug": "logger-rate-limiter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/logger-rate-limiter/",
+      "file": "solution.cpp",
+      "source_sha256": "3823c808237949b419482a0ae4c70782892157935af550ab559cb6acc7585863",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e4860d5bd9b91e41530ad7aef256843220d7662740301d23cb55e53e01806a8b"
+    },
+    {
+      "question_id": "359",
+      "internal_id": "359",
+      "slug": "logger-rate-limiter",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/logger-rate-limiter/",
+      "file": "Solution.java",
+      "source_sha256": "ef37e73ac15189687b41d8fc267b6ea00f512b933adc16d23710a2cd5fda50ce",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1,
+      "official_status": "premium_local_only",
+      "cases_sha256": "e4860d5bd9b91e41530ad7aef256843220d7662740301d23cb55e53e01806a8b"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0359.Logger%20Rate%20Limiter/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

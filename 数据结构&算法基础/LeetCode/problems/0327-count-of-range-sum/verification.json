@@ -1,0 +1,50 @@
+{
+  "question_id": "327",
+  "internal_id": "327",
+  "slug": "count-of-range-sum",
+  "source_url": "https://leetcode.cn/problems/count-of-range-sum/",
+  "language": "python3",
+  "source_sha256": "c1f85c8238b1551d9291f86412d7ee351f7859cadc774ee2115985aafc49d8d1",
+  "snapshot_sha256": "ee04d17ca4f75b96a5b7608a633f9dfe2908fc398c924c9fd6f58274cb4ebe46",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044681,
+  "runtimePercentile": 88.4619999999999,
+  "memoryPercentile": 57.05279999999974,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:20:31.583601+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-of-range-sum/submissions/764044681/",
+  "runtimeDisplay": "1317 ms",
+  "memoryDisplay": "42.6 MB",
+  "passedTestCaseCnt": 68,
+  "totalTestCaseCnt": 68,
+  "timestamp": 1797409231,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "d2a17ad86a5b5c6783ec3c45c324bd73610fc024593055650c443ac599ee51bd"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c1f85c8238b1551d9291f86412d7ee351f7859cadc774ee2115985aafc49d8d1",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044681"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-of-range-sum/submissions/764044681/",
+    "testCases": 68,
+    "runtime": 88.4619999999999,
+    "memory": 57.05279999999974,
+    "runtimeDisplay": "1317 ms",
+    "memoryDisplay": "42.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:20:31.583601+00:00"
+  }
+}

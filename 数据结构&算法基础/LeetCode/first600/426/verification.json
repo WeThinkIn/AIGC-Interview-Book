@@ -1,0 +1,62 @@
+{
+  "number": 426,
+  "title": "将二叉搜索树转化为排序的双向链表",
+  "slug": "convert-binary-search-tree-to-sorted-doubly-linked-list",
+  "url": "https://leetcode.cn/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "426",
+      "internal_id": "758",
+      "slug": "convert-binary-search-tree-to-sorted-doubly-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/",
+      "file": "solution.py",
+      "source_sha256": "d41913dffb0ce1add0611628a7e7967f99aa305142c81cda07036f364ce1b36b",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 631,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "426",
+      "internal_id": "758",
+      "slug": "convert-binary-search-tree-to-sorted-doubly-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/",
+      "file": "solution.cpp",
+      "source_sha256": "5be9287768e159cd0e4cacdda1167937662b41ee0e3bbf440997b2fb9b38a417",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "81c9e4ca2890d27de7227ac08bd9e40a693f10357ea9e283e456557984b4a1fb"
+    },
+    {
+      "question_id": "426",
+      "internal_id": "758",
+      "slug": "convert-binary-search-tree-to-sorted-doubly-linked-list",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/",
+      "file": "Solution.java",
+      "source_sha256": "08e71063e9d0ec330d7b0679fdb5677d8dbc0a43f9a4892d401d509a84aa0483",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "81c9e4ca2890d27de7227ac08bd9e40a693f10357ea9e283e456557984b4a1fb"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0426.Convert%20Binary%20Search%20Tree%20to%20Sorted%20Doubly%20Linked%20List/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

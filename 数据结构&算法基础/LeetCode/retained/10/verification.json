@@ -1,0 +1,11 @@
+{
+  "number": 10,
+  "title": "正则表达式匹配",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "7335426743011842b74cfee2e0ef096705ba621d591df2439c572daf1b2ee4ca",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

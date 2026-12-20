@@ -1,0 +1,11 @@
+{
+  "number": 99,
+  "title": "恢复二叉搜索树",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "736ec2f954e88833a545c3ee894d779fb269f1c3d6e1c16f6241d140dba86aa9",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

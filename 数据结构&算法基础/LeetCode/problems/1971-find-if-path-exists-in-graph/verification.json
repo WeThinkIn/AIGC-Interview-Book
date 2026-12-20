@@ -1,0 +1,21 @@
+{
+  "question_id": "1971",
+  "internal_id": "2121",
+  "slug": "find-if-path-exists-in-graph",
+  "source_url": "https://leetcode.cn/problems/find-if-path-exists-in-graph/",
+  "language": "python3",
+  "source_sha256": "87b7e7e37cf769b504b89fbf060f19c2a2235580318174521a1ca27a3df7db0a",
+  "snapshot_sha256": "9f3ee6f13e526c8cbc029e46eee15fc7a55305f159263b408c32e79a37a537e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "18dec9dc5a192624069876a936bde7d849965855b551dbac8149bf7770296c66"
+  }
+}

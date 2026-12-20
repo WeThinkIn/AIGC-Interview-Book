@@ -1,0 +1,21 @@
+{
+  "question_id": "1738",
+  "internal_id": "1860",
+  "slug": "find-kth-largest-xor-coordinate-value",
+  "source_url": "https://leetcode.cn/problems/find-kth-largest-xor-coordinate-value/",
+  "language": "python3",
+  "source_sha256": "922e42b9dcc6aca84c2cbfc63ffa07057b429acf9ee87fe7d7bde2bd16742bb2",
+  "snapshot_sha256": "aac1d40d0a78e26a899febde3eba3ecc514a8a82b978ecfa989908566f84b88d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "189a96da45aa5a6b5f1bcd773f230bb1e68930f6afb77928abac3efb8b788dc1"
+  }
+}

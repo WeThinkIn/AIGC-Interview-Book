@@ -1,0 +1,21 @@
+{
+  "question_id": "2120",
+  "internal_id": "2239",
+  "slug": "execution-of-all-suffix-instructions-staying-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/execution-of-all-suffix-instructions-staying-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "67a232ca80882d613adc5ba154e305658f0b5dcca15f87b4319b2e7853bed8ee",
+  "snapshot_sha256": "566e6b739932fdc959f391b01c1b0fa99dbed41c0f10eebc208c687fb02e15b9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2057456fa9a2edd94b8953e6554418d1c3feb2ced5495a80f8def242d1565688"
+  }
+}

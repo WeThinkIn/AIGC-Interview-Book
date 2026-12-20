@@ -1,0 +1,50 @@
+{
+  "question_id": "530",
+  "internal_id": "530",
+  "slug": "minimum-absolute-difference-in-bst",
+  "source_url": "https://leetcode.cn/problems/minimum-absolute-difference-in-bst/",
+  "language": "python3",
+  "source_sha256": "c73a54f04a6b1809fc6f08a270064cf68dddfed0d4321559a65953d849c158a8",
+  "snapshot_sha256": "36554da491f70b509cf3eb1069921839c9af8d692d6fd7fbdcde11186f6717ae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764053983,
+  "runtimePercentile": 74.8577,
+  "memoryPercentile": 83.23920000000008,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:14:58.999105+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-absolute-difference-in-bst/submissions/764053983/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "20.6 MB",
+  "passedTestCaseCnt": 190,
+  "totalTestCaseCnt": 190,
+  "timestamp": 1797412497,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "b8cd6a59ecb3d5abb9b38aef0149cc9c50249a43548087265905e8a9b386beac"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "c73a54f04a6b1809fc6f08a270064cf68dddfed0d4321559a65953d849c158a8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764053983"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-absolute-difference-in-bst/submissions/764053983/",
+    "testCases": 190,
+    "runtime": 74.8577,
+    "memory": 83.23920000000008,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "20.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:14:58.999105+00:00"
+  }
+}

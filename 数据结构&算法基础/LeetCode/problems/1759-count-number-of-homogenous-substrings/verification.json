@@ -1,0 +1,21 @@
+{
+  "question_id": "1759",
+  "internal_id": "1885",
+  "slug": "count-number-of-homogenous-substrings",
+  "source_url": "https://leetcode.cn/problems/count-number-of-homogenous-substrings/",
+  "language": "python3",
+  "source_sha256": "8f90b239578e4ab5ab550aaa4c65695946eee748dde53b71d7d33fbe0f955e76",
+  "snapshot_sha256": "d2c46e390dcfdbc1c11f22b2877e516c8946d732a785b4bed3dd7edd1c26b08d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "18553a496374ac643803e40512a4e6780ae07dc26d0452cbf2cad933fef29c63"
+  }
+}

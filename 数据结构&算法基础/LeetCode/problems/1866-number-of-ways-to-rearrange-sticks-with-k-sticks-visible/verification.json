@@ -1,0 +1,21 @@
+{
+  "question_id": "1866",
+  "internal_id": "1996",
+  "slug": "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+  "language": "python3",
+  "source_sha256": "f4924e13f5b296c6f0bd00e81f76838c30b094adcaf471bd19094dfd6ed3691f",
+  "snapshot_sha256": "44e6e12875aff4ee04e1519d75240a1b3105fdc69520f99089806b9ed26cb27a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "97aed130fa72f27419def04d8a8303ba18d0757aa4f018ec1c8b7db11f25fb86"
+  }
+}

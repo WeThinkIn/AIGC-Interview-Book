@@ -1,0 +1,21 @@
+{
+  "question_id": "980",
+  "internal_id": "1022",
+  "slug": "unique-paths-iii",
+  "source_url": "https://leetcode.cn/problems/unique-paths-iii/",
+  "language": "python3",
+  "source_sha256": "f1857524dc3a678418ba11f1eb5fec9aa8399a865028e2e69b14e5bdfb8378ca",
+  "snapshot_sha256": "de18eff26605a7b38fa93256735578e376a616c7d79cc6e4984815dd851b4cf8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "80d59456deb2a5de0530eef5d05d8d7254521f2f5ffede0f59c1edde8f67a653"
+  }
+}

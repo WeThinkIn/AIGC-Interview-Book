@@ -1,0 +1,21 @@
+{
+  "question_id": "789",
+  "internal_id": "805",
+  "slug": "escape-the-ghosts",
+  "source_url": "https://leetcode.cn/problems/escape-the-ghosts/",
+  "language": "python3",
+  "source_sha256": "550189b0438a186bd1e56e33a2ee5dbc9ff6083d2c97c3c666980956c0610301",
+  "snapshot_sha256": "9e5f201725928b56a6c383e3a784b56a7ff8b4d097d167c86f020600cd1ca7fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "1fa17b861d6b279e8f68f2c3d1ebcf58d4707bd7e1060813770b50fa84d8fd7c"
+  }
+}

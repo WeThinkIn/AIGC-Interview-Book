@@ -1,0 +1,21 @@
+{
+  "question_id": "1078",
+  "internal_id": "1156",
+  "slug": "occurrences-after-bigram",
+  "source_url": "https://leetcode.cn/problems/occurrences-after-bigram/",
+  "language": "python3",
+  "source_sha256": "22c2cfb613f2fee88ef92ac13f62713fdcdf262732c124b772050e878dd6a18d",
+  "snapshot_sha256": "487ab6d097ddacb2aa86d6c16485d764c0dc638b3d8ff8b0c9e8d650c4ff13be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "1dc765de6a45523963ae8121205e554c914d582a5fd82f16099b07fe1bce4ef8"
+  }
+}

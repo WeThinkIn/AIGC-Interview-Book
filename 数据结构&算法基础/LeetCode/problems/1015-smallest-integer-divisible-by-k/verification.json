@@ -1,0 +1,21 @@
+{
+  "question_id": "1015",
+  "internal_id": "1064",
+  "slug": "smallest-integer-divisible-by-k",
+  "source_url": "https://leetcode.cn/problems/smallest-integer-divisible-by-k/",
+  "language": "python3",
+  "source_sha256": "f36bd007d7dae24fce280fdee8f151d3a02945a3c1b15df9cc62008d3ec2ff40",
+  "snapshot_sha256": "d4f57787d12ea7ee1df2620b2e0956ca0d05b72c1b7952c329a3739fa9327adb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "d0e78b8f5dd01c789164da3fbbaf5a7845c2acba54a9a43a8b9759754d1dd331"
+  }
+}

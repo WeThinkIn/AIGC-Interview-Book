@@ -1,0 +1,21 @@
+{
+  "question_id": "1482",
+  "internal_id": "1605",
+  "slug": "minimum-number-of-days-to-make-m-bouquets",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-days-to-make-m-bouquets/",
+  "language": "python3",
+  "source_sha256": "89b83e83600fd4b8efff2df951e1be348c96fbb3a5cd23b6927e21070c483f62",
+  "snapshot_sha256": "b4be44117694cae0c32b9ac28bfe27b7e9dd62f37b24e764b3eacea7d841305a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "3943d92b101b3c32d7248defb9a0ed70d3560b2bd2ae0581b298774da2f6242c"
+  }
+}

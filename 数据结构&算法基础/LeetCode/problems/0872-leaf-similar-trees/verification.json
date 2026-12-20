@@ -1,0 +1,21 @@
+{
+  "question_id": "872",
+  "internal_id": "904",
+  "slug": "leaf-similar-trees",
+  "source_url": "https://leetcode.cn/problems/leaf-similar-trees/",
+  "language": "python3",
+  "source_sha256": "1476815f12e686b5a4658fee93bf97154c07181afe7472b754484f2495de3936",
+  "snapshot_sha256": "abaee5d2071b4be657abb92eb72a1fdf062904084821312d8697e1008d9200cc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "203eadd19dd28b2e68b4603e1ba63af2301ba59e2cb46f4ab5234f554d6aa51b"
+  }
+}

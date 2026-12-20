@@ -1,0 +1,21 @@
+{
+  "question_id": "2425",
+  "internal_id": "2533",
+  "slug": "bitwise-xor-of-all-pairings",
+  "source_url": "https://leetcode.cn/problems/bitwise-xor-of-all-pairings/",
+  "language": "python3",
+  "source_sha256": "ae7fd6c60198174604650a59e5fc8914b1a42c76a051d91a1a8fa4e6c0236bbd",
+  "snapshot_sha256": "70acd95e3cded6eb31729887480342d9870267b32e8d88f2d395f3fe4e6d4e3c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f5de3981b544ece850194acd777d78dbce566bb17df86d3feb8dd03f93008463"
+  }
+}

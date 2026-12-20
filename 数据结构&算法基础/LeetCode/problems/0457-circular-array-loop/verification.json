@@ -1,0 +1,50 @@
+{
+  "question_id": "457",
+  "internal_id": "457",
+  "slug": "circular-array-loop",
+  "source_url": "https://leetcode.cn/problems/circular-array-loop/",
+  "language": "python3",
+  "source_sha256": "455bea45f482359e1496e49d4f5f1839d22ab0e85d4d23fb538ff69e1c618ed8",
+  "snapshot_sha256": "f1f4bffe28a8ed8eea2f0dde059991a73213acd750bc0855eba1a95d461e6ae8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050457,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.18550000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:54:00.244073+00:00",
+  "submission_url": "https://leetcode.cn/problems/circular-array-loop/submissions/764050457/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 46,
+  "totalTestCaseCnt": 46,
+  "timestamp": 1797411238,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "88043e7b2e0f70de749788c434d4815b2e23e3a8cd6be8229efe877c31d14a70"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "455bea45f482359e1496e49d4f5f1839d22ab0e85d4d23fb538ff69e1c618ed8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050457"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/circular-array-loop/submissions/764050457/",
+    "testCases": 46,
+    "runtime": 100.0,
+    "memory": 85.18550000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:54:00.244073+00:00"
+  }
+}

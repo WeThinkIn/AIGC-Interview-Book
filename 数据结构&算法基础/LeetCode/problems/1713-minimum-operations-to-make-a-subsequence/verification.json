@@ -1,0 +1,21 @@
+{
+  "question_id": "1713",
+  "internal_id": "1832",
+  "slug": "minimum-operations-to-make-a-subsequence",
+  "source_url": "https://leetcode.cn/problems/minimum-operations-to-make-a-subsequence/",
+  "language": "python3",
+  "source_sha256": "a3f7f2603faacba61d639d2987d7844b93b8af9c9e04d2aaa7696d531c7c278c",
+  "snapshot_sha256": "bbb260098aaea341d0074fa960b1d90874a007f6ad8b1321ff6060116a6a0d82",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7cd4b0d87c586bc8e9bbca501e4f29a7483e480cb964fbb2a7ce4d8feb13cf0f"
+  }
+}

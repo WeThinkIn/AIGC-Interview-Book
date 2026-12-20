@@ -1,0 +1,21 @@
+{
+  "question_id": "1425",
+  "internal_id": "1286",
+  "slug": "constrained-subsequence-sum",
+  "source_url": "https://leetcode.cn/problems/constrained-subsequence-sum/",
+  "language": "python3",
+  "source_sha256": "79e3803e5188c49ddf78e51ab5e83eaa0f11afe27a5288ae48995fefd13d7200",
+  "snapshot_sha256": "ea6005537b9a28c74981152122b1897c1995a5b734483482d794a716ab50fa4d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "726cd8c61378d79be653027d443a1b49cc77894f117ca37b1b55d87968315534"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "956",
+  "internal_id": "993",
+  "slug": "tallest-billboard",
+  "source_url": "https://leetcode.cn/problems/tallest-billboard/",
+  "language": "python3",
+  "source_sha256": "f350c8230a3db1c32165bee973f11ede0f8d122cb602a5d31874fa356934faed",
+  "snapshot_sha256": "88c31ebd49b3a9e99459687645d78accec4fa107ae409c0a4d16820424fbba2d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "b9c132ef6a530309527dbae3805ad1844010854a9c84bcdba28a0d3d5cb36f2d"
+  }
+}

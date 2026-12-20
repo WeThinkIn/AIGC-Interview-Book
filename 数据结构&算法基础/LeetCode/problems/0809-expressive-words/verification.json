@@ -1,0 +1,21 @@
+{
+  "question_id": "809",
+  "internal_id": "827",
+  "slug": "expressive-words",
+  "source_url": "https://leetcode.cn/problems/expressive-words/",
+  "language": "python3",
+  "source_sha256": "b64e885a5ad3407d51769023c2ba0cd48705c002a499ebc7f71339b682b03a2a",
+  "snapshot_sha256": "42b72d3c03f2d543ccf43789e3957005107274701ee8a8bc1857275e9057ca86",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d0ecb8abfd218f9196f124d500205d84a543693f996a75b1643139eea0ffa726"
+  }
+}

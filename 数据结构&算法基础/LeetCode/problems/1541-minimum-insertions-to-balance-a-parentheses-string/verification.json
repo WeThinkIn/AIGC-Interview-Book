@@ -1,0 +1,21 @@
+{
+  "question_id": "1541",
+  "internal_id": "1648",
+  "slug": "minimum-insertions-to-balance-a-parentheses-string",
+  "source_url": "https://leetcode.cn/problems/minimum-insertions-to-balance-a-parentheses-string/",
+  "language": "python3",
+  "source_sha256": "87d0c6a76228b8145847c4728d5b25e298f3f8a03abed6404ea4e3da054ee4f6",
+  "snapshot_sha256": "7ed3c413fcf48f34eca34b3b85f86904a4d4b43a99b8e6ceb873311dcd88c758",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "b5b184a5288b1205dcb6a4c55db9875d8c22e60b74c9b55c787c35ae4dc2fe04"
+  }
+}

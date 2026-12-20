@@ -1,0 +1,21 @@
+{
+  "question_id": "934",
+  "internal_id": "971",
+  "slug": "shortest-bridge",
+  "source_url": "https://leetcode.cn/problems/shortest-bridge/",
+  "language": "python3",
+  "source_sha256": "d26da8893177f6bc4d8352aa73b3aac38b786b36964b41312a67683c34be96e2",
+  "snapshot_sha256": "5eb419c5eda27b68a13c38dc105bb65a9b49b19043b4c3f17c48e728bc11b86c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "b2aa17f899e03c16f1ce4bd4dbabb8b597ff8e1216cc595fad02e124903f7c42"
+  }
+}

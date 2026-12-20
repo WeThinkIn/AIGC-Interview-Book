@@ -1,0 +1,62 @@
+{
+  "number": 259,
+  "title": "较小的三数之和",
+  "slug": "3sum-smaller",
+  "url": "https://leetcode.cn/problems/3sum-smaller/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "259",
+      "internal_id": "259",
+      "slug": "3sum-smaller",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/3sum-smaller/",
+      "file": "solution.py",
+      "source_sha256": "6d2eeae0fc99c4d4d9636f1336a766d0ca8aa0a6f563a61ec8a3862c18e8473e",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 200,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "259",
+      "internal_id": "259",
+      "slug": "3sum-smaller",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/3sum-smaller/",
+      "file": "solution.cpp",
+      "source_sha256": "c258bfd94be7daf245c6b2753e594c461d0f96b1b5d9072f3a6640aa43155d14",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ebe0654d7cbba89699b6da05a42dd333e39f7718709cf2e993a13754a4ebc329"
+    },
+    {
+      "question_id": "259",
+      "internal_id": "259",
+      "slug": "3sum-smaller",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/3sum-smaller/",
+      "file": "Solution.java",
+      "source_sha256": "27e4e4f182d479d2348576d66c02abaf5cfa44391937545f03934b8adb21723c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ebe0654d7cbba89699b6da05a42dd333e39f7718709cf2e993a13754a4ebc329"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0259.3Sum%20Smaller/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

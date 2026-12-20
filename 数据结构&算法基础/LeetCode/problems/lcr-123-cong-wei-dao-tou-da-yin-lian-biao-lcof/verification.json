@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 123",
+  "internal_id": "100282",
+  "slug": "cong-wei-dao-tou-da-yin-lian-biao-lcof",
+  "source_url": "https://leetcode.cn/problems/cong-wei-dao-tou-da-yin-lian-biao-lcof/",
+  "language": "python3",
+  "source_sha256": "a4fb82a0e415a78c5bfe9585f7b2094e6d72827217aefd20293f4d310a02da95",
+  "snapshot_sha256": "b429af8f27e9be15b44f2278e467ed79a9229089d623b35be2e4ce76a540177e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "8df6ff87e29ba57ef3a7db8404223d01da449963e4841bad002ef5163c2fdf43"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "930",
+  "internal_id": "966",
+  "slug": "binary-subarrays-with-sum",
+  "source_url": "https://leetcode.cn/problems/binary-subarrays-with-sum/",
+  "language": "python3",
+  "source_sha256": "a232bd4bc825b63b215d4411b76a03474f06541d22349047dcff5327b0d557f1",
+  "snapshot_sha256": "f1f27371970492e85103083a700aaf5cefef15f23c5915963b6317e29976f67b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "8e22c457ab7aedd77a313eaaab731d3d7cc8c9220a6419d1c080f70319b546bc"
+  }
+}

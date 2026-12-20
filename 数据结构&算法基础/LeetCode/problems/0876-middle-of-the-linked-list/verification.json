@@ -1,0 +1,21 @@
+{
+  "question_id": "876",
+  "internal_id": "908",
+  "slug": "middle-of-the-linked-list",
+  "source_url": "https://leetcode.cn/problems/middle-of-the-linked-list/",
+  "language": "python3",
+  "source_sha256": "095a5317ba9d6114c31c53f0d62223d7c5a0337c30ea1a56fc6e3cb39f80a191",
+  "snapshot_sha256": "12f8ae3a92c300a832723979e67eb04fa52535ec6e68da71ca265e4d6e580b9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f3d8cedd7fe03030a6ab4b5956f18efecbe624b8d4e15fde37c5c077774b2ba3"
+  }
+}

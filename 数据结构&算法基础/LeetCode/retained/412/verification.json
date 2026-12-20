@@ -1,0 +1,11 @@
+{
+  "number": 412,
+  "title": "Fizz Buzz",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "61a36b36d2f75246d784f935a0ada37132b6aff246ed95ea52d4fbc52cb6997a",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 65,
+  "official_status": "not_submitted"
+}

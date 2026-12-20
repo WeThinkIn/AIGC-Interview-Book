@@ -1,0 +1,21 @@
+{
+  "question_id": "2287",
+  "internal_id": "2372",
+  "slug": "rearrange-characters-to-make-target-string",
+  "source_url": "https://leetcode.cn/problems/rearrange-characters-to-make-target-string/",
+  "language": "python3",
+  "source_sha256": "5dd52c79516a6e99140ee84766a35ddf989420aad3164847cd333bf759b33de3",
+  "snapshot_sha256": "6995de071ebdd7e32a3a765a6f671019c4ea1e5837999e7a77d73bbb70aefa84",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "01d5512cca44c3ad44b313d9d92ce6c8bd2b4e21608c5f7b87a30076659e874d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1700",
+  "internal_id": "1802",
+  "slug": "number-of-students-unable-to-eat-lunch",
+  "source_url": "https://leetcode.cn/problems/number-of-students-unable-to-eat-lunch/",
+  "language": "python3",
+  "source_sha256": "2212c27d0e1b9670096f746cadf98c131a4585fee90c870da79b9437eb0b28e9",
+  "snapshot_sha256": "f75fc680bafc081f46a38565202c605e9b89b323b59e3a6c1b99ca344dc06246",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "1a078f99eaa1d452db8c4af1464c6d83bbaf807d06d853547d4a4d73a7483505"
+  }
+}

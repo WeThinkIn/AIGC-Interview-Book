@@ -1,0 +1,21 @@
+{
+  "question_id": "2262",
+  "internal_id": "2340",
+  "slug": "total-appeal-of-a-string",
+  "source_url": "https://leetcode.cn/problems/total-appeal-of-a-string/",
+  "language": "python3",
+  "source_sha256": "951f650f8616e1a18b865229fedc80819c6f1a43dc8e05ad63bc74b2315dcc62",
+  "snapshot_sha256": "14e90775fc21dceeea6c4c63b1e10bbf1af9f861b672baec57b0f07caeff0fc6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f80a3abd0bfc59edc957efc9cfb4c450f8967360fed09c14444f43d1662fb858"
+  }
+}

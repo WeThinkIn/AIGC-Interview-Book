@@ -1,0 +1,21 @@
+{
+  "question_id": "2511",
+  "internal_id": "2602",
+  "slug": "maximum-enemy-forts-that-can-be-captured",
+  "source_url": "https://leetcode.cn/problems/maximum-enemy-forts-that-can-be-captured/",
+  "language": "python3",
+  "source_sha256": "679f3ca8280af0b7aaab90019d1e70e2b889fdec2f76a4d6ad83a156dc514ec2",
+  "snapshot_sha256": "b8fdf716103273ae6f6471647feb0c99e1db7c7518e62896f2014c47c07b228e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "c88fa8d2f73b4e898fabd34df463bc2d395f0b9a22f99895832f823c254dd791"
+  }
+}

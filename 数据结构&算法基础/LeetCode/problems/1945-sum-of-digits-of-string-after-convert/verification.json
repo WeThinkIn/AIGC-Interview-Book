@@ -1,0 +1,21 @@
+{
+  "question_id": "1945",
+  "internal_id": "2076",
+  "slug": "sum-of-digits-of-string-after-convert",
+  "source_url": "https://leetcode.cn/problems/sum-of-digits-of-string-after-convert/",
+  "language": "python3",
+  "source_sha256": "6a43a36d5f102896353bff73db9dd9b43aad9465e15250cd6dca5f4cdab6d053",
+  "snapshot_sha256": "ec6a3b3d5ee50efbf24b19e0d48e2b6065331147ab8a2827413be3a52951a443",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "9bd6dc94f50eeb57e8fbc6615a9e6acd786a81678f328839f52f7b8a86637117"
+  }
+}

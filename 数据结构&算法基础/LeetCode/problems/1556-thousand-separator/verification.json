@@ -1,0 +1,21 @@
+{
+  "question_id": "1556",
+  "internal_id": "1660",
+  "slug": "thousand-separator",
+  "source_url": "https://leetcode.cn/problems/thousand-separator/",
+  "language": "python3",
+  "source_sha256": "2bd78df28d28047112c68d024b7a9faa3d24efab58fad87e0a45eb1f8fe35bbc",
+  "snapshot_sha256": "11b6c1dcefc4ed6afa8cc32ae209dcb37efe9dc5b736d9984ee4bbb6425a7e68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "553acfdda3091023e5bf6fbde3c843f4e564811c6e2d377e06098af35dd37626"
+  }
+}

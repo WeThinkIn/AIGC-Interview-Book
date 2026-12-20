@@ -1,0 +1,21 @@
+{
+  "question_id": "1248",
+  "internal_id": "1370",
+  "slug": "count-number-of-nice-subarrays",
+  "source_url": "https://leetcode.cn/problems/count-number-of-nice-subarrays/",
+  "language": "python3",
+  "source_sha256": "d5cccf9b2e0b320bedc807e89692868f3030202c35e785eb17e41808000dce54",
+  "snapshot_sha256": "1c35133e65a7dfc0e9badedf219bab2684cb1ef69a31332a6970173db71431d6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "c0b8b5c8b66e260f109ddb96228a6495660d8e9d39382a98c27474b01fe83253"
+  }
+}

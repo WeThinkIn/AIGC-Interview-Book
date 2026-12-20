@@ -1,0 +1,21 @@
+{
+  "question_id": "1735",
+  "internal_id": "1836",
+  "slug": "count-ways-to-make-array-with-product",
+  "source_url": "https://leetcode.cn/problems/count-ways-to-make-array-with-product/",
+  "language": "python3",
+  "source_sha256": "7d0ab1e64416f7d093bc33b909e24db38973a29af85a1f4067eb043d58a44259",
+  "snapshot_sha256": "63dbb7e67633f5300973d1640b4001e7d6c0c0190c409164adee8bdf67f42b37",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1f7e61eb4854a94fc8266909ee359b7e3af2f34e3f14a04bef43b31562fee26a"
+  }
+}

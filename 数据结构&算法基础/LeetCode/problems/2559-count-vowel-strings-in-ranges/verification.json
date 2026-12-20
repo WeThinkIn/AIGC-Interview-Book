@@ -1,0 +1,21 @@
+{
+  "question_id": "2559",
+  "internal_id": "2691",
+  "slug": "count-vowel-strings-in-ranges",
+  "source_url": "https://leetcode.cn/problems/count-vowel-strings-in-ranges/",
+  "language": "python3",
+  "source_sha256": "739d8200a4b050e882f63b4a5e3fc5c5740e05093611f64b044393763f1214f0",
+  "snapshot_sha256": "936ab1c3809a65b926b304d9704d9992418c91c4cf0b1e688ab929b7e67f9d2e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2a4eb0ace0f07032fd872e22a1d672cddd6ec1ac767cde706866347fef8ed94f"
+  }
+}

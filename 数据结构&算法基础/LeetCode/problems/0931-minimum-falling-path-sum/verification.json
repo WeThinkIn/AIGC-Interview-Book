@@ -1,0 +1,21 @@
+{
+  "question_id": "931",
+  "internal_id": "967",
+  "slug": "minimum-falling-path-sum",
+  "source_url": "https://leetcode.cn/problems/minimum-falling-path-sum/",
+  "language": "python3",
+  "source_sha256": "4fdab5fe475d154b620c5db7d3f9988c5e4fd69b0af04b3dac3445fc46b4ed7a",
+  "snapshot_sha256": "3c08293238d0ba7991a9363a6f22b5c585d91b1b6e57d99c7ca823c10b774dc7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "f3d7065f318b5777dee99d3bf40a2bc6da54a864ad259d03aefde02d9c757080"
+  }
+}

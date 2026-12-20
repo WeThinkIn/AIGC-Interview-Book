@@ -1,0 +1,21 @@
+{
+  "question_id": "786",
+  "internal_id": "802",
+  "slug": "k-th-smallest-prime-fraction",
+  "source_url": "https://leetcode.cn/problems/k-th-smallest-prime-fraction/",
+  "language": "python3",
+  "source_sha256": "24fa3fffed0741cd14abb156ded1c21d70248b354b3916ed2a160a363d0d8cd0",
+  "snapshot_sha256": "308e2658f42fa8807c5528f4a3f13ec9498816e5da4048f3fa1a89bfcb03ce18",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "757e5c5b35897abbfecc87265a77e3efec0ac01aeb063ff512c9e57c1376be10"
+  }
+}

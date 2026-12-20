@@ -1,0 +1,49 @@
+{
+  "question_id": "74",
+  "internal_id": "74",
+  "slug": "search-a-2d-matrix",
+  "source_url": "https://leetcode.cn/problems/search-a-2d-matrix/",
+  "language": "python3",
+  "source_sha256": "7c6aaa315968df581c6141a1d582c5f5cc62d50745fe411c87beb4644936b227",
+  "snapshot_sha256": "908e046ba9035469e4a4c7a1cf8a0c92f02953466c5a66ae6c39774a906fb2ee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764029636,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 82.54709999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:48:19.777213+00:00",
+  "submission_url": "https://leetcode.cn/problems/search-a-2d-matrix/submissions/764029636/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 133,
+  "totalTestCaseCnt": 133,
+  "timestamp": 1797403698,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7c6aaa315968df581c6141a1d582c5f5cc62d50745fe411c87beb4644936b227",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764029636"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/search-a-2d-matrix/submissions/764029636/",
+    "testCases": 133,
+    "runtime": 100.0,
+    "memory": 82.54709999999994,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:48:19.777213+00:00"
+  }
+}

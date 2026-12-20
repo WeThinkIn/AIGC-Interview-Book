@@ -1,0 +1,21 @@
+{
+  "question_id": "2275",
+  "internal_id": "2356",
+  "slug": "largest-combination-with-bitwise-and-greater-than-zero",
+  "source_url": "https://leetcode.cn/problems/largest-combination-with-bitwise-and-greater-than-zero/",
+  "language": "python3",
+  "source_sha256": "77873ad76130c19ef16065d31599a835d14196c521119b135142a52ce4066f69",
+  "snapshot_sha256": "1b87ee5ba10c66efeb2782f93a7b72638563863a34bed705c570c0d7b54fef80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4357cc438d5dc0aff0adbc226295aad2ce6756d81203649c29433c79d887665d"
+  }
+}

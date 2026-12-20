@@ -1,0 +1,21 @@
+{
+  "question_id": "1540",
+  "internal_id": "1647",
+  "slug": "can-convert-string-in-k-moves",
+  "source_url": "https://leetcode.cn/problems/can-convert-string-in-k-moves/",
+  "language": "python3",
+  "source_sha256": "b28032f1ee94a1769c9022f49017cd5e6253f70a39d2e148f05802a95982399b",
+  "snapshot_sha256": "e188c755b29d07aaf0e5040d4a42f65bfacc92a78791f2f3cbdad5111c11856a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "d65a28395a6e7b29546c1603c22080e295729ae1bfcceff9fb30bab2c18279af"
+  }
+}

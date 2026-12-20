@@ -1,0 +1,50 @@
+{
+  "question_id": "672",
+  "internal_id": "672",
+  "slug": "bulb-switcher-ii",
+  "source_url": "https://leetcode.cn/problems/bulb-switcher-ii/",
+  "language": "python3",
+  "source_sha256": "9d26f7e1e5992816a8c2c86866fe92cd8359597c175161178bf9e950d19d556d",
+  "snapshot_sha256": "e64b6595b31fd6f86a0b65ecef0b319243a103386ab552ef5b4a34704a3f5118",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764152322,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 95.5556,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:50:55.058403+00:00",
+  "submission_url": "https://leetcode.cn/problems/bulb-switcher-ii/submissions/764152322/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 80,
+  "totalTestCaseCnt": 80,
+  "timestamp": 1797493849,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "3fcc8614b3a6065e839828ae12606d5c22bd82c34a0e36195b73a94acf789e09"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9d26f7e1e5992816a8c2c86866fe92cd8359597c175161178bf9e950d19d556d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764152322"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/bulb-switcher-ii/submissions/764152322/",
+    "testCases": 80,
+    "runtime": 100.0,
+    "memory": 95.5556,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:50:55.058403+00:00"
+  }
+}

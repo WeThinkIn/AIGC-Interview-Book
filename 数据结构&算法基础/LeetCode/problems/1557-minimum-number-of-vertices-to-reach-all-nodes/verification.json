@@ -1,0 +1,21 @@
+{
+  "question_id": "1557",
+  "internal_id": "1661",
+  "slug": "minimum-number-of-vertices-to-reach-all-nodes",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-vertices-to-reach-all-nodes/",
+  "language": "python3",
+  "source_sha256": "bde8c3074c51066ad3c2a3bb9c44b2cd01bf129d00059bd659b54ad5377f4038",
+  "snapshot_sha256": "054b9bbfaa7521945945e37afe56a01c579d5fe2f187938776be67b4869e0a03",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9497e0123a0194275175610d305f05ed5ea9cd0537c77814a291316c7d125478"
+  }
+}

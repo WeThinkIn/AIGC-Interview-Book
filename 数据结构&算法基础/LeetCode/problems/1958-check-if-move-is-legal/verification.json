@@ -1,0 +1,21 @@
+{
+  "question_id": "1958",
+  "internal_id": "2080",
+  "slug": "check-if-move-is-legal",
+  "source_url": "https://leetcode.cn/problems/check-if-move-is-legal/",
+  "language": "python3",
+  "source_sha256": "da8ea30bf4967b733361188561598274aaf915a5331c858a4e8ad805ffbd7c94",
+  "snapshot_sha256": "83c1739a4c4743f0c87781d837e08fedb2b597bdf3dd85c3400b2160ee9ea54b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e5fcc368e20fc52f2d6be854fbf589b1b868b81dc235ad33f10df2b36a72b90b"
+  }
+}

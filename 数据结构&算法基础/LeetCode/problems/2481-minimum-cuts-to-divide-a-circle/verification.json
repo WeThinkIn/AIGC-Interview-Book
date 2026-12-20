@@ -1,0 +1,21 @@
+{
+  "question_id": "2481",
+  "internal_id": "2575",
+  "slug": "minimum-cuts-to-divide-a-circle",
+  "source_url": "https://leetcode.cn/problems/minimum-cuts-to-divide-a-circle/",
+  "language": "python3",
+  "source_sha256": "fce3e9b049449c8427a1561b92fa28ee73f03bdcc7246258bc4557523698575e",
+  "snapshot_sha256": "c23434a05131384065ee147e958243efb7f5cfdbe11703f78574166d88dfe8c3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "5ec92e247824d012c8cdee518df8ac9fa601a6bf9ecf7f2bac076fceed55a1b6"
+  }
+}

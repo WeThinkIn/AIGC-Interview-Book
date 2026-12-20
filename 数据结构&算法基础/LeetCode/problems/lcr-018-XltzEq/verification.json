@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 018",
+  "internal_id": "1000254",
+  "slug": "XltzEq",
+  "source_url": "https://leetcode.cn/problems/XltzEq/",
+  "language": "python3",
+  "source_sha256": "5f5fe16c953df0118681394c2fe038551982582daf9567c26173281f5518121a",
+  "snapshot_sha256": "77822abde09fc9b196389112e93a4bdce6deaa2e819cb00b46487a49361b467b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "f000f45e3f2e17b412e81f726fcb26c26129978aaf2850ec6ee2b1f8f1c9452b"
+  }
+}

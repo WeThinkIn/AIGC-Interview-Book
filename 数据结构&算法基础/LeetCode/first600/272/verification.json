@@ -1,0 +1,62 @@
+{
+  "number": 272,
+  "title": "最接近的二叉搜索树值 II",
+  "slug": "closest-binary-search-tree-value-ii",
+  "url": "https://leetcode.cn/problems/closest-binary-search-tree-value-ii/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "272",
+      "internal_id": "272",
+      "slug": "closest-binary-search-tree-value-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/closest-binary-search-tree-value-ii/",
+      "file": "solution.py",
+      "source_sha256": "edfbf947582e62cc064ace5aa8c44e509c558519ac91475d6c54056a0475fb05",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 525,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "272",
+      "internal_id": "272",
+      "slug": "closest-binary-search-tree-value-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/closest-binary-search-tree-value-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "c1e21d753c80dcb8ee93d40fb14be8227fccb6eca3a7cff7eb4df64bb1bcb41b",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "62a7ea3411761dd9646ecf0b70ff9feff39232ef1d8a41b36fc386a4ca9419b7"
+    },
+    {
+      "question_id": "272",
+      "internal_id": "272",
+      "slug": "closest-binary-search-tree-value-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/closest-binary-search-tree-value-ii/",
+      "file": "Solution.java",
+      "source_sha256": "c77e44793935f4ed2a0cbe4e711f49986052e03ef57bb7e66084c0e7d5a3d14d",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "62a7ea3411761dd9646ecf0b70ff9feff39232ef1d8a41b36fc386a4ca9419b7"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0272.Closest%20Binary%20Search%20Tree%20Value%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

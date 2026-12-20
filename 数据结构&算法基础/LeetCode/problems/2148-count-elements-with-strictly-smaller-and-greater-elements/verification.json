@@ -1,0 +1,21 @@
+{
+  "question_id": "2148",
+  "internal_id": "2269",
+  "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+  "source_url": "https://leetcode.cn/problems/count-elements-with-strictly-smaller-and-greater-elements/",
+  "language": "python3",
+  "source_sha256": "5d8e503e456aa2ec22a4eb050b442ed1efbe960c8fc4724cb8f5935f7d3780bd",
+  "snapshot_sha256": "085fecd1f53643ad6ba5db2a10cabc3a2131032fdb8d129a0880fa6c88ee1de8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "22da71a27d69be60d104fa04b7cd9cfdb5284bff7c39b88e3e65c602802bf76b"
+  }
+}

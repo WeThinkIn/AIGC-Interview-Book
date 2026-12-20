@@ -1,0 +1,21 @@
+{
+  "question_id": "1269",
+  "internal_id": "1398",
+  "slug": "number-of-ways-to-stay-in-the-same-place-after-some-steps",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/",
+  "language": "python3",
+  "source_sha256": "59b64d62d7e9220b531053691b0ad8c240342bfc6d25109a9291c7fd325ef263",
+  "snapshot_sha256": "5f401804b34779c63f32cc5c213ca7a163de748ae6f06bfe1033e4fe135ef2b0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "dc536f4cd6cd3d44745d11b5e9f1637c06afd4055cfe93e1fd5975cc7ea78e1c"
+  }
+}

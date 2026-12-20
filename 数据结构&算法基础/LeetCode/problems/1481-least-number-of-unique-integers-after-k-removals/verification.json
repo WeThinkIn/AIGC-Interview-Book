@@ -1,0 +1,21 @@
+{
+  "question_id": "1481",
+  "internal_id": "1604",
+  "slug": "least-number-of-unique-integers-after-k-removals",
+  "source_url": "https://leetcode.cn/problems/least-number-of-unique-integers-after-k-removals/",
+  "language": "python3",
+  "source_sha256": "645d5b87ab566555b69a53d5673a0765bc1b954019886af6acf23586c9bcc676",
+  "snapshot_sha256": "d26c3a600b7798b738bd8eb1cdb3264996aa24f4bc495e97e65fa1f0b9add54b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "a645ffa6d9ca2f0c36694f8cb9edb57a8d5cb330d37b2fada6345a2f5feb4f39"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 147",
+  "internal_id": "100302",
+  "slug": "bao-han-minhan-shu-de-zhan-lcof",
+  "source_url": "https://leetcode.cn/problems/bao-han-minhan-shu-de-zhan-lcof/",
+  "language": "python3",
+  "source_sha256": "b6e73190a2ca663903349e6faaf439f72bf7322fdb22791e5a24a110679d639e",
+  "snapshot_sha256": "08c281b2e0d2f6a2c455b041ef3f0ba31f2fed01c6d473d07b0ec817553f20aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 45,
+    "examples_sha256": "ea462d958d9fcf11d9c8acb9f1abe0868bcaf738c6849bde5a43ee49c1c50a17"
+  }
+}

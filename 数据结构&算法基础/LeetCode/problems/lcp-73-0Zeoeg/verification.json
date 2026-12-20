@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 73",
+  "internal_id": "1000561",
+  "slug": "0Zeoeg",
+  "source_url": "https://leetcode.cn/problems/0Zeoeg/",
+  "language": "python3",
+  "source_sha256": "b5c57f01652a82e23c0dbb48197cc19bdd06195d9865979c4d1b00347926c4cc",
+  "snapshot_sha256": "be1269f906c3d5a44db3bb8b9abe040c960bfade65c662f621d1e7d95ee762ab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 120,
+    "examples_sha256": "3bbfea8fca062e60566afca94c8e2c841dc3ccb65e94b2c81324e21babdda0fd"
+  }
+}

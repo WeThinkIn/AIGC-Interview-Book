@@ -1,0 +1,21 @@
+{
+  "question_id": "2296",
+  "internal_id": "2389",
+  "slug": "design-a-text-editor",
+  "source_url": "https://leetcode.cn/problems/design-a-text-editor/",
+  "language": "python3",
+  "source_sha256": "c3472da1af55e26219f9a332cbd293f8430dd9e5cc57de7494afbc71b4e83058",
+  "snapshot_sha256": "47f3ed0c57329cd6c3d7e6934436cff2c08f9de0a67b9ced73c874470f9539dc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "1797d61e7fd3c6dfb1e98d9616c5e44da963d1b1dfe426ef77a61782a21a58d3"
+  }
+}

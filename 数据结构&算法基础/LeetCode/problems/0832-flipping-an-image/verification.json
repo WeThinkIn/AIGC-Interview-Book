@@ -1,0 +1,21 @@
+{
+  "question_id": "832",
+  "internal_id": "861",
+  "slug": "flipping-an-image",
+  "source_url": "https://leetcode.cn/problems/flipping-an-image/",
+  "language": "python3",
+  "source_sha256": "17dc414d3f0c27974a1eb3aee668019b5d02ac6c36afac19770f37bbf71028f1",
+  "snapshot_sha256": "988dc3e8250c249bcf7e4c7bcdcaf7b982660de9031c6b783ecccd449b29950e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f7c1cf3f057afa7ebdf3c07eab74d37345571218272a2f7b797e7f53e8851f7c"
+  }
+}

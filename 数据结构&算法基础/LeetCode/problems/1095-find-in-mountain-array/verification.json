@@ -1,0 +1,21 @@
+{
+  "question_id": "1095",
+  "internal_id": "1185",
+  "slug": "find-in-mountain-array",
+  "source_url": "https://leetcode.cn/problems/find-in-mountain-array/",
+  "language": "python3",
+  "source_sha256": "d455909753fbfa3d20edd90aa5c30d270cad2386d376681dfe8e8b74877e6c38",
+  "snapshot_sha256": "ae05ca57344b5c9285bc9377e9d28e844664e1adfcdc1c05b4c2aa0acfae2533",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 43,
+    "examples_sha256": "d78017550965784a2cee648a2210089208ca24510a1b106f6a5203bf2d316268"
+  }
+}

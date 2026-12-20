@@ -1,0 +1,21 @@
+{
+  "question_id": "1710",
+  "internal_id": "1829",
+  "slug": "maximum-units-on-a-truck",
+  "source_url": "https://leetcode.cn/problems/maximum-units-on-a-truck/",
+  "language": "python3",
+  "source_sha256": "16beb8e9e033bb5fa29cefeb198f5dd92594c8dfd7d5d4a435902946dfcf1cd2",
+  "snapshot_sha256": "62b6a76636c461bda4c7601735dc0c281ceace7b29620ec1d3abfeffe310ddb4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "82a5fa921498141b3a6946339a11c8a792e0413553866c7bb94d39492ff33c27"
+  }
+}

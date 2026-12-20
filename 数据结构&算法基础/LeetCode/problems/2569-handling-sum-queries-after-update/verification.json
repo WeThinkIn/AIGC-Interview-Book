@@ -1,0 +1,21 @@
+{
+  "question_id": "2569",
+  "internal_id": "2703",
+  "slug": "handling-sum-queries-after-update",
+  "source_url": "https://leetcode.cn/problems/handling-sum-queries-after-update/",
+  "language": "python3",
+  "source_sha256": "eb1b20f14bfca7d5a85c2521a8d3cfb8f97f07e53a3ae0830c9d2b5ac5c6bcbd",
+  "snapshot_sha256": "686ae44919c05ad8b37ae85031e0824b293a69ce3ab5ee91e3cce312181fe57b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "60e4ac032020c9e1776de4a2af74611fc776d48729af1a86dbf4003f6935f56f"
+  }
+}

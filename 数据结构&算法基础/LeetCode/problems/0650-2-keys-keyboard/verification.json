@@ -1,0 +1,50 @@
+{
+  "question_id": "650",
+  "internal_id": "650",
+  "slug": "2-keys-keyboard",
+  "source_url": "https://leetcode.cn/problems/2-keys-keyboard/",
+  "language": "python3",
+  "source_sha256": "e08ed620ee5d2952d3085c1f5cb275cf2f924691db4c9020948a86b746bbdc24",
+  "snapshot_sha256": "140ea3075c765c11147c9bc6928daa06145682d7009e614f5696f663a7cf03cd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151110,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 89.65539999999996,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:44:00.499156+00:00",
+  "submission_url": "https://leetcode.cn/problems/2-keys-keyboard/submissions/764151110/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 126,
+  "totalTestCaseCnt": 126,
+  "timestamp": 1797493436,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "681f46174a642df93df2052c7eecc79b948e51bacd3bb0ebde0888171474bac3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e08ed620ee5d2952d3085c1f5cb275cf2f924691db4c9020948a86b746bbdc24",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151110"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/2-keys-keyboard/submissions/764151110/",
+    "testCases": 126,
+    "runtime": 100.0,
+    "memory": 89.65539999999996,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:44:00.499156+00:00"
+  }
+}

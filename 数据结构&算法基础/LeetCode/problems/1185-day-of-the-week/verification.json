@@ -1,0 +1,21 @@
+{
+  "question_id": "1185",
+  "internal_id": "1289",
+  "slug": "day-of-the-week",
+  "source_url": "https://leetcode.cn/problems/day-of-the-week/",
+  "language": "python3",
+  "source_sha256": "60b99771c8c331cc91d268635688bd2d4f963cc2fd317006a71757f254dd28d7",
+  "snapshot_sha256": "b3d13d0f0929becf128a7cf02b1266ecdbfde4809b3df68239abcc76bf117e6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "53338c63c3a64dab48e05fe98e7b92ea5dfb527b6d04c78506dbd62743b33c3e"
+  }
+}

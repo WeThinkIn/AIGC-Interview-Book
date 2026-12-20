@@ -1,0 +1,21 @@
+{
+  "question_id": "937",
+  "internal_id": "974",
+  "slug": "reorder-data-in-log-files",
+  "source_url": "https://leetcode.cn/problems/reorder-data-in-log-files/",
+  "language": "python3",
+  "source_sha256": "faa74b4e1d10fcf417c486c4a6e97dfd8dc6a58ceb6825027f008b1d90313dd5",
+  "snapshot_sha256": "96998586e426a55b34a0c5768ade752c1ffecb3624ab115ed9f86a9a9f948fcb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "85a0719e972a70e509ea5001da5a95747817a9674c04a81ddc963a22f9b252dd"
+  }
+}

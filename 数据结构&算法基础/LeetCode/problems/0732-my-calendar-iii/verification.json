@@ -1,0 +1,50 @@
+{
+  "question_id": "732",
+  "internal_id": "732",
+  "slug": "my-calendar-iii",
+  "source_url": "https://leetcode.cn/problems/my-calendar-iii/",
+  "language": "python3",
+  "source_sha256": "6c71b08a1641e530e56c6b4c7faa218608a0d886476562ad2d25b678bcf09246",
+  "snapshot_sha256": "28528eeac8451152935e48bb49c4b2b79a5f0054c708a38aeac0ad580c34ec67",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155702,
+  "runtimePercentile": 89.23060000000001,
+  "memoryPercentile": 24.614400000000025,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:11:34.121227+00:00",
+  "submission_url": "https://leetcode.cn/problems/my-calendar-iii/submissions/764155702/",
+  "runtimeDisplay": "392 ms",
+  "memoryDisplay": "22.1 MB",
+  "passedTestCaseCnt": 98,
+  "totalTestCaseCnt": 98,
+  "timestamp": 1797495089,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 45,
+    "examples_sha256": "491d518ac84f9a80d6b2dc3c56c3910796000ff58e65a70bcc73dfcda955a02b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6c71b08a1641e530e56c6b4c7faa218608a0d886476562ad2d25b678bcf09246",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155702"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/my-calendar-iii/submissions/764155702/",
+    "testCases": 98,
+    "runtime": 89.23060000000001,
+    "memory": 24.614400000000025,
+    "runtimeDisplay": "392 ms",
+    "memoryDisplay": "22.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:11:34.121227+00:00"
+  }
+}

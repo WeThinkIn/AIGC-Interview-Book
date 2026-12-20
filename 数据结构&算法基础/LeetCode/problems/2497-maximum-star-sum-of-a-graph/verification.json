@@ -1,0 +1,21 @@
+{
+  "question_id": "2497",
+  "internal_id": "2590",
+  "slug": "maximum-star-sum-of-a-graph",
+  "source_url": "https://leetcode.cn/problems/maximum-star-sum-of-a-graph/",
+  "language": "python3",
+  "source_sha256": "69baa204376d6d34a89e52d814bd3e046aee37da423577bfd98c1da762150192",
+  "snapshot_sha256": "72f14f3e5958978f670db1b486b652be1a79db24d16fdd503c71cc440f0c6a9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "654c61894da84c851858a80b7ad325f177aa0effde4ec50de3969bc45bbb251e"
+  }
+}

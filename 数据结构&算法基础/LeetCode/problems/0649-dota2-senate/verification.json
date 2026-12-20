@@ -1,0 +1,50 @@
+{
+  "question_id": "649",
+  "internal_id": "649",
+  "slug": "dota2-senate",
+  "source_url": "https://leetcode.cn/problems/dota2-senate/",
+  "language": "python3",
+  "source_sha256": "7f3c05fdec60b31ff8ec0dbb0a2932f9cbd263fe58b80373b9294735721e211c",
+  "snapshot_sha256": "d4633eb6f9f6f14c5381f2116c8b361cfb443e28b2c1302e886ad23d19cc0165",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151045,
+  "runtimePercentile": 48.0279,
+  "memoryPercentile": 27.610400000000027,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:43:35.674491+00:00",
+  "submission_url": "https://leetcode.cn/problems/dota2-senate/submissions/764151045/",
+  "runtimeDisplay": "15 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 83,
+  "totalTestCaseCnt": 83,
+  "timestamp": 1797493411,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "d363d1b3990c82db82c7faf7acade6f758da7adcf426bc0db7ad31ac8ac30676"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7f3c05fdec60b31ff8ec0dbb0a2932f9cbd263fe58b80373b9294735721e211c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151045"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/dota2-senate/submissions/764151045/",
+    "testCases": 83,
+    "runtime": 48.0279,
+    "memory": 27.610400000000027,
+    "runtimeDisplay": "15 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:43:35.674491+00:00"
+  }
+}

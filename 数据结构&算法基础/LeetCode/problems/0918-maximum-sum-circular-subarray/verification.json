@@ -1,0 +1,21 @@
+{
+  "question_id": "918",
+  "internal_id": "954",
+  "slug": "maximum-sum-circular-subarray",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-circular-subarray/",
+  "language": "python3",
+  "source_sha256": "f5ad9d33cc299a8b482da1df363d411fdeb5448152ec447a8a8895c17d18d718",
+  "snapshot_sha256": "0469044f9da38745308c210078d340c71dd13cdd340671ce69304675ac877620",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "5a78f7c8e9234e6cc257615690bb0a64f4dc1b018f504c6313d28ae31bb15007"
+  }
+}

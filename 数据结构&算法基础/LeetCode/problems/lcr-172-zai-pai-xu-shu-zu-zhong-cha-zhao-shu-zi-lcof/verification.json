@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 172",
+  "internal_id": "100329",
+  "slug": "zai-pai-xu-shu-zu-zhong-cha-zhao-shu-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/zai-pai-xu-shu-zu-zhong-cha-zhao-shu-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "4587a93fe00b42c2ab0d008e32af73bde5544cb5284b69106679f1dcf82d9f30",
+  "snapshot_sha256": "cf16fcf7eccaa8ed5502ef02d1c59156c79d2479368d2b6ebf9753c5f2252864",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "69c19f275bbd57d5c1d2b923025496cfbd20d73e289f61f03b3755559aed3ee1"
+  }
+}

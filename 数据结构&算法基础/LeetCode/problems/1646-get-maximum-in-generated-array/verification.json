@@ -1,0 +1,21 @@
+{
+  "question_id": "1646",
+  "internal_id": "1769",
+  "slug": "get-maximum-in-generated-array",
+  "source_url": "https://leetcode.cn/problems/get-maximum-in-generated-array/",
+  "language": "python3",
+  "source_sha256": "f116368491c8df2a5d18715658b137055983f2b22c31b2056a59479c50b07e7e",
+  "snapshot_sha256": "a2be336e7deac6dd025560c48f44a775888b6cfab4acb427d053606301f6dda7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "dc8a741cdc59d4ebc2c1694c173a79439ac78c968869fa8b3ea680df5789b09c"
+  }
+}

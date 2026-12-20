@@ -1,0 +1,21 @@
+{
+  "question_id": "1982",
+  "internal_id": "2109",
+  "slug": "find-array-given-subset-sums",
+  "source_url": "https://leetcode.cn/problems/find-array-given-subset-sums/",
+  "language": "python3",
+  "source_sha256": "504ef45d9c1f1dec46acd648930a4c7d967eefcaafafa224cd6440f189da0877",
+  "snapshot_sha256": "dbfd1e601d76fa0e8ee78e0c4842eabc4f633d58e295a8bd50e1a000b62db84d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "c63c65eaf4e178dd5427154b48908d178350ccc49066f16f3f2ea1a4e3612fbc"
+  }
+}

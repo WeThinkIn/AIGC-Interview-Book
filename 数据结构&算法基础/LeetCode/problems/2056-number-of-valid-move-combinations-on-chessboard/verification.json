@@ -1,0 +1,21 @@
+{
+  "question_id": "2056",
+  "internal_id": "2166",
+  "slug": "number-of-valid-move-combinations-on-chessboard",
+  "source_url": "https://leetcode.cn/problems/number-of-valid-move-combinations-on-chessboard/",
+  "language": "python3",
+  "source_sha256": "dab9b66976eec524c4ff81f45c54d7b44aa65b5e7946e7250dce3a0787aa6f6d",
+  "snapshot_sha256": "17f3c6996a5686f358ddc7dcd374ffd0322fb85e7d932d158ea976cc61dcd525",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7a98fb23730ab0ad9d2aa1aed520ff70f82f67c939a75be532fec1131b1a9187"
+  }
+}

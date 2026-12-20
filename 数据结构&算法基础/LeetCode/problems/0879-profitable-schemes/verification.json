@@ -1,0 +1,21 @@
+{
+  "question_id": "879",
+  "internal_id": "911",
+  "slug": "profitable-schemes",
+  "source_url": "https://leetcode.cn/problems/profitable-schemes/",
+  "language": "python3",
+  "source_sha256": "f129b4b70b01fcfa6feb6cf4fedf067c31d58908072465dac7d103625dabd50a",
+  "snapshot_sha256": "0ae6012f04bfc9862c8748dc03857f4cf0c82475059e776259d579a6a0e6b8ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "55864b5c4fb65ea059f1470beb5b8e0611cd90ceb926eb557fe919ae72aa138c"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "121",
+  "internal_id": "121",
+  "slug": "best-time-to-buy-and-sell-stock",
+  "source_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/",
+  "language": "python3",
+  "source_sha256": "01a8e40eb1fa389ae0c36f5e1d95ac5887adfc7f9e198d05e0cca142ed8d660c",
+  "snapshot_sha256": "d62f0bb69c586c73e16b33bbdc3b790df2f9dd8434b717ba97f2736797b317ea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764030170,
+  "runtimePercentile": 96.73650000000002,
+  "memoryPercentile": 92.83310000000017,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:52:03.997348+00:00",
+  "submission_url": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/submissions/764030170/",
+  "runtimeDisplay": "24 ms",
+  "memoryDisplay": "28 MB",
+  "passedTestCaseCnt": 213,
+  "totalTestCaseCnt": 213,
+  "timestamp": 1797403922,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "01a8e40eb1fa389ae0c36f5e1d95ac5887adfc7f9e198d05e0cca142ed8d660c",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764030170"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/submissions/764030170/",
+    "testCases": 213,
+    "runtime": 96.73650000000002,
+    "memory": 92.83310000000017,
+    "runtimeDisplay": "24 ms",
+    "memoryDisplay": "28 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:52:03.997348+00:00"
+  }
+}

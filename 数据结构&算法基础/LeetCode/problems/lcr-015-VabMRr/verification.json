@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 015",
+  "internal_id": "1000251",
+  "slug": "VabMRr",
+  "source_url": "https://leetcode.cn/problems/VabMRr/",
+  "language": "python3",
+  "source_sha256": "79e46425304b40188ee46a30897cfaad2e1de96ea155c4c0304070b10792a8ed",
+  "snapshot_sha256": "4ea3b7380b4dbf615b641dd10256a3605e62ad208444a28f25982f5b57b45f1d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "093695e98cca6df3752aa89904ef2049d471abc8b7e8a35d5a7f46d9480c2823"
+  }
+}

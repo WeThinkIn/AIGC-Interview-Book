@@ -1,0 +1,11 @@
+{
+  "number": 44,
+  "title": "通配符匹配",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "28c94120dd39b04f0ffdd3e4eeb47202ebf8e3609f3b697d11d7e95e8f20209e",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

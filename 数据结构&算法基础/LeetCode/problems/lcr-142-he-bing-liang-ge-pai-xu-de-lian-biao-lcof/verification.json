@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 142",
+  "internal_id": "100286",
+  "slug": "he-bing-liang-ge-pai-xu-de-lian-biao-lcof",
+  "source_url": "https://leetcode.cn/problems/he-bing-liang-ge-pai-xu-de-lian-biao-lcof/",
+  "language": "python3",
+  "source_sha256": "11ea7795c669ab6d560280dff3e9dca8e89ecab3b5173976a2403d117637812f",
+  "snapshot_sha256": "df2aa73c3f4115475e4192e8b8122c9c8900642718ebaf4090c671d64180aae1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "b6118e099f45eba377d68643efd2ff7dc38468c035781e540469eeed195f0ef4"
+  }
+}

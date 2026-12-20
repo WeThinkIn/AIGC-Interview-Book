@@ -1,0 +1,50 @@
+{
+  "question_id": "492",
+  "internal_id": "492",
+  "slug": "construct-the-rectangle",
+  "source_url": "https://leetcode.cn/problems/construct-the-rectangle/",
+  "language": "python3",
+  "source_sha256": "36a00b93881c1114a3e5b4b358b953bac7defbd4c36b470084c3a083a796b9b2",
+  "snapshot_sha256": "3b5dde005c46aa216779b886bac4f136da8ca7e63a34e27b3cd462f3d947742d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052159,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 88.41419999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:03:51.668768+00:00",
+  "submission_url": "https://leetcode.cn/problems/construct-the-rectangle/submissions/764052159/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 52,
+  "totalTestCaseCnt": 52,
+  "timestamp": 1797411830,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "865562acb38f4aa23659d2ee337392bb9a6113fe29fd65a125b0b3fdedb79ca8"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "36a00b93881c1114a3e5b4b358b953bac7defbd4c36b470084c3a083a796b9b2",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052159"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/construct-the-rectangle/submissions/764052159/",
+    "testCases": 52,
+    "runtime": 100.0,
+    "memory": 88.41419999999994,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:03:51.668768+00:00"
+  }
+}

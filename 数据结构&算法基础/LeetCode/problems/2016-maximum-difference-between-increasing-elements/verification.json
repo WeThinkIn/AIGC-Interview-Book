@@ -1,0 +1,21 @@
+{
+  "question_id": "2016",
+  "internal_id": "2144",
+  "slug": "maximum-difference-between-increasing-elements",
+  "source_url": "https://leetcode.cn/problems/maximum-difference-between-increasing-elements/",
+  "language": "python3",
+  "source_sha256": "75ca295a6543cb7ad2b72cfd1acf31882142722c594b44b6e30267863b4804c2",
+  "snapshot_sha256": "cfb22d29e5f5bb71bd14c8335e681ddc517a6edb695c18dee5a71adf67677f49",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a0273a994faef1a1b2a79aedb63f2b9256f284b074d8d353d9e97cb0bf22de42"
+  }
+}

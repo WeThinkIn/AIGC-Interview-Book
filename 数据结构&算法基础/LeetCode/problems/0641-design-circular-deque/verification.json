@@ -1,0 +1,50 @@
+{
+  "question_id": "641",
+  "internal_id": "859",
+  "slug": "design-circular-deque",
+  "source_url": "https://leetcode.cn/problems/design-circular-deque/",
+  "language": "python3",
+  "source_sha256": "e459d3c32346ad54f583a538cffeec0e0c61c09307532dc0e4e6ca89a22797a7",
+  "snapshot_sha256": "01594a43d07539be8be1ec890e1eb1f3f15443ec6ab52556afecb217a6c2fd63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764150668,
+  "runtimePercentile": 70.71820000000001,
+  "memoryPercentile": 100.0,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:41:14.510604+00:00",
+  "submission_url": "https://leetcode.cn/problems/design-circular-deque/submissions/764150668/",
+  "runtimeDisplay": "6 ms",
+  "memoryDisplay": "19.6 MB",
+  "passedTestCaseCnt": 54,
+  "totalTestCaseCnt": 54,
+  "timestamp": 1797493270,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 52,
+    "examples_sha256": "ec3314b400e800552ef3fc970e63dbd6d6a8732a5791b2e143610898ae547a03"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "e459d3c32346ad54f583a538cffeec0e0c61c09307532dc0e4e6ca89a22797a7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764150668"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/design-circular-deque/submissions/764150668/",
+    "testCases": 54,
+    "runtime": 70.71820000000001,
+    "memory": 100.0,
+    "runtimeDisplay": "6 ms",
+    "memoryDisplay": "19.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:41:14.510604+00:00"
+  }
+}

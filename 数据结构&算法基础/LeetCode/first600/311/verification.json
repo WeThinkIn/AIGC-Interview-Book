@@ -1,0 +1,62 @@
+{
+  "number": 311,
+  "title": "稀疏矩阵的乘法",
+  "slug": "sparse-matrix-multiplication",
+  "url": "https://leetcode.cn/problems/sparse-matrix-multiplication/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "311",
+      "internal_id": "311",
+      "slug": "sparse-matrix-multiplication",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sparse-matrix-multiplication/",
+      "file": "solution.py",
+      "source_sha256": "1772af60bf3bb3a84bc0d56d13a697fef5814adff99ddef3181a8937ce7e9445",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 120,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "311",
+      "internal_id": "311",
+      "slug": "sparse-matrix-multiplication",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sparse-matrix-multiplication/",
+      "file": "solution.cpp",
+      "source_sha256": "897df807d2a8d019f4601af3ff445857207d3feaf35bb9e8baa98625d07673f8",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "24c1394f5a7b68f6cfe0f21fb043313cb00360d2e5aacd308095e3473aa987c1"
+    },
+    {
+      "question_id": "311",
+      "internal_id": "311",
+      "slug": "sparse-matrix-multiplication",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/sparse-matrix-multiplication/",
+      "file": "Solution.java",
+      "source_sha256": "111d23229f1dbd87b116f4cdd4b524aae5288ef09553efe9b461c3ca6d0cfc9e",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "24c1394f5a7b68f6cfe0f21fb043313cb00360d2e5aacd308095e3473aa987c1"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0311.Sparse%20Matrix%20Multiplication/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

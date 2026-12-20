@@ -1,0 +1,21 @@
+{
+  "question_id": "2224",
+  "internal_id": "2345",
+  "slug": "minimum-number-of-operations-to-convert-time",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-convert-time/",
+  "language": "python3",
+  "source_sha256": "0d735511725c752f1623372444ac73a4f11f5d607c1ac68261ff999d8765fd28",
+  "snapshot_sha256": "e78f4ee96952596f1f24135d9e55bf935e949ff2b2dd3a9299d113cc0a3ee1d3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "86901bc06c681edcad2c5526a506d61dbd7f6bb204959b1b84017040c4a79511"
+  }
+}

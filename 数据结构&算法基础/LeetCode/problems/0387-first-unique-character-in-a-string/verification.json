@@ -1,0 +1,50 @@
+{
+  "question_id": "387",
+  "internal_id": "387",
+  "slug": "first-unique-character-in-a-string",
+  "source_url": "https://leetcode.cn/problems/first-unique-character-in-a-string/",
+  "language": "python3",
+  "source_sha256": "50ac0f210db9598419ded925fe7af8abd02014af906b3cb9e6fd19d1dca53911",
+  "snapshot_sha256": "adcc86d7514315d69283ee4c49ca571fcb34e683c3b89b976d4b3c7e95da454a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764047032,
+  "runtimePercentile": 80.40579999999997,
+  "memoryPercentile": 45.7452999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:34:10.808217+00:00",
+  "submission_url": "https://leetcode.cn/problems/first-unique-character-in-a-string/submissions/764047032/",
+  "runtimeDisplay": "50 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 107,
+  "totalTestCaseCnt": 107,
+  "timestamp": 1797410051,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "9ed691ac2df618b0f06727841871494a64f7af7bb447c0bb49e878f4453c435b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "50ac0f210db9598419ded925fe7af8abd02014af906b3cb9e6fd19d1dca53911",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764047032"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/first-unique-character-in-a-string/submissions/764047032/",
+    "testCases": 107,
+    "runtime": 80.40579999999997,
+    "memory": 45.7452999999999,
+    "runtimeDisplay": "50 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:34:10.808217+00:00"
+  }
+}

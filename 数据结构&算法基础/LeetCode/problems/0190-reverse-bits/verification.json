@@ -1,0 +1,50 @@
+{
+  "question_id": "190",
+  "internal_id": "190",
+  "slug": "reverse-bits",
+  "source_url": "https://leetcode.cn/problems/reverse-bits/",
+  "language": "python3",
+  "source_sha256": "6a6930143046f877e8672f030794b21d064cd09dec0f01b1b8cd097cf342119a",
+  "snapshot_sha256": "1eff7bad6d82b9bd59e0ad0aa03e5c548c9ef1abebef8a34939922b8c9ae2406",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039420,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 81.95869999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:48:24.346258+00:00",
+  "submission_url": "https://leetcode.cn/problems/reverse-bits/submissions/764039420/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 600,
+  "totalTestCaseCnt": 600,
+  "timestamp": 1797407305,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "a72ef4bc27a2bc8cf11aae20efbc6edcc7e3f3afdbc7fa5cd2856c5d82fef13b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "6a6930143046f877e8672f030794b21d064cd09dec0f01b1b8cd097cf342119a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039420"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/reverse-bits/submissions/764039420/",
+    "testCases": 600,
+    "runtime": 100.0,
+    "memory": 81.95869999999994,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:48:24.346258+00:00"
+  }
+}

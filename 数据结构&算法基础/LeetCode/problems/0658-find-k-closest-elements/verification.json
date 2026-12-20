@@ -1,0 +1,50 @@
+{
+  "question_id": "658",
+  "internal_id": "658",
+  "slug": "find-k-closest-elements",
+  "source_url": "https://leetcode.cn/problems/find-k-closest-elements/",
+  "language": "python3",
+  "source_sha256": "93cb17b2e3f82c5f7417ffc56592777e979dc491f8145d52195d74001fb83eef",
+  "snapshot_sha256": "89fd5599118994455840352ac4001ccad594784606068fcb508e9e7581a01081",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151550,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 89.95799999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:46:23.110498+00:00",
+  "submission_url": "https://leetcode.cn/problems/find-k-closest-elements/submissions/764151550/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "20.3 MB",
+  "passedTestCaseCnt": 70,
+  "totalTestCaseCnt": 70,
+  "timestamp": 1797493579,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "4d3d215d933873f2cdb5da69dcc5f558b5106eff4fff7fd2bd3bd4a89d646c92"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "93cb17b2e3f82c5f7417ffc56592777e979dc491f8145d52195d74001fb83eef",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151550"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/find-k-closest-elements/submissions/764151550/",
+    "testCases": 70,
+    "runtime": 100.0,
+    "memory": 89.95799999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "20.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:46:23.110498+00:00"
+  }
+}

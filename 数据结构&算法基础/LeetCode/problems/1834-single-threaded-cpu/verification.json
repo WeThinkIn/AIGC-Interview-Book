@@ -1,0 +1,21 @@
+{
+  "question_id": "1834",
+  "internal_id": "1962",
+  "slug": "single-threaded-cpu",
+  "source_url": "https://leetcode.cn/problems/single-threaded-cpu/",
+  "language": "python3",
+  "source_sha256": "f105f9972ba405d9d0f960c7ac0f06746840eaadcbfd0ae9368115aa15b953e8",
+  "snapshot_sha256": "8badef198df52ec252bc76872e8fdf10a11777f894ddf961c0dbe98ac6ddd532",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a88eb6a9eb12bf0f8016b5b4bc11b8a9fe43be5e7c2727b92f6241078a464dca"
+  }
+}

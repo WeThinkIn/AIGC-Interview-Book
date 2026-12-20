@@ -1,0 +1,50 @@
+{
+  "question_id": "423",
+  "internal_id": "423",
+  "slug": "reconstruct-original-digits-from-english",
+  "source_url": "https://leetcode.cn/problems/reconstruct-original-digits-from-english/",
+  "language": "python3",
+  "source_sha256": "7a064eca349e041d4bd8c84e92f6305028bdf183cca95a846b06ef354849b856",
+  "snapshot_sha256": "97411f6e99666a08a96724b87c3a85490fcd0af63674227a50169ca91a3bdf48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048879,
+  "runtimePercentile": 73.8095,
+  "memoryPercentile": 33.33240000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:44:50.882371+00:00",
+  "submission_url": "https://leetcode.cn/problems/reconstruct-original-digits-from-english/submissions/764048879/",
+  "runtimeDisplay": "12 ms",
+  "memoryDisplay": "19.5 MB",
+  "passedTestCaseCnt": 24,
+  "totalTestCaseCnt": 24,
+  "timestamp": 1797410689,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "74d40645e4b98f825c3bebc180e15f964e4b82e1e2c1182b615e7045a5f6ae6f"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7a064eca349e041d4bd8c84e92f6305028bdf183cca95a846b06ef354849b856",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048879"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/reconstruct-original-digits-from-english/submissions/764048879/",
+    "testCases": 24,
+    "runtime": 73.8095,
+    "memory": 33.33240000000001,
+    "runtimeDisplay": "12 ms",
+    "memoryDisplay": "19.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:44:50.882371+00:00"
+  }
+}

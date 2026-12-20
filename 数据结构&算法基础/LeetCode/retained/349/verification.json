@@ -1,0 +1,11 @@
+{
+  "number": 349,
+  "title": "两个数组的交集",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "7313a72891685d8218a546fdd1c638f502f453aeb70f55da6fab901897d51818",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 75,
+  "official_status": "not_submitted"
+}

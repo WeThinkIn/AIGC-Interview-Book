@@ -1,0 +1,21 @@
+{
+  "question_id": "1206",
+  "internal_id": "1337",
+  "slug": "design-skiplist",
+  "source_url": "https://leetcode.cn/problems/design-skiplist/",
+  "language": "python3",
+  "source_sha256": "270f117d531ce8fa25cb39336dae98049c30251200a03a9b6998ba415dcb873c",
+  "snapshot_sha256": "ac06a52e3c772ea2d33718117d48a864d45b418bda3a1d08e76819d23f141222",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 68,
+    "examples_sha256": "334e5d28f38334ac1c72dcc82184d25713a758eca7d516ab1140a50c8207f293"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "235",
+  "internal_id": "235",
+  "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "source_url": "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+  "language": "python3",
+  "source_sha256": "697ff99f0eab9d94ae2e06916cb4cadfeee024e5a0216f3807d436171d826134",
+  "snapshot_sha256": "28f6ccf988cdc619e6a28fd5c8d830f5e46006b4c5f5d9fa640947e432d4f1d5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764040005,
+  "runtimePercentile": 72.10419999999995,
+  "memoryPercentile": 93.00199999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:52:01.462985+00:00",
+  "submission_url": "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/764040005/",
+  "runtimeDisplay": "69 ms",
+  "memoryDisplay": "21.5 MB",
+  "passedTestCaseCnt": 31,
+  "totalTestCaseCnt": 31,
+  "timestamp": 1797407521,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 64,
+    "examples_sha256": "b9445d2560b8397f8227e6a58c1a77359dd430c6a886db7b9d4875a933c7b15b"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "697ff99f0eab9d94ae2e06916cb4cadfeee024e5a0216f3807d436171d826134",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764040005"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/764040005/",
+    "testCases": 31,
+    "runtime": 72.10419999999995,
+    "memory": 93.00199999999992,
+    "runtimeDisplay": "69 ms",
+    "memoryDisplay": "21.5 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:52:01.462985+00:00"
+  }
+}

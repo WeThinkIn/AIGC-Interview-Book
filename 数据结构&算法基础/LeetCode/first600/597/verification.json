@@ -1,0 +1,45 @@
+{
+  "number": 597,
+  "title": "好友申请 I：总体通过率",
+  "slug": "friend-requests-i-overall-acceptance-rate",
+  "url": "https://leetcode.cn/problems/friend-requests-i-overall-acceptance-rate/",
+  "category": "数据库",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "597",
+      "internal_id": "597",
+      "slug": "friend-requests-i-overall-acceptance-rate",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/friend-requests-i-overall-acceptance-rate/",
+      "file": "solution.sql",
+      "source_sha256": "2b5cc1e31dae225c818441a1dcb520e8d71664bf3d27a94106b29f137214c72e",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "597",
+      "internal_id": "597",
+      "slug": "friend-requests-i-overall-acceptance-rate",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/friend-requests-i-overall-acceptance-rate/",
+      "file": "pandas_answer.py",
+      "source_sha256": "08f2710bd2534a6b8dcd27687c26ab36a77011814da392588ad93914f78d37f8",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 3,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0597.Friend%20Requests%20I%20Overall%20Acceptance%20Rate/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

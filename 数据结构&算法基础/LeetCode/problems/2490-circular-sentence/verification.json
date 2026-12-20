@@ -1,0 +1,21 @@
+{
+  "question_id": "2490",
+  "internal_id": "2580",
+  "slug": "circular-sentence",
+  "source_url": "https://leetcode.cn/problems/circular-sentence/",
+  "language": "python3",
+  "source_sha256": "abefc0d37879093f7bf5ba73a6acbaf9609f350be0c746c80093a5c874ef4703",
+  "snapshot_sha256": "3a557a00668617242ea7a5e00f23869e50929ac75eba9fa3fa06a6d608157db7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4f32439b99e274e0374be0ea730f2371d40576a2e0650bb2a316f5a1dd9cebc8"
+  }
+}

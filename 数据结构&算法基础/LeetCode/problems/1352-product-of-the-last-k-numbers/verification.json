@@ -1,0 +1,21 @@
+{
+  "question_id": "1352",
+  "internal_id": "1477",
+  "slug": "product-of-the-last-k-numbers",
+  "source_url": "https://leetcode.cn/problems/product-of-the-last-k-numbers/",
+  "language": "python3",
+  "source_sha256": "889618b4d8bd5fc20554df1b4213d91a1097795ece8147e220357e388ada513d",
+  "snapshot_sha256": "a30438f1ec34b87168d961c1ad0441a934a783264ad1a3d1094309e76381e86f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 84,
+    "examples_sha256": "f847023aae35684604edf9069c962873e0f34fe7823dc8841d6d549da802c420"
+  }
+}

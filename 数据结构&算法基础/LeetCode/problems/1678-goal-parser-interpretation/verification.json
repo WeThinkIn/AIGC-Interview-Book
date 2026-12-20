@@ -1,0 +1,21 @@
+{
+  "question_id": "1678",
+  "internal_id": "1797",
+  "slug": "goal-parser-interpretation",
+  "source_url": "https://leetcode.cn/problems/goal-parser-interpretation/",
+  "language": "python3",
+  "source_sha256": "7a04a3252024707d8c3d59b4417bd47a011b9ab93eab41afca80f03f2e635b54",
+  "snapshot_sha256": "9f1b0cfe26f604e7e60ed106283cb86b1808054f4f0cb8437a9747a8ad8d528a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "aa1afccee68d893fb9a5f22bf8101d11a40552ab029b99f3695ff13b0acef859"
+  }
+}

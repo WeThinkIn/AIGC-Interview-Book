@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 021",
+  "internal_id": "1000257",
+  "slug": "SLwz0R",
+  "source_url": "https://leetcode.cn/problems/SLwz0R/",
+  "language": "python3",
+  "source_sha256": "1c06127dc9086669d1aecd61cca430e8b731b921d3283496e51911d12e7de3bc",
+  "snapshot_sha256": "fbbfb6c0b8c62620a0c5a98a3282d9e2abcbbd6e12edc3b005eb732a7853ddfd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "561d018b18d0c144eb34e44e5298c4691f8abab8329b0f9d8def3f3355fb6d31"
+  }
+}

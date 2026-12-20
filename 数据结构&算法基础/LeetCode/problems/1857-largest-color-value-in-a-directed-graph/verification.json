@@ -1,0 +1,21 @@
+{
+  "question_id": "1857",
+  "internal_id": "1986",
+  "slug": "largest-color-value-in-a-directed-graph",
+  "source_url": "https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/",
+  "language": "python3",
+  "source_sha256": "ea6318730ee655c4cb93a10940c8052f63a43eabc9d6aad7b4cafb0893c20fdb",
+  "snapshot_sha256": "2006f37c9bcac8f59756faf25fd37e939e2839bda4f355de9160da31119a935c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2bdb98af282c91bcd195d45f4af67c1e0d3dd0b9848da0734807de33241357a6"
+  }
+}

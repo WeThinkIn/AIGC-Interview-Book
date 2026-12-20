@@ -1,0 +1,21 @@
+{
+  "question_id": "2311",
+  "internal_id": "2395",
+  "slug": "longest-binary-subsequence-less-than-or-equal-to-k",
+  "source_url": "https://leetcode.cn/problems/longest-binary-subsequence-less-than-or-equal-to-k/",
+  "language": "python3",
+  "source_sha256": "7e16023b8379529f1f7261aeb7a380af3cba06f2936cf2f8c8dafcdd96b70f01",
+  "snapshot_sha256": "c791d7de4ae86bbb42eb40d7b92aee67479473907c4845d316626805f4f83b48",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "cceaa8005af063ec96e146b1ebd9cabcf62c6365e6e9a87a61b9cc365d2fb663"
+  }
+}

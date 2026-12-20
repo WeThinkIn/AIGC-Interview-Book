@@ -1,0 +1,21 @@
+{
+  "question_id": "996",
+  "internal_id": "1038",
+  "slug": "number-of-squareful-arrays",
+  "source_url": "https://leetcode.cn/problems/number-of-squareful-arrays/",
+  "language": "python3",
+  "source_sha256": "9fffd403b68ee6b078d8ce3e5d3ff6149324f3978e438f57b9031726d0617c7a",
+  "snapshot_sha256": "d2c089b9b678fe76fca82c2b66124658e05bb979d0d338732d7564538d35ecbd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "4771c5e504411b1f3207d7e988ca6f688dd40e46dde544c45ca15c4957a95b00"
+  }
+}

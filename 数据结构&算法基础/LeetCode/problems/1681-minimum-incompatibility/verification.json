@@ -1,0 +1,21 @@
+{
+  "question_id": "1681",
+  "internal_id": "1799",
+  "slug": "minimum-incompatibility",
+  "source_url": "https://leetcode.cn/problems/minimum-incompatibility/",
+  "language": "python3",
+  "source_sha256": "dea6ce668ca80da0bbeb8033422f1431ae2ace898986f1e59a7374ceeec91068",
+  "snapshot_sha256": "48dc64ac1f27d13a8a3fa1e4a6775aa6aec7cc412f9c57446137ce32b7cbe5d7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "5170d64740845ac949eb533ff342de649dc84b6f283e8ab0d9d15b24587db74b"
+  }
+}

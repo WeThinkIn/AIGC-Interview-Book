@@ -1,0 +1,21 @@
+{
+  "question_id": "1372",
+  "internal_id": "1474",
+  "slug": "longest-zigzag-path-in-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/longest-zigzag-path-in-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "2783d365d1fdc269f345a5ae05fe62fcde4fc2ff36d92e2932fc4feb73a91466",
+  "snapshot_sha256": "0adede6d2c6d8370cdc1cda54da0f92e90de17b39cd1f2237b9944b57e0e9e2c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "fa13efabe6146103389fc4add8ca3fec4c885e92078e2e85771c7ef4fcae9bee"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1263",
+  "internal_id": "1389",
+  "slug": "minimum-moves-to-move-a-box-to-their-target-location",
+  "source_url": "https://leetcode.cn/problems/minimum-moves-to-move-a-box-to-their-target-location/",
+  "language": "python3",
+  "source_sha256": "36422edb1b8ff73c5b0f30888c4bc1f84dc5c233f4fd7abf92e364f80f90fe53",
+  "snapshot_sha256": "cab7f3f60856efcfe67ec11dc81b532d9021de422840956f021997ae7e6d6783",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "c5c0a7fc000fb2b252b127ff7567d785e31124109db84f7487759d54bebdff8f"
+  }
+}

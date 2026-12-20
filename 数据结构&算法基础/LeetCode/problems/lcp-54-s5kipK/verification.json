@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 54",
+  "internal_id": "1000437",
+  "slug": "s5kipK",
+  "source_url": "https://leetcode.cn/problems/s5kipK/",
+  "language": "python3",
+  "source_sha256": "e9edb1474081fcd01cf19ad18c8dbf7a9968107f16ddd7b40eb60c03e4234a37",
+  "snapshot_sha256": "7d648a8d255bc98ed154190a832a0a7b5548f329b5eb044c620b09c3aa887683",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 891,
+    "examples_sha256": "e978924cd88f801639d7f7ce0d334a69f6b6597df05c125e9ba08b2bb87b247e"
+  }
+}

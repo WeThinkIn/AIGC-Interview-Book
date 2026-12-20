@@ -1,0 +1,21 @@
+{
+  "question_id": "1156",
+  "internal_id": "1261",
+  "slug": "swap-for-longest-repeated-character-substring",
+  "source_url": "https://leetcode.cn/problems/swap-for-longest-repeated-character-substring/",
+  "language": "python3",
+  "source_sha256": "41846f469443349521b0d71e2323b4d2a46b579928731457b44808960e7da4cb",
+  "snapshot_sha256": "b03b42ff63e9c62d9192743e2fc58548de2269968cb7836df894d94009470ed9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 42,
+    "examples_sha256": "73f72d811703c32e931411fafc5a1b83f8901c1a9c5bfacd8d6d73bcd6fb9076"
+  }
+}

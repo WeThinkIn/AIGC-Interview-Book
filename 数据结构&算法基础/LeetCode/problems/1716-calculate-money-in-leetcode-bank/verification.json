@@ -1,0 +1,21 @@
+{
+  "question_id": "1716",
+  "internal_id": "1817",
+  "slug": "calculate-money-in-leetcode-bank",
+  "source_url": "https://leetcode.cn/problems/calculate-money-in-leetcode-bank/",
+  "language": "python3",
+  "source_sha256": "cf27999ae29440ea014aad608d9c028434abc4299a69258b04c0d647ebe36411",
+  "snapshot_sha256": "883ba027fa35ef9d9d549699158bb41b209dafcb15c3c9c71e9c3687b9350d56",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "d256aa01d78529f70809e383758b0649a7cc14b236689db2f79f1aa3147a5773"
+  }
+}

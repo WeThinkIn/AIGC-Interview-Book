@@ -1,0 +1,21 @@
+{
+  "question_id": "966",
+  "internal_id": "1006",
+  "slug": "vowel-spellchecker",
+  "source_url": "https://leetcode.cn/problems/vowel-spellchecker/",
+  "language": "python3",
+  "source_sha256": "30b1df9e00c292658447a186689b8dd598d12d8c5db1cd551a297061523ef9e1",
+  "snapshot_sha256": "c38625a1411f1968a75a1d0f7077edcba021b3daad349ceb1c04f44931c6b2a3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "78bfa68fb230136d63fa35b04b5f9396591a853baa2962348ac560893dba3dcb"
+  }
+}

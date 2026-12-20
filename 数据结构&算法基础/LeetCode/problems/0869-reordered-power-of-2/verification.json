@@ -1,0 +1,21 @@
+{
+  "question_id": "869",
+  "internal_id": "900",
+  "slug": "reordered-power-of-2",
+  "source_url": "https://leetcode.cn/problems/reordered-power-of-2/",
+  "language": "python3",
+  "source_sha256": "9b711297ef29df3b84f1da9401cd7cda2b01ee5f397e3adc25440890c8aba2da",
+  "snapshot_sha256": "c6a3122bd1473ec7086724c0f2b3088f4b97be2e6afae66781df5ef3487cdcad",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "668eb024563849b7b263d4a7568e221215916223e8eee5bd88dae4d6cf2e8266"
+  }
+}

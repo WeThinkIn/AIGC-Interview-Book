@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 169",
+  "internal_id": "100316",
+  "slug": "di-yi-ge-zhi-chu-xian-yi-ci-de-zi-fu-lcof",
+  "source_url": "https://leetcode.cn/problems/di-yi-ge-zhi-chu-xian-yi-ci-de-zi-fu-lcof/",
+  "language": "python3",
+  "source_sha256": "f6ceff874c36288d71eafab8b75c3742f0c66453731afde57eee43bdbe3a8656",
+  "snapshot_sha256": "73cf9c89f048c4d3e8b7b03bfc2505ad2a1e800a9b2c726940edac5abd9c98af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "4b49b76fd5acfdde8e8349afde07c4357a201d53bb6dfacb9ab92dccbe57909f"
+  }
+}

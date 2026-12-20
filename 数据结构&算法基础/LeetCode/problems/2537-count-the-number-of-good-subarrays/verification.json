@@ -1,0 +1,21 @@
+{
+  "question_id": "2537",
+  "internal_id": "2626",
+  "slug": "count-the-number-of-good-subarrays",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-good-subarrays/",
+  "language": "python3",
+  "source_sha256": "0b0d1962140ffef87ef4b7b78989521dfd1cddb57b6d34fd55df59085183a624",
+  "snapshot_sha256": "4f7edce19e83dc80e0e2a6219d4651bad743ecd0f97ee649557877f66ead14ef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2f182af61b44c4bac7d63868d586ee3d578024540f5dec9ff4d21ee657a40943"
+  }
+}

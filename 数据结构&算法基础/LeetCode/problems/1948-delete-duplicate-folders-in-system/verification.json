@@ -1,0 +1,21 @@
+{
+  "question_id": "1948",
+  "internal_id": "2079",
+  "slug": "delete-duplicate-folders-in-system",
+  "source_url": "https://leetcode.cn/problems/delete-duplicate-folders-in-system/",
+  "language": "python3",
+  "source_sha256": "ae44af9b5b39512f8609f005306c6fa66bd311a61d6fed9b610fd3c9c99029aa",
+  "snapshot_sha256": "c1ceeef2e99f0dfefbd7ecc5fef512c242763356f959243fe49be1bdbde1e020",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "62effa96186ff79ce37ac5e92d1a33f8a5c18fc50c23139fcd0acc6ced2a1966"
+  }
+}

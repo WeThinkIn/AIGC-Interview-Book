@@ -1,0 +1,21 @@
+{
+  "question_id": "2561",
+  "internal_id": "2689",
+  "slug": "rearranging-fruits",
+  "source_url": "https://leetcode.cn/problems/rearranging-fruits/",
+  "language": "python3",
+  "source_sha256": "262f957633482bcdf6f0ad6e31d94f0eb4a2d86a0366644ea6179fcc9d4dd9ee",
+  "snapshot_sha256": "7054ea5a89fdcc800912be5953770fd67211713df389a04ef672751cc9ff801a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4b083ef3ccd47698c4b99b4b46a09fdb49046fadc0daa6b65aa112b10ed3ebad"
+  }
+}

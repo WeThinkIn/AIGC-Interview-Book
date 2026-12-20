@@ -1,0 +1,21 @@
+{
+  "question_id": "999",
+  "internal_id": "1041",
+  "slug": "available-captures-for-rook",
+  "source_url": "https://leetcode.cn/problems/available-captures-for-rook/",
+  "language": "python3",
+  "source_sha256": "3e14ad75f33e4a5b497ef06d74d1ad008b4a90db100f4bda6245d22671368016",
+  "snapshot_sha256": "95fe9c62f09538bf25d1db3fef8a6ac6fafe7c9b749910021dd1c63d5b493bc3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "1d64e78bf49da8854185e048213922cb1b01d24f78106a4d5062b942468e1aba"
+  }
+}

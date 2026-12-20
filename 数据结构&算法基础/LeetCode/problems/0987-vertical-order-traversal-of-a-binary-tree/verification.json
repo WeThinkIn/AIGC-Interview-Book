@@ -1,0 +1,21 @@
+{
+  "question_id": "987",
+  "internal_id": "1029",
+  "slug": "vertical-order-traversal-of-a-binary-tree",
+  "source_url": "https://leetcode.cn/problems/vertical-order-traversal-of-a-binary-tree/",
+  "language": "python3",
+  "source_sha256": "63b39f96fd5b3d41a4e1675003d07e9354ad80715b6d0c373d89dcac937cecfe",
+  "snapshot_sha256": "0c3592487786f7b44c3b5dec6f2976f25f23fc17cea4d1c99e4e4d107555bfe2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "1334f93bd62eb157d421271521efad917b1c8996e692d975655183033376d9b2"
+  }
+}

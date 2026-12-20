@@ -1,0 +1,50 @@
+{
+  "question_id": "567",
+  "internal_id": "567",
+  "slug": "permutation-in-string",
+  "source_url": "https://leetcode.cn/problems/permutation-in-string/",
+  "language": "python3",
+  "source_sha256": "bcd3d952723d50ab09c61d9e4d14ccf88480ba6f7de6ad6ad5860d6a263e1771",
+  "snapshot_sha256": "675a0a036cea2906c3aff5fefb65c642f38c29cd1b8b619631da347fcb3e827f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764148217,
+  "runtimePercentile": 92.49539999999999,
+  "memoryPercentile": 99.61530000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:27:21.051297+00:00",
+  "submission_url": "https://leetcode.cn/problems/permutation-in-string/submissions/764148217/",
+  "runtimeDisplay": "13 ms",
+  "memoryDisplay": "18.9 MB",
+  "passedTestCaseCnt": 111,
+  "totalTestCaseCnt": 111,
+  "timestamp": 1797492437,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "a9ae23ab14a48e306feb1f6c91206e5d589d2475edb2e227fd1795b9b72526ea"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bcd3d952723d50ab09c61d9e4d14ccf88480ba6f7de6ad6ad5860d6a263e1771",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764148217"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/permutation-in-string/submissions/764148217/",
+    "testCases": 111,
+    "runtime": 92.49539999999999,
+    "memory": 99.61530000000002,
+    "runtimeDisplay": "13 ms",
+    "memoryDisplay": "18.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:27:21.051297+00:00"
+  }
+}

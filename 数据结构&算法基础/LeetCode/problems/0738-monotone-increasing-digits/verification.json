@@ -1,0 +1,50 @@
+{
+  "question_id": "738",
+  "internal_id": "738",
+  "slug": "monotone-increasing-digits",
+  "source_url": "https://leetcode.cn/problems/monotone-increasing-digits/",
+  "language": "python3",
+  "source_sha256": "55ad7ae55e563b62500e92eb48d8e194956a87514c3dbd5543a688df2dfc35f8",
+  "snapshot_sha256": "fce95fba14570ea2cd7df467e24ad7699911e526fc91da4004a21135b66803cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764155970,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 36.59680000000009,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:13:11.070699+00:00",
+  "submission_url": "https://leetcode.cn/problems/monotone-increasing-digits/submissions/764155970/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 308,
+  "totalTestCaseCnt": 308,
+  "timestamp": 1797495186,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "d086b6beeac24c2730d73b55dfae5957a1568617cfacc019b8b64b3ba7da41da"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "55ad7ae55e563b62500e92eb48d8e194956a87514c3dbd5543a688df2dfc35f8",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764155970"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/monotone-increasing-digits/submissions/764155970/",
+    "testCases": 308,
+    "runtime": 100.0,
+    "memory": 36.59680000000009,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:13:11.070699+00:00"
+  }
+}

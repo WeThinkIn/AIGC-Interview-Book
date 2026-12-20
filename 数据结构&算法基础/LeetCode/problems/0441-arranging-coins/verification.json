@@ -1,0 +1,50 @@
+{
+  "question_id": "441",
+  "internal_id": "441",
+  "slug": "arranging-coins",
+  "source_url": "https://leetcode.cn/problems/arranging-coins/",
+  "language": "python3",
+  "source_sha256": "1cb1e5c4c3eb321c3c2b1d40893263fb216b1a974de725d522c930dc310cfeb3",
+  "snapshot_sha256": "115cecb35a34ab125f34dc85728a0f43ac4e8a29d299be1cb3b4360d153dec57",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049533,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 11.481199999999964,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:48:41.642289+00:00",
+  "submission_url": "https://leetcode.cn/problems/arranging-coins/submissions/764049533/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 1336,
+  "totalTestCaseCnt": 1336,
+  "timestamp": 1797410919,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "0131fde4a9a8c14f604d28386ecc9ccffc112422d49812d96b1ab434372c0fe4"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "1cb1e5c4c3eb321c3c2b1d40893263fb216b1a974de725d522c930dc310cfeb3",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049533"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/arranging-coins/submissions/764049533/",
+    "testCases": 1336,
+    "runtime": 100.0,
+    "memory": 11.481199999999964,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:48:41.642289+00:00"
+  }
+}

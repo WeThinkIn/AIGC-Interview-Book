@@ -1,0 +1,11 @@
+{
+  "number": 115,
+  "title": "不同的子序列",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "bea1417701ecd338d24231ae60eac87d1b7bd905ed87080c8b10e7d8e5ec282b",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 85,
+  "official_status": "not_submitted"
+}

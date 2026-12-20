@@ -1,0 +1,50 @@
+{
+  "question_id": "212",
+  "internal_id": "212",
+  "slug": "word-search-ii",
+  "source_url": "https://leetcode.cn/problems/word-search-ii/",
+  "language": "python3",
+  "source_sha256": "60c485b827b24991cc22372397b9f587821d4c92e28d75e2da3a1767b9dfe981",
+  "snapshot_sha256": "e18a50f7bf5028bb4ec2f1548bf6ddf5b42d03202d869403186d9a4fcbec062b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764039756,
+  "runtimePercentile": 98.02389999999993,
+  "memoryPercentile": 97.58449999999986,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:50:33.887475+00:00",
+  "submission_url": "https://leetcode.cn/problems/word-search-ii/submissions/764039756/",
+  "runtimeDisplay": "390 ms",
+  "memoryDisplay": "20.4 MB",
+  "passedTestCaseCnt": 65,
+  "totalTestCaseCnt": 65,
+  "timestamp": 1797407433,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 64,
+    "examples_sha256": "a70150a825478fcf73bb75a4abac06401b66fdcc4d2f92601bc5c343c7135cd0"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "60c485b827b24991cc22372397b9f587821d4c92e28d75e2da3a1767b9dfe981",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764039756"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/word-search-ii/submissions/764039756/",
+    "testCases": 65,
+    "runtime": 98.02389999999993,
+    "memory": 97.58449999999986,
+    "runtimeDisplay": "390 ms",
+    "memoryDisplay": "20.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:50:33.887475+00:00"
+  }
+}

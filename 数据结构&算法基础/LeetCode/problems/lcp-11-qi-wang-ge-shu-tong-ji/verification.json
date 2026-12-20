@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 11",
+  "internal_id": "1000086",
+  "slug": "qi-wang-ge-shu-tong-ji",
+  "source_url": "https://leetcode.cn/problems/qi-wang-ge-shu-tong-ji/",
+  "language": "python3",
+  "source_sha256": "59a8ed7d245e6eee401eff00eeced8f71ae5d05b22b755955bda22e784d7aa67",
+  "snapshot_sha256": "3cf1dba37ad1cf4a68b492595ae6efd068b3dd74659b8ffa142f4c9922184cbd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "7c8bfdf149d6444405eee6a013fc7b1648855a002d1c4500cca045c7cbd6df7b"
+  }
+}

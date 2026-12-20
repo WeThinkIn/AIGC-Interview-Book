@@ -1,0 +1,50 @@
+{
+  "question_id": "507",
+  "internal_id": "507",
+  "slug": "perfect-number",
+  "source_url": "https://leetcode.cn/problems/perfect-number/",
+  "language": "python3",
+  "source_sha256": "760788d9c762de0e3bbf7533d92def037813fb91c14d9b5e20d8593ba4c740c7",
+  "snapshot_sha256": "9162060d854e17f763528335edfd8a0f55b4fe869946e7151610bafdc7618af6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052946,
+  "runtimePercentile": 88.4462,
+  "memoryPercentile": 42.231700000000004,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:08:26.908861+00:00",
+  "submission_url": "https://leetcode.cn/problems/perfect-number/submissions/764052946/",
+  "runtimeDisplay": "3 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 98,
+  "totalTestCaseCnt": 98,
+  "timestamp": 1797412104,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "1af25b1956ae72c99fcad623e3492cb40a18b829b413ada06f955aa4c41bd70c"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "760788d9c762de0e3bbf7533d92def037813fb91c14d9b5e20d8593ba4c740c7",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052946"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/perfect-number/submissions/764052946/",
+    "testCases": 98,
+    "runtime": 88.4462,
+    "memory": 42.231700000000004,
+    "runtimeDisplay": "3 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:08:26.908861+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2491",
+  "internal_id": "2581",
+  "slug": "divide-players-into-teams-of-equal-skill",
+  "source_url": "https://leetcode.cn/problems/divide-players-into-teams-of-equal-skill/",
+  "language": "python3",
+  "source_sha256": "f60277c74e3f5b78b326eb1121a60dcf8b021130aa3f6230dea558b6568fba30",
+  "snapshot_sha256": "d55b7310c5e4a283caa2f15401d8cd63c29160c9dd79d75f380379bcffab0e63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "95917576d993902f3951d74a0a483f865837c6f73f6f53d976d123ae5ac6215e"
+  }
+}

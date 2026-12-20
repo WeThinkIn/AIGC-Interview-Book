@@ -1,0 +1,21 @@
+{
+  "question_id": "2591",
+  "internal_id": "2663",
+  "slug": "distribute-money-to-maximum-children",
+  "source_url": "https://leetcode.cn/problems/distribute-money-to-maximum-children/",
+  "language": "python3",
+  "source_sha256": "ad48ca01b156d88426a85b6643f5cc1fd27cd11cae070d69614d9d11fc9951d4",
+  "snapshot_sha256": "63efe55184518d8efebae808ce1daff560a1f74e527c49b345ff369e622cc29d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "d1ca5c5da98c195202147a0e575f79db157303a8b8deaab83bbbd45c948fc11a"
+  }
+}

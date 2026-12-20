@@ -1,0 +1,21 @@
+{
+  "question_id": "2446",
+  "internal_id": "2536",
+  "slug": "determine-if-two-events-have-conflict",
+  "source_url": "https://leetcode.cn/problems/determine-if-two-events-have-conflict/",
+  "language": "python3",
+  "source_sha256": "e7a404d33d4e25be14c698684fc446862fa3ed6bd445d2830cfb3354cd78f0ac",
+  "snapshot_sha256": "8a1d097c1b38b3c4f0156c47fc1458efeec93efccae56c1b64ef8078facc4928",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "121de5e050f4433da2d5402e3a193ce7005dbc5dc8829ef9f44e391f3b7d52af"
+  }
+}

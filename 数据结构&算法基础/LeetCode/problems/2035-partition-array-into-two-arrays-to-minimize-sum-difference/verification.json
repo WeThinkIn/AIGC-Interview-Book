@@ -1,0 +1,21 @@
+{
+  "question_id": "2035",
+  "internal_id": "2162",
+  "slug": "partition-array-into-two-arrays-to-minimize-sum-difference",
+  "source_url": "https://leetcode.cn/problems/partition-array-into-two-arrays-to-minimize-sum-difference/",
+  "language": "python3",
+  "source_sha256": "3b20077688b8cbe5e1497f8c45949589d7e607ed7d05c882ca9e1cbc565d9cdb",
+  "snapshot_sha256": "554e58e1cb86c215a18e1610a3f278393948b8c01302da41792624edd44cbd0e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "ec1fb017db831377378ec1235ce84ea34ebc60c5e2ecc541d19688091a4a78ff"
+  }
+}

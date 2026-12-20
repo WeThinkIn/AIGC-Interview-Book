@@ -1,0 +1,21 @@
+{
+  "question_id": "1534",
+  "internal_id": "1656",
+  "slug": "count-good-triplets",
+  "source_url": "https://leetcode.cn/problems/count-good-triplets/",
+  "language": "python3",
+  "source_sha256": "6c5049a1f559c9e3e698d76bbb7a95cf1f56596c27805ceb5d4f6c1ea51db9fe",
+  "snapshot_sha256": "e5470db4d3c7193ffa080881c11f2af07fc0263dbaaf8e54456ba2bdb9d57e01",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "189f0258d25f89ec1fe35251ebe4030f63bd02f4a980dc83c93f0984f819e722"
+  }
+}

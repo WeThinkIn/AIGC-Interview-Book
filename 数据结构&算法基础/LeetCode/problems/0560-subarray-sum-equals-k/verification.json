@@ -1,0 +1,49 @@
+{
+  "question_id": "560",
+  "internal_id": "560",
+  "slug": "subarray-sum-equals-k",
+  "source_url": "https://leetcode.cn/problems/subarray-sum-equals-k/",
+  "language": "python3",
+  "source_sha256": "210d98749af007b1505075682abd6168c0c752f83555b95f6fac9d528cbeeb0a",
+  "snapshot_sha256": "f4fe79d827d0b064b6d80000e9054c534e64ce3aa90fcaba4e799958340822ec",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027253,
+  "runtimePercentile": 97.0039,
+  "memoryPercentile": 72.41750000000013,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:31:33.255949+00:00",
+  "submission_url": "https://leetcode.cn/problems/subarray-sum-equals-k/submissions/764027253/",
+  "runtimeDisplay": "27 ms",
+  "memoryDisplay": "21.6 MB",
+  "passedTestCaseCnt": 93,
+  "totalTestCaseCnt": 93,
+  "timestamp": 1797402691,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "210d98749af007b1505075682abd6168c0c752f83555b95f6fac9d528cbeeb0a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027253"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/subarray-sum-equals-k/submissions/764027253/",
+    "testCases": 93,
+    "runtime": 97.0039,
+    "memory": 72.41750000000013,
+    "runtimeDisplay": "27 ms",
+    "memoryDisplay": "21.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:31:33.255949+00:00"
+  }
+}

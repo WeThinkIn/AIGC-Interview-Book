@@ -1,0 +1,21 @@
+{
+  "question_id": "2453",
+  "internal_id": "2548",
+  "slug": "destroy-sequential-targets",
+  "source_url": "https://leetcode.cn/problems/destroy-sequential-targets/",
+  "language": "python3",
+  "source_sha256": "4b598481cf87e97ae3169b44016d09eaffb6742f37cfd00804e07b8f6d6f8211",
+  "snapshot_sha256": "cb2138680c7a6b63b870c6ef40d3ab47141d5466988dcae8bac6d44bc3c81ac7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "8668874dc23a57f68b4492d084dab84ee798c8a33d53365ff40abed043fa08d1"
+  }
+}

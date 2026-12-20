@@ -1,0 +1,62 @@
+{
+  "number": 379,
+  "title": "电话目录管理系统",
+  "slug": "design-phone-directory",
+  "url": "https://leetcode.cn/problems/design-phone-directory/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "379",
+      "internal_id": "379",
+      "slug": "design-phone-directory",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-phone-directory/",
+      "file": "solution.py",
+      "source_sha256": "80a270e96dc1f6e67de3167d1b68073e6245ae0bcc5ceb33dc80588f8b0d6ec0",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 293,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "379",
+      "internal_id": "379",
+      "slug": "design-phone-directory",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-phone-directory/",
+      "file": "solution.cpp",
+      "source_sha256": "5d5640c36be6dfc7e04989e46a88cfb7c3fbeb4e6a8e62e2417e66d28849469e",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9492dd8b7dee35a51b99b5f33ad758e8ad3c8e1f8c94190bd6b3529b58e4fbd6"
+    },
+    {
+      "question_id": "379",
+      "internal_id": "379",
+      "slug": "design-phone-directory",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/design-phone-directory/",
+      "file": "Solution.java",
+      "source_sha256": "f7726d33ea61819753fcea6dd4b431141364f6b5e8fdc85b73168ed179120a6f",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9492dd8b7dee35a51b99b5f33ad758e8ad3c8e1f8c94190bd6b3529b58e4fbd6"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0379.Design%20Phone%20Directory/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

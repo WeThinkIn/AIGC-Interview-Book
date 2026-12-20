@@ -1,0 +1,21 @@
+{
+  "question_id": "2240",
+  "internal_id": "2351",
+  "slug": "number-of-ways-to-buy-pens-and-pencils",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-buy-pens-and-pencils/",
+  "language": "python3",
+  "source_sha256": "6fcb9fc2787fc850c279f98933cb997a8d07655039d93dbe5139278f58ad5d6b",
+  "snapshot_sha256": "cc33d741b148ae2bb6557fbf562ef59493b83df5d4fec70682e7cc6adbef901e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ee580b5f6566c3e78251d18edb1492c899d691f9bff05d5edfa62b1b950e982d"
+  }
+}

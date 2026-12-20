@@ -1,0 +1,21 @@
+{
+  "question_id": "1218",
+  "internal_id": "1330",
+  "slug": "longest-arithmetic-subsequence-of-given-difference",
+  "source_url": "https://leetcode.cn/problems/longest-arithmetic-subsequence-of-given-difference/",
+  "language": "python3",
+  "source_sha256": "9344eedf592baa1f531b30305b4264c32cf8d5aa391f1e2e1d64a7cb67921821",
+  "snapshot_sha256": "8749a290862e2cc93ba62bab54f10f158241ce78cc4150c06db539b20d993601",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "7768af6b691748224cb19125205b09239abbe92341a21f824c4c49c81655e39b"
+  }
+}

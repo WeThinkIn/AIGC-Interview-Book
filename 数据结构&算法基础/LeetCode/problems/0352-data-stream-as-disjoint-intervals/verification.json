@@ -1,0 +1,50 @@
+{
+  "question_id": "352",
+  "internal_id": "352",
+  "slug": "data-stream-as-disjoint-intervals",
+  "source_url": "https://leetcode.cn/problems/data-stream-as-disjoint-intervals/",
+  "language": "python3",
+  "source_sha256": "3d0a66dbc2dfad71589afe3ebe136adf892b5b7d71ff237a168b79e91590f11f",
+  "snapshot_sha256": "daff4bbbf5ae7604e264bae3306484d854189ee6fb9e9836287cb2f09aee9d61",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045622,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 81.53820000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:26:07.865626+00:00",
+  "submission_url": "https://leetcode.cn/problems/data-stream-as-disjoint-intervals/submissions/764045622/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 9,
+  "totalTestCaseCnt": 9,
+  "timestamp": 1797409567,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 64,
+    "examples_sha256": "d18c68220ac4db1782b9c269544d95704ffaa48bfc3f0a90cee2f5495ad0d5e6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3d0a66dbc2dfad71589afe3ebe136adf892b5b7d71ff237a168b79e91590f11f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045622"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/data-stream-as-disjoint-intervals/submissions/764045622/",
+    "testCases": 9,
+    "runtime": 100.0,
+    "memory": 81.53820000000002,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:26:07.865626+00:00"
+  }
+}

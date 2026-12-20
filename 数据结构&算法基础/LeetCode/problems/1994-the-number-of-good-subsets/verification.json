@@ -1,0 +1,21 @@
+{
+  "question_id": "1994",
+  "internal_id": "2105",
+  "slug": "the-number-of-good-subsets",
+  "source_url": "https://leetcode.cn/problems/the-number-of-good-subsets/",
+  "language": "python3",
+  "source_sha256": "0b7578f97fb045ce931b2fca1b33d6d59c7072d1671954f0fc7872ae7744ecda",
+  "snapshot_sha256": "34f9578f0e62e89cd7d76711c9cafed03d2b9d5e301bbaa4720a0e42a32afecb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a7592acfe7a0aca323353611598158f490b36eb8fd08483cbd8675786e7ef17b"
+  }
+}

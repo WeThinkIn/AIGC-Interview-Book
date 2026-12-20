@@ -1,0 +1,62 @@
+{
+  "number": 484,
+  "title": "寻找排列",
+  "slug": "find-permutation",
+  "url": "https://leetcode.cn/problems/find-permutation/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "484",
+      "internal_id": "484",
+      "slug": "find-permutation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-permutation/",
+      "file": "solution.py",
+      "source_sha256": "007053395b246e277792fe631cd599e1e85e495e494bd9b74517f540d0e79f3c",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 126,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "484",
+      "internal_id": "484",
+      "slug": "find-permutation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-permutation/",
+      "file": "solution.cpp",
+      "source_sha256": "6fb6011c1edda2d911b51b22d7a1f1e7524067fb4a6b9b58e83b5c23a4f5d5bb",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "68d1307b8ee5a055727512ac2faf9527b1126a307bd7d7cb26508d795c93023d"
+    },
+    {
+      "question_id": "484",
+      "internal_id": "484",
+      "slug": "find-permutation",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/find-permutation/",
+      "file": "Solution.java",
+      "source_sha256": "45fb354004f90c97f058b3cfbccb402971c3ded13de8f1debf7d9d1c5a530644",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "68d1307b8ee5a055727512ac2faf9527b1126a307bd7d7cb26508d795c93023d"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0484.Find%20Permutation/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

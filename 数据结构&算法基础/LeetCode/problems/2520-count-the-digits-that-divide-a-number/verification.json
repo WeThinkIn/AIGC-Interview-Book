@@ -1,0 +1,21 @@
+{
+  "question_id": "2520",
+  "internal_id": "2608",
+  "slug": "count-the-digits-that-divide-a-number",
+  "source_url": "https://leetcode.cn/problems/count-the-digits-that-divide-a-number/",
+  "language": "python3",
+  "source_sha256": "348606b4b2de580fd1e54788cbbb0d5c10c5b8b3a4a834764d80429e4b4bcf3a",
+  "snapshot_sha256": "a71763f1e834f6722421e40d115aa7b1f05b56d709378f57e3ad542c5a09203a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "61ad7ea49acd08cb09340524a013d3f44a6e4e2c26b18be700af099e7735c3aa"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "101",
+  "internal_id": "101",
+  "slug": "symmetric-tree",
+  "source_url": "https://leetcode.cn/problems/symmetric-tree/",
+  "language": "python3",
+  "source_sha256": "2b848cadf472879d90fd76eadc811737c5b4be05d1e7a55c11d7c570c0380f01",
+  "snapshot_sha256": "00b098f3aef4f88ff402d12cf2f328f8e233357c07276cc0086fe73bfac7698e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028486,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.94130000000007,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:40:39.733551+00:00",
+  "submission_url": "https://leetcode.cn/problems/symmetric-tree/submissions/764028486/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 201,
+  "totalTestCaseCnt": 201,
+  "timestamp": 1797403238,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "2b848cadf472879d90fd76eadc811737c5b4be05d1e7a55c11d7c570c0380f01",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028486"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/symmetric-tree/submissions/764028486/",
+    "testCases": 201,
+    "runtime": 100.0,
+    "memory": 85.94130000000007,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:40:39.733551+00:00"
+  }
+}

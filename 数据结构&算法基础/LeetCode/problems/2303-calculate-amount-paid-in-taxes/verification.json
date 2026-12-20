@@ -1,0 +1,21 @@
+{
+  "question_id": "2303",
+  "internal_id": "1382",
+  "slug": "calculate-amount-paid-in-taxes",
+  "source_url": "https://leetcode.cn/problems/calculate-amount-paid-in-taxes/",
+  "language": "python3",
+  "source_sha256": "2b648572aa47ff13d41185c618d1eba055ace33409f9ef3ce55f370dfc25683a",
+  "snapshot_sha256": "57b67f2fecaf911add931837796b3135011c1da013f285ddf7ccad665ea585ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "443a8f3646d8ddfc2fd397f8a4ad2b9c71f2276232ac98554759fcd5a998586c"
+  }
+}

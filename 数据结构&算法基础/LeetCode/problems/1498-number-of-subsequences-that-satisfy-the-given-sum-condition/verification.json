@@ -1,0 +1,21 @@
+{
+  "question_id": "1498",
+  "internal_id": "1621",
+  "slug": "number-of-subsequences-that-satisfy-the-given-sum-condition",
+  "source_url": "https://leetcode.cn/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/",
+  "language": "python3",
+  "source_sha256": "871804d750af108143e53e3c854790e6bcf96a284ec01f260cdf81387f743fe6",
+  "snapshot_sha256": "f7c4b31646d435d0f47eddb41db695f71727853126253fdb0f53ef58f9b2da3d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "e764477bdb89e2c5c5e3df48eede69ebfce75af53aa5e5e3d65632f39855414b"
+  }
+}

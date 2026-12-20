@@ -1,0 +1,11 @@
+{
+  "number": 89,
+  "title": "格雷编码",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "0e1322870c63a4d2f11eab017debc10e9af141fcfa98ccd53d1450426612a76f",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 16,
+  "official_status": "not_submitted"
+}

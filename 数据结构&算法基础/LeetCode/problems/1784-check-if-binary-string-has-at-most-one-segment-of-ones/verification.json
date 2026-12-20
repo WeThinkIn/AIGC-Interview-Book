@@ -1,0 +1,21 @@
+{
+  "question_id": "1784",
+  "internal_id": "1910",
+  "slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+  "source_url": "https://leetcode.cn/problems/check-if-binary-string-has-at-most-one-segment-of-ones/",
+  "language": "python3",
+  "source_sha256": "7371aa76230658c43696cb46d641e3ba9c8d4b5fe678525c79d847c39cc91967",
+  "snapshot_sha256": "6370e949a443d8bd9ae086f34393fdc02b5a739712886ef15581ea040404af5e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b3db8ebd9a6b146da7c3068767cd9928376a109b8a9db51a3e32caa3a7200640"
+  }
+}

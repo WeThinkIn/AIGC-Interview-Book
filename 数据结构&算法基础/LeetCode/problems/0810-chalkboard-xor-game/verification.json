@@ -1,0 +1,21 @@
+{
+  "question_id": "810",
+  "internal_id": "828",
+  "slug": "chalkboard-xor-game",
+  "source_url": "https://leetcode.cn/problems/chalkboard-xor-game/",
+  "language": "python3",
+  "source_sha256": "ebbe978c846427f02995b600bb5c8de9dcc0d207474decd115ea76922473fe3b",
+  "snapshot_sha256": "faec11d6bc701d8654a515a3e8f8f073faec32aab09f751d8c022d0990506589",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f557569777d3771a706652a2fc2badb110ee9da52bbe6a09195648adf74daede"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question_id": "42",
+  "internal_id": "42",
+  "slug": "trapping-rain-water",
+  "source_url": "https://leetcode.cn/problems/trapping-rain-water/",
+  "language": "python3",
+  "source_sha256": "d058d8afa896bc248c93eb0d6a74178fcac4258815504326bdb780d1e22eac25",
+  "snapshot_sha256": "a0a3958c77ba7b76e22cb440396cdb0c04fa3cfcf67dff35ca381576dabea6d0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027173,
+  "runtimePercentile": 86.81139999999999,
+  "memoryPercentile": 58.29079999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:30:52.770763+00:00",
+  "submission_url": "https://leetcode.cn/problems/trapping-rain-water/submissions/764027173/",
+  "runtimeDisplay": "7 ms",
+  "memoryDisplay": "20.8 MB",
+  "passedTestCaseCnt": 326,
+  "totalTestCaseCnt": 326,
+  "timestamp": 1797402651,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d058d8afa896bc248c93eb0d6a74178fcac4258815504326bdb780d1e22eac25",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027173"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/trapping-rain-water/submissions/764027173/",
+    "testCases": 326,
+    "runtime": 86.81139999999999,
+    "memory": 58.29079999999992,
+    "runtimeDisplay": "7 ms",
+    "memoryDisplay": "20.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:30:52.770763+00:00"
+  }
+}

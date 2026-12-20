@@ -1,0 +1,21 @@
+{
+  "question_id": "2256",
+  "internal_id": "2342",
+  "slug": "minimum-average-difference",
+  "source_url": "https://leetcode.cn/problems/minimum-average-difference/",
+  "language": "python3",
+  "source_sha256": "919b48781054226798790057fa5fb5fce972c180f10b9d40ece1d5d8a17d9244",
+  "snapshot_sha256": "8a20272a82e6e0612d3cf7d88d3322bbc1b53e7f231ce538242cd97026fb8bf8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b4ec5364859108373815cc33c355f2d4ae45e30cec522a20fc140888c3681552"
+  }
+}

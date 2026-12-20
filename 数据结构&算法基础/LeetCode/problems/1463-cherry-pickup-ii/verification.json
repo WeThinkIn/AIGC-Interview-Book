@@ -1,0 +1,21 @@
+{
+  "question_id": "1463",
+  "internal_id": "1559",
+  "slug": "cherry-pickup-ii",
+  "source_url": "https://leetcode.cn/problems/cherry-pickup-ii/",
+  "language": "python3",
+  "source_sha256": "7f3f86fdc3bcc0e6bf23a6677f396b015b163519fd87d0d077b9f260bf589595",
+  "snapshot_sha256": "1211f57dda29560ff807cac7957b2a831ecbf6fdb2814086e0dba564be590792",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 82,
+    "examples_sha256": "48d6c9c489d4c679c5487b53f76f171bdbe466f2691d067d89fa7ffe6e8bbe48"
+  }
+}

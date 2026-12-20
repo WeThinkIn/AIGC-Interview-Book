@@ -1,0 +1,21 @@
+{
+  "question_id": "2592",
+  "internal_id": "2664",
+  "slug": "maximize-greatness-of-an-array",
+  "source_url": "https://leetcode.cn/problems/maximize-greatness-of-an-array/",
+  "language": "python3",
+  "source_sha256": "36882b66643f2619d77f97e16547732964f3ffe391edce89622398b21cdc56e7",
+  "snapshot_sha256": "89a28e0f8476d22730124d35327c92830cb894e1c66ea65cb2ea822152010353",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "27a157ce213c6451b8216a86d43a30c82eb22d4dcbd32b5a3a1eedb53262b131"
+  }
+}

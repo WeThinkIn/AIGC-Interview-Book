@@ -1,0 +1,21 @@
+{
+  "question_id": "2475",
+  "internal_id": "2566",
+  "slug": "number-of-unequal-triplets-in-array",
+  "source_url": "https://leetcode.cn/problems/number-of-unequal-triplets-in-array/",
+  "language": "python3",
+  "source_sha256": "61c183bec7588bd714e0c5f221a5e30616d07f3da34288ff90fad00f956b3a62",
+  "snapshot_sha256": "b05c30bfedaf3486b2acd1ffacddff92a661433412a69961d8cf1e730ca63e06",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3a4b6f1eb8ec3d1129cd0dcde6f8251b2394b8a7916eaa753374b2a487ac3db3"
+  }
+}

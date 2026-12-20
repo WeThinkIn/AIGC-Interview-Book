@@ -1,0 +1,21 @@
+{
+  "question_id": "985",
+  "internal_id": "1027",
+  "slug": "sum-of-even-numbers-after-queries",
+  "source_url": "https://leetcode.cn/problems/sum-of-even-numbers-after-queries/",
+  "language": "python3",
+  "source_sha256": "aacf39b50529f4bf3c1202c155ca9a76ee22684c11b83c1de3c8b28d11b97e22",
+  "snapshot_sha256": "22cfcc85ecf8084fb59ea00f1f48571dabdda8b7155c9df6796d386af449caea",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "1618c2e8a07d04044cc8fb6659a252b16e7e7f764e88696b33e411b93752d3ae"
+  }
+}

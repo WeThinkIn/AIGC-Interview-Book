@@ -1,0 +1,50 @@
+{
+  "question_id": "106",
+  "internal_id": "106",
+  "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+  "source_url": "https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+  "language": "python3",
+  "source_sha256": "d7444ac6389dc7aff2e75d87b8b085e1605f4d69f51465be55f1cf6c384819c6",
+  "snapshot_sha256": "f62f119db9a1f1d743087360b668482be3ccaf180e614961dc7e03e199926b23",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764036593,
+  "runtimePercentile": 91.9525,
+  "memoryPercentile": 99.64800000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:32:27.873954+00:00",
+  "submission_url": "https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/submissions/764036593/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "20 MB",
+  "passedTestCaseCnt": 202,
+  "totalTestCaseCnt": 202,
+  "timestamp": 1797406348,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 100,
+    "examples_sha256": "a6ca8dffce66aec031fc680c44772a1cd33f5920ceef3a7ffd37a97f48c65c99"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "d7444ac6389dc7aff2e75d87b8b085e1605f4d69f51465be55f1cf6c384819c6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764036593"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/submissions/764036593/",
+    "testCases": 202,
+    "runtime": 91.9525,
+    "memory": 99.64800000000002,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "20 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:32:27.873954+00:00"
+  }
+}

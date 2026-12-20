@@ -1,0 +1,50 @@
+{
+  "question_id": "466",
+  "internal_id": "466",
+  "slug": "count-the-repetitions",
+  "source_url": "https://leetcode.cn/problems/count-the-repetitions/",
+  "language": "python3",
+  "source_sha256": "f558fc8a3e04e31dfefb62819031d9572d5ba725e163ddeef1265b504154b48b",
+  "snapshot_sha256": "ffd304139e81cc7656e1da96582c8b5f7784ad4dcb81b4e3da3b1e37701067fa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764050979,
+  "runtimePercentile": 72.7273,
+  "memoryPercentile": 22.727799999999984,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:56:52.392080+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-the-repetitions/submissions/764050979/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19.3 MB",
+  "passedTestCaseCnt": 49,
+  "totalTestCaseCnt": 49,
+  "timestamp": 1797411410,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "59e018b52e213e0762f9cf84fefaad76b6c9e1168987b980c6e6900a0f88b4bb"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f558fc8a3e04e31dfefb62819031d9572d5ba725e163ddeef1265b504154b48b",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764050979"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-the-repetitions/submissions/764050979/",
+    "testCases": 49,
+    "runtime": 72.7273,
+    "memory": 22.727799999999984,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:56:52.392080+00:00"
+  }
+}

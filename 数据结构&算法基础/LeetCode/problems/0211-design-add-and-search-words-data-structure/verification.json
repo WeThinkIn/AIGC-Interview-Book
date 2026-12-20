@@ -1,0 +1,50 @@
+{
+  "question_id": "211",
+  "internal_id": "211",
+  "slug": "design-add-and-search-words-data-structure",
+  "source_url": "https://leetcode.cn/problems/design-add-and-search-words-data-structure/",
+  "language": "python3",
+  "source_sha256": "5f10b3e76ada07f760dc055b846012ff720b5ccae8020e061659211bf0d8b82a",
+  "snapshot_sha256": "c05c213d4d656ace33df6de9886b29a5459d1e1e759f2f143f4f658a89ac5260",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764042289,
+  "runtimePercentile": 76.60829999999967,
+  "memoryPercentile": 87.03159999999981,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:06:00.777282+00:00",
+  "submission_url": "https://leetcode.cn/problems/design-add-and-search-words-data-structure/submissions/764042289/",
+  "runtimeDisplay": "1077 ms",
+  "memoryDisplay": "54.6 MB",
+  "passedTestCaseCnt": 31,
+  "totalTestCaseCnt": 31,
+  "timestamp": 1797408361,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "6d193cf2bc08fcddde23b41eebac76a6c02a034cea17368de89ba8711ba77369"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5f10b3e76ada07f760dc055b846012ff720b5ccae8020e061659211bf0d8b82a",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764042289"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/design-add-and-search-words-data-structure/submissions/764042289/",
+    "testCases": 31,
+    "runtime": 76.60829999999967,
+    "memory": 87.03159999999981,
+    "runtimeDisplay": "1077 ms",
+    "memoryDisplay": "54.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:06:00.777282+00:00"
+  }
+}

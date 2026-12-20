@@ -1,0 +1,21 @@
+{
+  "question_id": "1130",
+  "internal_id": "1228",
+  "slug": "minimum-cost-tree-from-leaf-values",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-tree-from-leaf-values/",
+  "language": "python3",
+  "source_sha256": "071648c04f171e036234ec047f2fa584d66674a5c7770690718bc2e55ca0c844",
+  "snapshot_sha256": "736236224414be3b0856d856d02de62a464f2053dcb5d02f9726f6d75c14e99e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "9f5d06750cb003db7aea93805920a93871004bad04919c67bf4b357befeda42c"
+  }
+}

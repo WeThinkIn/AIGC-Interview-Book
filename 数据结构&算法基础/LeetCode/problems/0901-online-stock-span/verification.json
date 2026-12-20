@@ -1,0 +1,21 @@
+{
+  "question_id": "901",
+  "internal_id": "937",
+  "slug": "online-stock-span",
+  "source_url": "https://leetcode.cn/problems/online-stock-span/",
+  "language": "python3",
+  "source_sha256": "97243c2c2610bc8830031e55daca7be2e3bc126f022e10bf6f464923b14605e2",
+  "snapshot_sha256": "a9db9fd8e694ca58067c50c491f3d22d12656a2228d54a5be7bd5df6d95c78c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 75,
+    "examples_sha256": "3ef31006dcb59dd8508559ae89bde6b542ccab670c4ce5c7cf6a790325dbbfeb"
+  }
+}

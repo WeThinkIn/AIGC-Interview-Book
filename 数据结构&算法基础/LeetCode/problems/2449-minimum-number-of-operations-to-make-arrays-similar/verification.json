@@ -1,0 +1,21 @@
+{
+  "question_id": "2449",
+  "internal_id": "2539",
+  "slug": "minimum-number-of-operations-to-make-arrays-similar",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-operations-to-make-arrays-similar/",
+  "language": "python3",
+  "source_sha256": "f5edbad164e0bb80e5bc937ab2059149bdff3f4ec1e484495dc8b86ea0e28153",
+  "snapshot_sha256": "8e63f99451d4cc0036932c1b886a70c267361479e7d6a76b49be4811987aa77c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2fa3a9455731181b247d8839752b104f3fb48878552158f20712c5000f3c4d2a"
+  }
+}

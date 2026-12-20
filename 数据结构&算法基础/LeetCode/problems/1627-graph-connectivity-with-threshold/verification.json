@@ -1,0 +1,21 @@
+{
+  "question_id": "1627",
+  "internal_id": "1223",
+  "slug": "graph-connectivity-with-threshold",
+  "source_url": "https://leetcode.cn/problems/graph-connectivity-with-threshold/",
+  "language": "python3",
+  "source_sha256": "75d11cc2f753f993db0210474bec57c7c26c3f7963a5b3cdb04c9ab25aa1fb65",
+  "snapshot_sha256": "5aeef96d4b2d69bf8005d3e1eea5166362eba543b7f27af7dd45590656a81164",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "87a588cdda48319721d4b79c679b83dec0bdee52c11a38f70462ac7646babdf4"
+  }
+}

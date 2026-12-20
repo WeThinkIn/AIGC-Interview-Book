@@ -1,0 +1,21 @@
+{
+  "question_id": "992",
+  "internal_id": "1034",
+  "slug": "subarrays-with-k-different-integers",
+  "source_url": "https://leetcode.cn/problems/subarrays-with-k-different-integers/",
+  "language": "python3",
+  "source_sha256": "f1601953ddf10255072f53ca2c17453b74805caa18a3937e30159dc73fa9d83a",
+  "snapshot_sha256": "bc45633c402f1bf4fecd1911eedb3e055f0de19f2d90826a4ad0f61b15e00e62",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "2e3c99a71c09d48d329ff4b4a80c5dd2e1dda1427ca80495907983d410485438"
+  }
+}

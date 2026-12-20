@@ -1,0 +1,62 @@
+{
+  "number": 487,
+  "title": "最大连续1的个数 II",
+  "slug": "max-consecutive-ones-ii",
+  "url": "https://leetcode.cn/problems/max-consecutive-ones-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "487",
+      "internal_id": "487",
+      "slug": "max-consecutive-ones-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/max-consecutive-ones-ii/",
+      "file": "solution.py",
+      "source_sha256": "679c00bf491883a8da80ba2f6570078efeaa75b08416b44bd5723421431d0dae",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1023,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "487",
+      "internal_id": "487",
+      "slug": "max-consecutive-ones-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/max-consecutive-ones-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "dc1e2228ecb5868fcd9577e122db25d3ec6fd4cc85fd9a69ac9ddc26a93304f1",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2e0c420b19bad4f0e15dd61f4b132540fd22b9f840c95c3662eedf552f222176"
+    },
+    {
+      "question_id": "487",
+      "internal_id": "487",
+      "slug": "max-consecutive-ones-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/max-consecutive-ones-ii/",
+      "file": "Solution.java",
+      "source_sha256": "2ffe93bf9c06a7f093f9579098fefe9e5366b0c28b4a0443d469689f16a906af",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "2e0c420b19bad4f0e15dd61f4b132540fd22b9f840c95c3662eedf552f222176"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0487.Max%20Consecutive%20Ones%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

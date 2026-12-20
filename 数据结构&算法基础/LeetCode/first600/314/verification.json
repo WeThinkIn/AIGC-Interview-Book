@@ -1,0 +1,62 @@
+{
+  "number": 314,
+  "title": "二叉树的垂直遍历",
+  "slug": "binary-tree-vertical-order-traversal",
+  "url": "https://leetcode.cn/problems/binary-tree-vertical-order-traversal/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "314",
+      "internal_id": "314",
+      "slug": "binary-tree-vertical-order-traversal",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-vertical-order-traversal/",
+      "file": "solution.py",
+      "source_sha256": "68dc31f5b8bf072e94dd7db7625b02dee2f1c6df40f6b28afcdec876aa59d851",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "314",
+      "internal_id": "314",
+      "slug": "binary-tree-vertical-order-traversal",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-vertical-order-traversal/",
+      "file": "solution.cpp",
+      "source_sha256": "cf3da3d26cc4dfa12bfc06dbf8461c18f18c87f2ed46725b65fef4c5d1206ffc",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "cc47f7fc31a7713f1181364449146fc984f91c2729096ade980a069ddd6f0421"
+    },
+    {
+      "question_id": "314",
+      "internal_id": "314",
+      "slug": "binary-tree-vertical-order-traversal",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/binary-tree-vertical-order-traversal/",
+      "file": "Solution.java",
+      "source_sha256": "ca0a76f41f9494463e37c6127755433f2147d4495850c6a0b70ffacbb686f12f",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "cc47f7fc31a7713f1181364449146fc984f91c2729096ade980a069ddd6f0421"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0314.Binary%20Tree%20Vertical%20Order%20Traversal/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

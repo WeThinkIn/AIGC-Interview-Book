@@ -1,0 +1,21 @@
+{
+  "question_id": "896",
+  "internal_id": "932",
+  "slug": "monotonic-array",
+  "source_url": "https://leetcode.cn/problems/monotonic-array/",
+  "language": "python3",
+  "source_sha256": "f9f0d7f6a35d531d55b7d4510f79b974b2d3faa449f8c45c2b8f8f516582a31a",
+  "snapshot_sha256": "b92e5ed61a277599916f97f1c990184d7c3fde852e71e565aed8f624b7b85cfd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "03882e39e241e9d6d5627d7623e62ee83af0714fc784c0d64a6b77acae75b3fd"
+  }
+}

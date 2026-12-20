@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 71",
+  "internal_id": "1000486",
+  "slug": "kskhHQ",
+  "source_url": "https://leetcode.cn/problems/kskhHQ/",
+  "language": "python3",
+  "source_sha256": "9287b71917ac3b618da466e98fc78f268f0189e4ec9fd0979a6ba8f1897b5b65",
+  "snapshot_sha256": "75600dcb68bf70b864a54765f7a1931950fff14b2620a5e0dba23d5ff240e7be",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 4,
+    "generated": 849,
+    "examples_sha256": "8cde9a660c7e869b768e5a4f946a6a30e02d3fc5817706537b7749230192508a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 12",
+  "internal_id": "1000087",
+  "slug": "xiao-zhang-shua-ti-ji-hua",
+  "source_url": "https://leetcode.cn/problems/xiao-zhang-shua-ti-ji-hua/",
+  "language": "python3",
+  "source_sha256": "673bfe30de416ef82f5ed2994173bad667a3ed90083eb2af963d77e1355380cc",
+  "snapshot_sha256": "c70dc0bc89b7aa629124046a81a1c14c384a98e882125570d9025f82fcb67985",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 150,
+    "examples_sha256": "5951a1970c1e43bcf6ae0985854982ce1a871fd8e210114ae731d92cf6d58de4"
+  }
+}

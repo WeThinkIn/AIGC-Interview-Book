@@ -1,0 +1,45 @@
+{
+  "number": 569,
+  "title": "员工薪水中位数",
+  "slug": "median-employee-salary",
+  "url": "https://leetcode.cn/problems/median-employee-salary/",
+  "category": "数据库",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "569",
+      "internal_id": "569",
+      "slug": "median-employee-salary",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/median-employee-salary/",
+      "file": "solution.sql",
+      "source_sha256": "3496f15754f69d993e919509b737fcc3147bf02ff945d1e9767fcce9b793a4bd",
+      "language": "postgresql",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "569",
+      "internal_id": "569",
+      "slug": "median-employee-salary",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/median-employee-salary/",
+      "file": "pandas_answer.py",
+      "source_sha256": "666a228d9375830f8f103d038c8d55a99787bcaf6464613c45bf3ab2397487b2",
+      "language": "pythondata",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0500-0599/0569.Median%20Employee%20Salary/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

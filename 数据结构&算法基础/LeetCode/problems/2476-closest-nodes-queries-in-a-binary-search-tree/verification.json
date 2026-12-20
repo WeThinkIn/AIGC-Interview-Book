@@ -1,0 +1,21 @@
+{
+  "question_id": "2476",
+  "internal_id": "2567",
+  "slug": "closest-nodes-queries-in-a-binary-search-tree",
+  "source_url": "https://leetcode.cn/problems/closest-nodes-queries-in-a-binary-search-tree/",
+  "language": "python3",
+  "source_sha256": "ce023b1b37ae61dc6bab0f5da99d25f0e44a9d69ba057e305bb824c66731ad44",
+  "snapshot_sha256": "3f5e1ee17fde74d38516e6797d4b3de1533eecf7bc230cc92423091b3344b09f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "f2d86975facc9d24d46190ae8f57af43724000b032a1c62bd45eafd5fbdcd4f5"
+  }
+}

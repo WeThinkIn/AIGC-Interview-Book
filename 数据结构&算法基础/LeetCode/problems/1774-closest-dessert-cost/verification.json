@@ -1,0 +1,21 @@
+{
+  "question_id": "1774",
+  "internal_id": "1900",
+  "slug": "closest-dessert-cost",
+  "source_url": "https://leetcode.cn/problems/closest-dessert-cost/",
+  "language": "python3",
+  "source_sha256": "f633ae602f021bdcdebc1622fbd893cd3d8948e5bb78b786b8067ea8d3027853",
+  "snapshot_sha256": "f040242254c473d5f441bcaa599117b39c1d82a7490a0738ef4af78c1e2d6882",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "08563ad2f838473d1828424db87520b8f4c725f6113003e6f44db4910f19db0a"
+  }
+}

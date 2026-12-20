@@ -1,0 +1,50 @@
+{
+  "question_id": "310",
+  "internal_id": "310",
+  "slug": "minimum-height-trees",
+  "source_url": "https://leetcode.cn/problems/minimum-height-trees/",
+  "language": "python3",
+  "source_sha256": "cce6053e985c43fe51fb049d0470fee934bff67314f6e0f8a25b5b142d7540bf",
+  "snapshot_sha256": "55836a8b654adb2cacb4b80a36bd0aeb7c3bb98edaa377ef1611062be19fa648",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764044177,
+  "runtimePercentile": 96.0912,
+  "memoryPercentile": 94.46250000000002,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:17:24.719696+00:00",
+  "submission_url": "https://leetcode.cn/problems/minimum-height-trees/submissions/764044177/",
+  "runtimeDisplay": "34 ms",
+  "memoryDisplay": "27 MB",
+  "passedTestCaseCnt": 71,
+  "totalTestCaseCnt": 71,
+  "timestamp": 1797409044,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "16e04c82a44b5ac8f9351d39dfbd22cc80d460c359ba2c0e834ed2b9a87c67e6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "cce6053e985c43fe51fb049d0470fee934bff67314f6e0f8a25b5b142d7540bf",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764044177"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/minimum-height-trees/submissions/764044177/",
+    "testCases": 71,
+    "runtime": 96.0912,
+    "memory": 94.46250000000002,
+    "runtimeDisplay": "34 ms",
+    "memoryDisplay": "27 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:17:24.719696+00:00"
+  }
+}

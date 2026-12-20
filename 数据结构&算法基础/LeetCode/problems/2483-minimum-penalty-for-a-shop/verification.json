@@ -1,0 +1,21 @@
+{
+  "question_id": "2483",
+  "internal_id": "2576",
+  "slug": "minimum-penalty-for-a-shop",
+  "source_url": "https://leetcode.cn/problems/minimum-penalty-for-a-shop/",
+  "language": "python3",
+  "source_sha256": "68d4ae149f5ebaf451e38aa606bb882c35da12eef58469cf2ef8f62c7f76f52c",
+  "snapshot_sha256": "80aa74dc0108b2ca1241babbb19a3c5a5ee803443c9a5677d93b7c00397b3533",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4e069eb1c49195e2a8b1130ce4215c1c6f1b77ba49a6d4bbadc49786518d837a"
+  }
+}

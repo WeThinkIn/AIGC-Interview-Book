@@ -1,0 +1,21 @@
+{
+  "question_id": "836",
+  "internal_id": "866",
+  "slug": "rectangle-overlap",
+  "source_url": "https://leetcode.cn/problems/rectangle-overlap/",
+  "language": "python3",
+  "source_sha256": "779cd89cf9ae9065a12cce888c53554b679122bdea7568a2c86a10198a4df3b3",
+  "snapshot_sha256": "4401bc45768f7179a396a7f18516e9aee7aac7546af1303319c289793d0e22b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "426c406cfd3e7cd5ac543e49b074fed24cbf730395393519206e79f52761c0db"
+  }
+}

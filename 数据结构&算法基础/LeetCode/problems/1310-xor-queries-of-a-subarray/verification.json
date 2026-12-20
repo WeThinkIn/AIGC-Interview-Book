@@ -1,0 +1,21 @@
+{
+  "question_id": "1310",
+  "internal_id": "1435",
+  "slug": "xor-queries-of-a-subarray",
+  "source_url": "https://leetcode.cn/problems/xor-queries-of-a-subarray/",
+  "language": "python3",
+  "source_sha256": "4e255ff199e4bc8e75994e4abce72ea34ed6cf641bbb8441f2152f14d7349cdc",
+  "snapshot_sha256": "e2d67910b23e1c63273037b3734e008e5dac507489297e6cbef913c1a8ecc529",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "c5bfc12cf4b6ffca5d4c22c2fe5b3804efcc1ca247e7d8abe0397bb224e760a2"
+  }
+}

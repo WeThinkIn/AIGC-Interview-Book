@@ -1,0 +1,21 @@
+{
+  "question_id": "2563",
+  "internal_id": "2699",
+  "slug": "count-the-number-of-fair-pairs",
+  "source_url": "https://leetcode.cn/problems/count-the-number-of-fair-pairs/",
+  "language": "python3",
+  "source_sha256": "2443de038f1b3e002309476b5b36d53ea3ac514c4fc6242ed2bf0f16d90467d7",
+  "snapshot_sha256": "c64302d73eb7a38377b323f450516fecf8ba8e94f3ba7f4eb0ba5575a56ecd92",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2165b7ef10a8ce363a9710486514fdf0b60774795df1b1b95d6df4fbb705554b"
+  }
+}

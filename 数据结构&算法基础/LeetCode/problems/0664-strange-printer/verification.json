@@ -1,0 +1,50 @@
+{
+  "question_id": "664",
+  "internal_id": "664",
+  "slug": "strange-printer",
+  "source_url": "https://leetcode.cn/problems/strange-printer/",
+  "language": "python3",
+  "source_sha256": "19212dea2e082bc8c4cbe43b667dd03a43c441189681c7c13405182625771edb",
+  "snapshot_sha256": "8bc69418501e1c395eb50bb641057221f5c68826bda0f179ad5daafd9ac9bf45",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764151870,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 61.81779999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:48:00.935275+00:00",
+  "submission_url": "https://leetcode.cn/problems/strange-printer/submissions/764151870/",
+  "runtimeDisplay": "38 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 200,
+  "totalTestCaseCnt": 200,
+  "timestamp": 1797493676,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "5370b0149bbbf68bd4bedb7f4d032f12aa4749406660e46dd5f27c940f487ff1"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "19212dea2e082bc8c4cbe43b667dd03a43c441189681c7c13405182625771edb",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764151870"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/strange-printer/submissions/764151870/",
+    "testCases": 200,
+    "runtime": 100.0,
+    "memory": 61.81779999999995,
+    "runtimeDisplay": "38 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:48:00.935275+00:00"
+  }
+}

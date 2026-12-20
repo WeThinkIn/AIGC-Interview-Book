@@ -1,0 +1,21 @@
+{
+  "question_id": "1189",
+  "internal_id": "1297",
+  "slug": "maximum-number-of-balloons",
+  "source_url": "https://leetcode.cn/problems/maximum-number-of-balloons/",
+  "language": "python3",
+  "source_sha256": "491e798d13ef5cc8f7f4c4ffd86cc0d6e45f3ff711ec8bdcc4a8724f6662d25a",
+  "snapshot_sha256": "36c6bfcee1486eccf34e2dbdf9284464e7a80724734e16c1c924092cf05e230b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "56ef80bfff46bc3f754d463052a9d68a184a03d4f81fc3a070a63bffe2b47126"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2105",
+  "internal_id": "2228",
+  "slug": "watering-plants-ii",
+  "source_url": "https://leetcode.cn/problems/watering-plants-ii/",
+  "language": "python3",
+  "source_sha256": "c7300d99745647a43e5df091f55c0c79b239cb3f1ff41866fc0de3c5a8f0d48f",
+  "snapshot_sha256": "5ada9f21724126d19f11ab7e25ea3b39870eb5cae9c5eb0f626cfb6804549393",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "39ad382c6399bb9d33edd69bdac4e07060c685a024a0465d4bd416c0e62722d2"
+  }
+}

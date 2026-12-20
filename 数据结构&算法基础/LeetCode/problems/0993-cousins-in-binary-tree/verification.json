@@ -1,0 +1,21 @@
+{
+  "question_id": "993",
+  "internal_id": "1035",
+  "slug": "cousins-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/cousins-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "7e7b7bcc1e3ea451e222fe151b45170562596dd8ff2fa55863cf3d4d8bbc78e2",
+  "snapshot_sha256": "664cc9f83e03d4671d0239e368a7d1686e1d3edc513b0e0697a1782554ce33b8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "71430702de529f8fad72200714e3e0e4d5e197a5cd6bb127c289f1155737772a"
+  }
+}

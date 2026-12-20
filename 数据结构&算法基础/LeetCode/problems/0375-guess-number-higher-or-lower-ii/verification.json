@@ -1,0 +1,50 @@
+{
+  "question_id": "375",
+  "internal_id": "375",
+  "slug": "guess-number-higher-or-lower-ii",
+  "source_url": "https://leetcode.cn/problems/guess-number-higher-or-lower-ii/",
+  "language": "python3",
+  "source_sha256": "70cce8dc64bf2fc06daad5e5c2a531507d0b554e55ff048fc1215b36b0bb1465",
+  "snapshot_sha256": "4bf1a8c0b8ba7d756680da19eab0216c08b5ff0d19f8616d54fefa067a269d38",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046333,
+  "runtimePercentile": 75.69549999999992,
+  "memoryPercentile": 77.77819999999994,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:30:19.219425+00:00",
+  "submission_url": "https://leetcode.cn/problems/guess-number-higher-or-lower-ii/submissions/764046333/",
+  "runtimeDisplay": "1151 ms",
+  "memoryDisplay": "19.9 MB",
+  "passedTestCaseCnt": 47,
+  "totalTestCaseCnt": 47,
+  "timestamp": 1797409820,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "e9b20a735362fd7c7faa46152ed63ed5077f506a5f4056d2dad8770c4a2a3425"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "70cce8dc64bf2fc06daad5e5c2a531507d0b554e55ff048fc1215b36b0bb1465",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046333"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/guess-number-higher-or-lower-ii/submissions/764046333/",
+    "testCases": 47,
+    "runtime": 75.69549999999992,
+    "memory": 77.77819999999994,
+    "runtimeDisplay": "1151 ms",
+    "memoryDisplay": "19.9 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:30:19.219425+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1319",
+  "internal_id": "1442",
+  "slug": "number-of-operations-to-make-network-connected",
+  "source_url": "https://leetcode.cn/problems/number-of-operations-to-make-network-connected/",
+  "language": "python3",
+  "source_sha256": "89bfa3c3d2c88f5e00ee4cf4fb9972afe2f60a8cf44a400fcda7a524e4cb5f27",
+  "snapshot_sha256": "0239ff113365e14c50a48daa8e754e3a29a0855272636df13c2ca2713c9d932c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "6b80c2a5011ad2c1de0b362c7386818b64e92521abff1a551519ab23a15f1951"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1061",
+  "internal_id": "1058",
+  "slug": "lexicographically-smallest-equivalent-string",
+  "source_url": "https://leetcode.cn/problems/lexicographically-smallest-equivalent-string/",
+  "language": "python3",
+  "source_sha256": "6e615d923020c45ce1ea6c17bf5295384f078e46c6c71d1e9fb5730d98caac16",
+  "snapshot_sha256": "38f11007134efbb921c4fc67accfc26a72e5f3f5ca0dff3768d03852adcb32e0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "25c8dda72e2a8fa1a0a1431bc8f07082841a287c73b73aa3856cfe1a611f8d1f"
+  }
+}

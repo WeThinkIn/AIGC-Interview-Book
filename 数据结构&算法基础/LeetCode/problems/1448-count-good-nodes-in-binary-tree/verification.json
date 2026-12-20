@@ -1,0 +1,21 @@
+{
+  "question_id": "1448",
+  "internal_id": "1544",
+  "slug": "count-good-nodes-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/count-good-nodes-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "7de76e42dd3ed3a14c7facfd26f38c8bac50be50daf840f55cc8fae9394d2453",
+  "snapshot_sha256": "a0e0346a605358b93a432caee9c112c54751dc25c70732944e43cfd85163ab96",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "4d26a869daa55c5a51d360d809626f9fe152be037436a0b256426d31561b50db"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1005",
+  "internal_id": "1047",
+  "slug": "maximize-sum-of-array-after-k-negations",
+  "source_url": "https://leetcode.cn/problems/maximize-sum-of-array-after-k-negations/",
+  "language": "python3",
+  "source_sha256": "b8c80a051694d315000891b323e95c98296ec3c57ed32849f3bea6803826a972",
+  "snapshot_sha256": "56aec008e204c47bf191b4b1456d9ed1f2c57e97d923be72e54957a5c2df6aa4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "4ad57c6fe176ca786e8ecdc22c5299fb3e22ef1f5385b90a54b2e09b04982595"
+  }
+}

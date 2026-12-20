@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 152",
+  "internal_id": "100315",
+  "slug": "er-cha-sou-suo-shu-de-hou-xu-bian-li-xu-lie-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-sou-suo-shu-de-hou-xu-bian-li-xu-lie-lcof/",
+  "language": "python3",
+  "source_sha256": "e122359ba65e26dfcd5dca55e73665815d157263486a5bd0227b7cfd66a3bb5f",
+  "snapshot_sha256": "d7641ae99d9e1b824be29ef73c27b87923a5e69964fb04d63b4a789be86f4e88",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 70,
+    "examples_sha256": "d3d9fe672bcd44fe45b21beb61625d2b6b0db76522e54f8dd611dc507bf7d66d"
+  }
+}

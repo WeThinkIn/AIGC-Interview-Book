@@ -1,0 +1,21 @@
+{
+  "question_id": "887",
+  "internal_id": "923",
+  "slug": "super-egg-drop",
+  "source_url": "https://leetcode.cn/problems/super-egg-drop/",
+  "language": "python3",
+  "source_sha256": "ab0d60a40c1afb2c9985985140e4a4cfc04d910b3a78f0a5dfccc5a1e85f5050",
+  "snapshot_sha256": "2794a99482ae44df7281e38c3c1b0c20a1f323982413246b87f88cf64359947b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2674f977816a8749a4221c9dde5277ebecb37fd97e74a01d268a7b35e69c1a44"
+  }
+}

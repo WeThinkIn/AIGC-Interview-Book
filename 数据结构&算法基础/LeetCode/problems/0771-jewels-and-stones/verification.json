@@ -1,0 +1,21 @@
+{
+  "question_id": "771",
+  "internal_id": "782",
+  "slug": "jewels-and-stones",
+  "source_url": "https://leetcode.cn/problems/jewels-and-stones/",
+  "language": "python3",
+  "source_sha256": "71c57b4be4aab58bc13c1b64f942c11273e8b5b104cffea5310aad92f5a77a0d",
+  "snapshot_sha256": "63dd347c34c3f0970de6b66e9c5cef2b1048c1f25dde678bf74aa97ada8e86bd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "15744408d9571df72f106e40d2508e9c25861538b3ae613bd66d485e6977bfe4"
+  }
+}

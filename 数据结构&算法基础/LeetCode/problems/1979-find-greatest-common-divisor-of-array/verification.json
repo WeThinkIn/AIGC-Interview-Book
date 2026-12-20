@@ -1,0 +1,21 @@
+{
+  "question_id": "1979",
+  "internal_id": "2106",
+  "slug": "find-greatest-common-divisor-of-array",
+  "source_url": "https://leetcode.cn/problems/find-greatest-common-divisor-of-array/",
+  "language": "python3",
+  "source_sha256": "edc3abef830843637bbba162e3abf9f6385bb41e9c1275c0a97f31971e59ca03",
+  "snapshot_sha256": "ffdb5f1a892e7235237b3690fb9f35ad35cc2f2436e8a053dc50f91cf854f2d4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "1bccc667252aecb0a93619a9f0e871468cf0e96498f3f988b1cd9a92464c39b1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1110",
+  "internal_id": "1207",
+  "slug": "delete-nodes-and-return-forest",
+  "source_url": "https://leetcode.cn/problems/delete-nodes-and-return-forest/",
+  "language": "python3",
+  "source_sha256": "481ee2848e9a6164cd6c9d81f75a981fa08c704d7eeb5e88d6febebe750ea4e0",
+  "snapshot_sha256": "f2cf2bca934dcc6c92b82cb4b3f17975788000c5db8ac6a83eb5bafdfda8df28",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "6c43efebcb4c2466d99996f0529062af2a0e24e666102150c46cb2c2ca9958d2"
+  }
+}

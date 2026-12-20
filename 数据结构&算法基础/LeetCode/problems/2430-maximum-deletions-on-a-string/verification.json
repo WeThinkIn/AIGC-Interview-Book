@@ -1,0 +1,21 @@
+{
+  "question_id": "2430",
+  "internal_id": "2510",
+  "slug": "maximum-deletions-on-a-string",
+  "source_url": "https://leetcode.cn/problems/maximum-deletions-on-a-string/",
+  "language": "python3",
+  "source_sha256": "c8424448ac10c6a003f988f9036a3803b3d97ded582d86012ac187dab61052d0",
+  "snapshot_sha256": "3b486cba76bf5b90df1f35fde2f9a110e53ef59e45a0513071664d8d93370d7b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "63567e4027b04e008ed6e32bc6c1f3a47811edc8eebc98199b5847fa2972c80e"
+  }
+}

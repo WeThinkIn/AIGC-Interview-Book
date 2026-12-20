@@ -1,0 +1,62 @@
+{
+  "number": 465,
+  "title": "最优账单平衡",
+  "slug": "optimal-account-balancing",
+  "url": "https://leetcode.cn/problems/optimal-account-balancing/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "465",
+      "internal_id": "465",
+      "slug": "optimal-account-balancing",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/optimal-account-balancing/",
+      "file": "solution.py",
+      "source_sha256": "98d1466c8ebdeccc81a578322f7805927519e0d44545d1f691dc6a0e35712d24",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 141,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "465",
+      "internal_id": "465",
+      "slug": "optimal-account-balancing",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/optimal-account-balancing/",
+      "file": "solution.cpp",
+      "source_sha256": "b178121d372a91b311e8fdf1f338b4f85cd42db0f38e616c2217135446b73182",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1c68eb5880c7501bfbfb80241e12d6de3be46eb08361cb7ae2c60e2663c2410f"
+    },
+    {
+      "question_id": "465",
+      "internal_id": "465",
+      "slug": "optimal-account-balancing",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/optimal-account-balancing/",
+      "file": "Solution.java",
+      "source_sha256": "e1d6587f7bd15c043778eaae625e5492447bd7f4acb1bd1b2e75437043fab26e",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "1c68eb5880c7501bfbfb80241e12d6de3be46eb08361cb7ae2c60e2663c2410f"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0465.Optimal%20Account%20Balancing/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

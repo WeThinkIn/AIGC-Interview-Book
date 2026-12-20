@@ -1,0 +1,21 @@
+{
+  "question_id": "1736",
+  "internal_id": "1858",
+  "slug": "latest-time-by-replacing-hidden-digits",
+  "source_url": "https://leetcode.cn/problems/latest-time-by-replacing-hidden-digits/",
+  "language": "python3",
+  "source_sha256": "45045d4f10aac0d631fa6d233bb8297d5fb05d7e6a175406ad1ce8be31a2e027",
+  "snapshot_sha256": "e43387f57337cb58718af92c59171daf7ebe8e47179569292975f17157bd1ae0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "f732c2331f8f47b4bfd1061db89805a375356aa13f65d6ee3eaaec630786958b"
+  }
+}

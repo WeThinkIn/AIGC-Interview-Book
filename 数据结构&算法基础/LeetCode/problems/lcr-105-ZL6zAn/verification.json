@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 105",
+  "internal_id": "1000291",
+  "slug": "ZL6zAn",
+  "source_url": "https://leetcode.cn/problems/ZL6zAn/",
+  "language": "python3",
+  "source_sha256": "058487cac73a46ae64b99c959ac7279a888c615cfe33a050de98034704d5639c",
+  "snapshot_sha256": "25c9f94f5222d09f5c781c142ef114d1255f763ffbb2a73e26b77ac0a0c86a29",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 85,
+    "examples_sha256": "48374be625220bb25929d5c7a186fb0bc897f30d1636951581116be9894d88fd"
+  }
+}

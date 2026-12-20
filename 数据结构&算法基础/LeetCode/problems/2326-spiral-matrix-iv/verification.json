@@ -1,0 +1,21 @@
+{
+  "question_id": "2326",
+  "internal_id": "2411",
+  "slug": "spiral-matrix-iv",
+  "source_url": "https://leetcode.cn/problems/spiral-matrix-iv/",
+  "language": "python3",
+  "source_sha256": "42f33cdc5caced14ad80ccdb732f99b57be790373b7a3cda06d4737ac65ceaf0",
+  "snapshot_sha256": "a41503a6ab1befa0687447ec3a9624d53b988110d51104783c9fd4f061c0241a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3e076e2e972b3ef8ef00c18e8b061f21fa48fee807b7e3eb3817ee011d672b2e"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "number": 195,
+  "title": "第十行",
+  "slug": "tenth-line",
+  "url": "https://leetcode.cn/problems/tenth-line/",
+  "category": "Shell",
+  "level": "简单",
+  "paid": false,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "195",
+      "internal_id": "195",
+      "slug": "tenth-line",
+      "paid": false,
+      "source_url": "https://leetcode.cn/problems/tenth-line/",
+      "file": "solution.sh",
+      "source_sha256": "b97be223ad8ce031eea80ad9401cb35317aa154b4e137f72b574dd814c249fa3",
+      "language": "bash",
+      "primary": true,
+      "local_status": "passed",
+      "public": 1,
+      "extra": 3,
+      "snapshot_sha256": "b718388d58b8913d1d86a2c7e2a28bea046b9cec96e084376eb3953b32d7613e",
+      "official_verdict": "Accepted",
+      "check_status": "10",
+      "submission_id": 764163554,
+      "readback_at": "2026-12-17T08:57:30.087374+00:00",
+      "submission_url": "https://leetcode.cn/problems/tenth-line/submissions/764163554/",
+      "runtimeDisplay": "19 ms",
+      "memoryDisplay": "3.8 MB",
+      "runtimePercentile": 69.75479999999999,
+      "memoryPercentile": 98.7738,
+      "passedTestCaseCnt": 7,
+      "totalTestCaseCnt": 7,
+      "timestamp": 1797497846,
+      "source_verified": true,
+      "official_status": "accepted_with_percentiles"
+    }
+  ]
+}

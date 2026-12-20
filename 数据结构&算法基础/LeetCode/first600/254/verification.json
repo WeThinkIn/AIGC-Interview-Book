@@ -1,0 +1,62 @@
+{
+  "number": 254,
+  "title": "因子的组合",
+  "slug": "factor-combinations",
+  "url": "https://leetcode.cn/problems/factor-combinations/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "254",
+      "internal_id": "254",
+      "slug": "factor-combinations",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/factor-combinations/",
+      "file": "solution.py",
+      "source_sha256": "ebdb0d505fe1b6b14a6c0629284828b4a46784c01d419a363bba8b175ee3f200",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 129,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "254",
+      "internal_id": "254",
+      "slug": "factor-combinations",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/factor-combinations/",
+      "file": "solution.cpp",
+      "source_sha256": "84f2f737016afd7440fd85f1e5c58578ece0dcdde4b05873d2e6ad85f5b11c8a",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3d3457204c00a8051f89f8e25fe05a44acb11a2b844adb142ee17b630d1e6338"
+    },
+    {
+      "question_id": "254",
+      "internal_id": "254",
+      "slug": "factor-combinations",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/factor-combinations/",
+      "file": "Solution.java",
+      "source_sha256": "b2d2e3b4ceef9c21eae65d362649c6bf999bc7249f8889cfb17016de213a5be4",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "3d3457204c00a8051f89f8e25fe05a44acb11a2b844adb142ee17b630d1e6338"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0254.Factor%20Combinations/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

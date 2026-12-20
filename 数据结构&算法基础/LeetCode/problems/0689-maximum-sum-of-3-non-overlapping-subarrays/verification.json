@@ -1,0 +1,50 @@
+{
+  "question_id": "689",
+  "internal_id": "689",
+  "slug": "maximum-sum-of-3-non-overlapping-subarrays",
+  "source_url": "https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/",
+  "language": "python3",
+  "source_sha256": "f9b6bab592d72b346b9bda586da7cb43a5c48f1ae1bc55d6fbf4116e16002ad6",
+  "snapshot_sha256": "7b61fc52dde06c995d0a897fa26a02c06d6a0fd2e03aedabe2b693dea442b121",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153397,
+  "runtimePercentile": 93.1035,
+  "memoryPercentile": 51.7248000000001,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:57:15.512099+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/submissions/764153397/",
+  "runtimeDisplay": "20 ms",
+  "memoryDisplay": "21.8 MB",
+  "passedTestCaseCnt": 43,
+  "totalTestCaseCnt": 43,
+  "timestamp": 1797494231,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "6927475c5a98b81a74e070e39ce1e6c18d759ee55b103a3f25a3a6dccfb45209"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f9b6bab592d72b346b9bda586da7cb43a5c48f1ae1bc55d6fbf4116e16002ad6",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153397"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/submissions/764153397/",
+    "testCases": 43,
+    "runtime": 93.1035,
+    "memory": 51.7248000000001,
+    "runtimeDisplay": "20 ms",
+    "memoryDisplay": "21.8 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:57:15.512099+00:00"
+  }
+}

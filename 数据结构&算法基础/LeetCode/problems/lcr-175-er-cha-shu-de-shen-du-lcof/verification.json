@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 175",
+  "internal_id": "100319",
+  "slug": "er-cha-shu-de-shen-du-lcof",
+  "source_url": "https://leetcode.cn/problems/er-cha-shu-de-shen-du-lcof/",
+  "language": "python3",
+  "source_sha256": "3adcd77521433fd095279967c482f57f8c90f3dee5ef207aaf69317e7ab055cd",
+  "snapshot_sha256": "59fd13e6bcd25d8ff76284675a6093edc3b0196a927f972d66cf802c3a13d8f8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "d0f8b3b085a495eaa0ccecb7feb0aa8a5cc3f0da9668e51ddaccee51d8566c54"
+  }
+}

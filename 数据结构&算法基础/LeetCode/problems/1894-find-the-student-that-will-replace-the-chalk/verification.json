@@ -1,0 +1,21 @@
+{
+  "question_id": "1894",
+  "internal_id": "2006",
+  "slug": "find-the-student-that-will-replace-the-chalk",
+  "source_url": "https://leetcode.cn/problems/find-the-student-that-will-replace-the-chalk/",
+  "language": "python3",
+  "source_sha256": "07c800476983c5c97a74d2553b046b6e7452cb6c0e142f0b6253f39871e25b29",
+  "snapshot_sha256": "aa5b2553901808368cdbd59c75087084125ef6486a48f0d1e3a4e1be3954334f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e4e4f9aa784559769a24e7f584efb97bd9a301550c68af2f826b13e0f7bffeb5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1575",
+  "internal_id": "1680",
+  "slug": "count-all-possible-routes",
+  "source_url": "https://leetcode.cn/problems/count-all-possible-routes/",
+  "language": "python3",
+  "source_sha256": "ce0f785003ad4f3c92a5bfc81ff33374d70f78ed5ae90795501b9d186d4814e8",
+  "snapshot_sha256": "5c8bfcedcacb7be1faae16084130a50ce507ef192fe1fd2b5afdd19d94f6eadf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "04c51cbf96561b5047f6e9e9ae8ff6d4b53db378cc4aa899cd6801f324165118"
+  }
+}

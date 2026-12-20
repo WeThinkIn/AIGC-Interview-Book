@@ -1,0 +1,21 @@
+{
+  "question_id": "1531",
+  "internal_id": "1637",
+  "slug": "string-compression-ii",
+  "source_url": "https://leetcode.cn/problems/string-compression-ii/",
+  "language": "python3",
+  "source_sha256": "d0e7f36f8cf1b32bed24d0a0ad617c3dc1bd89f08aeb66677d1f99b4a19fd564",
+  "snapshot_sha256": "02cf3a8897f190f335a623838bc4feab2d6ebb7ea5c96e902fa5c983c21965aa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "a3f6eb731b39964a3fd7284f13e2c7db4564ee4640aef84090a67bb8c800f7f9"
+  }
+}

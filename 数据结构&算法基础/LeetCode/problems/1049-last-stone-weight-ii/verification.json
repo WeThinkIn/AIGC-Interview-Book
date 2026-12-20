@@ -1,0 +1,21 @@
+{
+  "question_id": "1049",
+  "internal_id": "1130",
+  "slug": "last-stone-weight-ii",
+  "source_url": "https://leetcode.cn/problems/last-stone-weight-ii/",
+  "language": "python3",
+  "source_sha256": "ab15a42707aa62a3d844e097ceba024ce33b5a1c72d5ec3f32554c35c14a570e",
+  "snapshot_sha256": "7113b89e5e062455f16dd6fe08e12a368cfb0ac937eff1a5511c56f5b3e0d4f3",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "af677b23e0b63afcb7ad090a91dd6d2c4b8a5f14cdd630f3c0b8386af0fc8948"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "483",
+  "internal_id": "483",
+  "slug": "smallest-good-base",
+  "source_url": "https://leetcode.cn/problems/smallest-good-base/",
+  "language": "python3",
+  "source_sha256": "f86f4c3675c729a9c9763f283370fcc9d4500967e53168a3b3f677c24cc38156",
+  "snapshot_sha256": "f2daf3ba8fe118a3a03b396080fcbca39e93eb811ea210849ef290f9d3662de5",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051894,
+  "runtimePercentile": 97.72720000000001,
+  "memoryPercentile": 55.681200000000096,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:02:08.182497+00:00",
+  "submission_url": "https://leetcode.cn/problems/smallest-good-base/submissions/764051894/",
+  "runtimeDisplay": "2 ms",
+  "memoryDisplay": "19.1 MB",
+  "passedTestCaseCnt": 109,
+  "totalTestCaseCnt": 109,
+  "timestamp": 1797411726,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "5fc3f7a7fdf4f987d1ca0e02ac794c4283ce67bd567ee510b1f6fa2c6ee4230e"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "f86f4c3675c729a9c9763f283370fcc9d4500967e53168a3b3f677c24cc38156",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051894"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/smallest-good-base/submissions/764051894/",
+    "testCases": 109,
+    "runtime": 97.72720000000001,
+    "memory": 55.681200000000096,
+    "runtimeDisplay": "2 ms",
+    "memoryDisplay": "19.1 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:02:08.182497+00:00"
+  }
+}

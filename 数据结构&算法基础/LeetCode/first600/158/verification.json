@@ -1,0 +1,62 @@
+{
+  "number": 158,
+  "title": "用 Read4 读取 N 个字符 II - 多次调用",
+  "slug": "read-n-characters-given-read4-ii-call-multiple-times",
+  "url": "https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+  "category": "算法",
+  "level": "困难",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "158",
+      "internal_id": "158",
+      "slug": "read-n-characters-given-read4-ii-call-multiple-times",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+      "file": "solution.py",
+      "source_sha256": "2f2206fd7835d91cc339edab7c3e0fd5c5cb083516aa57e1709330fa2d55acaf",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 1175,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "158",
+      "internal_id": "158",
+      "slug": "read-n-characters-given-read4-ii-call-multiple-times",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+      "file": "solution.cpp",
+      "source_sha256": "659be47e3a3066b86f14a8133d6a459544c74e52adc35e84b0d6f4a05d388995",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "571eef381aec7b85e5cfa409ddc612649869c1280612226c4f09d8982ef6ba99"
+    },
+    {
+      "question_id": "158",
+      "internal_id": "158",
+      "slug": "read-n-characters-given-read4-ii-call-multiple-times",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+      "file": "Solution.java",
+      "source_sha256": "09073aa799d10b52166fa11b6886ccb406b9e4b58295b35921e3ca5bc8ee3900",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "571eef381aec7b85e5cfa409ddc612649869c1280612226c4f09d8982ef6ba99"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0158.Read%20N%20Characters%20Given%20read4%20II%20-%20Call%20Multiple%20Times/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

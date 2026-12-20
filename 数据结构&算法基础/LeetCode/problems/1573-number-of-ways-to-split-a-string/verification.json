@@ -1,0 +1,21 @@
+{
+  "question_id": "1573",
+  "internal_id": "1678",
+  "slug": "number-of-ways-to-split-a-string",
+  "source_url": "https://leetcode.cn/problems/number-of-ways-to-split-a-string/",
+  "language": "python3",
+  "source_sha256": "41cf873fcbbe84c0a534951c7ef405640be3e549387c18c287401a1a59cccb78",
+  "snapshot_sha256": "3e0afa14ac518ac0975bdf1932e8a7895f1e115a646acae6d37d10defd585f9e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "517a25dc97c3de289b3d5736f4601e6329a32e8cdab4835c25bd83b01c892315"
+  }
+}

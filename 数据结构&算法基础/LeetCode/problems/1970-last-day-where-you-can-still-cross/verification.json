@@ -1,0 +1,21 @@
+{
+  "question_id": "1970",
+  "internal_id": "2101",
+  "slug": "last-day-where-you-can-still-cross",
+  "source_url": "https://leetcode.cn/problems/last-day-where-you-can-still-cross/",
+  "language": "python3",
+  "source_sha256": "49b2c4251c5f07b40c075c32ac5392bcb47a06b35cc385c2108e7f34869df5ac",
+  "snapshot_sha256": "03fe1255e50190887bf43aed57b975365687ed8c5dd0c824b5fcf45cc87058cb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "49b35e2c1c1efc0edfe431752ccd84a94b3ee24990458b45621cfc98f1fd0ce4"
+  }
+}

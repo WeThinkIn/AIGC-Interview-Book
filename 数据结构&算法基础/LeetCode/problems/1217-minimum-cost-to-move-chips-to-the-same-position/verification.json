@@ -1,0 +1,21 @@
+{
+  "question_id": "1217",
+  "internal_id": "1329",
+  "slug": "minimum-cost-to-move-chips-to-the-same-position",
+  "source_url": "https://leetcode.cn/problems/minimum-cost-to-move-chips-to-the-same-position/",
+  "language": "python3",
+  "source_sha256": "b6224f8b3fffebdf5aca6fb8b44667444e3e516922865aec4253be544898e522",
+  "snapshot_sha256": "4c9e52e392c2b7ed53b1399ec8c71e3a92d067af69be991fe6b4ed10cc8aed02",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 68,
+    "examples_sha256": "72af61d46d1f45eafab8dc15960e1a058275cfb11fe3241835f2398ed788584d"
+  }
+}

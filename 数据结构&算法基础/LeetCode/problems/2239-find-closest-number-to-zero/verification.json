@@ -1,0 +1,21 @@
+{
+  "question_id": "2239",
+  "internal_id": "2350",
+  "slug": "find-closest-number-to-zero",
+  "source_url": "https://leetcode.cn/problems/find-closest-number-to-zero/",
+  "language": "python3",
+  "source_sha256": "2409dc0c364407d4ccb33776fa9a0b95ace4ce903c64277aca4a910abd53b3e8",
+  "snapshot_sha256": "7d178ffcaf0f0dc71c797d500d1e85d3c27d451091edc364134f879f4276968b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "db823844f226c1218b02b13ab21a7e2387b4bf4414e7c3d22fdead592caa52c5"
+  }
+}

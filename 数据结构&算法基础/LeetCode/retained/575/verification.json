@@ -1,0 +1,11 @@
+{
+  "number": 575,
+  "title": "分糖果",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "b0d643731d8da8493f135fba926907158d00f964ae34209751dc34661dba4164",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 50,
+  "official_status": "not_submitted"
+}

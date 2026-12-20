@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 69",
+  "internal_id": "1000484",
+  "slug": "rMeRt2",
+  "source_url": "https://leetcode.cn/problems/rMeRt2/",
+  "language": "python3",
+  "source_sha256": "114c98c1ddf0afb56706ac1f28ee5cdec28091d8f011d62551849c83edfce38b",
+  "snapshot_sha256": "4d0f122cc93b9027a5f2f5461bba318fa7fcbe5427962a47ac9baca9c9665fab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 24,
+    "examples_sha256": "74ce6154506dfaf9d529bbe02e94345e0294275d32b5ccc8a4d7f0c9d8924725"
+  }
+}

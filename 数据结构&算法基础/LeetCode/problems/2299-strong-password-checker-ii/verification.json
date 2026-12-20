@@ -1,0 +1,21 @@
+{
+  "question_id": "2299",
+  "internal_id": "2391",
+  "slug": "strong-password-checker-ii",
+  "source_url": "https://leetcode.cn/problems/strong-password-checker-ii/",
+  "language": "python3",
+  "source_sha256": "63d05d126d36b9272af3cf311192a5e1a6c87ddbfab3e7b137a280d9493bffe6",
+  "snapshot_sha256": "1dcd4aae4b3356305194caa81b47eb3ba795ffb8cdf21762aeb6c4c9af5fe749",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4ecf3b6349c3e7fce1beb658d2c7649ef4af6f3885990c658e9b85da1b22a38c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1338",
+  "internal_id": "1464",
+  "slug": "reduce-array-size-to-the-half",
+  "source_url": "https://leetcode.cn/problems/reduce-array-size-to-the-half/",
+  "language": "python3",
+  "source_sha256": "194337471f35f4b15f56caba97542d9afa6cb513fb225ceed79c7d8e805fcdb5",
+  "snapshot_sha256": "1731b9800711dafe3c01d25b1643607cb107589d18fcda4ceead3a205edba936",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "fa28423e06f145da528a6d8283276ccb4f5f4ba7059a07ff90161c90a86a400a"
+  }
+}

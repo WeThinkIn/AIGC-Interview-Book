@@ -1,0 +1,62 @@
+{
+  "number": 244,
+  "title": "最短单词距离 II",
+  "slug": "shortest-word-distance-ii",
+  "url": "https://leetcode.cn/problems/shortest-word-distance-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "244",
+      "internal_id": "244",
+      "slug": "shortest-word-distance-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-word-distance-ii/",
+      "file": "solution.py",
+      "source_sha256": "ee7bd3e0b025c2a9de163ee5b769b582bf65f4a961ec2edb1cb3c9ba016d92b4",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 240,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "244",
+      "internal_id": "244",
+      "slug": "shortest-word-distance-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-word-distance-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "b5eb3418b7fe8882cea6829cbf5bd5a4697d7b78391a8bf1094375301de414c1",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9c69a8762c5f922ab1f0804dba10799a72aabe003d351416e87bf070b22a5742"
+    },
+    {
+      "question_id": "244",
+      "internal_id": "244",
+      "slug": "shortest-word-distance-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/shortest-word-distance-ii/",
+      "file": "Solution.java",
+      "source_sha256": "b3448888fb5401b7d1b884eedde530842825421a4d4e84eddbe5427b2f20230c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "9c69a8762c5f922ab1f0804dba10799a72aabe003d351416e87bf070b22a5742"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0244.Shortest%20Word%20Distance%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

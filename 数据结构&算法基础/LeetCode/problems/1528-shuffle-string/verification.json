@@ -1,0 +1,21 @@
+{
+  "question_id": "1528",
+  "internal_id": "1651",
+  "slug": "shuffle-string",
+  "source_url": "https://leetcode.cn/problems/shuffle-string/",
+  "language": "python3",
+  "source_sha256": "ee797c4ee95d316e148cc8b8d8b9060fb6ee976db20a1cbd8e50e43699a2d59d",
+  "snapshot_sha256": "3b7f558ad55ad073c0b241612d0b3eb793c506c418e4f46a47d9f6cb13c127ef",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "b1977811f95f519aa1354717799fd43042aa90222593cf6dd1bde06e6657c2c4"
+  }
+}

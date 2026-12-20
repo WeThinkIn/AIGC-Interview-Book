@@ -1,0 +1,50 @@
+{
+  "question_id": "383",
+  "internal_id": "383",
+  "slug": "ransom-note",
+  "source_url": "https://leetcode.cn/problems/ransom-note/",
+  "language": "python3",
+  "source_sha256": "9b5c5c4347691b8f982ca95c78a69b7719227f7685e6344d8dbcfd4ed3dedd63",
+  "snapshot_sha256": "e0c79311c7f942498bb07efe466debae069b166f2c451edb3777e36aa177ddd2",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046782,
+  "runtimePercentile": 99.0993,
+  "memoryPercentile": 98.12179999999995,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:32:47.523569+00:00",
+  "submission_url": "https://leetcode.cn/problems/ransom-note/submissions/764046782/",
+  "runtimeDisplay": "1 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 131,
+  "totalTestCaseCnt": 131,
+  "timestamp": 1797409967,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "d0cfd83a7d6612e33a50e43003d701ef8ced2ac233ccd14b4dbd8f97a81d3d96"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "9b5c5c4347691b8f982ca95c78a69b7719227f7685e6344d8dbcfd4ed3dedd63",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046782"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/ransom-note/submissions/764046782/",
+    "testCases": 131,
+    "runtime": 99.0993,
+    "memory": 98.12179999999995,
+    "runtimeDisplay": "1 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:32:47.523569+00:00"
+  }
+}

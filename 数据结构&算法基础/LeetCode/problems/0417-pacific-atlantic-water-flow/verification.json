@@ -1,0 +1,50 @@
+{
+  "question_id": "417",
+  "internal_id": "417",
+  "slug": "pacific-atlantic-water-flow",
+  "source_url": "https://leetcode.cn/problems/pacific-atlantic-water-flow/",
+  "language": "python3",
+  "source_sha256": "bd2925956b300a5782cbe97063f2aa5f3eb1d22ee0751e79cab7260f8f6a7540",
+  "snapshot_sha256": "f427fd00f7cd91e6371bab276fe252a460b1283c39b97cdb7bb3d3461531af4d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048654,
+  "runtimePercentile": 90.02480000000001,
+  "memoryPercentile": 95.51100000000005,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:43:27.435082+00:00",
+  "submission_url": "https://leetcode.cn/problems/pacific-atlantic-water-flow/submissions/764048654/",
+  "runtimeDisplay": "22 ms",
+  "memoryDisplay": "20.3 MB",
+  "passedTestCaseCnt": 114,
+  "totalTestCaseCnt": 114,
+  "timestamp": 1797410605,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "7c010b4ed8eb72b9b34b122d53e32beadd488b7972356848add603a6027d4501"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bd2925956b300a5782cbe97063f2aa5f3eb1d22ee0751e79cab7260f8f6a7540",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048654"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/pacific-atlantic-water-flow/submissions/764048654/",
+    "testCases": 114,
+    "runtime": 90.02480000000001,
+    "memory": 95.51100000000005,
+    "runtimeDisplay": "22 ms",
+    "memoryDisplay": "20.3 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:43:27.435082+00:00"
+  }
+}

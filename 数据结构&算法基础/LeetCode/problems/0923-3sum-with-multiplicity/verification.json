@@ -1,0 +1,21 @@
+{
+  "question_id": "923",
+  "internal_id": "959",
+  "slug": "3sum-with-multiplicity",
+  "source_url": "https://leetcode.cn/problems/3sum-with-multiplicity/",
+  "language": "python3",
+  "source_sha256": "748643c9f23a41aaa07725b75182b07a43405d04510ef794dbba4126d5e1426b",
+  "snapshot_sha256": "da7d282f154c7ff30b3c15ec3cdcb4838a3fca194eb66a07d42872972d375182",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "228e823700a01af570a9d24cc85bed064550269cc6862081a8f1efdcb794c1de"
+  }
+}

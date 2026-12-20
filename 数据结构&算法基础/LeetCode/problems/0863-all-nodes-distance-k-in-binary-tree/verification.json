@@ -1,0 +1,21 @@
+{
+  "question_id": "863",
+  "internal_id": "893",
+  "slug": "all-nodes-distance-k-in-binary-tree",
+  "source_url": "https://leetcode.cn/problems/all-nodes-distance-k-in-binary-tree/",
+  "language": "python3",
+  "source_sha256": "149d4e1a55711ec2e147c11c668c05bfe8f79b59d28b2bbac1ef44f2a9749fa3",
+  "snapshot_sha256": "aceef6ff43d5482560dafd02d62fb5773adefc45b79603cd87f77d9b81da1a67",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "207771fe7a097d1268cfc25bcf6f218ecc23e2cd2952b876f43b151ef1052651"
+  }
+}

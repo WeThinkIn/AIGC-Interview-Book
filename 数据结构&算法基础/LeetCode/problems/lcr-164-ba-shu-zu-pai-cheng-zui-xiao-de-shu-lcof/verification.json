@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 164",
+  "internal_id": "100323",
+  "slug": "ba-shu-zu-pai-cheng-zui-xiao-de-shu-lcof",
+  "source_url": "https://leetcode.cn/problems/ba-shu-zu-pai-cheng-zui-xiao-de-shu-lcof/",
+  "language": "python3",
+  "source_sha256": "05b70f571a6abf33bbed2bb3805e1e3de75bd8166ea7128e058b37e522b2fc30",
+  "snapshot_sha256": "e27af1a114df8d08134b8e029ecb6801fad1d9b55cecaaa7023361aa7ad116bd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "20c16a150552181447efc8f37eed53840cb706bdee2f05a59a7aa79e97404212"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2110",
+  "internal_id": "2233",
+  "slug": "number-of-smooth-descent-periods-of-a-stock",
+  "source_url": "https://leetcode.cn/problems/number-of-smooth-descent-periods-of-a-stock/",
+  "language": "python3",
+  "source_sha256": "b25d07bc6e7fcc845d39d3849dcfc25598d6d1630bba46b7c2b7bcfe6a1f0403",
+  "snapshot_sha256": "86f31caff24fbc633b36c3613997b1daeb474745ee1006341a62b38452243bd4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "43ff9b76c823f0edd7deacacc1d6ed2454dcef05ac736aa2f1bf6a18bc3ba9f0"
+  }
+}

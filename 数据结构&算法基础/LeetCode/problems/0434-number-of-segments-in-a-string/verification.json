@@ -1,0 +1,50 @@
+{
+  "question_id": "434",
+  "internal_id": "434",
+  "slug": "number-of-segments-in-a-string",
+  "source_url": "https://leetcode.cn/problems/number-of-segments-in-a-string/",
+  "language": "python3",
+  "source_sha256": "0e5afb366eba58f6d4be1d224ddc488205106074e3bf68bd4159468c805a10a4",
+  "snapshot_sha256": "434c2755010cf6c27cf3a8b178e6d5b5a5e83d931174d2a6e69cde5831ebd3cc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764049291,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 67.87039999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:47:19.069450+00:00",
+  "submission_url": "https://leetcode.cn/problems/number-of-segments-in-a-string/submissions/764049291/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 28,
+  "totalTestCaseCnt": 28,
+  "timestamp": 1797410837,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "6d33362b84ccc163d62c0c6af6e4f9b829f6f5cd48fdb18c564bec9ead894e3a"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "0e5afb366eba58f6d4be1d224ddc488205106074e3bf68bd4159468c805a10a4",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764049291"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/number-of-segments-in-a-string/submissions/764049291/",
+    "testCases": 28,
+    "runtime": 100.0,
+    "memory": 67.87039999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:47:19.069450+00:00"
+  }
+}

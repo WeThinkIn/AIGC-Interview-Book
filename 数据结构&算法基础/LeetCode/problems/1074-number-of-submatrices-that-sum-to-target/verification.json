@@ -1,0 +1,21 @@
+{
+  "question_id": "1074",
+  "internal_id": "1145",
+  "slug": "number-of-submatrices-that-sum-to-target",
+  "source_url": "https://leetcode.cn/problems/number-of-submatrices-that-sum-to-target/",
+  "language": "python3",
+  "source_sha256": "25ea7d73cf342a21b3cc3dbb000c81a3201a706bf280122c5477637fffdf0e99",
+  "snapshot_sha256": "ea9bb95dc7d798f17970215b841e5afdd1de78ed95e2a7cbf3b09d120c7d21c9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "68797e4f1ae7c1ebe418f1c6357ff2dc3c62467b8525475af6a642116133a376"
+  }
+}

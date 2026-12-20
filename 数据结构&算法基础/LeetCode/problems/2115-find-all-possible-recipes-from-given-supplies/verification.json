@@ -1,0 +1,21 @@
+{
+  "question_id": "2115",
+  "internal_id": "2220",
+  "slug": "find-all-possible-recipes-from-given-supplies",
+  "source_url": "https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/",
+  "language": "python3",
+  "source_sha256": "8834d995311baf6cee2e0f002ee9b9e01ab4cdfb30bddf60a7f9f6e7a20df72f",
+  "snapshot_sha256": "abfa24eb629801a7aeb2a320d7f61cd598b09d159353059f821b3048376fc2e4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "46197c37a999198d95be8ec82f74022a71dc7d8c233fde7f7c3b848061ee3ff5"
+  }
+}

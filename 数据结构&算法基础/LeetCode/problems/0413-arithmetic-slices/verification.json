@@ -1,0 +1,50 @@
+{
+  "question_id": "413",
+  "internal_id": "413",
+  "slug": "arithmetic-slices",
+  "source_url": "https://leetcode.cn/problems/arithmetic-slices/",
+  "language": "python3",
+  "source_sha256": "14d1a1d8a890bcda89c454ae50def2a8d9063ef20abc7e25e52dd33d81aa7bef",
+  "snapshot_sha256": "dd3d78798cc05c9dcba0f39bd394fcb747dd627d237955464bb839ed39ea8fac",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764048474,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 95.67289999999998,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:42:18.040310+00:00",
+  "submission_url": "https://leetcode.cn/problems/arithmetic-slices/submissions/764048474/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 16,
+  "totalTestCaseCnt": 16,
+  "timestamp": 1797410535,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "60cf404677e34a4376fe05f9c6824428588d04205be48e4dd1c1230d45667166"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "14d1a1d8a890bcda89c454ae50def2a8d9063ef20abc7e25e52dd33d81aa7bef",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764048474"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/arithmetic-slices/submissions/764048474/",
+    "testCases": 16,
+    "runtime": 100.0,
+    "memory": 95.67289999999998,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:42:18.040310+00:00"
+  }
+}

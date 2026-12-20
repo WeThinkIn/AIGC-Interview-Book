@@ -1,0 +1,21 @@
+{
+  "question_id": "2272",
+  "internal_id": "2360",
+  "slug": "substring-with-largest-variance",
+  "source_url": "https://leetcode.cn/problems/substring-with-largest-variance/",
+  "language": "python3",
+  "source_sha256": "06f858e078b1a312de8908813466568823d33511edc35e9743156f27dccefcbb",
+  "snapshot_sha256": "853e73e39fe89ef556676b387b831e0b8500519f5e0a3174fa9dfb3e97fe73af",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1844b05a6ebfb0564b4d1cf830fc5af6a889e769dcb2c53fff9a2d563d6d68ae"
+  }
+}

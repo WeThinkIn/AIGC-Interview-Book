@@ -1,0 +1,11 @@
+{
+  "number": 122,
+  "title": "买卖股票的最佳时机 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "c8da2516a1ae696685abc2e065c0bd83971c43a6801917be6635f6c981418dd3",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

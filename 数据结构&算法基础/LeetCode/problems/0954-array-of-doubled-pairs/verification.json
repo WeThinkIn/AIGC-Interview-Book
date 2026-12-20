@@ -1,0 +1,21 @@
+{
+  "question_id": "954",
+  "internal_id": "991",
+  "slug": "array-of-doubled-pairs",
+  "source_url": "https://leetcode.cn/problems/array-of-doubled-pairs/",
+  "language": "python3",
+  "source_sha256": "3a79a754d7c1391275617edc9c40b49312028f66382b0c8fafb1850ab88f17aa",
+  "snapshot_sha256": "997e79126d8629138d692efeebfa1a75409a55b30fc77876957aaa4fc7c3cd35",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "970f48acf2320e6a09fcde9b4e1cd64d4713d026f178641ecb949031fe5cf8a2"
+  }
+}

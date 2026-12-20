@@ -1,0 +1,62 @@
+{
+  "number": 247,
+  "title": "中心对称数 II",
+  "slug": "strobogrammatic-number-ii",
+  "url": "https://leetcode.cn/problems/strobogrammatic-number-ii/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "247",
+      "internal_id": "247",
+      "slug": "strobogrammatic-number-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-ii/",
+      "file": "solution.py",
+      "source_sha256": "5cc4fb23f5d46e29344c4f6ac038637f6ee2324237fbd9793251016874c49943",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "247",
+      "internal_id": "247",
+      "slug": "strobogrammatic-number-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-ii/",
+      "file": "solution.cpp",
+      "source_sha256": "3050610546388b0c6e6550ff727b525dc708cfd1c15f15050db3d0e88c974c61",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f9c0502cded25daddabe93892622cdf236c2109fa337304311f27e5c9f375ccb"
+    },
+    {
+      "question_id": "247",
+      "internal_id": "247",
+      "slug": "strobogrammatic-number-ii",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number-ii/",
+      "file": "Solution.java",
+      "source_sha256": "fbcf7157baccd4c6cab79edd36b6bd38d7783eb8da43c65aaaa1c1b719565f74",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "f9c0502cded25daddabe93892622cdf236c2109fa337304311f27e5c9f375ccb"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0247.Strobogrammatic%20Number%20II/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

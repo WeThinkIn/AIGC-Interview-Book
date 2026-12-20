@@ -1,0 +1,21 @@
+{
+  "question_id": "1688",
+  "internal_id": "1806",
+  "slug": "count-of-matches-in-tournament",
+  "source_url": "https://leetcode.cn/problems/count-of-matches-in-tournament/",
+  "language": "python3",
+  "source_sha256": "15735464eac045a386d9db4235c3fc29c22389e730cb8603ef05f7112e73b245",
+  "snapshot_sha256": "8daf7f8f1d6d4d8d624d9650a9ea32e0fc84df99cce023f218a011bc91ebcaee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 66,
+    "examples_sha256": "b93f20e20243212a5b6be27171fa187bfcf3453c2049d4d1c9ad65055f88fcc9"
+  }
+}

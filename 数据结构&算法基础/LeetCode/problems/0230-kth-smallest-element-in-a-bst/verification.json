@@ -1,0 +1,49 @@
+{
+  "question_id": "230",
+  "internal_id": "230",
+  "slug": "kth-smallest-element-in-a-bst",
+  "source_url": "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/",
+  "language": "python3",
+  "source_sha256": "7bb53e6d9ff82a04e2737478937b4f30dd9ce7e22bf9c20ab390718867ef53d0",
+  "snapshot_sha256": "74f1f275adc32da21b17ddae52568a5b52f1b53e317be3569cd6429a5afd2ddb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764028712,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 11.130200000000023,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:42:03.173037+00:00",
+  "submission_url": "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/submissions/764028712/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "22.2 MB",
+  "passedTestCaseCnt": 94,
+  "totalTestCaseCnt": 94,
+  "timestamp": 1797403320,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "7bb53e6d9ff82a04e2737478937b4f30dd9ce7e22bf9c20ab390718867ef53d0",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764028712"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/submissions/764028712/",
+    "testCases": 94,
+    "runtime": 100.0,
+    "memory": 11.130200000000023,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "22.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:42:03.173037+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1111",
+  "internal_id": "1208",
+  "slug": "maximum-nesting-depth-of-two-valid-parentheses-strings",
+  "source_url": "https://leetcode.cn/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/",
+  "language": "python3",
+  "source_sha256": "03a6964e5a367ceddb06881cab11098ef4c0b63f6192992654dd91c6e6c8a7bd",
+  "snapshot_sha256": "bc87d461836dcdc7d13008ebad80db880ea97c2f188b774235be676da1ec8964",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "2bd051473c6abc512178174f068d529a417b360a45884f25e33092f381d822e1"
+  }
+}

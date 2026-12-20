@@ -1,0 +1,21 @@
+{
+  "question_id": "2226",
+  "internal_id": "1335",
+  "slug": "maximum-candies-allocated-to-k-children",
+  "source_url": "https://leetcode.cn/problems/maximum-candies-allocated-to-k-children/",
+  "language": "python3",
+  "source_sha256": "668584bcbb230e22a5fb583378ad2fb8b1630e228c978a64b92e65a2849c0470",
+  "snapshot_sha256": "67712ab9fc6647cec82213961a9216008c7683a9e2d001339f7e69aa2cd4bd05",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "fb8f6970777ff21dbe0e9a46dd3edbe2db3e85176c7efa6980ed082e7f97f76e"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 66",
+  "internal_id": "1000481",
+  "slug": "600YaG",
+  "source_url": "https://leetcode.cn/problems/600YaG/",
+  "language": "python3",
+  "source_sha256": "948e6a0b07e7181637f3c84d584c2862032bd9ffffc6705fa2ac7a2d8970b4d6",
+  "snapshot_sha256": "221e48ef919ff1ffc1f405d0cce7905b1656f9253aaea9990b601273d546af9b",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "f1a9b1b5de20d256502295193547f1ac679aea148dbae97b4d527fcfeb509648"
+  }
+}

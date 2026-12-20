@@ -1,0 +1,62 @@
+{
+  "number": 170,
+  "title": "两数之和 III - 数据结构设计",
+  "slug": "two-sum-iii-data-structure-design",
+  "url": "https://leetcode.cn/problems/two-sum-iii-data-structure-design/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "170",
+      "internal_id": "170",
+      "slug": "two-sum-iii-data-structure-design",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/two-sum-iii-data-structure-design/",
+      "file": "solution.py",
+      "source_sha256": "f4cba44fd06cb86a8716500cb9bb3afc03549f524f7a54019c1d17deb2114943",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2450,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "170",
+      "internal_id": "170",
+      "slug": "two-sum-iii-data-structure-design",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/two-sum-iii-data-structure-design/",
+      "file": "solution.cpp",
+      "source_sha256": "a55cbdd3be4c90f965d99e4c38aede88b077deb1e36dd7eac435fe42bdf09b92",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "651bffabbecb476494745974df2db2fa3ebb3094a459f734052ec209a01de420"
+    },
+    {
+      "question_id": "170",
+      "internal_id": "170",
+      "slug": "two-sum-iii-data-structure-design",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/two-sum-iii-data-structure-design/",
+      "file": "Solution.java",
+      "source_sha256": "da79c3a91cb6caa61acea6427fc2899f2fd0055c18a030dd66561d83a54dcce6",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 2,
+      "official_status": "premium_local_only",
+      "cases_sha256": "651bffabbecb476494745974df2db2fa3ebb3094a459f734052ec209a01de420"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0100-0199/0170.Two%20Sum%20III%20-%20Data%20structure%20design/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

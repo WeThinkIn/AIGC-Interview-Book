@@ -1,0 +1,21 @@
+{
+  "question_id": "1325",
+  "internal_id": "1450",
+  "slug": "delete-leaves-with-a-given-value",
+  "source_url": "https://leetcode.cn/problems/delete-leaves-with-a-given-value/",
+  "language": "python3",
+  "source_sha256": "3345273ceb9b8e39f682027186f4c782b9d345d828ab76036eb2784364d36644",
+  "snapshot_sha256": "c4f0b21025ad7b975a8f1d1b45c1474cbb820f28bcb8e667cd2243f04e0834cf",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "04584b4033224dae5659c70ada1ff92ebd0ab010b7a04e2377ae97291e8a6263"
+  }
+}

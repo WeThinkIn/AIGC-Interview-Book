@@ -1,0 +1,21 @@
+{
+  "question_id": "1320",
+  "internal_id": "1443",
+  "slug": "minimum-distance-to-type-a-word-using-two-fingers",
+  "source_url": "https://leetcode.cn/problems/minimum-distance-to-type-a-word-using-two-fingers/",
+  "language": "python3",
+  "source_sha256": "e5a37264ae36784d680b75eab4d46b929ead47f9c1b4c4d19a1066235fef43b1",
+  "snapshot_sha256": "324d6a32c07db8a82649ccb5664a2bca67e440ff69678e2805c1ede813093449",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "0da06ab8f36c0e13c6905af5a76c344c66d628bac82724e45b2a2b6f3f036138"
+  }
+}

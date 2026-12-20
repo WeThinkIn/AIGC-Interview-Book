@@ -1,0 +1,21 @@
+{
+  "question_id": "914",
+  "internal_id": "950",
+  "slug": "x-of-a-kind-in-a-deck-of-cards",
+  "source_url": "https://leetcode.cn/problems/x-of-a-kind-in-a-deck-of-cards/",
+  "language": "python3",
+  "source_sha256": "41b51345a111516158a5d8174d75e8089f2ae2c076d92eb2eff83881b97c9e1b",
+  "snapshot_sha256": "07fb1c0fadec9521d2001120fb2c7f7fdcee1f11ba907905c8bba5f960cac14d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "a65eec666606215c6b68d7c9cf7eb61d023851fed0b0543445841d13a5ddad52"
+  }
+}

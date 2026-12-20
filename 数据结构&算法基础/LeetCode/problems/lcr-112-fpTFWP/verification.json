@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 112",
+  "internal_id": "1000308",
+  "slug": "fpTFWP",
+  "source_url": "https://leetcode.cn/problems/fpTFWP/",
+  "language": "python3",
+  "source_sha256": "4219ba59f1853f9e9a80be558afe1b946e0906438ad7aa6f77c9c8597f70c7c1",
+  "snapshot_sha256": "99ab36b23899d9b37f70e873da155188958b7825951bebcd922430c4c4c93ef1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 85,
+    "examples_sha256": "28b98dfa0ca48293e1458fbfeec4ee2e789d5411576edd1cbb546e544ac92535"
+  }
+}

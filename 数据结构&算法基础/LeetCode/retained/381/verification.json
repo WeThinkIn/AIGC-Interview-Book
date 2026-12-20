@@ -1,0 +1,11 @@
+{
+  "number": 381,
+  "title": "O(1) 时间插入、删除和获取随机元素 - 允许重复",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "d1707a2b2f92b174904e1013f76ff98983f4a8c305a41c6a8c7563d8625cb645",
+  "local_status": "passed",
+  "public": 1,
+  "extra": 46,
+  "official_status": "not_submitted"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2562",
+  "internal_id": "2698",
+  "slug": "find-the-array-concatenation-value",
+  "source_url": "https://leetcode.cn/problems/find-the-array-concatenation-value/",
+  "language": "python3",
+  "source_sha256": "7c623b86c227423b67e6dd38fdc20f56c21eb18ed5bd542943c3c7eead6ee5ac",
+  "snapshot_sha256": "8039d9f03c133b692f36713145723e83e36bbbef6d755fdc8ae0c656a8f9fdf9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "81e930c1527296758928ab3bd9de67428bebf5170ab456f5c92ce46779c67df3"
+  }
+}

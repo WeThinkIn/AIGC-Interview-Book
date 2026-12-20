@@ -1,0 +1,21 @@
+{
+  "question_id": "1123",
+  "internal_id": "1218",
+  "slug": "lowest-common-ancestor-of-deepest-leaves",
+  "source_url": "https://leetcode.cn/problems/lowest-common-ancestor-of-deepest-leaves/",
+  "language": "python3",
+  "source_sha256": "64178758eb21f951e4548022742a97778794dbb142d144b9e9bad90819123e93",
+  "snapshot_sha256": "6cc0ddab1e28921efd6469bb9f569d70b81de65d650695944ad324a54a5fbfdb",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 70,
+    "examples_sha256": "2699c1a6e5c33e76e85ab5ade9ae8f3d4f1fab1026c3382d1d88d3273c35fd7f"
+  }
+}

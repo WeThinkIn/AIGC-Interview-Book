@@ -1,0 +1,21 @@
+{
+  "question_id": "2013",
+  "internal_id": "2139",
+  "slug": "detect-squares",
+  "source_url": "https://leetcode.cn/problems/detect-squares/",
+  "language": "python3",
+  "source_sha256": "3b6f589d301bd79a353f4bb82d6c6824f9bc0bd33880bfb9f45f3c77b46c2719",
+  "snapshot_sha256": "51bd9f98c1b4880e7341a19eed214740f6c9c30f8f596eefe92c5dbb3a50b88e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "313763dab3a97a93d982d1c2f93bd0e92a8c5d70c77d69ca542ff218cb0e40fe"
+  }
+}

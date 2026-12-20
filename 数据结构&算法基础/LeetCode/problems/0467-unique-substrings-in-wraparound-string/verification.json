@@ -1,0 +1,50 @@
+{
+  "question_id": "467",
+  "internal_id": "467",
+  "slug": "unique-substrings-in-wraparound-string",
+  "source_url": "https://leetcode.cn/problems/unique-substrings-in-wraparound-string/",
+  "language": "python3",
+  "source_sha256": "5c769f88c3726a3e258881a0d6cd95007e7c2a30ef6642f776ba472bca2e4609",
+  "snapshot_sha256": "2c0daa5b939c1aeb369967ea12fc90234dfa94023703a2e8243b1a64c3cdfa5d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764051050,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 17.094100000000065,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:57:13.536510+00:00",
+  "submission_url": "https://leetcode.cn/problems/unique-substrings-in-wraparound-string/submissions/764051050/",
+  "runtimeDisplay": "17 ms",
+  "memoryDisplay": "19.4 MB",
+  "passedTestCaseCnt": 82,
+  "totalTestCaseCnt": 82,
+  "timestamp": 1797411431,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "17e108b92e14e919fa0b879d7915c812fbb1899fee73e382b6050928267b993d"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "5c769f88c3726a3e258881a0d6cd95007e7c2a30ef6642f776ba472bca2e4609",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764051050"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/unique-substrings-in-wraparound-string/submissions/764051050/",
+    "testCases": 82,
+    "runtime": 100.0,
+    "memory": 17.094100000000065,
+    "runtimeDisplay": "17 ms",
+    "memoryDisplay": "19.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:57:13.536510+00:00"
+  }
+}

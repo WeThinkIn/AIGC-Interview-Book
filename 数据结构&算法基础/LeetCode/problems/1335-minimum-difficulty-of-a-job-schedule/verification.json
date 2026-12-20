@@ -1,0 +1,21 @@
+{
+  "question_id": "1335",
+  "internal_id": "1457",
+  "slug": "minimum-difficulty-of-a-job-schedule",
+  "source_url": "https://leetcode.cn/problems/minimum-difficulty-of-a-job-schedule/",
+  "language": "python3",
+  "source_sha256": "4228e1dca31a7c03dfb4b19ad22059521b223bb1db9deace64ef089259b8b48a",
+  "snapshot_sha256": "a2527de6e37d8cd94569a25a064851bc9f99cf14edd22b4798211202fd128044",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 84,
+    "examples_sha256": "46e451c7c7c18f96ef9f327be65754b48587b017bd6cf198d29fccc109cc665e"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "624",
+  "internal_id": "624",
+  "slug": "maximum-distance-in-arrays",
+  "source_url": "https://leetcode.cn/problems/maximum-distance-in-arrays/",
+  "language": "python3",
+  "source_sha256": "b399b099a0b46c23407f1315a0a8a18fefd6cb3e76c33ce3caf3defa481a937f",
+  "snapshot_sha256": "3e491aa5d3a167a04bfe769850a665c5e33cea3ffb2490eae7208fb88fda28ce",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764149887,
+  "runtimePercentile": 53.62029999999999,
+  "memoryPercentile": 56.16349999999992,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:36:52.103091+00:00",
+  "submission_url": "https://leetcode.cn/problems/maximum-distance-in-arrays/submissions/764149887/",
+  "runtimeDisplay": "30 ms",
+  "memoryDisplay": "34.7 MB",
+  "passedTestCaseCnt": 136,
+  "totalTestCaseCnt": 136,
+  "timestamp": 1797493008,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 52,
+    "examples_sha256": "322ca7e9463b99d96c2ad71ec20aab178d327c854fa0d53691de28034da92dc4"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "b399b099a0b46c23407f1315a0a8a18fefd6cb3e76c33ce3caf3defa481a937f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764149887"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/maximum-distance-in-arrays/submissions/764149887/",
+    "testCases": 136,
+    "runtime": 53.62029999999999,
+    "memory": 56.16349999999992,
+    "runtimeDisplay": "30 ms",
+    "memoryDisplay": "34.7 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:36:52.103091+00:00"
+  }
+}

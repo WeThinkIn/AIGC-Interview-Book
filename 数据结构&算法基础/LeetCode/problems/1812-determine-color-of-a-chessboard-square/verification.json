@@ -1,0 +1,21 @@
+{
+  "question_id": "1812",
+  "internal_id": "1920",
+  "slug": "determine-color-of-a-chessboard-square",
+  "source_url": "https://leetcode.cn/problems/determine-color-of-a-chessboard-square/",
+  "language": "python3",
+  "source_sha256": "ffe1317ea002dda2ccd29940d45d4e9d88ef5f5d54bae072d5ffc8897a735eae",
+  "snapshot_sha256": "081b9f54c2d87f7bdec6ffdfaa4a8806a14bde9a59f14ad0a33162ac23223297",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "7d435b14b27f9f343bc6420e107146118992273eb59f7276af941e82d987c16f"
+  }
+}

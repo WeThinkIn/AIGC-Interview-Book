@@ -1,0 +1,21 @@
+{
+  "question_id": "940",
+  "internal_id": "977",
+  "slug": "distinct-subsequences-ii",
+  "source_url": "https://leetcode.cn/problems/distinct-subsequences-ii/",
+  "language": "python3",
+  "source_sha256": "155559bd073542c9f30977e262f3344f52e81bc3b596b4293f410551440c4965",
+  "snapshot_sha256": "4f396641c563d4d7ae0acefc1c323d4f5b723b26f55d7a31e5a422f2f4d5116a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 75,
+    "examples_sha256": "c360528706c8dc2cd58d7461d63ed4631936535f57c4995b0442f4dac7925aaa"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2331",
+  "internal_id": "2416",
+  "slug": "evaluate-boolean-binary-tree",
+  "source_url": "https://leetcode.cn/problems/evaluate-boolean-binary-tree/",
+  "language": "python3",
+  "source_sha256": "61b599f75557b8c26c19ead0ad1a8dfefcb70f15b86b1be95edd14e5d3ad95c2",
+  "snapshot_sha256": "de7964cee4f7785b24dd13b329e957bcc28b7082fd6dc91ee3cbdf421426a699",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 65,
+    "examples_sha256": "eec947b28b13123bcc1903eb73003dac6978f20c72d6fa68dfe19c86c8790dab"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 356,
+  "title": "直线镜像",
+  "slug": "line-reflection",
+  "url": "https://leetcode.cn/problems/line-reflection/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "356",
+      "internal_id": "356",
+      "slug": "line-reflection",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/line-reflection/",
+      "file": "solution.py",
+      "source_sha256": "9bfb0ae4d2f1a166e4a86343c0c15a775b47a1052fb7a846180a584d1d1a06d2",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "356",
+      "internal_id": "356",
+      "slug": "line-reflection",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/line-reflection/",
+      "file": "solution.cpp",
+      "source_sha256": "46abec95056922cb8fe03e846c4932f2ddd63120ca99adb4ba832ddaee7ef3ab",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "93cc02ae8e7a87fc4a20c14acd8cb4341c81f8193f451038d889f5867f23c1d8"
+    },
+    {
+      "question_id": "356",
+      "internal_id": "356",
+      "slug": "line-reflection",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/line-reflection/",
+      "file": "Solution.java",
+      "source_sha256": "e5fc30a78393dfafebb5a5d08c972dfae16abe573c8435fdcc4db7ec1e48111c",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 4,
+      "official_status": "premium_local_only",
+      "cases_sha256": "93cc02ae8e7a87fc4a20c14acd8cb4341c81f8193f451038d889f5867f23c1d8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0356.Line%20Reflection/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "893",
+  "internal_id": "929",
+  "slug": "groups-of-special-equivalent-strings",
+  "source_url": "https://leetcode.cn/problems/groups-of-special-equivalent-strings/",
+  "language": "python3",
+  "source_sha256": "6c8df797ee93dc72991045de961b1e93b281846dd567eeae2dc8775a4f4eaa41",
+  "snapshot_sha256": "480ad5a455bf51637873f2a9933d1e93bc055a1eb17a6779e13bb31f4c842ba6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a94211ee148dc1bdf0cedeb9411320af0cb0d26a686283ac4fb362e000e37d02"
+  }
+}

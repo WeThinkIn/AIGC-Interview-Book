@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 25",
+  "internal_id": "1000138",
+  "slug": "Uh984O",
+  "source_url": "https://leetcode.cn/problems/Uh984O/",
+  "language": "python3",
+  "source_sha256": "9bb0c302b05beea7fb022ce12e770fb9e711a6a857da66550d4ae98cd0ee9194",
+  "snapshot_sha256": "777cf1cf4e9ee64cd2c74c6caa91c383408647e4970ce90ac36e83570363ca35",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 25,
+    "examples_sha256": "47793d93518971e3bd99d6048130fb5f936ab62aae3726dedbd13bc5ca4767ee"
+  }
+}

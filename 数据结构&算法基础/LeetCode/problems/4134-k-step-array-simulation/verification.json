@@ -1,0 +1,21 @@
+{
+  "question_id": "4134",
+  "internal_id": "4488",
+  "slug": "k-step-array-simulation",
+  "source_url": "https://leetcode.cn/problems/k-step-array-simulation/",
+  "language": "python3",
+  "source_sha256": "53ccf0809cd1f85f7ca481552452690ef05328db0a5dd1c44d40a38f155011c4",
+  "snapshot_sha256": "58040c70257274d26d486351f38c7eced9f6259b916e315b2396b4298b4f24b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 300,
+    "examples_sha256": "a5f9020d33007af911de52145fa03bd791ce7131bb4af2d69a79b2cde48105c5"
+  }
+}

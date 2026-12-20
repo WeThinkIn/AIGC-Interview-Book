@@ -1,0 +1,21 @@
+{
+  "question_id": "2396",
+  "internal_id": "2481",
+  "slug": "strictly-palindromic-number",
+  "source_url": "https://leetcode.cn/problems/strictly-palindromic-number/",
+  "language": "python3",
+  "source_sha256": "c2a2d894231c9510ab93880bca9ed64e7b13f560563c681b7263add2af88c81a",
+  "snapshot_sha256": "9511f0859bea05cb4478ff445cf2ef16aaf7d4314d07bb618c996e031c3849bc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "4960cdcd5f11cedd6055ec1b73059da978af3b733b407bcd0433cc2274fcfa51"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "851",
+  "internal_id": "881",
+  "slug": "loud-and-rich",
+  "source_url": "https://leetcode.cn/problems/loud-and-rich/",
+  "language": "python3",
+  "source_sha256": "edd52ff4d93e14540954c3fccb39e26434a40f1d98f619ad2d4168aeb758d4d1",
+  "snapshot_sha256": "8903483accf8d2d209433d1d247b8221faea426f54de6be78ddcad733bc3f170",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9ae088be569119a48c3c5526a191bc37e780c3d09c8c87a9fa136c3820780e14"
+  }
+}

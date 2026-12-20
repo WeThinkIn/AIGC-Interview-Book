@@ -1,0 +1,21 @@
+{
+  "question_id": "2216",
+  "internal_id": "1355",
+  "slug": "minimum-deletions-to-make-array-beautiful",
+  "source_url": "https://leetcode.cn/problems/minimum-deletions-to-make-array-beautiful/",
+  "language": "python3",
+  "source_sha256": "bd73c18ffa01f6dcdf9bbb6c2371e1c04cd0889f770330358ca481fadc1df74a",
+  "snapshot_sha256": "fafe355d3a8f6266e0af488f9c4794be4b68e5a0dcb80ac6a8343f6d3fa65a64",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2c4894ec69d46a3157d82751c88023b2536ef53feebe694fd79cfa536a4cc2e5"
+  }
+}

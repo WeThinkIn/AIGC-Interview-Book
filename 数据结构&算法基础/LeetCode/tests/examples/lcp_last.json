@@ -1,0 +1,1561 @@
+{
+  "LCP 39": {
+    "directory": "lcp-39-0jQkd0",
+    "sha256": "59436750191803155b8225735eccb2d449b2f6dafddfa50801b67732643506b1",
+    "snapshot_sha256": "1af87f7c8178acc83ddab6c283e0527e1def4c37c5b7516e303b4cff16a6bb6f",
+    "method": "minimumSwitchingTimes",
+    "examples": [
+      [
+        [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 68": {
+    "directory": "lcp-68-1GxJYY",
+    "sha256": "fff5b587e40c5c98cbd9e551b4585a777009975e26d8b9ced8fc83a705a3f437",
+    "snapshot_sha256": "b3872ebdd95e77aeda0bf41ab31c73c4deb4b2a333c5080c50fe2fb027dbd189",
+    "method": "beautifulBouquet",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            5,
+            3,
+            3,
+            3
+          ],
+          2
+        ]
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 18": {
+    "directory": "lcp-18-2vYnGI",
+    "sha256": "8796da0cde9bd5a160879bae32fce58685e4010675c502afc7b8e1fa3a9e96a7",
+    "snapshot_sha256": "aac4983c7f48654b0f671c136b2197f5b6c30708a8df21b762af33488433f011",
+    "method": "breakfastNumber",
+    "examples": [
+      [
+        [
+          [
+            10,
+            20,
+            5
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          15
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            8,
+            9,
+            5,
+            1
+          ],
+          9
+        ]
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 28": {
+    "directory": "lcp-28-4xy4Wx",
+    "sha256": "bb936a722efaadc62a30b548fa8dfd2a477be936cb7e9c888265091e1fbc776b",
+    "snapshot_sha256": "b667ee3d48d9c081e51dbf9a8937f8360c2db4d09e3fc827b6379603ae6ce47d",
+    "method": "purchasePlans",
+    "examples": [
+      [
+        [
+          [
+            2,
+            5,
+            3,
+            5
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            2,
+            1,
+            9
+          ],
+          10
+        ]
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 24": {
+    "directory": "lcp-24-5TxKeK",
+    "sha256": "79b21be41a7237c6fa17b0eebd624ad9e00b413f94fea6257f2b8af97291e6df",
+    "snapshot_sha256": "1518c397e32ab5e92e553f80a3d42c5798dcd2e01ec16553f50c8ade490df1a3",
+    "method": "numsGame",
+    "examples": [
+      [
+        [
+          [
+            3,
+            4,
+            5,
+            1,
+            6,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          3,
+          3
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 66": {
+    "directory": "lcp-66-600YaG",
+    "sha256": "948e6a0b07e7181637f3c84d584c2862032bd9ffffc6705fa2ac7a2d8970b4d6",
+    "snapshot_sha256": "221e48ef919ff1ffc1f405d0cce7905b1656f9253aaea9990b601273d546af9b",
+    "method": "minNumBooths",
+    "examples": [
+      [
+        [
+          [
+            "acd",
+            "bed",
+            "accd"
+          ]
+        ],
+        [
+          [
+            "abc",
+            "ab",
+            "ac",
+            "b"
+          ]
+        ]
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 61": {
+    "directory": "lcp-61-6CE719",
+    "sha256": "9f5706ed1c2219b3740c9d1188c2ae672e6841d968aeb1e961f85de495a0a096",
+    "snapshot_sha256": "102fe08aa87abe245070a6a95da4264d47672a74e595b64c17c56c7979626a88",
+    "method": "temperatureTrend",
+    "examples": [
+      [
+        [
+          [
+            21,
+            18,
+            18,
+            18,
+            31
+          ],
+          [
+            34,
+            32,
+            16,
+            16,
+            17
+          ]
+        ],
+        [
+          [
+            5,
+            10,
+            16,
+            -6,
+            15,
+            11,
+            3
+          ],
+          [
+            16,
+            22,
+            23,
+            23,
+            25,
+            3,
+            -16
+          ]
+        ]
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 62": {
+    "directory": "lcp-62-D9PW8w",
+    "sha256": "97d66051a627da4185ab63954723b0649f5a17602a0a3615faf2958510df6269",
+    "snapshot_sha256": "add6795f4b546195687d95c77736c5ae8e9a5c9c6681fb7391a6f53acc4c4bef",
+    "method": "transportationHub",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 67": {
+    "directory": "lcp-67-KnLfVT",
+    "sha256": "e3972378ba0fcfcf9e79e3d8a341707060e00a49d513720a18ef9037066e8349",
+    "snapshot_sha256": "134ef6ac6da226871f838b1e2eb1ae43e0c9af22df29f10bf9ce0e274f4ae072",
+    "method": "expandBinaryTree",
+    "examples": [
+      [
+        [
+          [
+            7,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            7,
+            3,
+            8,
+            null,
+            4
+          ]
+        ]
+      ],
+      [
+        [
+          7,
+          -1,
+          -1,
+          5,
+          null,
+          null,
+          6
+        ],
+        [
+          3,
+          -1,
+          -1,
+          1,
+          null,
+          null,
+          7,
+          -1,
+          -1,
+          null,
+          -1,
+          3,
+          null,
+          null,
+          8,
+          null,
+          4
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 78": {
+    "directory": "lcp-78-Nsibyl",
+    "sha256": "ff3a36ef9109de542e5512923c503a5b4431ba1bdaa1c25dfcb517086b9eb227",
+    "snapshot_sha256": "499a69be2131d065dee24c77e8ee38f39595c64a2deb7f3654402a78ef8cbf19",
+    "method": "rampartDefensiveLine",
+    "examples": [
+      [
+        [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              18,
+              25
+            ]
+          ]
+        ]
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 55": {
+    "directory": "lcp-55-PTXy4P",
+    "sha256": "316a85fd883726042b952791e138d84773d4d1198bb244b8c7cdecfdec309ed0",
+    "snapshot_sha256": "f2866511ac3c27814df22b6a828221112ffebf2c13e1f8d9fa155afa7506392e",
+    "method": "getMinimumTime",
+    "examples": [
+      [
+        [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          3
+        ],
+        [
+          [
+            1
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          2
+        ]
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 29": {
+    "directory": "lcp-29-SNJvJP",
+    "sha256": "1236e6b372647f186dc285a7f827bd9a0bfb68d28b70559db6513b2455c65da3",
+    "snapshot_sha256": "fd6b5975debb831d54a83604857ab94548ebcba79ffb91b21c8540fbd92c95cf",
+    "method": "orchestraLayout",
+    "examples": [
+      [
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 64": {
+    "directory": "lcp-64-U7WvvU",
+    "sha256": "5b3c6e46ca3c379fbb9597ec6d423d653aafb740bc9352935b700450a1b73de4",
+    "snapshot_sha256": "d219791868e774e251efccdd46c947e4482ad70dd5c3c5ad7f50f33257887818",
+    "method": "closeLampInTree",
+    "examples": [
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            null,
+            null,
+            null,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            null,
+            null,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            null,
+            0
+          ]
+        ]
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 51": {
+    "directory": "lcp-51-UEcfPD",
+    "sha256": "563c61c7cbcd2ab71aaec973222ebc93b16fbd26807ff228f7723665083116ca",
+    "snapshot_sha256": "29a1e3463c41600e06322b05f1b45777f2ce7b953631cd4d90ea89bba595a555",
+    "method": "perfectMenu",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            4,
+            1,
+            2
+          ],
+          [
+            [
+              1,
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              4,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              4,
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          5
+        ],
+        [
+          [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              10,
+              10,
+              10,
+              10,
+              10
+            ]
+          ],
+          [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          1
+        ]
+      ],
+      [
+        7,
+        11
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 25": {
+    "directory": "lcp-25-Uh984O",
+    "sha256": "9bb0c302b05beea7fb022ce12e770fb9e711a6a857da66550d4ae98cd0ee9194",
+    "snapshot_sha256": "777cf1cf4e9ee64cd2c74c6caa91c383408647e4970ce90ac36e83570363ca35",
+    "method": "keyboard",
+    "examples": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        26,
+        650
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 19": {
+    "directory": "lcp-19-UlBDOe",
+    "sha256": "1ed7fc46a42ddc2c6dde7fa52cb7b6cfbd107a422d4c510c26b5104ffe2f9916",
+    "snapshot_sha256": "4e4232c6661accdac9d5272d7dc8b36da282af30807826872d428ae7fe3cb07e",
+    "method": "minimumOperations",
+    "examples": [
+      [
+        [
+          "rrryyyrryyyrr"
+        ],
+        [
+          "ryr"
+        ]
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 77": {
+    "directory": "lcp-77-W2ZX4X",
+    "sha256": "f47bc22796305af8a0a6982a3e6635591105d9ae63992b4b485b97656591d9cf",
+    "snapshot_sha256": "676e768fb6d6d271595a485e48c0c33f5f15bbdff797658bde68087a5f901295",
+    "method": "runeReserve",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            5,
+            4,
+            1,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3,
+            3,
+            2,
+            4
+          ]
+        ]
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 50": {
+    "directory": "lcp-50-WHnhjV",
+    "sha256": "082d397c2ed1e6454c2e972f7156d40251986a4c2a3913131aa0643b21f810f1",
+    "snapshot_sha256": "77095b70e782bac45a3bba8cd2952e9d37e5fb0dda92aceb5f9d33993d60f6d3",
+    "method": "giveGem",
+    "examples": [
+      [
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            100,
+            0,
+            50,
+            100
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        2,
+        75,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 22": {
+    "directory": "lcp-22-ccw6C7",
+    "sha256": "ab43f80cf27356876cfef7a0d8e1f5764deafb5ca996e81e7c3881c9bdf8cd82",
+    "snapshot_sha256": "1c0f13e00ead0767a59335b6920b4cc8b4d42791724e03fc802c44dc42f839ad",
+    "method": "paintingPlan",
+    "examples": [
+      [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 07": {
+    "directory": "lcp-07-chuan-di-xin-xi",
+    "sha256": "d70fc5eba1344d6703b285a82ed1b0302a214ace4e4ff8ebfc4fa68c279d706c",
+    "snapshot_sha256": "f47cbd29948075b33b1f4d53f1061c45a4803771842ddbb8d5ac5fa654eb066a",
+    "method": "numWays",
+    "examples": [
+      [
+        [
+          5,
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          3
+        ],
+        [
+          3,
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          2
+        ]
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 05": {
+    "directory": "lcp-05-coin-bonus",
+    "sha256": "6e073b982aaa6918088884b4b502a6f0213addaee1604a8a843dacd956daa60d",
+    "snapshot_sha256": "ecd43c42e72eb33085be3ab87c3469ddbce14341861d6cb77cf8dabafcb6f1f6",
+    "method": "bonus",
+    "examples": [
+      [
+        [
+          6,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              500
+            ],
+            [
+              2,
+              2,
+              50
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              6,
+              15
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          650,
+          665
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 02": {
+    "directory": "lcp-02-deep-dark-fraction",
+    "sha256": "4095166d413ff4d4f06e0f09906929622eb53a6650666292855c49fa2061d243",
+    "snapshot_sha256": "015a82532942af94b53e0b9a8d83acfe2e974d827a22477b7eaaca7740e54177",
+    "method": "fraction",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      ],
+      [
+        [
+          13,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 34": {
+    "directory": "lcp-34-er-cha-shu-ran-se-UGC",
+    "sha256": "965cbfece45d584b7bcd2c921e53e5c659e05c93e878e529759719b18e4cd43c",
+    "snapshot_sha256": "bcd67a54d524aa7bd9f46ef27c68d2aaa8ea72b2afb9be95adb798acb6701f1a",
+    "method": "maxValue",
+    "examples": [
+      [
+        [
+          [
+            5,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1,
+            3,
+            9,
+            null,
+            null,
+            2
+          ],
+          2
+        ]
+      ],
+      [
+        12,
+        16
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 41": {
+    "directory": "lcp-41-fHi6rV",
+    "sha256": "0de57fb30a02cb7a0fffd40cc666585a0084d6f8d5e39cfa8cfac2235d9a06c1",
+    "snapshot_sha256": "11b97848833d3693f6ca4e0dbebd018a562adae566835c14798cd8ccfa466032",
+    "method": "flipChess",
+    "examples": [
+      [
+        [
+          [
+            "....X.",
+            "....X.",
+            "XOOO..",
+            "......",
+            "......"
+          ]
+        ],
+        [
+          [
+            ".X.",
+            ".O.",
+            "XO."
+          ]
+        ],
+        [
+          [
+            ".......",
+            ".......",
+            ".......",
+            "X......",
+            ".O.....",
+            "..O....",
+            "....OOX"
+          ]
+        ]
+      ],
+      [
+        3,
+        2,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 01": {
+    "directory": "lcp-01-guess-numbers",
+    "sha256": "051fdb127da16e1b07d7b9799d3e1fe2ee73d20eb392be500a4b20f4ea48a3f0",
+    "snapshot_sha256": "5a28306329de5ee3d5c561fbdc4a7a8e9756e390980fa01d77fc7fb78bee2295",
+    "method": "game",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 72": {
+    "directory": "lcp-72-hqCnmP",
+    "sha256": "35d8bf86af3f5b95f5b9ad4fc4cd0757c2655cc2b6743bf6dbb83138573a8048",
+    "snapshot_sha256": "a187d7aa52a5a46aebb981933e4e033debae0fbb8a23ef07f46b67ff5ba4268d",
+    "method": "supplyWagon",
+    "examples": [
+      [
+        [
+          [
+            7,
+            3,
+            6,
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      ],
+      [
+        [
+          10,
+          15
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 79": {
+    "directory": "lcp-79-kjpLFZ",
+    "sha256": "741a14bd178bd95bab60ab4290e5102f4123ffcb7bafe1bbd17ac046911039bd",
+    "snapshot_sha256": "3b2e68fb5b7ea3c678065c325a41da308b50be969dd7ec2a07dc7921ff2e8c0a",
+    "method": "extractMantra",
+    "examples": [
+      [
+        [
+          [
+            "sd",
+            "ep"
+          ],
+          "speed"
+        ],
+        [
+          [
+            "abc",
+            "daf",
+            "geg"
+          ],
+          "sad"
+        ]
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 17": {
+    "directory": "lcp-17-nGK0Fy",
+    "sha256": "5ffda57e2081deb532fd3968bec7ff8d9b44dd7748f2da72a6339eb37819d21f",
+    "snapshot_sha256": "075d93345ecb7c22f76f61f4420c9dc3e73dbde8ff1a3ca7b2989b3bb566ea0f",
+    "method": "calculate",
+    "examples": [
+      [
+        [
+          "AB"
+        ]
+      ],
+      [
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 06": {
+    "directory": "lcp-06-na-ying-bi",
+    "sha256": "fcb9dee3db5dd0e182cc8c99424b5a49cdc87079e5dfca6b50b0ac2007b7fa2f",
+    "snapshot_sha256": "1bd4fa1f844c70dd1020f66b28491c193f5920af1d7d0f04bcb4235745809ddd",
+    "method": "minCount",
+    "examples": [
+      [
+        [
+          [
+            4,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            10
+          ]
+        ]
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 33": {
+    "directory": "lcp-33-o8SXZn",
+    "sha256": "744582c7433cd778894849ea6f53f7eac713be12e53baed533e52e6d94447cbf",
+    "snapshot_sha256": "48ff1236c73579f3e611dabcb2277b066b5800bfca88b4a9b2b74cb6ad1f1c68",
+    "method": "storeWater",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        [
+          [
+            9,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 30": {
+    "directory": "lcp-30-p0NxJO",
+    "sha256": "9d9633980220d546cc83f7c65359e76cb9d00301c8a12f6a5993c158817c683d",
+    "snapshot_sha256": "880120d4abff1297f1d042aa866b3c23803970deed70aa8daa1f36acd8a0a2f2",
+    "method": "magicTower",
+    "examples": [
+      [
+        [
+          [
+            100,
+            100,
+            100,
+            -250,
+            -60,
+            -140,
+            -50,
+            -50,
+            100,
+            150
+          ]
+        ],
+        [
+          [
+            -200,
+            -300,
+            400,
+            0
+          ]
+        ]
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 03": {
+    "directory": "lcp-03-programmable-robot",
+    "sha256": "19101725fa916d1d34e10c2ae215774215157eab7f36bb7d20cf5d948010f9ce",
+    "snapshot_sha256": "3d27b06239b322cf3737d5285d1c8f832858bb3f069fdbcc701a8c7d6a252046",
+    "method": "robot",
+    "examples": [
+      [
+        [
+          "URR",
+          [],
+          3,
+          2
+        ],
+        [
+          "URR",
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          3,
+          2
+        ],
+        [
+          "URR",
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          3,
+          2
+        ]
+      ],
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 11": {
+    "directory": "lcp-11-qi-wang-ge-shu-tong-ji",
+    "sha256": "59a8ed7d245e6eee401eff00eeced8f71ae5d05b22b755955bda22e784d7aa67",
+    "snapshot_sha256": "3cf1dba37ad1cf4a68b492595ae6efd068b3dd74659b8ffa142f4c9922184cbd",
+    "method": "expectNumber",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      [
+        3,
+        1,
+        2
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 80": {
+    "directory": "lcp-80-qoQAMX",
+    "sha256": "d6f68a672df89709eeeada33b6f0a66e90f955d84d49493cff1fb055ef14201a",
+    "snapshot_sha256": "ad8a0d451a56c3d30e8305c3cc674ae6ac312b48d9df53664c3052a9064c871d",
+    "method": "evolutionaryRecord",
+    "examples": [
+      [
+        [
+          [
+            -1,
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            -1,
+            0,
+            0,
+            1,
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        "00110",
+        "00101100"
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 44": {
+    "directory": "lcp-44-sZ59z6",
+    "sha256": "0beb317a30098149b1bc6fbe3505a6f5dfdf1f313995bb5a6143de880ad92e44",
+    "snapshot_sha256": "7258174ef6501005da13501884796c686d93ac91334843842238d4d954d55a8f",
+    "method": "numColor",
+    "examples": [
+      [
+        [
+          [
+            1,
+            3,
+            2,
+            1,
+            null,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "LCP 09": {
+    "directory": "lcp-09-zui-xiao-tiao-yue-ci-shu",
+    "sha256": "dd3c377e433d54af6c719cb943fc3dbe0c309a9929f173410d73f3ebaf1e2ea3",
+    "snapshot_sha256": "89caeb531f2ec35a8f79bb4a725e576e6ac859d25eb216e78ae987e312090819",
+    "method": "minJump",
+    "examples": [
+      [
+        [
+          [
+            2,
+            5,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        3
+      ]
+    ],
+    "class": "Solution"
+  }
+}

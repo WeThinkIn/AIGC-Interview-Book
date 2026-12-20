@@ -1,0 +1,21 @@
+{
+  "question_id": "1090",
+  "internal_id": "1169",
+  "slug": "largest-values-from-labels",
+  "source_url": "https://leetcode.cn/problems/largest-values-from-labels/",
+  "language": "python3",
+  "source_sha256": "aba88546dbb38a76c64f0d5f36e693c196b8cf43f03ee35109edee79bb8786a8",
+  "snapshot_sha256": "a7d555aa85acdce8b99505c143289b7e72fa5e27e61b60068767d64f1d2e46a1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "3a5d01a0341c5460b32ecd9b0c79484c6388c2069062d5a8345aad3c64a8c516"
+  }
+}

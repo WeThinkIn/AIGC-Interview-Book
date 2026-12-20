@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 32",
+  "internal_id": "1000219",
+  "slug": "t3fKg1",
+  "source_url": "https://leetcode.cn/problems/t3fKg1/",
+  "language": "python3",
+  "source_sha256": "baa8fe3678d0aa5900aed9839a636dfcdc14ad48309999e109e0c9d8967d8b07",
+  "snapshot_sha256": "b6a75a1b48eb8024fdefa2846a35404ecf40ed81e39c7257ae998205c2b42b80",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 241,
+    "examples_sha256": "31eef176b8d3e3dd5bc94ac04a88aa4e7a2520f00f87f727672de4c98ca0df7c"
+  }
+}

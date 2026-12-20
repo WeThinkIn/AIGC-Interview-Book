@@ -1,0 +1,21 @@
+{
+  "question_id": "2018",
+  "internal_id": "2146",
+  "slug": "check-if-word-can-be-placed-in-crossword",
+  "source_url": "https://leetcode.cn/problems/check-if-word-can-be-placed-in-crossword/",
+  "language": "python3",
+  "source_sha256": "d8b4fbf9f9415d36fff1ed05f3ada086c15c501996e5783f46e9baa8f64da2c4",
+  "snapshot_sha256": "1bce14b3a9ea4962aac42ae3ba53e9d901261d6fc2645bbb761a34bf8a259526",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "2eb9b8b85bee72b0e6106b1d8082c62261dec6dbbb380d60e8598c22813a6d45"
+  }
+}

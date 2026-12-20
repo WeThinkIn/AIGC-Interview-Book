@@ -1,0 +1,50 @@
+{
+  "question_id": "693",
+  "internal_id": "693",
+  "slug": "binary-number-with-alternating-bits",
+  "source_url": "https://leetcode.cn/problems/binary-number-with-alternating-bits/",
+  "language": "python3",
+  "source_sha256": "bf29671a02eb8b8b167ed82beb8cbec7a9cde3d400185adce18ac395c90af792",
+  "snapshot_sha256": "f627fa8dcf9f86d38dabe95c1c8f3bfe490808250c709b6e499beb232fce4f30",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764153662,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 85.71460000000003,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T07:58:52.577958+00:00",
+  "submission_url": "https://leetcode.cn/problems/binary-number-with-alternating-bits/submissions/764153662/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 204,
+  "totalTestCaseCnt": 204,
+  "timestamp": 1797494328,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 52,
+    "examples_sha256": "c6711d3a9e7986c1c15a7a5d1cf0499d035978fe26cda2269d42d9930c0c1da6"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bf29671a02eb8b8b167ed82beb8cbec7a9cde3d400185adce18ac395c90af792",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764153662"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/binary-number-with-alternating-bits/submissions/764153662/",
+    "testCases": 204,
+    "runtime": 100.0,
+    "memory": 85.71460000000003,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T07:58:52.577958+00:00"
+  }
+}

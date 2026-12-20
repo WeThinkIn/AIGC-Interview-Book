@@ -1,0 +1,21 @@
+{
+  "question_id": "1475",
+  "internal_id": "1570",
+  "slug": "final-prices-with-a-special-discount-in-a-shop",
+  "source_url": "https://leetcode.cn/problems/final-prices-with-a-special-discount-in-a-shop/",
+  "language": "python3",
+  "source_sha256": "3d8db33d83f6f79d119e93cd07abcbeb02f23fc5d3b521bc5ba7c8eea13ca79d",
+  "snapshot_sha256": "19c92d353409d6977bf36f6fd0cb7b23199b5bc92aadca0cd13cdd3030b6f2dd",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "65ba17920e12e2cfde1e5914530f6423fd496064e37ebd374b2bf45aa074cb3c"
+  }
+}

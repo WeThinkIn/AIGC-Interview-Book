@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 158",
+  "internal_id": "100310",
+  "slug": "shu-zu-zhong-chu-xian-ci-shu-chao-guo-yi-ban-de-shu-zi-lcof",
+  "source_url": "https://leetcode.cn/problems/shu-zu-zhong-chu-xian-ci-shu-chao-guo-yi-ban-de-shu-zi-lcof/",
+  "language": "python3",
+  "source_sha256": "9731cd2d5affa543bc0217deace5453487c1e5f39073eb8c545a26b6d3fa4496",
+  "snapshot_sha256": "b0325c1034fdd8c95f1b3b75c496e364185180cd0697caac1965c6c9f345b95f",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 150,
+    "examples_sha256": "0eaa54f497be1f2166e57651b7583d73b6cd07316e6ffa5fa9165951eaee97ea"
+  }
+}

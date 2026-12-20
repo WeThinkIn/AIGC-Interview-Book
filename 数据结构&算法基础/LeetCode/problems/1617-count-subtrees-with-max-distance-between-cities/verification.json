@@ -1,0 +1,21 @@
+{
+  "question_id": "1617",
+  "internal_id": "1740",
+  "slug": "count-subtrees-with-max-distance-between-cities",
+  "source_url": "https://leetcode.cn/problems/count-subtrees-with-max-distance-between-cities/",
+  "language": "python3",
+  "source_sha256": "a907aa1e2b4e235f68755bbf09aeb9ce857f082a3e4225d1d006162839dfccb0",
+  "snapshot_sha256": "abc4cf7644e5aac1c0e2f123183e53a47b1f0c2b49120bd10fd25e15961df1ae",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 66,
+    "examples_sha256": "2a0093b2190093b23d6d255a18b316f50cff05013982b15f18689a5279acf07b"
+  }
+}

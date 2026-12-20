@@ -1,0 +1,21 @@
+{
+  "question_id": "2460",
+  "internal_id": "2551",
+  "slug": "apply-operations-to-an-array",
+  "source_url": "https://leetcode.cn/problems/apply-operations-to-an-array/",
+  "language": "python3",
+  "source_sha256": "2588fa48f03fa2d775932d09ea317bf30595f87fe93f4fde47d458c571b6f362",
+  "snapshot_sha256": "f0b57eef17ae9f28bff3d33bb8b7a47313482db1e639668174586af615a37172",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a3425f8743f6b361e4c6214dd9c7fadc65c4167640648008cf45a511d76c90e7"
+  }
+}

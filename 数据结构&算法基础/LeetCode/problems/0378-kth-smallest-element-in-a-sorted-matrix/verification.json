@@ -1,0 +1,50 @@
+{
+  "question_id": "378",
+  "internal_id": "378",
+  "slug": "kth-smallest-element-in-a-sorted-matrix",
+  "source_url": "https://leetcode.cn/problems/kth-smallest-element-in-a-sorted-matrix/",
+  "language": "python3",
+  "source_sha256": "ddd67c72a2b42e9662b51a1db7a7d4674214714f1419cd59a9dbe7f6ffe26e1d",
+  "snapshot_sha256": "96a535be779b574ec64ee43d6a0867cbf9c6d19150103123fdbff75b2bcced1a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764046517,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 99.48599999999999,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:31:21.525516+00:00",
+  "submission_url": "https://leetcode.cn/problems/kth-smallest-element-in-a-sorted-matrix/submissions/764046517/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "22.4 MB",
+  "passedTestCaseCnt": 87,
+  "totalTestCaseCnt": 87,
+  "timestamp": 1797409882,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "962c298cede328a4514d337316d9f2dcd0062884619facdfcb38c7c08f00f546"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ddd67c72a2b42e9662b51a1db7a7d4674214714f1419cd59a9dbe7f6ffe26e1d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764046517"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/kth-smallest-element-in-a-sorted-matrix/submissions/764046517/",
+    "testCases": 87,
+    "runtime": 100.0,
+    "memory": 99.48599999999999,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "22.4 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:31:21.525516+00:00"
+  }
+}

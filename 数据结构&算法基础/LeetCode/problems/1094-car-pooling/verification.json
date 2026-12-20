@@ -1,0 +1,21 @@
+{
+  "question_id": "1094",
+  "internal_id": "1184",
+  "slug": "car-pooling",
+  "source_url": "https://leetcode.cn/problems/car-pooling/",
+  "language": "python3",
+  "source_sha256": "e69015503492e40010130260b6b3ee88e38c5f7bb9743b49b785b99e3c49cfee",
+  "snapshot_sha256": "2fbbc21cbbafdae8a9bbfb0cb44e2b25c6874c4761b6342436de484c0a8937b7",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "feb2fe66c3f52117445f2e16ff46c42931873ad74526ba175405b99d924060c6"
+  }
+}

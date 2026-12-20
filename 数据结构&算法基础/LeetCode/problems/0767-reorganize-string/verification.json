@@ -1,0 +1,21 @@
+{
+  "question_id": "767",
+  "internal_id": "778",
+  "slug": "reorganize-string",
+  "source_url": "https://leetcode.cn/problems/reorganize-string/",
+  "language": "python3",
+  "source_sha256": "9ad5fbaa56a06eb15dd06106e1c3f5d51fd822dae09cf80970d50456ef1a4cef",
+  "snapshot_sha256": "09a9ced0790bafa93fe0d54e501dcf96f0614c65b16fbf41454ed1dc72043967",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "47889c904308978fbad2f3e16c6e10e0449c298e1b6450683499c346954813e1"
+  }
+}

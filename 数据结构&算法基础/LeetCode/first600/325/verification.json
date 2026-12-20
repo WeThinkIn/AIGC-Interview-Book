@@ -1,0 +1,62 @@
+{
+  "number": 325,
+  "title": "和等于 k 的最长子数组长度",
+  "slug": "maximum-size-subarray-sum-equals-k",
+  "url": "https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "325",
+      "internal_id": "325",
+      "slug": "maximum-size-subarray-sum-equals-k",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/",
+      "file": "solution.py",
+      "source_sha256": "4402c39d2963da8ac6c9187d70fa8aa5272ae4e83f46ce0de4c35296ab0cef45",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 300,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "325",
+      "internal_id": "325",
+      "slug": "maximum-size-subarray-sum-equals-k",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/",
+      "file": "solution.cpp",
+      "source_sha256": "b82378c6db38caece159f1f7726f5f592e17e001e4053f1f41845454d01d5f09",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6647d739111eefbf3fbb5d7fbb15f05f8cd3883c16e8a1eb2829717f6e6bc1c8"
+    },
+    {
+      "question_id": "325",
+      "internal_id": "325",
+      "slug": "maximum-size-subarray-sum-equals-k",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/",
+      "file": "Solution.java",
+      "source_sha256": "5944d2426e4d73fed27f27815f3b15dee0c6bf81344e2547f547201e3cde363e",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "6647d739111eefbf3fbb5d7fbb15f05f8cd3883c16e8a1eb2829717f6e6bc1c8"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0300-0399/0325.Maximum%20Size%20Subarray%20Sum%20Equals%20k/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2359",
+  "internal_id": "2438",
+  "slug": "find-closest-node-to-given-two-nodes",
+  "source_url": "https://leetcode.cn/problems/find-closest-node-to-given-two-nodes/",
+  "language": "python3",
+  "source_sha256": "9ea0e9179c95fe0a4f4ce36630f9667241adb23e332fcff2c6bc0d824ab4a91e",
+  "snapshot_sha256": "32798ff59368b09ae4edd118c0da53386410d9dde480359c4f2cf75fa97abe68",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "9b9946dc57ab14131b1662828bd01efc1591c8e7b7f7591c908d73ecc028b451"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": 469,
+  "title": "凸多边形",
+  "slug": "convex-polygon",
+  "url": "https://leetcode.cn/problems/convex-polygon/",
+  "category": "算法",
+  "level": "中等",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "469",
+      "internal_id": "469",
+      "slug": "convex-polygon",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convex-polygon/",
+      "file": "solution.py",
+      "source_sha256": "38f57e1626ba91ffd871e8b969ecb315659852fed417123520a71072fc6794f9",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "469",
+      "internal_id": "469",
+      "slug": "convex-polygon",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convex-polygon/",
+      "file": "solution.cpp",
+      "source_sha256": "57931638409aeb9e4a7cfdeaffb9af4a0b368b8143abaabf9010526c9039378c",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "81b581f8869577e58eb5c5ae4592a639f74c48b87073d0f08c2cd4db86894cde"
+    },
+    {
+      "question_id": "469",
+      "internal_id": "469",
+      "slug": "convex-polygon",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/convex-polygon/",
+      "file": "Solution.java",
+      "source_sha256": "d228d2e932784a900c5ef6a4e307999c71875616b0e2705e395d2f5f7902e953",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 6,
+      "official_status": "premium_local_only",
+      "cases_sha256": "81b581f8869577e58eb5c5ae4592a639f74c48b87073d0f08c2cd4db86894cde"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0400-0499/0469.Convex%20Polygon/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1096",
+  "internal_id": "1188",
+  "slug": "brace-expansion-ii",
+  "source_url": "https://leetcode.cn/problems/brace-expansion-ii/",
+  "language": "python3",
+  "source_sha256": "890d49813405ef1cb4bd3be1f228ac09efdfaffd9c0d130c4cd366f8ef269621",
+  "snapshot_sha256": "4e35563dd690d4e33b28e5897ab83f244c8b9039dc3d68e5969b3e759f01265a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 74,
+    "examples_sha256": "1e1efbe5202080fb2fcf7dc64ea6c4dcc80dc841366a246e8db6303c7caee471"
+  }
+}

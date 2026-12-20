@@ -1,0 +1,21 @@
+{
+  "question_id": "2380",
+  "internal_id": "2464",
+  "slug": "time-needed-to-rearrange-a-binary-string",
+  "source_url": "https://leetcode.cn/problems/time-needed-to-rearrange-a-binary-string/",
+  "language": "python3",
+  "source_sha256": "d2bc92ca916c370cc542e4e9f2850fb1faa42269386b4f5278e5ed1fd9eef40b",
+  "snapshot_sha256": "cbf891ad763a446e96911de26043675c72a0fe1a07a42c6ee1edf935138ed015",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "7bb290ee7cb47748d6645955bbe5b7bbb07dfed7926cf029f8b82f432f381e37"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "743",
+  "internal_id": "744",
+  "slug": "network-delay-time",
+  "source_url": "https://leetcode.cn/problems/network-delay-time/",
+  "language": "python3",
+  "source_sha256": "8b00d0e184a88f996f0c75c72d5b7711462839240696d1473f057d7dfeb2834e",
+  "snapshot_sha256": "def92ffedd2319d606fc05cf9b89eb73c03a7a60bb4351e75a4d3026a92c8d10",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764156193,
+  "runtimePercentile": 70.63550000000001,
+  "memoryPercentile": 73.85100000000018,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-17T08:14:23.420546+00:00",
+  "submission_url": "https://leetcode.cn/problems/network-delay-time/submissions/764156193/",
+  "runtimeDisplay": "10 ms",
+  "memoryDisplay": "21 MB",
+  "passedTestCaseCnt": 56,
+  "totalTestCaseCnt": 56,
+  "timestamp": 1797495259,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 45,
+    "examples_sha256": "9b28713c60b00b6e076a9510fa00044f4fed1bf9fcbcc3e72e01863436ba21d3"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "8b00d0e184a88f996f0c75c72d5b7711462839240696d1473f057d7dfeb2834e",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764156193"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/network-delay-time/submissions/764156193/",
+    "testCases": 56,
+    "runtime": 70.63550000000001,
+    "memory": 73.85100000000018,
+    "runtimeDisplay": "10 ms",
+    "memoryDisplay": "21 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-17T08:14:23.420546+00:00"
+  }
+}

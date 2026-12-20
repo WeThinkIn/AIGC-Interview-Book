@@ -1,0 +1,21 @@
+{
+  "question_id": "1758",
+  "internal_id": "1884",
+  "slug": "minimum-changes-to-make-alternating-binary-string",
+  "source_url": "https://leetcode.cn/problems/minimum-changes-to-make-alternating-binary-string/",
+  "language": "python3",
+  "source_sha256": "edf6842cb99a378cb275b8a5308e00b685e10c9366a296b4c29e0968a2125ce7",
+  "snapshot_sha256": "59b811a566390f32cc71de7741e2a539f45dae26d706f21aeb9b42ce572b5a75",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "cd7180487c4deafd061fd9fd7b9eb7d9fd1e75a91e66b5d77e01ae1bd7acb5b5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 51",
+  "internal_id": "1000434",
+  "slug": "UEcfPD",
+  "source_url": "https://leetcode.cn/problems/UEcfPD/",
+  "language": "python3",
+  "source_sha256": "563c61c7cbcd2ab71aaec973222ebc93b16fbd26807ff228f7723665083116ca",
+  "snapshot_sha256": "29a1e3463c41600e06322b05f1b45777f2ce7b953631cd4d90ea89bba595a555",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "b7a634adb40427029a1beec878fb42d96addf4472788a0fa6b718edc0c77a49d"
+  }
+}

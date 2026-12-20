@@ -1,0 +1,11 @@
+{
+  "number": 95,
+  "title": "不同的二叉搜索树 II",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "49ea63a22f6aee68c8e4bee3d7c9ba306b74d77e59ec463655284e8f6f6f0749",
+  "local_status": "passed",
+  "public": 2,
+  "extra": 8,
+  "official_status": "not_submitted"
+}

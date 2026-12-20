@@ -1,0 +1,21 @@
+{
+  "question_id": "1339",
+  "internal_id": "1465",
+  "slug": "maximum-product-of-splitted-binary-tree",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-splitted-binary-tree/",
+  "language": "python3",
+  "source_sha256": "f6b8dd92ada90fe381b95acdf4283108533a03ff3c92169f179710cd967d2de8",
+  "snapshot_sha256": "cca0e1aa73f1542e5443a9eeaada074e74eb24fee528f6c52625f040e909b3fe",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 84,
+    "examples_sha256": "05afbb7a9256588ec4b7ae93cdc4cce71f349c6554b905a28eeeae8cba9d2c61"
+  }
+}

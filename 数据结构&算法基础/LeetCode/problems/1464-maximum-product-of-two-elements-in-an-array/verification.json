@@ -1,0 +1,21 @@
+{
+  "question_id": "1464",
+  "internal_id": "1574",
+  "slug": "maximum-product-of-two-elements-in-an-array",
+  "source_url": "https://leetcode.cn/problems/maximum-product-of-two-elements-in-an-array/",
+  "language": "python3",
+  "source_sha256": "9578199e497125c91ae9261f50cb0aec5d57404819d540483e8fd2eb7106f053",
+  "snapshot_sha256": "0ac8a4c6dc2074df9f9c506c8e053d776a2873f3310af9b3d6a3990c743f4508",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 82,
+    "examples_sha256": "36ee6f818e253052098e93677c18629d12fb5971ba233e8cb1486239ef14e428"
+  }
+}

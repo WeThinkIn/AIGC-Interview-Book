@@ -1,0 +1,21 @@
+{
+  "question_id": "1878",
+  "internal_id": "1990",
+  "slug": "get-biggest-three-rhombus-sums-in-a-grid",
+  "source_url": "https://leetcode.cn/problems/get-biggest-three-rhombus-sums-in-a-grid/",
+  "language": "python3",
+  "source_sha256": "23db8aef0997bae2ed90491624f5a08d4bde92aecfa0ff98a8c84aacd495b644",
+  "snapshot_sha256": "9e2c00047e0ad6f49032f1ac81fe0a690fe71a2cae59d9e0a3367a725fb8e442",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "4c855557ae3f23688c07f5976d6178a3076ac3726d4350f92eb71688e05bbf43"
+  }
+}

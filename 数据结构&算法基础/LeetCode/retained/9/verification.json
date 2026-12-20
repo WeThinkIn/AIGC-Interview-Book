@@ -1,0 +1,11 @@
+{
+  "number": 9,
+  "title": "回文数",
+  "language": "python3",
+  "file": "variant.py",
+  "source_sha256": "c070592eac05066e541495220534f13d2f0b83f6c14dba2de15cce1e72fe4515",
+  "local_status": "passed",
+  "public": 3,
+  "extra": 100,
+  "official_status": "not_submitted"
+}

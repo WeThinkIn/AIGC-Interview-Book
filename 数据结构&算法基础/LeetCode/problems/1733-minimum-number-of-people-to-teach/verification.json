@@ -1,0 +1,21 @@
+{
+  "question_id": "1733",
+  "internal_id": "1834",
+  "slug": "minimum-number-of-people-to-teach",
+  "source_url": "https://leetcode.cn/problems/minimum-number-of-people-to-teach/",
+  "language": "python3",
+  "source_sha256": "fe9b1760b0a4aab1d1a92c7fe1b4eefc2cc0c8855b0b37e168040932518afa6d",
+  "snapshot_sha256": "7aff7387e7ecdf0c569267c664889eaaff9690506f590d9fe92f2f7549363357",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a01bc22a50157b9f94663ef25707239f1eab0b540fabaa81e737606fef23926d"
+  }
+}

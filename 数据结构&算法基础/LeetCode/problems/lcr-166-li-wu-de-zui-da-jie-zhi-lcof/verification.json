@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 166",
+  "internal_id": "100327",
+  "slug": "li-wu-de-zui-da-jie-zhi-lcof",
+  "source_url": "https://leetcode.cn/problems/li-wu-de-zui-da-jie-zhi-lcof/",
+  "language": "python3",
+  "source_sha256": "95e959c88d3ca14c08ac1bac664ec80671aa07f6af0034d99fd99ad02b83ae3c",
+  "snapshot_sha256": "8dab3ca33aafa0f2ac2a7458c605809b7ce40fab867d6b51d5fe2cf795104d6d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 70,
+    "examples_sha256": "5e22e0a324c20dd9f297aedeb670e32fb48d676258c5b00c49d1a95fad7a0345"
+  }
+}

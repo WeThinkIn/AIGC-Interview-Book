@@ -1,0 +1,21 @@
+{
+  "question_id": "2327",
+  "internal_id": "2408",
+  "slug": "number-of-people-aware-of-a-secret",
+  "source_url": "https://leetcode.cn/problems/number-of-people-aware-of-a-secret/",
+  "language": "python3",
+  "source_sha256": "ebe90f966a3bf9872870fed21b8c3e5c02b16f57c7c10bf72c56f8b534266ebe",
+  "snapshot_sha256": "52d66c876a678c117fabcd7cff985d43233d50318555f172d5c654db51d92bfa",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "2ca5c74229b127c25f16eb4730d060af3fc391bda8699897754b1302769a8ea8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2055",
+  "internal_id": "2165",
+  "slug": "plates-between-candles",
+  "source_url": "https://leetcode.cn/problems/plates-between-candles/",
+  "language": "python3",
+  "source_sha256": "23a5033f9232e0da695ff692f4d87a555f0a95109c86e9f26754a84a1576a590",
+  "snapshot_sha256": "4a76f01ddfb978d5b52d9bc3aa24c5a5bdbe677ec86b2d759127f48055ef6998",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "3dde032bf06dbef6fb04f598b32d6b56936f4a498e167baa6225113238824329"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "1559",
+  "internal_id": "1663",
+  "slug": "detect-cycles-in-2d-grid",
+  "source_url": "https://leetcode.cn/problems/detect-cycles-in-2d-grid/",
+  "language": "python3",
+  "source_sha256": "eb6f57b1ea6e51cedece31bb68303540afba7492a35dbd02f0a34eb124ed8f88",
+  "snapshot_sha256": "05451bce3416d3b7cda85c4257d8ace0c32befc73cc1894185919dd1067ad3c1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "64d0f65cc6d13741b4a431d40e5ab3c2cd365b63eb7bc2253102694ca23c5c46"
+  }
+}

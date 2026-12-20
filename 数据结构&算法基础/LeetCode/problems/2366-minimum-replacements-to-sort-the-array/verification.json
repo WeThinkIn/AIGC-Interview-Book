@@ -1,0 +1,21 @@
+{
+  "question_id": "2366",
+  "internal_id": "2450",
+  "slug": "minimum-replacements-to-sort-the-array",
+  "source_url": "https://leetcode.cn/problems/minimum-replacements-to-sort-the-array/",
+  "language": "python3",
+  "source_sha256": "fa7642f616735576b97f8bb37f2294c13b774de80fac475909076c8edd3108fa",
+  "snapshot_sha256": "43e95fa3087ea9fade97e7de50c131dfe1908a5b83a57065b7f132ccb935d145",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "664093db753af65c13316ba6c3bf70d23fd591ee0a1803accb7c10316ab5479a"
+  }
+}

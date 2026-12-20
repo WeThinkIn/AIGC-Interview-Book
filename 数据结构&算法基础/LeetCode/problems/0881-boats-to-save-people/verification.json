@@ -1,0 +1,21 @@
+{
+  "question_id": "881",
+  "internal_id": "917",
+  "slug": "boats-to-save-people",
+  "source_url": "https://leetcode.cn/problems/boats-to-save-people/",
+  "language": "python3",
+  "source_sha256": "53d270a9f2c563e563751fea77301d825147c97bb64b120b31388c92373457e2",
+  "snapshot_sha256": "aa8a4eb955c8eb3e0dca4aea4f01a47c5c8810623ffd8c9c98c72d67e797cb6a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "0d36f83746655519e6c007db6dedb234c944f2e4db53125257f3805af6bce6dc"
+  }
+}

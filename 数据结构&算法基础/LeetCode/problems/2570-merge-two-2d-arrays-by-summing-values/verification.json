@@ -1,0 +1,21 @@
+{
+  "question_id": "2570",
+  "internal_id": "2707",
+  "slug": "merge-two-2d-arrays-by-summing-values",
+  "source_url": "https://leetcode.cn/problems/merge-two-2d-arrays-by-summing-values/",
+  "language": "python3",
+  "source_sha256": "62b2ba868b5efd5f6db98113db74e76cfb109c0bddb6d941f443669ad8cb514f",
+  "snapshot_sha256": "ef212ce4d4f86585d4223f9f555eb6c802a4346ce2f177d8cd0e65495638dcf1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "bb259fba56bad45f119a9e5969b187a53e4d5764cac0daa1de655397cf371a5d"
+  }
+}

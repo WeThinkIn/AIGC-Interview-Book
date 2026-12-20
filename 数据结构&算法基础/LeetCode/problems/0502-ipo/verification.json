@@ -1,0 +1,50 @@
+{
+  "question_id": "502",
+  "internal_id": "502",
+  "slug": "ipo",
+  "source_url": "https://leetcode.cn/problems/ipo/",
+  "language": "python3",
+  "source_sha256": "ec15e3f0664875fe0cfb73f47077608cb61404a8f122ab5162a339669e577735",
+  "snapshot_sha256": "9274be850e41f8d1191a97037ed91dbfcf9ff66de7c505f2cf4f05dd49262657",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764052681,
+  "runtimePercentile": 91.48600000000005,
+  "memoryPercentile": 92.10520000000025,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T09:07:00.701970+00:00",
+  "submission_url": "https://leetcode.cn/problems/ipo/submissions/764052681/",
+  "runtimeDisplay": "117 ms",
+  "memoryDisplay": "43.6 MB",
+  "passedTestCaseCnt": 40,
+  "totalTestCaseCnt": 40,
+  "timestamp": 1797412018,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 50,
+    "examples_sha256": "1554644f884a461f4455afb57d14c4d419bd7bea2928bec35548dd3cf64d6178"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "ec15e3f0664875fe0cfb73f47077608cb61404a8f122ab5162a339669e577735",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764052681"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/ipo/submissions/764052681/",
+    "testCases": 40,
+    "runtime": 91.48600000000005,
+    "memory": 92.10520000000025,
+    "runtimeDisplay": "117 ms",
+    "memoryDisplay": "43.6 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T09:07:00.701970+00:00"
+  }
+}

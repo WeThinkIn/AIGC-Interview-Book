@@ -1,0 +1,21 @@
+{
+  "question_id": "766",
+  "internal_id": "777",
+  "slug": "toeplitz-matrix",
+  "source_url": "https://leetcode.cn/problems/toeplitz-matrix/",
+  "language": "python3",
+  "source_sha256": "7d5858b971e89c035b1f51e1ff27676b1d924883b83f3cd1345e4480bc619990",
+  "snapshot_sha256": "fdd1f0fa5379834f85f985b644edb398d9e4c83106c37b8f654958c2c0629279",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45,
+    "examples_sha256": "47b2aa86df6a97a0ec6676ac64321cf247ab0745bb99169f8805d6830a930f60"
+  }
+}

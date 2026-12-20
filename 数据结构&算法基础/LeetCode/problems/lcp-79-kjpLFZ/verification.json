@@ -1,0 +1,21 @@
+{
+  "question_id": "LCP 79",
+  "internal_id": "1000567",
+  "slug": "kjpLFZ",
+  "source_url": "https://leetcode.cn/problems/kjpLFZ/",
+  "language": "python3",
+  "source_sha256": "741a14bd178bd95bab60ab4290e5102f4123ffcb7bafe1bbd17ac046911039bd",
+  "snapshot_sha256": "3b2e68fb5b7ea3c678065c325a41da308b50be969dd7ec2a07dc7921ff2e8c0a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "d67486249c0136e3dcaf710cc8f1a1cae9604c01f4cbe8b7549be4bad3e86799"
+  }
+}

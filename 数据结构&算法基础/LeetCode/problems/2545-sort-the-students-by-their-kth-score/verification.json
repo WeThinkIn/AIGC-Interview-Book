@@ -1,0 +1,21 @@
+{
+  "question_id": "2545",
+  "internal_id": "2631",
+  "slug": "sort-the-students-by-their-kth-score",
+  "source_url": "https://leetcode.cn/problems/sort-the-students-by-their-kth-score/",
+  "language": "python3",
+  "source_sha256": "d6a362c2a39dafab2774591d695c0eb9c13e756243536926f6f0c13a15b7d17f",
+  "snapshot_sha256": "5d5ea8f59aa744b6d76f3f97cb2e761d41cadf359ca2757a0d3093ca6e49c122",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "a95f5ba2f666f80bc8832e2783c142fea058aa7e84cab742b79681d5344b614b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2477",
+  "internal_id": "2568",
+  "slug": "minimum-fuel-cost-to-report-to-the-capital",
+  "source_url": "https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/",
+  "language": "python3",
+  "source_sha256": "75afaab1136e670e663db5d2b1c0e76f76967c9e561d813ba742218f1841cab6",
+  "snapshot_sha256": "e897accf447996b2cebbdc8ad6c75221a8f14388a46d5840085cbe7faab2b1c0",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "e81cbd8d6b325f95ae29aed5553d56e96d19dcaea63cb05621e65502d953a9eb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2188",
+  "internal_id": "2295",
+  "slug": "minimum-time-to-finish-the-race",
+  "source_url": "https://leetcode.cn/problems/minimum-time-to-finish-the-race/",
+  "language": "python3",
+  "source_sha256": "e522e069af50d203d538a49be4fd5eaae95fc800336f8bed6b366e85e3d78b01",
+  "snapshot_sha256": "8831e216565dd7a42f868f1040ae32c8fb6456505939001cd4545e687d34cf75",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "e1fabe03ee5ced46d98eb53b709b84c8bf7d2d8b962a80c9d32b96c15b96a8ad"
+  }
+}

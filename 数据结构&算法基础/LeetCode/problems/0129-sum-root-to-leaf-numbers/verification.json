@@ -1,0 +1,50 @@
+{
+  "question_id": "129",
+  "internal_id": "129",
+  "slug": "sum-root-to-leaf-numbers",
+  "source_url": "https://leetcode.cn/problems/sum-root-to-leaf-numbers/",
+  "language": "python3",
+  "source_sha256": "bc7b0b4b4d5e2000ef36f1bfca4c08ce47c8623df785b55e430b774cde60461f",
+  "snapshot_sha256": "1f0220be45fc57bbf9fec5abe4257a733a0911061dab3b42da5f44cee11c75e4",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764037653,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 88.51529999999997,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T07:38:19.433078+00:00",
+  "submission_url": "https://leetcode.cn/problems/sum-root-to-leaf-numbers/submissions/764037653/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19 MB",
+  "passedTestCaseCnt": 108,
+  "totalTestCaseCnt": 108,
+  "timestamp": 1797406700,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "aadd2241eae42746eba9a3054a6367b16c6f674e348655e9522bb55c28114368"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "bc7b0b4b4d5e2000ef36f1bfca4c08ce47c8623df785b55e430b774cde60461f",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764037653"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/sum-root-to-leaf-numbers/submissions/764037653/",
+    "testCases": 108,
+    "runtime": 100.0,
+    "memory": 88.51529999999997,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T07:38:19.433078+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question_id": "357",
+  "internal_id": "357",
+  "slug": "count-numbers-with-unique-digits",
+  "source_url": "https://leetcode.cn/problems/count-numbers-with-unique-digits/",
+  "language": "python3",
+  "source_sha256": "3784850526f8f268bb62320e68d84fbe38b25f2872d51882bf680dc35415eb5d",
+  "snapshot_sha256": "45b429167ca37fe0169bbc8559a28bd97a12a0e7768e0cee0a62390e018e4fee",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764045805,
+  "runtimePercentile": 100.0,
+  "memoryPercentile": 19.49100000000017,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T08:27:11.102350+00:00",
+  "submission_url": "https://leetcode.cn/problems/count-numbers-with-unique-digits/submissions/764045805/",
+  "runtimeDisplay": "0 ms",
+  "memoryDisplay": "19.2 MB",
+  "passedTestCaseCnt": 9,
+  "totalTestCaseCnt": 9,
+  "timestamp": 1797409631,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 6,
+    "examples_sha256": "325d375a896d26906e78d431c3ef3bedeee1a48bca70d295d8fa463acc449263"
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "3784850526f8f268bb62320e68d84fbe38b25f2872d51882bf680dc35415eb5d",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764045805"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/count-numbers-with-unique-digits/submissions/764045805/",
+    "testCases": 9,
+    "runtime": 100.0,
+    "memory": 19.49100000000017,
+    "runtimeDisplay": "0 ms",
+    "memoryDisplay": "19.2 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T08:27:11.102350+00:00"
+  }
+}

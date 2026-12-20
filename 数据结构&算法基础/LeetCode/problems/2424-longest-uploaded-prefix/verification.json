@@ -1,0 +1,21 @@
+{
+  "question_id": "2424",
+  "internal_id": "2512",
+  "slug": "longest-uploaded-prefix",
+  "source_url": "https://leetcode.cn/problems/longest-uploaded-prefix/",
+  "language": "python3",
+  "source_sha256": "b64748891033c389d91be65a9c357453c1b8a955776913d40e2a8225d969aa18",
+  "snapshot_sha256": "d1c818e881c286fc498de1c711187c149dcb066f14698612193e4bb6fffb247d",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "661a8f68a83f73fae85f289323f95de54e751d4c03596b330a6beab82a448497"
+  }
+}

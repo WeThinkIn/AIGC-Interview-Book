@@ -1,0 +1,62 @@
+{
+  "number": 246,
+  "title": "中心对称数",
+  "slug": "strobogrammatic-number",
+  "url": "https://leetcode.cn/problems/strobogrammatic-number/",
+  "category": "算法",
+  "level": "简单",
+  "paid": true,
+  "hot100": false,
+  "pilot": false,
+  "entries": [
+    {
+      "question_id": "246",
+      "internal_id": "246",
+      "slug": "strobogrammatic-number",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number/",
+      "file": "solution.py",
+      "source_sha256": "452c8fc4e555e35d45b0b6b2db91cc99d4613a464068f32879dd4e2219633806",
+      "language": "python3",
+      "primary": true,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 10000,
+      "official_status": "premium_local_only"
+    },
+    {
+      "question_id": "246",
+      "internal_id": "246",
+      "slug": "strobogrammatic-number",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number/",
+      "file": "solution.cpp",
+      "source_sha256": "953f02f40790c91329164e6938282a36c7d8d0454d7dcd7b7a47c7066fabdcb0",
+      "language": "cpp",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ed5f43781a5005e36330b73468fa28c903ffe940129c6f6327734cd84416feb1"
+    },
+    {
+      "question_id": "246",
+      "internal_id": "246",
+      "slug": "strobogrammatic-number",
+      "paid": true,
+      "source_url": "https://leetcode.cn/problems/strobogrammatic-number/",
+      "file": "Solution.java",
+      "source_sha256": "a884630c0c2a145987ddba04bc04bb9c5a27aa8e5c0dade663c215a1cc9d4001",
+      "language": "java",
+      "primary": false,
+      "local_status": "passed",
+      "public": 0,
+      "extra": 15,
+      "official_status": "premium_local_only",
+      "cases_sha256": "ed5f43781a5005e36330b73468fa28c903ffe940129c6f6327734cd84416feb1"
+    }
+  ],
+  "reference": "https://github.com/doocs/leetcode/blob/a53b868b7e9463b2e78f72ebf819c7c40c70c68b/solution/0200-0299/0246.Strobogrammatic%20Number/README.md",
+  "referenceLicense": "CC BY-SA 4.0"
+}

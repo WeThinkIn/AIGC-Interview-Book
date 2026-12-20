@@ -1,0 +1,21 @@
+{
+  "question_id": "1010",
+  "internal_id": "1055",
+  "slug": "pairs-of-songs-with-total-durations-divisible-by-60",
+  "source_url": "https://leetcode.cn/problems/pairs-of-songs-with-total-durations-divisible-by-60/",
+  "language": "python3",
+  "source_sha256": "77c07c9c0e724211a9581b35cf1ececdeea24eba92782ec3c1204d93ae46c007",
+  "snapshot_sha256": "2672e0383f249868ce1b68fef12b455c693c6b4840d3ebf0ba8f6b851de6f9b1",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "71b80819308f36c63b74d305691a03d7401c468dfeb2b171562295708fba11e5"
+  }
+}

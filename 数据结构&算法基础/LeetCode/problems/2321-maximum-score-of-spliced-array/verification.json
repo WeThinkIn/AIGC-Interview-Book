@@ -1,0 +1,21 @@
+{
+  "question_id": "2321",
+  "internal_id": "1348",
+  "slug": "maximum-score-of-spliced-array",
+  "source_url": "https://leetcode.cn/problems/maximum-score-of-spliced-array/",
+  "language": "python3",
+  "source_sha256": "6edf0bff46ebf18a1231950e1cbd4f223a3e8c710176cb4342602ace365f450f",
+  "snapshot_sha256": "e01ef75ecab75166f395b2f5383f6812de7fef4e486da97e380a70ced92f93f9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "3255bb83cddb5085f16a4cc608a099e89ce73dabb9eaa050d03238e126942851"
+  }
+}

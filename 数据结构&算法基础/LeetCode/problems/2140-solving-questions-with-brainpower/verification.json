@@ -1,0 +1,21 @@
+{
+  "question_id": "2140",
+  "internal_id": "2262",
+  "slug": "solving-questions-with-brainpower",
+  "source_url": "https://leetcode.cn/problems/solving-questions-with-brainpower/",
+  "language": "python3",
+  "source_sha256": "d4ea8cc8f4d70f370a54e203f059dd8a93e289ad968fc9a7008d1dfcbeef1c56",
+  "snapshot_sha256": "814166d2390a459152228f563721d9b0094a887a63eb653aea308aa118be5e28",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "04440fd6a8c1fdd1c85e552e1e105142b57c993ac017e36b1a9a9def67cb2e9f"
+  }
+}

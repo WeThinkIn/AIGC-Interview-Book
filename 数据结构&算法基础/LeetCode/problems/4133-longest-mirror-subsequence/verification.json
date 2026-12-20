@@ -1,0 +1,21 @@
+{
+  "question_id": "4133",
+  "internal_id": "4309",
+  "slug": "longest-mirror-subsequence",
+  "source_url": "https://leetcode.cn/problems/longest-mirror-subsequence/",
+  "language": "python3",
+  "source_sha256": "9265b60a23dd1fa5c850a062848298dc69fecfaad0f52e72cc8ef29b8aaee13c",
+  "snapshot_sha256": "f66395078941a6b9d95d0c35e812660331c62191d61e42ec432bdd52ea3bac85",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 502,
+    "examples_sha256": "5bd8e5e2140f11d690c24711a25ef9c5cf3209da059f2ad573f3532a61e8d223"
+  }
+}

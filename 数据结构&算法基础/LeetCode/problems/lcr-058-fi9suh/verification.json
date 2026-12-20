@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 058",
+  "internal_id": "1000322",
+  "slug": "fi9suh",
+  "source_url": "https://leetcode.cn/problems/fi9suh/",
+  "language": "python3",
+  "source_sha256": "a98737beda759f26a8b7d05d620326520ba889d4eb7b27c523181b1966b55559",
+  "snapshot_sha256": "f13c849bf2c74a9cc51e12bacee812cd21091f3c3cd7d4ddc1808161dac8b410",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 90,
+    "examples_sha256": "4e404f01b7ea80a3545a4eb3e7713cbdba5762f409b9601a45427af253f69371"
+  }
+}

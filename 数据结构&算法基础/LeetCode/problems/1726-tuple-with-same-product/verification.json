@@ -1,0 +1,21 @@
+{
+  "question_id": "1726",
+  "internal_id": "1364",
+  "slug": "tuple-with-same-product",
+  "source_url": "https://leetcode.cn/problems/tuple-with-same-product/",
+  "language": "python3",
+  "source_sha256": "f0152f8d5797750a950a052f8f092fa0255cd7e012c30c61ce5b44088e58c9a9",
+  "snapshot_sha256": "8f75d8fbedeb6a7da85e82cb797980fa49724e692192df4aafd0dd4b08fe41b6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "19da201ce8d8ed05afbfd2bc617758f4ada6ed26af8f7bb565d7f91b83b1ecf8"
+  }
+}

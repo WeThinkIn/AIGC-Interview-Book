@@ -1,0 +1,21 @@
+{
+  "question_id": "2043",
+  "internal_id": "2169",
+  "slug": "simple-bank-system",
+  "source_url": "https://leetcode.cn/problems/simple-bank-system/",
+  "language": "python3",
+  "source_sha256": "2d09dd671313ccf80864bf2d91544fb496648c9b0b2b0e613ce338489fce7ba2",
+  "snapshot_sha256": "b41f847986d6495b87ecace77aeae3b0a7209c309f1e4e2299454e3f72555172",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 80,
+    "examples_sha256": "314beeee77b04360a154f1ef1eeb73448426606248b7d56ff2c1b426ecf6bc6a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": "2267",
+  "internal_id": "2349",
+  "slug": "check-if-there-is-a-valid-parentheses-string-path",
+  "source_url": "https://leetcode.cn/problems/check-if-there-is-a-valid-parentheses-string-path/",
+  "language": "python3",
+  "source_sha256": "1f934c2072b2accdfc374516d88bfc9f08ef148ba97ca20e18af915d7fa7ec16",
+  "snapshot_sha256": "2d2f9d124fcab714b750d3fb47afad69c1f2ba74b30207f4fec9066153b380ca",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "60079fd350ad645c921980cc1124212cb3fdb0c3010af01d6353b57b99f00486"
+  }
+}

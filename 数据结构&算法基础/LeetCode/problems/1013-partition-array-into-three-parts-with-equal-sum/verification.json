@@ -1,0 +1,21 @@
+{
+  "question_id": "1013",
+  "internal_id": "1062",
+  "slug": "partition-array-into-three-parts-with-equal-sum",
+  "source_url": "https://leetcode.cn/problems/partition-array-into-three-parts-with-equal-sum/",
+  "language": "python3",
+  "source_sha256": "8cb4b309b683c076b8aca2a43e89650559233fc371d4839855232cba7a988cdb",
+  "snapshot_sha256": "bca624c5ee8489e88df278af05d1d2721115563719c74d4c6318672d0e32b047",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "d72763b9aa8a138cede176cf247206b1edb9aa6693f33cba94844487c8de34ca"
+  }
+}

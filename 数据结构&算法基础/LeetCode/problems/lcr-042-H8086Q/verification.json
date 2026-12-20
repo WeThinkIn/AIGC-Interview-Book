@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 042",
+  "internal_id": "1000293",
+  "slug": "H8086Q",
+  "source_url": "https://leetcode.cn/problems/H8086Q/",
+  "language": "python3",
+  "source_sha256": "34a81840bca22daa487c422c38adc52318e3c13ccd400211ead750a83feeb68d",
+  "snapshot_sha256": "8a89c596522a09f616c9c4f57f4675b8588de6b00461289633efed586b47ab81",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 1,
+    "generated": 100,
+    "examples_sha256": "37d74dbf7674b5b2bd897d749a3d371ea33bd7443d2ec76dcd7f569c6a793a95"
+  }
+}

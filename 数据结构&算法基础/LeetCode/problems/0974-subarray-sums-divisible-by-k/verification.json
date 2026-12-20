@@ -1,0 +1,21 @@
+{
+  "question_id": "974",
+  "internal_id": "1016",
+  "slug": "subarray-sums-divisible-by-k",
+  "source_url": "https://leetcode.cn/problems/subarray-sums-divisible-by-k/",
+  "language": "python3",
+  "source_sha256": "26d8b7b3b1c08dc9f0e833f6748ac78d46ed69ca631ed804912d7080efb0669a",
+  "snapshot_sha256": "d57378cc6bdceacb380178da0eb21dff9afbc95bc188666964afa49b2c47929a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 75,
+    "examples_sha256": "656efde8086eaa8d1bf02d50c4bebe4b37f8e3e05f9007c56a2197bb0fe3751c"
+  }
+}

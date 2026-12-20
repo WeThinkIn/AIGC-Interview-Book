@@ -1,0 +1,21 @@
+{
+  "question_id": "1079",
+  "internal_id": "1160",
+  "slug": "letter-tile-possibilities",
+  "source_url": "https://leetcode.cn/problems/letter-tile-possibilities/",
+  "language": "python3",
+  "source_sha256": "0bad69b545c0c9c7dd6cf0b838bfc0132f446524ac40e4b42c844d9d6d835aed",
+  "snapshot_sha256": "1ef7197e5a3e199f3945e53c7ba2b18595b81aaafd090d3ad04cf824c0b37ce6",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "c31206e320b563ac633adaaf277d2892de3135a35ec87923723fdeaed5038a1f"
+  }
+}

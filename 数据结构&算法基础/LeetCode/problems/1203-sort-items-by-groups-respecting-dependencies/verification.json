@@ -1,0 +1,21 @@
+{
+  "question_id": "1203",
+  "internal_id": "1309",
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "source_url": "https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/",
+  "language": "python3",
+  "source_sha256": "fa950b25119f5642f66b19edd5d89732ea64ef012b102924b358f128dd2449d5",
+  "snapshot_sha256": "a886b1bd5e3df861dde663de9191de29920ddea22f18ea638fed474feb66af1e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 42,
+    "examples_sha256": "a7030cfb10bd5069f098b852264e5000179a02a95aecaa082c03764aee6a8364"
+  }
+}

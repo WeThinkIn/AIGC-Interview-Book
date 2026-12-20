@@ -1,0 +1,21 @@
+{
+  "question_id": "825",
+  "internal_id": "852",
+  "slug": "friends-of-appropriate-ages",
+  "source_url": "https://leetcode.cn/problems/friends-of-appropriate-ages/",
+  "language": "python3",
+  "source_sha256": "69f5e2d6e9dac75372f1cf4a464a81972553268ec5c2ef4427e445f14fbeff09",
+  "snapshot_sha256": "cdecaa182665745ea9239f48e709fd21c83f10691788d6e936ddef6e8004c540",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "bd35abac6fef30fde494af8e7181e19e14b35614bd846236412401771c2eec07"
+  }
+}

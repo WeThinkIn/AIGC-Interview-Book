@@ -1,0 +1,21 @@
+{
+  "question_id": "2249",
+  "internal_id": "2332",
+  "slug": "count-lattice-points-inside-a-circle",
+  "source_url": "https://leetcode.cn/problems/count-lattice-points-inside-a-circle/",
+  "language": "python3",
+  "source_sha256": "8fb42e7ed8578828e32c6dcced325030911a69e3aad821ae1dc3ee417187bb4d",
+  "snapshot_sha256": "0047667f4745508a2665c7923c7eee9b5a350fa7bf665dd89da0918bf8cd48ff",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "1559c367c6e5b8f8194ba7b75b1dfe1def36da88c73392d9065873e16ba40a99"
+  }
+}

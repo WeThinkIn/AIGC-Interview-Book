@@ -1,0 +1,418 @@
+{
+  "4140": {
+    "directory": "4140-count-pairs-with-equal-digit-sum-and-index-gap",
+    "sha256": "25665a8599b48735eeb6aae460a14166a3b2de79ae59666ab8dd23660116e8e8",
+    "snapshot_sha256": "78163712968dc5d06708cfcc7304f26f50530f235bf9b35afa10042dcf7e7d65",
+    "method": "countPairs",
+    "examples": [
+      [
+        [
+          [
+            12,
+            21,
+            30,
+            3
+          ],
+          1
+        ],
+        [
+          [
+            13,
+            23,
+            5,
+            31
+          ],
+          2
+        ],
+        [
+          [
+            5
+          ],
+          1
+        ]
+      ],
+      [
+        6,
+        1,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4134": {
+    "directory": "4134-k-step-array-simulation",
+    "sha256": "53ccf0809cd1f85f7ca481552452690ef05328db0a5dd1c44d40a38f155011c4",
+    "snapshot_sha256": "58040c70257274d26d486351f38c7eced9f6259b916e315b2396b4298b4f24b1",
+    "method": "simulateArray",
+    "examples": [
+      [
+        [
+          [
+            3,
+            1,
+            2,
+            4,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            2,
+            2
+          ],
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          0,
+          2,
+          5,
+          2
+        ],
+        [
+          -1,
+          -1,
+          2,
+          2
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4133": {
+    "directory": "4133-longest-mirror-subsequence",
+    "sha256": "9265b60a23dd1fa5c850a062848298dc69fecfaad0f52e72cc8ef29b8aaee13c",
+    "snapshot_sha256": "f66395078941a6b9d95d0c35e812660331c62191d61e42ec432bdd52ea3bac85",
+    "method": "longestMirrorSubsequence",
+    "examples": [
+      [
+        [
+          [
+            4,
+            -5,
+            9,
+            2,
+            3,
+            -4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4139": {
+    "directory": "4139-longest-subsequence-with-prime-differences-i",
+    "sha256": "4b2aae9d919ea8690b06c835b4fefb437ee9b77a7e0bc365ec7edbfa6d6fbc82",
+    "snapshot_sha256": "86af2201cf07ac9d6faacb33a6c4c9409d30b7f7894437013f16232b3ef7f92a",
+    "method": "longestGoodSubsequence",
+    "examples": [
+      [
+        [
+          [
+            5,
+            20,
+            11
+          ]
+        ],
+        [
+          [
+            12,
+            5,
+            10,
+            13,
+            15,
+            6
+          ]
+        ]
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4141": {
+    "directory": "4141-longest-subsequence-with-prime-differences-ii",
+    "sha256": "e1f30e80ce4c74e08583a1b0bbbd2e8b9cf996c458e7abc4a923ac28b950d358",
+    "snapshot_sha256": "a9b6bb71c638add4e4f534390c903cf4223aba85380c21c4ea260dc6c27755ec",
+    "method": "longestGoodSubsequence",
+    "examples": [
+      [
+        [
+          [
+            1,
+            4,
+            6,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            10,
+            9,
+            6
+          ]
+        ]
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4136": {
+    "directory": "4136-minimum-operations-to-make-array-palindromic",
+    "sha256": "04a67e84a3c0c6427f51c825f97b65e467d5e746f471a06c403b2fa4bdca3c55",
+    "snapshot_sha256": "9f4c1d59a64f09cb7c2b04334f698b3057d6c39fa16fc482697d1f4d30d3cb12",
+    "method": "minOperations",
+    "examples": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            3,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            3
+          ]
+        ]
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4135": {
+    "directory": "4135-minimum-steps-to-target-cell",
+    "sha256": "3ea0a095dd1e87d9ed0ca6840186f792041a9b3bb2c7a7739ac7e050778b0389",
+    "snapshot_sha256": "26c8fd6d441d10ff6ef7e4190fb90e459693f6e4030b14ecb3c39e492ba2e935",
+    "method": "minStepsToTarget",
+    "examples": [
+      [
+        [
+          [
+            [
+              3,
+              12,
+              0
+            ],
+            [
+              0,
+              3,
+              8
+            ]
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            [
+              6,
+              12
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        4,
+        -1,
+        1
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4142": {
+    "directory": "4142-smallest-balanced-split-queries",
+    "sha256": "d8fbacb3fb5f57d6f540b505456825089d5b10ea10d85d9b526af8dce851190f",
+    "snapshot_sha256": "c931d06d2961bae61e66ba0bd39800d72f98e3e27bd5154459a77974634a57c5",
+    "method": "balancedSplits",
+    "examples": [
+      [
+        [
+          "abcba",
+          [
+            "ac",
+            "aa",
+            "bb",
+            "yz"
+          ]
+        ],
+        [
+          "aabbc",
+          [
+            "ac",
+            "ab",
+            "cc",
+            "dz"
+          ]
+        ],
+        [
+          "ab",
+          [
+            "ab",
+            "aa",
+            "yz"
+          ]
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ]
+    ],
+    "class": "Solution"
+  },
+  "4137": {
+    "directory": "4137-sort-array-using-prefix-reversals-ii",
+    "sha256": "cb0811fce2751212d5beee6c3df4cc125bbe58fe3523fc09d03471fe8890a737",
+    "snapshot_sha256": "27e66550031b90c30af3939898df8ed38ba5f81c5469eab49ee030c9c2c29b89",
+    "method": "sortArray",
+    "examples": [
+      [
+        [
+          [
+            3,
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            9
+          ]
+        ]
+      ],
+      [
+        9,
+        -1,
+        12
+      ]
+    ],
+    "class": "Solution"
+  }
+}

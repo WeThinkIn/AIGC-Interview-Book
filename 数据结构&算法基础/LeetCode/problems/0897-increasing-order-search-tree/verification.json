@@ -1,0 +1,21 @@
+{
+  "question_id": "897",
+  "internal_id": "933",
+  "slug": "increasing-order-search-tree",
+  "source_url": "https://leetcode.cn/problems/increasing-order-search-tree/",
+  "language": "python3",
+  "source_sha256": "0b1b8ea2e353ebe12b952eb54c5827f147d979e750139d766ff56f71bb23bcde",
+  "snapshot_sha256": "090100dca49b036d221e32bad4173ac11939b1f6f3c42305aaf54556d5bebef9",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "9eba2d2e119644f3a1f7b4dc26368004466c8c1bea1daf26cbe5ddcbcae1840f"
+  }
+}

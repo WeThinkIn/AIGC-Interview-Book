@@ -1,0 +1,21 @@
+{
+  "question_id": "1091",
+  "internal_id": "1171",
+  "slug": "shortest-path-in-binary-matrix",
+  "source_url": "https://leetcode.cn/problems/shortest-path-in-binary-matrix/",
+  "language": "python3",
+  "source_sha256": "9c6a7c0024fee4ccde4d11c60421c40c59c7d4fe8f2ccda33cff575d4b6d4728",
+  "snapshot_sha256": "cbcee0b950da0c7962883d30683fd68088ec7810c0fca903e516dbf39c94d260",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "36a4641fd35a7a527d3d6cc38055935806dc7824be0e3bd6040848d32b055554"
+  }
+}

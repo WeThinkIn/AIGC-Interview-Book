@@ -1,0 +1,21 @@
+{
+  "question_id": "1562",
+  "internal_id": "1684",
+  "slug": "find-latest-group-of-size-m",
+  "source_url": "https://leetcode.cn/problems/find-latest-group-of-size-m/",
+  "language": "python3",
+  "source_sha256": "f70d63d2b03457d237f6b04b87c79414d2c69d73b402676ff0d613147923246a",
+  "snapshot_sha256": "3dea50e11cb436b2fe892f72b0ea31d220570c49680d21396d219ad17fc8ff63",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "ea54cfa0853a8560e45d0a86766bc800c7f87e838203439c8dc6c17979ad12cd"
+  }
+}

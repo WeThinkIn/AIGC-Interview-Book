@@ -1,0 +1,21 @@
+{
+  "question_id": "2523",
+  "internal_id": "2610",
+  "slug": "closest-prime-numbers-in-range",
+  "source_url": "https://leetcode.cn/problems/closest-prime-numbers-in-range/",
+  "language": "python3",
+  "source_sha256": "79ea2eb5c6610d0fce555c87283e355fcf3a637e35c8f85c27de82591ac9e6c3",
+  "snapshot_sha256": "5f2322ba6f0d2e83641b8da4dfa655d6fffd3f1c621a289d4f2bb51dafd42772",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "0176c3d068cddc006ee26cb47ac43297c4b26416fe49ecb837de571c0cda9a15"
+  }
+}

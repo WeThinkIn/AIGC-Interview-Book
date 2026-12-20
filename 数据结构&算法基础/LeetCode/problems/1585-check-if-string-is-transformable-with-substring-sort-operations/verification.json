@@ -1,0 +1,21 @@
+{
+  "question_id": "1585",
+  "internal_id": "1707",
+  "slug": "check-if-string-is-transformable-with-substring-sort-operations",
+  "source_url": "https://leetcode.cn/problems/check-if-string-is-transformable-with-substring-sort-operations/",
+  "language": "python3",
+  "source_sha256": "d7bc4964bc33a761bf4925c15252c7b1e0ecd11552cc84d1e13c7abf6f0a419c",
+  "snapshot_sha256": "13a545d817b00d588941ecef328217c00d69267dfcf4980b329c4565bc930d5a",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 80,
+    "examples_sha256": "bd948331a6916f892e8216e41c9430a23c085a4e08053247c43734fccb23eb73"
+  }
+}

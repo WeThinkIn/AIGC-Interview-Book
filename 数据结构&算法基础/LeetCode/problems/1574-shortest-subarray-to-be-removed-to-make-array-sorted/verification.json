@@ -1,0 +1,21 @@
+{
+  "question_id": "1574",
+  "internal_id": "1679",
+  "slug": "shortest-subarray-to-be-removed-to-make-array-sorted",
+  "source_url": "https://leetcode.cn/problems/shortest-subarray-to-be-removed-to-make-array-sorted/",
+  "language": "python3",
+  "source_sha256": "22b695ccb6d4daa2b13105730739ecdfa9287908bafffbff9cff1dd75330db80",
+  "snapshot_sha256": "dd4f79dc6e65a0d0ce9aac5601f0fb29d21edcedaaa911a5d62cdb275cc32dfc",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 65,
+    "examples_sha256": "cfec1d0054f4d41a37d93fa0d47df5b4b96fb93236fb59d4c35ec97dffc7ac71"
+  }
+}

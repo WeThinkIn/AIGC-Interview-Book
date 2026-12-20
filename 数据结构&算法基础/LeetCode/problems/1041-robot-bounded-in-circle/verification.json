@@ -1,0 +1,21 @@
+{
+  "question_id": "1041",
+  "internal_id": "1119",
+  "slug": "robot-bounded-in-circle",
+  "source_url": "https://leetcode.cn/problems/robot-bounded-in-circle/",
+  "language": "python3",
+  "source_sha256": "c655af5f6aefb726306a1faac61e7ce30a3e0ff81a75ba64efb09cdcef9ffb87",
+  "snapshot_sha256": "bdaddd0542bb8b243fd20e08d3b8dc436f801b0da20b8744749113c3cb3ebbe8",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 3,
+    "generated": 72,
+    "examples_sha256": "e24aaa3c1a8f248dc432499c87e5f68bf09e151dd4b2bcb34c3e8a595d5e1166"
+  }
+}

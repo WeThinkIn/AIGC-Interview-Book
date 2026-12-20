@@ -1,0 +1,49 @@
+{
+  "question_id": "11",
+  "internal_id": "11",
+  "slug": "container-with-most-water",
+  "source_url": "https://leetcode.cn/problems/container-with-most-water/",
+  "language": "python3",
+  "source_sha256": "78722be3e2270851d253c1a48fff65044e76500983779d78953d0036480dab39",
+  "snapshot_sha256": "245447fa171883aa76005e1a931d9a03636057082f4ac8bf3ae8cb0ff7c0c1ab",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "accepted_with_percentiles",
+  "submission_id": 764027101,
+  "runtimePercentile": 98.65850000000003,
+  "memoryPercentile": 83.39110000000014,
+  "official_verdict": "Accepted",
+  "check_status": "10",
+  "readback_at": "2026-12-16T06:30:12.521097+00:00",
+  "submission_url": "https://leetcode.cn/problems/container-with-most-water/submissions/764027101/",
+  "runtimeDisplay": "22 ms",
+  "memoryDisplay": "29 MB",
+  "passedTestCaseCnt": 65,
+  "totalTestCaseCnt": 65,
+  "timestamp": 1797402611,
+  "source_verified": true,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 45
+  },
+  "selected": {
+    "file": "solution.py",
+    "sha256": "78722be3e2270851d253c1a48fff65044e76500983779d78953d0036480dab39",
+    "officialStatus": "accepted_with_percentiles",
+    "submissions": [
+      "764027101"
+    ],
+    "submissionUrl": "https://leetcode.cn/problems/container-with-most-water/submissions/764027101/",
+    "testCases": 65,
+    "runtime": 98.65850000000003,
+    "memory": 83.39110000000014,
+    "runtimeDisplay": "22 ms",
+    "memoryDisplay": "29 MB",
+    "compared": 1,
+    "selection": "只有一版可核对，暂不比较",
+    "hasWinner": false,
+    "singleObservation": true,
+    "readbackAt": "2026-12-16T06:30:12.521097+00:00"
+  }
+}

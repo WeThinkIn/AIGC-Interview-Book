@@ -1,0 +1,21 @@
+{
+  "question_id": "2538",
+  "internal_id": "2627",
+  "slug": "difference-between-maximum-and-minimum-price-sum",
+  "source_url": "https://leetcode.cn/problems/difference-between-maximum-and-minimum-price-sum/",
+  "language": "python3",
+  "source_sha256": "fb9d8c3b064e73f19e6076d8140922e12dc69ea92be812224fa5caa8367594ee",
+  "snapshot_sha256": "6614550faa434cdc67884dc54565d5985029b678237c829c0792a7b3d004447c",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 80,
+    "examples_sha256": "990be5dc0ccd98efbd8681316c816d3a65119bb99cb8854ce1bb07d3ec14c21a"
+  }
+}

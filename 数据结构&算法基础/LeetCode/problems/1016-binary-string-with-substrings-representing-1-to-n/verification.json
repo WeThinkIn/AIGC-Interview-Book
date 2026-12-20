@@ -1,0 +1,21 @@
+{
+  "question_id": "1016",
+  "internal_id": "1065",
+  "slug": "binary-string-with-substrings-representing-1-to-n",
+  "source_url": "https://leetcode.cn/problems/binary-string-with-substrings-representing-1-to-n/",
+  "language": "python3",
+  "source_sha256": "ae5fe090bb8c806ad57b28bd305a962487b3757b13ee026908ea97572c605002",
+  "snapshot_sha256": "6719436cb9d61c9aa6f02d4e861ad415588c6f2c271fc1ba19d2bb950d88d24e",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 72,
+    "examples_sha256": "92c7cd956469c39ab7119de312cfce65eeeec6c985c9970b9bdc4d16ade587a6"
+  }
+}

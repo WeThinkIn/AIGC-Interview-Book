@@ -1,0 +1,21 @@
+{
+  "question_id": "LCR 004",
+  "internal_id": "1000233",
+  "slug": "WGki4K",
+  "source_url": "https://leetcode.cn/problems/WGki4K/",
+  "language": "python3",
+  "source_sha256": "da70de4405e30ee22a74d7549e19828acb3396cf71e71a541e83b5682baff59e",
+  "snapshot_sha256": "c1974a17f090967038a99214a5d2b2a96ad18e1b85a45f816a5abd6d4dc13384",
+  "site": "leetcode.cn",
+  "local_status": "passed",
+  "local_runtime": "CPython 3.11.13",
+  "official_status": "not_submitted",
+  "submission_id": null,
+  "runtimePercentile": null,
+  "memoryPercentile": null,
+  "local_tests": {
+    "public_inputs": 2,
+    "generated": 90,
+    "examples_sha256": "82eb9713850a1879f9273ced056ba1332b67ecc6e65f55f7db41d1bda962a8fc"
+  }
+}
