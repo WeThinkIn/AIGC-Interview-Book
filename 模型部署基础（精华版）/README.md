@@ -6,21 +6,6 @@
 
 每道面试题均标注 **难度评分** 与 **考察频率**（⭐ 1~5 分），可按优先级安排复习。
 
-## Markdown 转 Word
-
-统一使用 `md_to_docx.py` 生成 Word 文档，支持图片、代码块与 Markdown 表格：
-
-```powershell
-# 转换内置的 6.2、6.3、6.4 三章
-python md_to_docx.py
-
-# 转换单个文件
-python md_to_docx.py "6.3大模型部署技术.md"
-
-# 指定输出路径和新章节的标题/图片编号
-python md_to_docx.py "6.5新章节.md" -o "6.5_新章节.docx" --title "6.5 新章节" --caption-prefix 6.5
-```
-
 ## 章节导航
 
 - :star: **[6.1 推理部署综述](6.1推理部署综述.md)** — 18 个大问题 · 44 道面试题

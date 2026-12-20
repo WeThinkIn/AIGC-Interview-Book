@@ -58,7 +58,6 @@
           </button>
 
           <nav class="site-nav" id="site-nav">
-            <a href="#deepseek-search">AI 联网搜索</a>
             <a href="#overview">产品介绍</a>
             <a href="#judgment">技术判断</a>
             <a href="#routes">热门教程</a>
@@ -152,73 +151,6 @@
                 <span>Interview</span>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section class="section search-section" id="deepseek-search">
-          <div class="section-heading reveal">
-            <p class="eyebrow">DeepSeek Web Search</p>
-            <h2>让 DeepSeek 帮你联网追踪最新 AI 动态</h2>
-            <p>
-              输入问题后，模型会自动判断是否需要联网搜索，并在服务端完成检索与网页阅读。回答中的引用和来源会一并展示，方便继续核对原文。
-            </p>
-          </div>
-
-          <div class="search-shell reveal">
-            <form class="search-form" id="deepseek-search-form">
-              <div class="search-key-row">
-                <label class="search-key-field" for="deepseek-api-key">
-                  <span>DeepSeek API Key</span>
-                  <input
-                    id="deepseek-api-key"
-                    name="deepseek-api-key"
-                    type="password"
-                    autocomplete="off"
-                    spellcheck="false"
-                    placeholder="sk-..."
-                    aria-describedby="deepseek-key-hint"
-                  />
-                </label>
-                <label class="search-remember" for="deepseek-remember-key">
-                  <input id="deepseek-remember-key" name="deepseek-remember-key" type="checkbox" />
-                  <span>仅在本标签页记住</span>
-                </label>
-              </div>
-              <p class="search-key-hint" id="deepseek-key-hint">
-                Key 仅在当前浏览器与 DeepSeek 官方接口之间传输，不会写入本站或代码仓库；每次搜索会消耗你的 DeepSeek API 额度。
-                <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noreferrer">获取 API Key</a>
-              </p>
-
-              <label class="search-query-field" for="deepseek-query">
-                <span>搜索问题</span>
-                <textarea
-                  id="deepseek-query"
-                  name="deepseek-query"
-                  rows="3"
-                  maxlength="2000"
-                  placeholder="例如：2026 年 AI Agent 面试最常考哪些方向？"
-                ></textarea>
-              </label>
-
-              <div class="search-form-foot">
-                <p class="search-usage-note">使用 <code>deepseek-flash</code> 模型，关闭思考模式，并声明 <code>deepseek_web_search</code> 工具。</p>
-                <button class="button primary search-submit" id="deepseek-submit" type="submit">联网搜索</button>
-              </div>
-            </form>
-
-            <div class="search-status" id="deepseek-status" role="status" aria-live="polite" hidden></div>
-
-            <article class="search-result" id="deepseek-result" hidden aria-live="polite">
-              <div class="search-result-head">
-                <span class="band-label">DeepSeek Answer</span>
-                <span class="search-result-meta" id="deepseek-meta"></span>
-              </div>
-              <div class="search-answer" id="deepseek-answer"></div>
-              <div class="search-citations" id="deepseek-citations" hidden>
-                <h3>引用与来源</h3>
-                <ol class="search-source-list" id="deepseek-source-list"></ol>
-              </div>
-            </article>
           </div>
         </section>
 
