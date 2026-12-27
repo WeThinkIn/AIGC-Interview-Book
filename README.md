@@ -60,18 +60,18 @@
 - :star: [AI行业面试求职经验指南（包含简历模版、求职攻略、面试经验、面试技巧等通用AI岗位面试技巧）](AI行业面试求职经验指南)
 - :art: [AIGC图像创作&AI绘画基础](AIGC图像创作&AI绘画基础)
 - :clapper: [AI视频基础](AI视频基础)
-- :sparkler: [大模型基础](大模型基础（精华版）)
+- :sparkler: [大模型基础](大模型基础)
 - :trident: [AI多模态基础](AI多模态基础)
 - :video_game: [AI Agent基础](AI%20Agent基础)
 - :shipit: [AI数字人基础](AI数字人基础)
 - :abacus: [数学&物理本质原理基础](数学&物理本质原理基础)
-- :closed_book: [深度学习基础](深度学习基础)
+- :closed_book: [深度学习基础](深度学习基础（精华版）)
 - :blue_book: [机器学习基础](机器学习基础)
 - :european_castle: [模型部署基础](模型部署基础)
 - :stars: [经典模型](经典模型)
 - :snake: [编程基础：Python](编程基础：Python)
 - :bar_chart: [编程基础：C和C++](编程基础：C和C++)
-- :boom: [大厂高频面试题（实时更新）](大厂高频面试题（实时更新）)
+- :boom: [大厂高频面试题（实时更新）](大厂高频面试题（实时更新）/Knowledge/README.md)
 - :battery: [数据结构&算法基础](数据结构&算法基础)
 - :computer: [计算机基础](计算机基础)
 - :chart_with_upwards_trend: [AI行业职业生涯开放性问题](AI行业职业生涯开放性问题)
@@ -86,6 +86,9 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td colspan="3"><strong><a href="热门AI学习核心课程与教程/16_AI_Agent工程实战：基础80问学习AI%20Agent.md">AI Agent 工程实战：基础 80 问学习 AI Agent</a></strong><br>用 12 节实验搭建课程预约助手：查规则、验权限、处理超时重试，最后用业务回执验证预约结果。附可运行的 Python 示例。</td>
+    </tr>
     <tr>
       <td><a href="热门AI学习核心课程与教程/01_2026_AI_Agent岗面试50问.md">2026 AI Agent 岗面试 50 问</a><br>Agent 本质、工具协议、Memory、评测与平台设计</td>
       <td><a href="热门AI学习核心课程与教程/02_多模态算法岗30天复习路线.md">多模态算法岗 30 天复习路线</a><br>视觉语言模型、模态对齐、训练微调与面试表达</td>
@@ -113,6 +116,8 @@
     </tr>
   </tbody>
 </table>
+
+<a id="aigcmagic-services"></a>
 
 ## 💎加入 AIGCmagic 进阶服务社区（实习、秋招、春招、校招、社招）
 

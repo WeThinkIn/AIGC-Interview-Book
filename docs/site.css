@@ -859,6 +859,39 @@ section[id] {
     background 220ms ease;
 }
 
+.route-featured h3 span {
+  display: inline-block;
+}
+
+@media (min-width: 1081px) {
+  .route-featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+    min-height: 0;
+    border-left: 3px solid var(--primary);
+  }
+
+  .route-featured .route-topline {
+    justify-content: flex-start;
+  }
+
+  .route-featured h3 {
+    margin: 8px 0 4px;
+  }
+
+  .route-featured .route-footer {
+    grid-area: 1 / 2 / 4 / 3;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 6px;
+  }
+}
+
 .route-card::after {
   content: "";
   position: absolute;
