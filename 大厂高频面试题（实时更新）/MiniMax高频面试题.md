@@ -721,7 +721,7 @@ M_{B=32}=32\times4\ \mathrm{GiB}=128\ \mathrm{GiB}.
 
 *图：Prefill 与 Decode 的缓存读写。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%9C%89%E6%98%BE%E5%AD%98%E5%A2%99%E9%97%AE%E9%A2%98kv-cache%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%90%E4%B8%BA%E7%93%B6%E9%A2%88%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%9C%89%E6%98%BE%E5%AD%98%E5%A2%99%E9%97%AE%E9%A2%98kv-cache%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%90%E4%B8%BA%E7%93%B6%E9%A2%88%EF%BC%9F)。
 
 <h2 id="q-paged-attention">面试问题：PagedAttention 怎样管理 KV 块，块大小如何选择？</h2>
 
@@ -779,7 +779,7 @@ kernel 结合物理块号、层号、KV 头号、块内偏移和 head_dim，定�
 
 *图：PagedAttention 的逻辑块与物理块。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
 
 <h2 id="q-prefix-cache">面试问题：共享前缀会不会互相污染，写时复制在什么条件下触发？</h2>
 
@@ -848,7 +848,7 @@ chunked prefill 将长 prompt 的计算拆成多个 token 块，在迭代间与 
 
 *图：连续批处理的调度边界。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-continuous-batching%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E6%8F%90%E5%8D%87%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%90%9E%E5%90%90%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-continuous-batching%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E6%8F%90%E5%8D%87%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%90%9E%E5%90%90%EF%BC%9F)。
 
 <h2 id="q-minimal-serving">面试问题：从零搭建最小推理服务，应先实现哪些状态与正确性约束？</h2>
 
@@ -917,7 +917,7 @@ chunked prefill 将长 prompt 的计算拆成多个 token 块，在迭代间与 
 
 评估上分别做仅权重、仅 KV、两者同时量化的对照，覆盖长短上下文、不同位置和输入分布。若主要预算被长序列 KV 占据，KV 量化可能更有价值；若权重占主导且成熟 kernel 支持充分，权重量化可能更直接。最终选择由质量容忍度、节省的实际显存和性能收益共同决定。
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.1%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E7%BB%BC%E8%BF%B0.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E6%9D%83%E9%87%8D%E9%87%8F%E5%8C%96-%E6%BF%80%E6%B4%BB%E9%87%8F%E5%8C%96%E5%92%8Ckv-cache%E9%87%8F%E5%8C%96%E5%88%86%E5%88%AB%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.1%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E7%BB%BC%E8%BF%B0.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E6%9D%83%E9%87%8D%E9%87%8F%E5%8C%96-%E6%BF%80%E6%B4%BB%E9%87%8F%E5%8C%96%E5%92%8Ckv-cache%E9%87%8F%E5%8C%96%E5%88%86%E5%88%AB%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F)。
 
 <h2 id="q-speculative-decoding">面试问题：投机解码怎样保持目标分布，为什么也可能越优化越慢？</h2>
 

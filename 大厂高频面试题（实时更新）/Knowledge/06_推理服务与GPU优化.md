@@ -93,7 +93,7 @@ M_{B=32}=32\times4\ \mathrm{GiB}=128\ \mathrm{GiB}.
 
 *图：Prefill 与 Decode 的缓存读写。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%9C%89%E6%98%BE%E5%AD%98%E5%A2%99%E9%97%AE%E9%A2%98kv-cache%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%90%E4%B8%BA%E7%93%B6%E9%A2%88%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%9C%89%E6%98%BE%E5%AD%98%E5%A2%99%E9%97%AE%E9%A2%98kv-cache%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%90%E4%B8%BA%E7%93%B6%E9%A2%88%EF%BC%9F)。
 
 <h2 id="q-paged-attention">面试问题：PagedAttention 怎样管理 KV 块，块大小如何选择？</h2>
 
@@ -141,7 +141,7 @@ kernel 结合物理块号、层号、KV 头号、块内偏移和 head_dim，定�
 
 *图：PagedAttention 的逻辑块与物理块。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
 
 <h2 id="q-prefix-cache">面试问题：共享前缀会不会互相污染，写时复制在什么条件下触发？</h2>
 
@@ -195,7 +195,7 @@ chunked prefill 将长 prompt 的计算拆成多个 token 块，在迭代间与 
 
 *图：连续批处理的调度边界。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-continuous-batching%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E6%8F%90%E5%8D%87%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%90%9E%E5%90%90%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-continuous-batching%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E6%8F%90%E5%8D%87%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%90%9E%E5%90%90%EF%BC%9F)。
 
 <h2 id="q-serving-preemption">面试问题：新请求 Prefill 会不会踢掉正在 Decode 的请求，怎样区分排队、抢占与缓存释放？</h2>
 
@@ -301,7 +301,7 @@ I=\frac{2MKN}{b(MK+KN+MN)}.
 
 评估上分别做仅权重、仅 KV、两者同时量化的对照，覆盖长短上下文、不同位置和输入分布。若主要预算被长序列 KV 占据，KV 量化可能更有价值；若权重占主导且成熟 kernel 支持充分，权重量化可能更直接。最终选择由质量容忍度、节省的实际显存和性能收益共同决定。
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.1%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E7%BB%BC%E8%BF%B0.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E6%9D%83%E9%87%8D%E9%87%8F%E5%8C%96-%E6%BF%80%E6%B4%BB%E9%87%8F%E5%8C%96%E5%92%8Ckv-cache%E9%87%8F%E5%8C%96%E5%88%86%E5%88%AB%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.1%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E7%BB%BC%E8%BF%B0.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E6%9D%83%E9%87%8D%E9%87%8F%E5%8C%96-%E6%BF%80%E6%B4%BB%E9%87%8F%E5%8C%96%E5%92%8Ckv-cache%E9%87%8F%E5%8C%96%E5%88%86%E5%88%AB%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F)。
 
 <h2 id="q-awq">面试问题：AWQ 为什么利用激活来选择权重缩放，为什么放大敏感通道不能无限进行？</h2>
 
@@ -606,7 +606,7 @@ JIT、autotune、权重加载与首次缓存建立属于冷启动，应与稳态
 
 参考：[PyTorch 异步执行与计时](https://docs.pytorch.org/docs/2.15/notes/cuda.html#asynchronous-execution)、[Nsight Compute Profiling Guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html)。
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.4%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E8%B0%83%E4%BC%98%E5%B7%A5%E5%85%B7.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E7%B3%BB%E7%BB%9F%E7%BA%A7%E5%B7%A5%E5%85%B7nsight-systemstimeline%E4%B8%8E%E5%86%85%E6%A0%B8%E7%BA%A7%E5%B7%A5%E5%85%B7nsight-computekernel-profiler%E5%A6%82%E4%BD%95%E9%85%8D%E5%90%88%E4%BD%BF%E7%94%A8)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.4%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E8%B0%83%E4%BC%98%E5%B7%A5%E5%85%B7.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E7%B3%BB%E7%BB%9F%E7%BA%A7%E5%B7%A5%E5%85%B7nsight-systemstimeline%E4%B8%8E%E5%86%85%E6%A0%B8%E7%BA%A7%E5%B7%A5%E5%85%B7nsight-computekernel-profiler%E5%A6%82%E4%BD%95%E9%85%8D%E5%90%88%E4%BD%BF%E7%94%A8)。
 
 <h2 id="q-infra-stack">面试问题：AI Infra 的框架、编译器、算子和 GPU 各负责什么，怎样说清自己改了哪一层？</h2>
 
@@ -703,7 +703,7 @@ Roofline 的用途是约束推理：减少字节搬运可以提高相对于该�
 
 参考：[Nsight Compute Roofline Charts](https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline-charts)。
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.4%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E8%B0%83%E4%BC%98%E5%B7%A5%E5%85%B7.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A6%82%E4%BD%95%E7%94%A8-roofline-%E6%A8%A1%E5%9E%8B%E7%BB%93%E5%90%88%E7%A1%AC%E4%BB%B6%E7%90%86%E8%AE%BA%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%B8%A6%E5%AE%BD%E4%B8%8A%E9%99%90%E8%AE%BE%E5%AE%9A%E5%90%88%E7%90%86%E7%9A%84%E4%BC%98%E5%8C%96%E7%9B%AE%E6%A0%87)。
+延伸阅读：[模型部署基础中的相关讲解](../../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.4%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E8%B0%83%E4%BC%98%E5%B7%A5%E5%85%B7.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-%E5%A6%82%E4%BD%95%E7%94%A8-roofline-%E6%A8%A1%E5%9E%8B%E7%BB%93%E5%90%88%E7%A1%AC%E4%BB%B6%E7%90%86%E8%AE%BA%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%B8%A6%E5%AE%BD%E4%B8%8A%E9%99%90%E8%AE%BE%E5%AE%9A%E5%90%88%E7%90%86%E7%9A%84%E4%BC%98%E5%8C%96%E7%9B%AE%E6%A0%87)。
 
 <h2 id="q-triton-kernels">面试问题：用 Triton 写融合算子时，应该先保证哪些语义，再调哪些参数？</h2>
 

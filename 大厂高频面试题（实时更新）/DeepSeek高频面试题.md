@@ -892,7 +892,7 @@ kernel 结合物理块号、层号、KV 头号、块内偏移和 head_dim，定�
 
 *图：PagedAttention 的逻辑块与物理块。*
 
-延伸阅读：[模型部署基础（精华版）中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80%EF%BC%88%E7%B2%BE%E5%8D%8E%E7%89%88%EF%BC%89/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
+延伸阅读：[模型部署基础中的相关讲解](../%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/6.3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8A%80%E6%9C%AF.md#%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98-pagedattention%E7%9A%84%E5%8E%9F%E7%90%86%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%E5%AE%83%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3kv-cache%E5%86%85%E5%AD%98%E6%B5%AA%E8%B4%B9%E9%97%AE%E9%A2%98%EF%BC%9F)。
 
 相关追问：[投机解码怎样保持目标分布，为什么也可能越优化越慢？](#q-speculative-decoding)。
 
