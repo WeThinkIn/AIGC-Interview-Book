@@ -40,7 +40,7 @@ GAN的核心思想是**基于博弈论的极小极大对抗框架**，通过生�
 
 <div align="center">
 
-![经典GAN模型的架构图](./imgs/gan_adversarial_learning_4k.png)
+![经典GAN模型的架构图](./imgs/gan_adversarial_learning_4k.webp)
 
 </div>
 
@@ -83,7 +83,7 @@ GAN采用**交替优化**的训练策略：先固定生成器G，优化判别器
 
 <div align="center">
 
-![GAN交替优化中的参数更新与梯度传播示意图](./imgs/gan_alternating_optimization_4k.png)
+![GAN交替优化中的参数更新与梯度传播示意图](./imgs/gan_alternating_optimization_4k.webp)
 
 </div>
 
@@ -306,7 +306,7 @@ GAN的核心是**生成器G**与**判别器D**的对抗博弈，理想收敛状�
 
 <div align="center">
 
-![GAN充分覆盖、部分坍塌与完全坍塌的模式覆盖示意图](./imgs/gan_mode_collapse_4k.png)
+![GAN充分覆盖、部分坍塌与完全坍塌的模式覆盖示意图](./imgs/gan_mode_collapse_4k.webp)
 
 </div>
 
@@ -519,7 +519,7 @@ y_i = \begin{bmatrix} y_{s,i} \\ y_{b,i} \end{bmatrix}
 
 <div align="center">
 
-<img src="./imgs/StyleGAN的生成器架构.png" width="320" alt="StyleGAN的生成器架构" />
+<img src="./imgs/StyleGAN的生成器架构.webp" width="320" alt="StyleGAN的生成器架构" />
 
 </div>
 
@@ -564,7 +564,7 @@ StyleGAN2 针对 StyleGAN1 生成图像的伪影问题进行了优化，同时�
 
 <div align="center">
 
-![StyleGAN的权重解调机制](./imgs/StyleGAN的权重解调机制.png)
+![StyleGAN的权重解调机制](./imgs/StyleGAN的权重解调机制.webp)
 
 </div>
 
@@ -581,7 +581,7 @@ StyleGAN2 针对 StyleGAN1 生成图像的伪影问题进行了优化，同时�
 
 <div align="center">
 
-![StyleGAN2生成器和判别器结构优化](./imgs/StyleGAN2生成器和判别器结构优化.png)
+![StyleGAN2生成器和判别器结构优化](./imgs/StyleGAN2生成器和判别器结构优化.webp)
 
 </div>
 
@@ -624,7 +624,7 @@ StyleGAN1/2中，生成人脸的细节（毛发、纹理、皮肤毛孔）会“
 
 <div align="center">
 
-![StyleGAN3纹理粘连、纹理随动与带限非线性机制示意图](./imgs/gan_stylegan3_aliasfree_4k.png)
+![StyleGAN3纹理粘连、纹理随动与带限非线性机制示意图](./imgs/gan_stylegan3_aliasfree_4k.webp)
 
 </div>
 
@@ -820,7 +820,7 @@ AuraSR 的整体架构分为 3 个核心模块：
 
 <div align="center">
 
-<img src="./imgs/AuraSR模型架构图.png" width="380" alt="AuraSR 模型架构图" />
+<img src="./imgs/AuraSR模型架构图.webp" width="380" alt="AuraSR 模型架构图" />
 
 </div>
 
@@ -863,7 +863,7 @@ Rocky认为，GAN 和扩散模型的核心差异可以从数学原理、生成�
 
 <div align="center">
 
-![典型GAN单次前向生成与经典扩散多步去噪的推理路径对比示意图](./imgs/gan_vs_diffusion_sampling_4k.png)
+![典型GAN单次前向生成与经典扩散多步去噪的推理路径对比示意图](./imgs/gan_vs_diffusion_sampling_4k.webp)
 
 </div>
 

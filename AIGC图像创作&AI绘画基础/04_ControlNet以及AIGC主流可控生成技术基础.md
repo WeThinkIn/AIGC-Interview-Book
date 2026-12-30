@@ -65,7 +65,7 @@ ControlNet作为AIGC可控生成技术的“绝对领袖”，具备在AIGC时�
 
 <div align="center">
 
-![ControlNet模型架构](./imgs/Controlnet.png)
+![ControlNet模型架构](./imgs/Controlnet.webp)
 
 </div>
 
@@ -80,7 +80,7 @@ ControlNet作为AIGC可控生成技术的“绝对领袖”，具备在AIGC时�
 
 <div align="center">
 
-![ControlNet模型的最小单元结构示意图](./imgs/controlnet_minimal_unit_4k.png)
+![ControlNet模型的最小单元结构示意图](./imgs/controlnet_minimal_unit_4k.webp)
 
 </div>
 
@@ -99,7 +99,7 @@ ControlNet作为AIGC可控生成技术的“绝对领袖”，具备在AIGC时�
 
 <div align="center">
 
-![ControlNet的条件图像处理流程](./imgs/ControlNet的条件图像处理流程.png)
+![ControlNet的条件图像处理流程](./imgs/ControlNet的条件图像处理流程.webp)
 
 </div>
 
@@ -109,7 +109,7 @@ ControlNet作为AIGC可控生成技术的“绝对领袖”，具备在AIGC时�
 
 <div align="center">
 
-![完整的ControlNet模型推理流程](./imgs/完整的ControlNet模型推理流程.png)
+![完整的ControlNet模型推理流程](./imgs/完整的ControlNet模型推理流程.webp)
 
 </div>
 
@@ -144,7 +144,7 @@ y = wx + b
 
 <div align="center">
 
-![零卷积初始化与梯度逐步接通示意图](./imgs/controlnet_zero_convolution_gradients_4k.png)
+![零卷积初始化与梯度逐步接通示意图](./imgs/controlnet_zero_convolution_gradients_4k.webp)
 
 </div>
 
@@ -197,7 +197,7 @@ ControlNet的条件类型很多，我们可以按“控制信息层级”来进�
 
 <div align="center">
 
-![边缘深度法线关键点分割与编辑Mask表示示意图](./imgs/controlnet_spatial_condition_types_4k.png)
+![边缘深度法线关键点分割与编辑Mask表示示意图](./imgs/controlnet_spatial_condition_types_4k.webp)
 
 </div>
 
@@ -218,7 +218,7 @@ ControlNet的条件类型很多，我们可以按“控制信息层级”来进�
 
 <div align="center">
 
-![多个ControlNet对应层残差加权融合示意图](./imgs/controlnet_multi_condition_fusion_4k.png)
+![多个ControlNet对应层残差加权融合示意图](./imgs/controlnet_multi_condition_fusion_4k.webp)
 
 </div>
 
@@ -320,7 +320,7 @@ ControlNet的训练数据通常由三部分组成：
 
 <div align="center">
 
-![ControlNet三元组构建与空间对齐示意图](./imgs/controlnet_paired_data_alignment_4k.png)
+![ControlNet三元组构建与空间对齐示意图](./imgs/controlnet_paired_data_alignment_4k.webp)
 
 </div>
 
@@ -328,7 +328,7 @@ ControlNet的训练数据通常由三部分组成：
 
 <div align="center">
 
-![Stable Diffusion/FLUX底模型+ControlNet模型的整体图像生成过程](./imgs/controlnet_training_iteration_4k.png)
+![Stable Diffusion/FLUX底模型+ControlNet模型的整体图像生成过程](./imgs/controlnet_training_iteration_4k.webp)
 
 </div>
  
@@ -475,7 +475,7 @@ ControlNet-Union解决的是多个ControlNet模型共同使用带来的一个现
 
 <div align="center">
 
-![controlnet-union-sdxl-1.0模型结构示意图](./imgs/controlnet-union-sdxl-1.0模型结构示意图.png)
+![controlnet-union-sdxl-1.0模型结构示意图](./imgs/controlnet-union-sdxl-1.0模型结构示意图.webp)
 
 </div>
 
@@ -630,7 +630,7 @@ b_{\mathrm{depth}} &= P(o_{\mathrm{depth}}),\\
 
 <div align="center">
 
-![ControlNet-Union姿态与深度条件融合流程图](./imgs/ControlNet-Union姿态与深度条件融合流程图.png)
+![ControlNet-Union姿态与深度条件融合流程图](./imgs/ControlNet-Union姿态与深度条件融合流程图.webp)
 
 </div>
 
@@ -679,7 +679,7 @@ W_{\mathrm{user}}=W_0+\Delta W_{\mathrm{id}},\qquad
 
 <div align="center">
 
-![训练式身份定制与生成验收流程示意图](./imgs/identity_personalization_workflow_4k.png)
+![训练式身份定制与生成验收流程示意图](./imgs/identity_personalization_workflow_4k.webp)
 
 </div>
 
@@ -899,7 +899,7 @@ s(x_1,x_2)=\frac{f(x_1)^{\top}f(x_2)}{\lVert f(x_1)\rVert_2\lVert f(x_2)\rVert_2
 
 <div align="center">
 
-![免用户训练身份条件注入示意图](./imgs/identity_inference_conditioning_4k.png)
+![免用户训练身份条件注入示意图](./imgs/identity_inference_conditioning_4k.webp)
 
 </div>
 
@@ -955,7 +955,7 @@ PuLID增加Lightning T2I分支，使用相同Prompt与初始噪声构造两条�
 
 <div align="center">
 
-![PuLID常规扩散与Lightning对比对齐训练框架](./imgs/PULID框架示意图.png)
+![PuLID常规扩散与Lightning对比对齐训练框架](./imgs/PULID框架示意图.webp)
 
 </div>
 
@@ -1031,7 +1031,7 @@ InstantID将人脸身份与较弱的空间信息一起送入扩散模型，用�
 
 <div align="center">
 
-![InstantID身份适配与IdentityNet双路径结构](./imgs/InstantID.png)
+![InstantID身份适配与IdentityNet双路径结构](./imgs/InstantID.webp)
 
 </div>
 
@@ -1121,7 +1121,7 @@ IP-Adapter先使用冻结的CLIP图像编码器提取参考图特征，再用可
 
 <div align="center">
 
-![IP-Adapter独立图像注意力与文本注意力结构](./imgs/Ip-adapter.png)
+![IP-Adapter独立图像注意力与文本注意力结构](./imgs/Ip-adapter.webp)
 
 </div>
 
@@ -1212,7 +1212,7 @@ x_a=x+\delta
 
 <div align="center">
 
-![透明隐表示学习与RGBA生成合成示意图](./imgs/layerdiffuse_latent_transparency_4k.png)
+![透明隐表示学习与RGBA生成合成示意图](./imgs/layerdiffuse_latent_transparency_4k.webp)
 
 </div>
 
@@ -1232,7 +1232,7 @@ x_a=x+\delta
 
 <div align="center">
 
-![LayerDiffuse原论文图3：基础透明生成与多图层联合训练](./imgs/LayerDiffuse论文图3_透明生成与多图层训练.png)
+![LayerDiffuse原论文图3：基础透明生成与多图层联合训练](./imgs/LayerDiffuse论文图3_透明生成与多图层训练.webp)
 
 </div>
 
@@ -1280,7 +1280,7 @@ $\epsilon_f$ 、 $\epsilon_b$ 是分别加入两层的噪声，带帽符号是�
 
 <div align="center">
 
-![LayerDiffuse原论文图4：透明图像数据与前景背景配对数据的构建](./imgs/LayerDiffuse论文图4_透明与多图层数据构建.png)
+![LayerDiffuse原论文图4：透明图像数据与前景背景配对数据的构建](./imgs/LayerDiffuse论文图4_透明与多图层数据构建.webp)
 
 </div>
 
@@ -1322,7 +1322,7 @@ SUPIR（Scaling-UP Image Restoration）利用SDXL的生成先验修复真实退�
 
 <div align="center">
 
-![SUPIR退化鲁棒编码与恢复引导工作流](./imgs/SUPIR工作流示意图.png)
+![SUPIR退化鲁棒编码与恢复引导工作流](./imgs/SUPIR工作流示意图.webp)
 
 </div>
 
@@ -1427,7 +1427,7 @@ AnyText同时优化文本控制扩散损失与文字感知损失。前者学习�
 
 <div align="center">
 
-![AnyText空间条件字符编码与文字感知损失框架](./imgs/AnyText框架示意图.png)
+![AnyText空间条件字符编码与文字感知损失框架](./imgs/AnyText框架示意图.webp)
 
 </div>
 
@@ -1503,7 +1503,7 @@ TryonNet以SDXL Inpainting U-Net为基础。输入沿通道方向拼接四部分
 
 <div align="center">
 
-![IDM-VTON双路服装条件与试衣重绘结构](./imgs/IDM-VTON框架示意图.png)
+![IDM-VTON双路服装条件与试衣重绘结构](./imgs/IDM-VTON框架示意图.webp)
 
 </div>
 

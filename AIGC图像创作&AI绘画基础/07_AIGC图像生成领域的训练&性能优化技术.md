@@ -91,7 +91,7 @@ Z-Image则强调用Z-Captioner生成双语、多粒度的合成caption，包括�
 
 <div align="center">
 
-![AIGC图像创作模型的数据工程：数据构建、隔离评测与反馈迭代](./imgs/data_engineering_ch07_q005_4k.png)
+![AIGC图像创作模型的数据工程：数据构建、隔离评测与反馈迭代](./imgs/data_engineering_ch07_q005_4k.webp)
 
 </div>
 
@@ -145,7 +145,7 @@ Rocky认为，文字渲染、知识图像和编辑数据是AIGC图像生成从�
 
 <div align="center">
 
-![文字渲染、知识图像与编辑数据的来源、构造和校验（机制示意）](./imgs/task_data_ch07_q007_4k.png)
+![文字渲染、知识图像与编辑数据的来源、构造和校验（机制示意）](./imgs/task_data_ch07_q007_4k.webp)
 
 </div>
 
@@ -205,7 +205,7 @@ Rocky认为，文字渲染、知识图像和编辑数据是AIGC图像生成从�
 
 <div align="center">
 
-![T2I与I2I联合训练的条件输入、目标监督及共享主干（机制示意）](./imgs/joint_training_ch07_q016_4k.png)
+![T2I与I2I联合训练的条件输入、目标监督及共享主干（机制示意）](./imgs/joint_training_ch07_q016_4k.webp)
 
 </div>
 
@@ -482,7 +482,7 @@ r_{i,t}(\theta)
 
 <div align="center">
 
-![多维评价与人类校准反馈闭环示意图（机制示意）](./imgs/ch07-evaluation-feedback-4k.png)
+![多维评价与人类校准反馈闭环示意图（机制示意）](./imgs/ch07-evaluation-feedback-4k.webp)
 
 </div>
 
@@ -602,7 +602,7 @@ CT与精选SFT的核心区别如下表所示：
 
 <div align="center">
 
-![少步生成中的求解器优化、一致性蒸馏、分布匹配与对抗式蒸馏（机制示意）](./imgs/few_step_ch07_q018_4k.png)
+![少步生成中的求解器优化、一致性蒸馏、分布匹配与对抗式蒸馏（机制示意）](./imgs/few_step_ch07_q018_4k.webp)
 
 </div>
 
@@ -670,7 +670,7 @@ d\!\left(f_\theta(z_{t_h},t_h,c),
 
 <div align="center">
 
-![Consistency Distillation效果图](./imgs/Consistency_Distillation效果图.png)
+![Consistency Distillation效果图](./imgs/Consistency_Distillation效果图.webp)
 
 </div>
 
@@ -723,7 +723,7 @@ p_{\theta,t}(\cdot\mid c)\Vert p_{\mathrm{target},t}(\cdot\mid c)
 
 <div align="center">
 
-![DMD蒸馏技术流程示意图](./imgs/DMD蒸馏技术流程示意图.png)
+![DMD蒸馏技术流程示意图](./imgs/DMD蒸馏技术流程示意图.webp)
 
 </div>
 
@@ -753,7 +753,7 @@ DMD2进一步去除这项配对回归依赖，通过双时间尺度更新等设�
 
 <div align="center">
 
-![DMDR蒸馏技术示意图](./imgs/DMDR蒸馏技术示意图.png)
+![DMDR蒸馏技术示意图](./imgs/DMDR蒸馏技术示意图.webp)
 
 </div>
 
@@ -787,7 +787,7 @@ DMD2进一步去除这项配对回归依赖，通过双时间尺度更新等设�
 
 <div align="center">
 
-![推理加速六类机制示意图（机制示意）](./imgs/ch07-inference-optimization-map-4k.png)
+![推理加速六类机制示意图（机制示意）](./imgs/ch07-inference-optimization-map-4k.webp)
 
 </div>
 
@@ -920,7 +920,7 @@ e_t=\|h_t-\hat h_t\|,
 
 <div align="center">
 
-![图像创作任务分层部署示意图（机制示意）](./imgs/ch07-deployment-routing-4k.png)
+![图像创作任务分层部署示意图（机制示意）](./imgs/ch07-deployment-routing-4k.webp)
 
 </div>
 

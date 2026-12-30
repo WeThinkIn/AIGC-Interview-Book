@@ -75,7 +75,7 @@ Rocky认为我们可以这样理解，Latent Diffusion Models（LDM）是“在�
 
 <div align="center">
 
-![Stable Diffusion流程图](./imgs/StableDiffusion流程图.png)
+![Stable Diffusion流程图](./imgs/StableDiffusion流程图.webp)
 
 </div>
 
@@ -100,7 +100,7 @@ Stable Diffusion采用潜空间扩散架构。以SD 1.x为例，模型由由VAE�
 
 <div align="center">
 
-<img src="./imgs/stable-diffusion-overall-architecture.png" alt="Stable Diffusion 整体架构及条件扩散流程" />
+<img src="./imgs/stable-diffusion-overall-architecture.webp" alt="Stable Diffusion 整体架构及条件扩散流程" />
 
 </div>
 
@@ -135,7 +135,7 @@ Stable Diffusion的单次完整训练迭代可以概括为：
 
 <div align="center">
 
-<img src="./imgs/DDPM_loss.png" alt="训练损失函数" />
+<img src="./imgs/DDPM_loss.webp" alt="训练损失函数" />
 
 </div>
 
@@ -157,7 +157,7 @@ Stable Diffusion 文生图和图生图前向推理流程具体如下所示：
 
 <div align="center">
 
-<img src="./imgs/sd-txt2img-img2img-inference-flow.png" alt="Stable Diffusion 文生图和图生图前向推理流程" />
+<img src="./imgs/sd-txt2img-img2img-inference-flow.webp" alt="Stable Diffusion 文生图和图生图前向推理流程" />
 
 </div>
 
@@ -289,7 +289,7 @@ z_{t'}=m\odot\widetilde{z}_{t'}
 
 这样，Mask内部沿生成过程继续变化，Mask外部则受到原图Latent的约束。融合后的结果再进入下一轮采样。到最后一步，可以使用干净原图Latent作为保留部分。下图具体展示了整个Inpainting流程：
 
-<div align="center"><img src="./imgs/sd-inpainting-mask-flow.png" alt="Stable Diffusion Inpainting 的 Mask 约束去噪流程" /></div>
+<div align="center"><img src="./imgs/sd-inpainting-mask-flow.webp" alt="Stable Diffusion Inpainting 的 Mask 约束去噪流程" /></div>
 
 Outpaint则可以通过重新组织画布和Mask，将新增区域变成需要补全的区域，再调用Inpainting生成流程。
 
@@ -421,7 +421,7 @@ z_{\mathrm{raw}}=\mu_\phi(x)
 
 <div align="center">
 
-<img src="./imgs/sd_vae_roles_architecture_4k.png" alt="SD 1.x VAE的后验编码与解码结构，以及经典VAE和潜空间扩散模型的生成分工" width="1000" />
+<img src="./imgs/sd_vae_roles_architecture_4k.webp" alt="SD 1.x VAE的后验编码与解码结构，以及经典VAE和潜空间扩散模型的生成分工" width="1000" />
 
 </div>
 
@@ -486,7 +486,7 @@ z_{\mathrm{raw}}=\frac{z}{s}+b
 
 <div align="center">
 
-<img src="./imgs/sd_vae_encoding_contract_4k.png" alt="VAE编码与解码的像素预处理、后验取值、Latent缩放平移及逆变换流程" width="1000" />
+<img src="./imgs/sd_vae_encoding_contract_4k.webp" alt="VAE编码与解码的像素预处理、后验取值、Latent缩放平移及逆变换流程" width="1000" />
 
 </div>
 
@@ -542,7 +542,7 @@ N_{\mathrm{token}}=\frac{HW}{f^2p^2}
 
 <div align="center">
 
-<img src="./imgs/sd_vae_latent_tradeoffs_4k.png" alt="VAE潜空间的空间压缩、通道容量，以及重建能力和整体生成能力的分开评估" width="1000" />
+<img src="./imgs/sd_vae_latent_tradeoffs_4k.webp" alt="VAE潜空间的空间压缩、通道容量，以及重建能力和整体生成能力的分开评估" width="1000" />
 
 </div>
 
@@ -585,7 +585,7 @@ VAE自身也有代价。更大的编码器和解码器可能改善重建，却�
 
 <div align="center">
 
-<img src="./imgs/attention_q047_4k.png" alt="自注意力中QKV均来自图像，交叉注意力中Q来自图像而KV来自文本，两者输出均对应图像位置" width="1000" />
+<img src="./imgs/attention_q047_4k.webp" alt="自注意力中QKV均来自图像，交叉注意力中Q来自图像而KV来自文本，两者输出均对应图像位置" width="1000" />
 
 </div>
 
@@ -705,7 +705,7 @@ U-Net的结构具有以下特点：
 
 <div align="center">
 
-<img src="./imgs/unet_q049_4k.png" alt="SD 1.x U-Net一次前向中的空间尺度、通道宽度、同尺度跳连、时间步条件和文本条件" width="1000" />
+<img src="./imgs/unet_q049_4k.webp" alt="SD 1.x U-Net一次前向中的空间尺度、通道宽度、同尺度跳连、时间步条件和文本条件" width="1000" />
 
 </div>
 
@@ -793,7 +793,7 @@ DiT 减少了对 U 形尺度层次的依赖，但并非没有归纳偏置。分�
 
 <div align="center">
 
-<img src="./imgs/unet_mmdit_q049b_4k.png" alt="U-Net显式多尺度与典型DiT固定Token网格的比较，以及SD3 MM-DiT模态专属变换和联合注意力流程" width="1000" />
+<img src="./imgs/unet_mmdit_q049b_4k.webp" alt="U-Net显式多尺度与典型DiT固定Token网格的比较，以及SD3 MM-DiT模态专属变换和联合注意力流程" width="1000" />
 
 </div>
 
@@ -864,7 +864,7 @@ SD 1.x使用CLIP ViT-L/14了的Text Encoder部分，实际流程如下：
 
 <div align="center">
 
-![SD 1.x的CLIP文本编码流程、编码层结构与U-Net条件注入](./imgs/sd_text_encoder_q051_4k.png)
+![SD 1.x的CLIP文本编码流程、编码层结构与U-Net条件注入](./imgs/sd_text_encoder_q051_4k.webp)
 
 </div>
 
@@ -911,7 +911,7 @@ C=\mathrm{Concat}_{\mathrm{seq}}
 
 <div align="center">
 
-![长Prompt截断与独立分块编码的区别](./imgs/sd_prompt_chunking_q053a_4k.png)
+![长Prompt截断与独立分块编码的区别](./imgs/sd_prompt_chunking_q053a_4k.webp)
 
 </div>
 
@@ -969,7 +969,7 @@ U-Net的交叉注意力在计算形式上可以接收更长的Key、Value序列�
 
 <div align="center">
 
-![A1111解析Prompt权重并调整CLIP编码后特征的流程](./imgs/sd_prompt_weighting_q053b_4k.png)
+![A1111解析Prompt权重并调整CLIP编码后特征的流程](./imgs/sd_prompt_weighting_q053b_4k.webp)
 
 </div>
 
@@ -1016,7 +1016,7 @@ Prompt与图像不对齐，首先要说明究竟是哪一项要求没有满足�
 
 <div align="center">
 
-![从输入链路、错误类型到定向处理和复测的图文对齐诊断流程](./imgs/sd_prompt_alignment_q054_4k.png)
+![从输入链路、错误类型到定向处理和复测的图文对齐诊断流程](./imgs/sd_prompt_alignment_q054_4k.webp)
 
 </div>
 
@@ -1380,7 +1380,7 @@ micro-conditioning是SDXL论文中最有工程价值的创新点之一，它把�
 
 <div align="center">
 
-<img src="./imgs/SDXL尺寸裁剪条件训练流程.png" alt="SDXL 尺寸与裁剪条件注入训练流程" />
+<img src="./imgs/SDXL尺寸裁剪条件训练流程.webp" alt="SDXL 尺寸与裁剪条件注入训练流程" />
 
 </div>
 
@@ -1402,7 +1402,7 @@ Offset Noise加噪流程如下图所示：
 
 <div align="center">
 
-<img src="./imgs/sdxl_offset_noise_mechanism_4k.png" alt="Offset Noise：独立噪声叠加每通道共享偏移，增强 Latent 空间平均值的扰动" />
+<img src="./imgs/sdxl_offset_noise_mechanism_4k.webp" alt="Offset Noise：独立噪声叠加每通道共享偏移，增强 Latent 空间平均值的扰动" />
 
 </div>
 
@@ -1413,7 +1413,7 @@ Offset Noise加噪流程如下图所示：
 
 SDXL Refiner是一套专门处理低噪声阶段的潜空间扩散模型，用于进一步改善SDXL Base生成结果中的局部结构、材质和细节。它有独立的U-Net权重，与Base使用配套的同一套VAE潜空间。SDXL Refiner U-Net每次预测噪声，由采样器据此更新潜变量，精修完成后再由VAE Decoder还原为像素图像。具体流程如下图所示：
 
-<div align="center"><img src="./imgs/SDXL-Base与Refiner流程.jpg" alt="SDXL Base 与 Refiner 级联流程" /></div>
+<div align="center"><img src="./imgs/SDXL-Base与Refiner流程.webp" alt="SDXL Base 与 Refiner 级联流程" /></div>
 
 SDXL Base能够独立完成从噪声到图像的生成，加入SDXL Refiner这个阶段是可选的。SDXL Base先生成结构稳定的Latent特征；SDXL Refiner接收SDXL Base生成的Latent特征，在较低噪声区间继续去噪，重点补足纹理、背景和人脸等高频细节。这个过程本质上是在Latent空间的img2img，而不是重新从文本开始生成。
 
@@ -1444,7 +1444,7 @@ SDXL Refiner在模型架构上和SDXL Base大同小异，主要区别如下表�
 
 <div align="center">
 
-<img src="./imgs/sdxl_refiner_detail_comparison_4k.png" alt="SDXL Refiner局部精修教学示意：同一场景的整体画面，以及面部、织物和器物边缘的对应局部放大" />
+<img src="./imgs/sdxl_refiner_detail_comparison_4k.webp" alt="SDXL Refiner局部精修教学示意：同一场景的整体画面，以及面部、织物和器物边缘的对应局部放大" />
 
 </div>
 
@@ -1467,7 +1467,7 @@ $$
 
 SD 3论文中比较了4、8、16通道自编码器，三者的空间下采样倍数均为 8，如下图所示：
 
-<div align="center"><img src="./imgs/SD3中VAE的通道数（channel）消融实验.png" alt="SD 3中VAE的通道数（channel）消融实验" /></div>
+<div align="center"><img src="./imgs/SD3中VAE的通道数（channel）消融实验.webp" alt="SD 3中VAE的通道数（channel）消融实验" /></div>
 
 我们可以看到，当设置通道数为16时，VAE模型的整体性能（FID指标降低、Perceptual Similarity指标降低、SSIM指标提升、PSNR指标提升）比设置通道数为4时有较大的提升，所以SD 3确定使用了16通道的VAE模型。
 
@@ -1492,7 +1492,7 @@ $$
 
 下面给出SD 3 VAE的完整结构图，用于直观理解编码、扩散前的Latent特征的编码与解码重建的流程：
 
-<div align="center"><img src="./imgs/Stable-Diffusion-3-VAE完整结构图.png" alt="Stable Diffusion 3 VAE完整结构图" /></div>
+<div align="center"><img src="./imgs/Stable-Diffusion-3-VAE完整结构图.webp" alt="Stable Diffusion 3 VAE完整结构图" /></div>
 
 从完整结构看，SD 3 VAE模型包含三个基础组件：
 
@@ -1592,7 +1592,7 @@ $$
 
 <div align="center">
 
-![SD 3 MM-DiT整体架构：Latent分块、图文双分支、全局条件与速度预测](./imgs/sd3_mmdit_overview_4k.png)
+![SD 3 MM-DiT整体架构：Latent分块、图文双分支、全局条件与速度预测](./imgs/sd3_mmdit_overview_4k.webp)
 
 </div>
 
@@ -1600,7 +1600,7 @@ $$
 
 <div align="center">
 
-![MM-DiT块内流程：模态专属投影、联合注意力、分路残差与前馈网络](./imgs/sd3_mmdit_block_4k.png)
+![MM-DiT块内流程：模态专属投影、联合注意力、分路残差与前馈网络](./imgs/sd3_mmdit_block_4k.webp)
 
 </div>
 
@@ -1679,7 +1679,7 @@ $$
 
 <div align="center">
 
-![SD 3条件调制与门控残差：缩放和平移作用于归一化特征，门控控制残差更新](./imgs/sd3_adaln_modulation_4k.png)
+![SD 3条件调制与门控残差：缩放和平移作用于归一化特征，门控控制残差更新](./imgs/sd3_adaln_modulation_4k.webp)
 
 </div>
 
@@ -1696,7 +1696,7 @@ SD 3结合位置网格的缩放与扩展，为目标训练分辨率和长宽比�
 
 <div align="center">
 
-![SD 3二维位置网格：不同长宽比从参考网格取中心区域，再与Patch特征相加](./imgs/sd3_position_grid_4k.png)
+![SD 3二维位置网格：不同长宽比从参考网格取中心区域，再与Patch特征相加](./imgs/sd3_position_grid_4k.webp)
 
 </div>
 
@@ -1717,7 +1717,7 @@ $$
 
 <div align="center">
 
-![SD 3论文Figure 5：QK-Norm对注意力logit峰值与注意力熵的影响](./imgs/sd3_qknorm_paper_figure5.png)
+![SD 3论文Figure 5：QK-Norm对注意力logit峰值与注意力熵的影响](./imgs/sd3_qknorm_paper_figure5.webp)
 
 </div>
 
@@ -1800,7 +1800,7 @@ $$
 
 SD 3 Text Encoder的注入总体流程如下图所示：
 
-<div align="center"><img src="./imgs/SD3中TextEncoder注入和融合文本特征的示意图.png" alt="SD 3中Text Encoder注入和融合文本特征的示意图" /></div>
+<div align="center"><img src="./imgs/SD3中TextEncoder注入和融合文本特征的示意图.webp" alt="SD 3中Text Encoder注入和融合文本特征的示意图" /></div>
 
 虽然 CLIP ViT-L、OpenCLIP ViT-bigG 与 T5-XXL Encoder 的组合带来了文字渲染和文本一致性增益，但也存在上下文长度上的约束：CLIP ViT-L 和 OpenCLIP ViT-bigG 默认只能编码 77 tokens，这使原本能够处理 512 tokens 的 T5-XXL 在 SD 3 中也受限于 77 tokens。作为对比，DALL-E 3 只使用 T5-XXL 作为 Text Encoder，可以输入 512 tokens，从而更充分地发挥其长上下文能力。
 
@@ -1858,8 +1858,7 @@ $$
 
 <div align="center">
 
-![SD 3中Logit-Normal位置参数对时间步密度的影响](./imgs/SD3-Logit-Normal位置参数与采样密度.pn
-g)
+![SD 3中Logit-Normal位置参数对时间步密度的影响](./imgs/SD3-Logit-Normal位置参数与采样密度.webp)
 
 </div>
 
@@ -1882,7 +1881,7 @@ $$
 
 <div align="center">
 
-![SD 3的时间步偏移映射](./imgs/SD3-Timestep-Shift映射.png)
+![SD 3的时间步偏移映射](./imgs/SD3-Timestep-Shift映射.webp)
 
 </div>
 
@@ -1910,7 +1909,7 @@ $$
 
 <div align="center">
 
-![SD 3中Logit-Normal采样偏移前后的分布示意](./imgs/SD3-Logit-Normal偏移采样示意.png)
+![SD 3中Logit-Normal采样偏移前后的分布示意](./imgs/SD3-Logit-Normal偏移采样示意.webp)
 
 </div>
 
@@ -1928,7 +1927,7 @@ SD 3首先进行数据筛选，包括内容过滤、美学质量筛选，以及�
 
 论文用两个深度为15的MM-DiT模型进行对照，均训练250k步。在这一设置下，混合Caption使GenEval总体得分从43.27%提高到49.78%，颜色归属、位置关系和数量等项目获得改善；颜色识别和单物体项目则略有下降。因此，这组结果支持在这种标注策略下，整体图文对齐能力有所改善。具体对比效果如下所示：
 
-<div align="center"><img src="./imgs/SD3数据标注工程.png" alt="SD 3数据标注工程" /></div>
+<div align="center"><img src="./imgs/SD3数据标注工程.webp" alt="SD 3数据标注工程" /></div>
 
 ### 5、 预计算冻结编码器特征：减少训练循环中的重复工作
 
@@ -1938,7 +1937,7 @@ SD 3与之前的版本相比，整体的参数量级大幅增加，这无疑也�
 
 <div align="center">
 
-<img src="./imgs/SD3各个结构的整体成本.png" alt="SD 3各个结构的整体成本" />
+<img src="./imgs/SD3各个结构的整体成本.webp" alt="SD 3各个结构的整体成本" />
 
 </div>
 
@@ -2001,7 +2000,7 @@ SD 3.5 Medium的Backbne设计了MMDiT-X架构，在联合注意力之外，增�
 
 <div align="center">
 
-<img src="./imgs/mmdit-x.png" alt="MMDiT-X 双注意力层设计" />
+<img src="./imgs/mmdit-x.webp" alt="MMDiT-X 双注意力层设计" />
 
 </div>
 
@@ -2150,7 +2149,7 @@ CLIP输出的768维池化特征则走另一条路径：它被映射为全局条�
 
 <div align="center">
 
-![FLUX.1 Backbone的输入流程：图像与T5文本序列投影，以及CLIP、时间步和引导强度的全局条件汇合](./imgs/flux1_backbone_inputs_4k.png)
+![FLUX.1 Backbone的输入流程：图像与T5文本序列投影，以及CLIP、时间步和引导强度的全局条件汇合](./imgs/flux1_backbone_inputs_4k.webp)
 
 </div>
 
@@ -2189,7 +2188,7 @@ Q、K还会经过归一化与RoPE处理，随后进行联合注意力计算。�
 
 <div align="center">
 
-![FLUX.1双流块：模态独立变换、图文联合注意力与两次残差更新](./imgs/flux1_double_stream_4k.png)
+![FLUX.1双流块：模态独立变换、图文联合注意力与两次残差更新](./imgs/flux1_double_stream_4k.webp)
 
 </div>
 
@@ -2217,7 +2216,7 @@ FLUX.1单流块中的并行注意力与MLP流程如下图所示：
 
 <div align="center">
 
-![FLUX.1单流块：Attention与MLP并行、特征拼接和门控残差更新](./imgs/flux1_single_stream_4k.png)
+![FLUX.1单流块：Attention与MLP并行、特征拼接和门控残差更新](./imgs/flux1_single_stream_4k.webp)
 
 </div>
 
@@ -2382,7 +2381,7 @@ $$
 
 <div align="center">
 
-![FLUX.1按Token数量调整Time Shift的推理调度](./imgs/FLUX1-动态TimeShift与Token数量.png)
+![FLUX.1按Token数量调整Time Shift的推理调度](./imgs/FLUX1-动态TimeShift与Token数量.webp)
 
 </div>
 
@@ -2401,7 +2400,7 @@ FLUX.1作为开源AIGC图像创作大模型，其Backbone DiT部分参数量达�
 
 <div align="center">
 
-![FLUX.1 Lite与FLUX.1-dev图像生成效果对比](./imgs/FLUX.1-Lite与FLUX.1-dev生成效果对比.png)
+![FLUX.1 Lite与FLUX.1-dev图像生成效果对比](./imgs/FLUX.1-Lite与FLUX.1-dev生成效果对比.webp)
 
 </div>
 
@@ -2411,7 +2410,7 @@ Freepik团队通过固定提示词，分析不同MM-DiT Blocks和Single-DiT Bloc
 
 <div align="center">
 
-![FLUX.1不同Blocks对图像生成结果的贡献分析](./imgs/FLUX.1-Blocks贡献MSE分析.png)
+![FLUX.1不同Blocks对图像生成结果的贡献分析](./imgs/FLUX.1-Blocks贡献MSE分析.webp)
 
 </div>
 
@@ -2558,7 +2557,7 @@ FLUX.1 Krea由Black Forest Labs和Krea AI联合研发并开源。Black Forest La
 
 <div align="center">
 
-![flux-dev-raw模型图像生成效果](./imgs/FLUX.1-Krea-flux-dev-raw生成效果.png)
+![flux-dev-raw模型图像生成效果](./imgs/FLUX.1-Krea-flux-dev-raw生成效果.webp)
 
 </div>
 
@@ -2585,7 +2584,7 @@ FLUX.1 Krea由Black Forest Labs和Krea AI联合研发并开源。Black Forest La
 
 <div align="center">
 
-![AIGC图像生成大模型的AI感](./imgs/FLUX.1-Krea-AI感示例.png)
+![AIGC图像生成大模型的AI感](./imgs/FLUX.1-Krea-AI感示例.webp)
 
 </div>
 
@@ -2603,7 +2602,7 @@ FLUX.1 Krea模型中的监督微调（SFT）和RLHF后训练是其摆脱“AI感
 
 <div align="center">
 
-![FLUX.1 Krea的SFT与RLHF后训练流程](./imgs/FLUX.1-Krea-SFT-RLHF流程.png)
+![FLUX.1 Krea的SFT与RLHF后训练流程](./imgs/FLUX.1-Krea-SFT-RLHF流程.webp)
 
 </div>
 
@@ -2723,7 +2722,7 @@ z_{\mathrm{pack},j}=z_j\sqrt{\sigma_j^2+\varepsilon}+\mu_j
 
 <div align="center">
 
-![FLUX.2 VAE重建保真度与潜空间可学习性对比](./imgs/FLUX2_VAE_官方保真度与可学习性对比.png)
+![FLUX.2 VAE重建保真度与潜空间可学习性对比](./imgs/FLUX2_VAE_官方保真度与可学习性对比.webp)
 
 </div>
 
@@ -2766,7 +2765,7 @@ z_{\mathrm{pack},j}=z_j\sqrt{\sigma_j^2+\varepsilon}+\mu_j
 
 <div align="center">
 
-![FLUX.2 dev双流交互、单流合并与采样解码流程](./imgs/flux2_dev_backbone_flow_4k.png)
+![FLUX.2 dev双流交互、单流合并与采样解码流程](./imgs/flux2_dev_backbone_flow_4k.webp)
 
 </div>
 
@@ -2804,7 +2803,7 @@ FLUX.2的单流块从同一份归一化、调制后的特征出发，同时计�
 
 <div align="center">
 
-![FLUX.2 dev单流块的融合投影、并行分支与共享调制](./imgs/FLUX2_dev_单流块结构_4k.png)
+![FLUX.2 dev单流块的融合投影、并行分支与共享调制](./imgs/FLUX2_dev_单流块结构_4k.webp)
 
 </div>
 

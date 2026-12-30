@@ -85,7 +85,7 @@ $$
 
 <div align="center">
 
-![LoRA模型的训练流程示意图](./imgs/lora_lowrank_branch_4k.png)
+![LoRA模型的训练流程示意图](./imgs/lora_lowrank_branch_4k.webp)
 
 </div>
 
@@ -120,7 +120,7 @@ LoRA通常接在模型内部已有的参数层上。对于线性层，它保留�
 
 <div align="center">
 
-![LoRA主要与SD模型的Cross-Attention部分结合训练](./imgs/lora_injection_locations_4k.png)
+![LoRA主要与SD模型的Cross-Attention部分结合训练](./imgs/lora_injection_locations_4k.webp)
 
 </div>
 
@@ -230,7 +230,7 @@ $$
 
 <div align="center">
 
-![LoRA动态加载与离线融合推理路径示意图](./imgs/lora_dynamic_vs_fused_inference_4k.png)
+![LoRA动态加载与离线融合推理路径示意图](./imgs/lora_dynamic_vs_fused_inference_4k.webp)
 
 </div>
 
@@ -325,7 +325,7 @@ $$
 
 <div align="center">
 
-![LoRA权重变化的图像效果对比](./imgs/LoRA权重变化效果_横向并列对比.png)
+![LoRA权重变化的图像效果对比](./imgs/LoRA权重变化效果_横向并列对比.webp)
 
 </div>
 
@@ -374,7 +374,7 @@ $$
 
 <div align="center">
 
-![多 LoRA 推理的 Merge、Switch 和 Composite 三种组合方式](./imgs/multilora_merge_switch_composite.png)
+![多 LoRA 推理的 Merge、Switch 和 Composite 三种组合方式](./imgs/multilora_merge_switch_composite.webp)
 
 </div>
 
@@ -506,7 +506,7 @@ $$
 
 <div align="center">
 
-![LoRA权重融合与差分提取流程示意图](./imgs/lora_merge_difference_extraction_4k.png)
+![LoRA权重融合与差分提取流程示意图](./imgs/lora_merge_difference_extraction_4k.webp)
 
 </div>
 
@@ -531,7 +531,7 @@ $$
 
 <div align="center">
 
-![LoRA训练从任务定义到部署验证的七环节闭环](./imgs/LoRA训练七环节闭环.png)
+![LoRA训练从任务定义到部署验证的七环节闭环](./imgs/LoRA训练七环节闭环.webp)
 
 </div>
 
@@ -590,7 +590,7 @@ Caption的作用，是告诉模型哪些属性应该与文本建立联系。它�
 
 <div align="center">
 
-![裁剪导致重要人物特征缺失](./imgs/骑士特征缺失图片.jpg)
+![裁剪导致重要人物特征缺失](./imgs/骑士特征缺失图片.webp)
 
 </div>
 
@@ -701,7 +701,7 @@ $$
 
 <div align="center">
 
-![长宽比分桶与同尺寸组批示意图](./imgs/lora_aspect_ratio_bucketing_4k.png)
+![长宽比分桶与同尺寸组批示意图](./imgs/lora_aspect_ratio_bucketing_4k.webp)
 
 </div>
 
@@ -852,7 +852,7 @@ LoRA技术本身已经节省了大量的训练显存，但是在消费级显卡�
 
 <div align="center">
 
-![梯度累积与激活检查点机制对比图](./imgs/lora_accumulation_checkpointing_4k.png)
+![梯度累积与激活检查点机制对比图](./imgs/lora_accumulation_checkpointing_4k.webp)
 
 </div>
 
@@ -909,7 +909,7 @@ Y=\mathrm{Conv}(X;W_0)+\frac{\alpha}{r}\Delta Y
 
 <div align="center">
 
-![LoCon模型架构：冻结卷积与可训练低秩卷积分支](./imgs/LoCon模型架构示意图_4k.png)
+![LoCon模型架构：冻结卷积与可训练低秩卷积分支](./imgs/LoCon模型架构示意图_4k.webp)
 
 </div>
 
@@ -1022,7 +1022,7 @@ $$
 
 <div align="center">
 
-![LoHa模型架构：两组低秩乘积经Hadamard积构造权重增量](./imgs/LoHa模型架构示意图_4k.png)
+![LoHa模型架构：两组低秩乘积经Hadamard积构造权重增量](./imgs/LoHa模型架构示意图_4k.webp)
 
 </div>
 
@@ -1153,7 +1153,7 @@ m_j^{(0)}=\left\Vert W_{0,:,j}\right\Vert_2
 
 <div align="center">
 
-![DoRA中全参数微调、LoRA与DoRA的幅值和方向更新对比](./imgs/DoRA幅值与方向更新对比.png)
+![DoRA中全参数微调、LoRA与DoRA的幅值和方向更新对比](./imgs/DoRA幅值与方向更新对比.webp)
 
 </div>
 
@@ -1196,7 +1196,7 @@ B-LoRA从SDXL的层级结构入手，研究不同位置对图像内容与外观�
 
 <div align="center">
 
-![B-LoRA对参考图进行内容与风格分离并交叉组合](./imgs/B-LoRA内容风格分离示意图.png)
+![B-LoRA对参考图进行内容与风格分离并交叉组合](./imgs/B-LoRA内容风格分离示意图.webp)
 
 </div>
 
@@ -1255,7 +1255,7 @@ I_s\longrightarrow
 
 <div align="center">
 
-![B-LoRA在图像风格化中的应用流程](./imgs/B-LoRA应用流程图.png)
+![B-LoRA在图像风格化中的应用流程](./imgs/B-LoRA应用流程图.webp)
 
 </div>
 
@@ -1278,7 +1278,7 @@ B-LoRA的用途也有边界。首先，它对第4、5块的选择建立在SDXL�
 
 <div align="center">
 
-![LCM-LoRA与人物风格LoRA机制对比](./imgs/LCM-LoRA与人物风格LoRA机制对比.png)
+![LCM-LoRA与人物风格LoRA机制对比](./imgs/LCM-LoRA与人物风格LoRA机制对比.webp)
 
 </div>
 
@@ -1368,7 +1368,7 @@ LCM-LoRA更适合头像批量生成、风格化海报、多租户图片服务和
 
 <div align="center">
 
-![差异化LoRA训练素材示意图](./imgs/差异化LoRA素材图.png)
+![差异化LoRA训练素材示意图](./imgs/差异化LoRA素材图.webp)
 
 </div>
 
@@ -1527,7 +1527,7 @@ Router的粒度决定了系统的控制精细度和工程复杂度。
 
 <div align="center">
 
-![MoE-LoRA模型架构示意图](./imgs/lora_moe_sparse_routing_4k.png)
+![MoE-LoRA模型架构示意图](./imgs/lora_moe_sparse_routing_4k.webp)
 
 </div>
 
@@ -1639,7 +1639,7 @@ Top-k选择本身通常是按照门控分数确定的。训练阶段可以加入
 
 <div align="center">
 
-![Textual Inversion原理示意图](./imgs/textual-inversion.png)
+![Textual Inversion原理示意图](./imgs/textual-inversion.webp)
 
 </div>
 
@@ -1682,7 +1682,7 @@ $$
 
 <div align="center">
 
-![DreamBooth原理示意图](./imgs/Dreambooth原理.png)
+![DreamBooth原理示意图](./imgs/Dreambooth原理.webp)
 
 </div>
 

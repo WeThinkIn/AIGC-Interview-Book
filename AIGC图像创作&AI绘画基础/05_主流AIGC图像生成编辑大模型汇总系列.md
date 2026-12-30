@@ -57,7 +57,7 @@ Rocky认为，AIGC图像创作领域的技术发展趋势可以从四个能力�
 
 <div align="center">
 
-![AIGC图像创作的未来趋势](./imgs/ch05-q002-creation-trends-4k.png)
+![AIGC图像创作的未来趋势](./imgs/ch05-q002-creation-trends-4k.webp)
 
 </div>
 
@@ -97,7 +97,7 @@ AIGC图像创作大模型存在多条并行发展的架构路线，具体如下�
 
 <div align="center">
 
-![AIGC图像创作大模型技术范式](./imgs/AIGC图像创作大模型技术范式.png)
+![AIGC图像创作大模型技术范式](./imgs/AIGC图像创作大模型技术范式.webp)
 
 </div>
 
@@ -174,7 +174,7 @@ Rocky认为，Google在AIGC图像创作领域的演进，可以从两层理解�
 
 <div align="center">
 
-![图像创作的多路线探索与能力扩展：生成机制、可控编辑与多模态交互](./imgs/Google的AIGC图像创作技术路线.png)
+![图像创作的多路线探索与能力扩展：生成机制、可控编辑与多模态交互](./imgs/Google的AIGC图像创作技术路线.webp)
 
 </div>
 
@@ -210,7 +210,7 @@ Rocky认为，Google在AIGC图像创作领域的演进，可以从两层理解�
 
 <div align="center">
 
-![Imagen 1模型结构：冻结文本编码器与三级扩散生成的横向流程](./imgs/Imagen1模型结构.png)
+![Imagen 1模型结构：冻结文本编码器与三级扩散生成的横向流程](./imgs/Imagen1模型结构.webp)
 
 </div>
 
@@ -276,7 +276,7 @@ Imagen 3的数据工程补充了另一种思路：每张训练图像同时配有
 
 <div align="center">
 
-![Nano Banana、Nano Banana Pro与Nano Banana 2的代表性图像生成效果并列展示](./imgs/NanoBanana系列图像生成效果示例.png)
+![Nano Banana、Nano Banana Pro与Nano Banana 2的代表性图像生成效果并列展示](./imgs/NanoBanana系列图像生成效果示例.webp)
 
 </div>
 
@@ -307,7 +307,7 @@ Rocky认为，OpenAI在AIGC图像创作领域形成的是五条相互衔接的�
 
 <div align="center">
 
-![OpenAI图像生成大模型技术路线图](./imgs/OpenAI图像生成大模型技术路线图.png)
+![OpenAI图像生成大模型技术路线图](./imgs/OpenAI图像生成大模型技术路线图.webp)
 
 </div>
 
@@ -340,7 +340,7 @@ CLIP能够把文本和图像映射到相互对齐的表征空间，但文本向�
 
 <div align="center">
 
-![DALLE-2模型架构图](./imgs/DALLE-2模型架构图.png)
+![DALLE-2模型架构图](./imgs/DALLE-2模型架构图.webp)
 
 </div>
 
@@ -358,7 +358,7 @@ DALL-E 3的重要工作，是通过构建图像标签描述生成模型，为训
 
 <div align="center">
 
-![DALL-E 3中不同长度质量的文本caption对比](./imgs/DALL-E3中不同长度质量的文本caption对比.png)
+![DALL-E 3中不同长度质量的文本caption对比](./imgs/DALL-E3中不同长度质量的文本caption对比.webp)
 
 </div>
 
@@ -377,7 +377,7 @@ OpenAI介绍GPT-4o图像生成能力重点在原生多模态交互、复杂指�
 
 <div align="center">
 
-![GPT-4o图像生成效果图](./imgs/GPT-4o图像生成效果图.png)
+![GPT-4o图像生成效果图](./imgs/GPT-4o图像生成效果图.webp)
 
 </div>
 
@@ -417,7 +417,7 @@ Seedream 2.0是面向中英双语场景的扩散文生图大模型，其核心�
 
 <div align="center">
 
-![Seedream 2.0模型架构与MMDiT内部的图文交互](./imgs/seedream2-architecture-paper-fig10.png)
+![Seedream 2.0模型架构与MMDiT内部的图文交互](./imgs/seedream2-architecture-paper-fig10.webp)
 
 </div>
 
@@ -449,7 +449,7 @@ Seedream 2.0发现仅使用ByT5编码待渲染文字，尤其是较长文本时�
 
 <div align="center">
 
-![Seedream 2.0 Refiner对局部结构与纹理的细化效果](./imgs/seedream2-refiner-paper-fig14.png)
+![Seedream 2.0 Refiner对局部结构与纹理的细化效果](./imgs/seedream2-refiner-paper-fig14.webp)
 
 </div>
 
@@ -477,7 +477,7 @@ Seedream 2.0将caption分为通用描述与专项描述，如下表所示：
 
 <div align="center">
 
-![Seedream2.0中英文数据标签](./imgs/Seedream2.0中英文数据标签.png)
+![Seedream2.0中英文数据标签](./imgs/Seedream2.0中英文数据标签.webp)
 
 </div>
 
@@ -485,7 +485,7 @@ Seedream 2.0将caption分为通用描述与专项描述，如下表所示：
 
 <div align="center">
 
-![Seedream 2.0文字渲染训练数据的筛选、OCR与重描述流程](./imgs/seedream2-text-data-paper-fig08.png)
+![Seedream 2.0文字渲染训练数据的筛选、OCR与重描述流程](./imgs/seedream2-text-data-paper-fig08.webp)
 
 </div>
 
@@ -508,7 +508,7 @@ Seedream 3.0延续Seedream 2.0的MMDiT主干，并扩大了参数规模。同时
 
 <div align="center">
 
-![Seedream 3.0原生高分辨率生成示例](./imgs/seedream3-native-high-resolution-paper-fig16.png)
+![Seedream 3.0原生高分辨率生成示例](./imgs/seedream3-native-high-resolution-paper-fig16.webp)
 
 </div>
 
@@ -545,7 +545,7 @@ $$
 
 <div align="center">
 
-![Seedream 3.0不同训练与提示词处理阶段的效果对比](./imgs/seedream3-training-stages-paper-fig03.png)
+![Seedream 3.0不同训练与提示词处理阶段的效果对比](./imgs/seedream3-training-stages-paper-fig03.webp)
 
 </div>
 
@@ -560,7 +560,7 @@ Seedream 4.0优化的重点放在了**VLM/PE整理创作意图和任务条件，
 
 <div align="center">
 
-![Seedream多模态图像生成系统的数据流示意图](./imgs/Seedream统一生成架构示意图.png)
+![Seedream多模态图像生成系统的数据流示意图](./imgs/Seedream统一生成架构示意图.webp)
 
 </div>
 
@@ -586,7 +586,7 @@ token数量下降后，生成主干需要处理的序列变短，注意力和其
 
 <div align="center">
 
-![Seedream 4.0自适应长宽比与4K生成示例](./imgs/seedream4-adaptive-ratio-4k-paper-fig15.png)
+![Seedream 4.0自适应长宽比与4K生成示例](./imgs/seedream4-adaptive-ratio-4k-paper-fig15.webp)
 
 </div>
 
@@ -600,7 +600,7 @@ Seedream 4.0在DiT框架中设计引入causal diffusion，**让目标生成过�
 
 <div align="center">
 
-![Seedream 4.0多图参考与对象组合示例](./imgs/seedream4-multi-image-composition-paper-fig12.png)
+![Seedream 4.0多图参考与对象组合示例](./imgs/seedream4-multi-image-composition-paper-fig12.webp)
 
 </div>
 
@@ -624,7 +624,7 @@ Seedream 4.0通过多模态理解、全局规划与上下文一致性支持这�
 
 <div align="center">
 
-![Seedream 4.0多图输出与角色风格一致性示例](./imgs/seedream4-multi-image-output-paper-fig13.png)
+![Seedream 4.0多图输出与角色风格一致性示例](./imgs/seedream4-multi-image-output-paper-fig13.webp)
 
 </div>
 
@@ -691,7 +691,7 @@ SeedEdit能够处理的任务既包括保持大部分画面的小范围修改，
 
 <div align="center">
 
-![SeedEdit从图像重生成到编辑的迭代对齐流程](./imgs/seededit-iterative-alignment-paper-fig02.png)
+![SeedEdit从图像重生成到编辑的迭代对齐流程](./imgs/seededit-iterative-alignment-paper-fig02.webp)
 
 </div>
 
@@ -707,7 +707,7 @@ SeedEdit通过共享参数的两个扩散分支处理输入图与待生成图。
 
 <div align="center">
 
-![SeedEdit共享参数的因果扩散图像条件架构](./imgs/seededit-causal-diffusion-paper-fig04.png)
+![SeedEdit共享参数的因果扩散图像条件架构](./imgs/seededit-causal-diffusion-paper-fig04.webp)
 
 </div>
 
@@ -721,7 +721,7 @@ SeedEdit 3.0架构展示VLM、因果扩散网络和元信息连接模块之间�
 
 <div align="center">
 
-![SeedEdit 3.0模型架构示意图](./imgs/SeedEdit3.0模型架构示意图.png)
+![SeedEdit 3.0模型架构示意图](./imgs/SeedEdit3.0模型架构示意图.webp)
 
 </div>
 
@@ -757,7 +757,7 @@ SeedEdit 3.0的数据来自文生图模型合成、专用编辑工作流、传�
 
 <div align="center">
 
-![SeedEdit 3.0多源数据元信息与联合损失训练流程](./imgs/seededit3-meta-training-paper-fig04.png)
+![SeedEdit 3.0多源数据元信息与联合损失训练流程](./imgs/seededit3-meta-training-paper-fig04.webp)
 
 </div>
 
@@ -869,7 +869,7 @@ HiDream-I1的核心架构可以拆成五个核心模块。
 
 <div align="center">
 
-![HiDream-I1模型各模型结构图](./imgs/HiDream-I1模型各模型结构图.png)
+![HiDream-I1模型各模型结构图](./imgs/HiDream-I1模型各模型结构图.webp)
 
 </div>
 
@@ -917,13 +917,13 @@ Qwen-Image系列**用强多模态语言模型做语义理解，用MMDiT架构 + 
 
 <div align="center">
 
-![Qwen-Image模型架构示意图](./imgs/Qwen-Image模型架构示意图.png)
+![Qwen-Image模型架构示意图](./imgs/Qwen-Image模型架构示意图.webp)
 
 </div>
 
 <div align="center">
 
-![Qwen-Image初代编辑的双路参考条件与扩展MSRoPE](./imgs/qwen-image-edit-paper-fig14.png)
+![Qwen-Image初代编辑的双路参考条件与扩展MSRoPE](./imgs/qwen-image-edit-paper-fig14.webp)
 
 </div>
 
@@ -953,7 +953,7 @@ Qwen-Image的MSRoPE以图像中心为位置原点，再让文本token在两个�
 
 <div align="center">
 
-![Qwen-Image MSRoPE图文联合位置编码对比](./imgs/qwen-image-msrope-paper-fig08.png)
+![Qwen-Image MSRoPE图文联合位置编码对比](./imgs/qwen-image-msrope-paper-fig08.webp)
 
 </div>
 
@@ -982,7 +982,7 @@ Qwen-Image强调了大规模数据收集、过滤、标注、合成和平衡，�
 
 <div align="center">
 
-![Qwen-Image文字渲染的三类合成数据构建](./imgs/qwen-image-text-data-paper-fig13.png)
+![Qwen-Image文字渲染的三类合成数据构建](./imgs/qwen-image-text-data-paper-fig13.webp)
 
 </div>
 
@@ -1006,7 +1006,7 @@ Z-Image系列通用共享的模型架构如下所示，其中展示了文生图�
 
 <div align="center">
 
-![Z-Image模型架构示意图](./imgs/Z-Image模型架构示意图.png)
+![Z-Image模型架构示意图](./imgs/Z-Image模型架构示意图.webp)
 
 </div>
 
@@ -1050,7 +1050,7 @@ Z-Image先在低分辨率上进行文生图预训练，学习基本概念、图�
 
 <div align="center">
 
-![Z-Captioner构建文生图描述与图像编辑指令的流程](./imgs/z-image-captioner-paper-fig08.png)
+![Z-Captioner构建文生图描述与图像编辑指令的流程](./imgs/z-image-captioner-paper-fig08.webp)
 
 </div>
 
@@ -1066,7 +1066,7 @@ NFE表示模型函数评估量，与调用接口中的steps字段需要结合实
 
 <div align="center">
 
-![Z-Image不同少步蒸馏策略的效果对比](./imgs/z-image-distillation-paper-fig13.png)
+![Z-Image不同少步蒸馏策略的效果对比](./imgs/z-image-distillation-paper-fig13.webp)
 
 </div>
 
@@ -1076,6 +1076,6 @@ NFE表示模型函数评估量，与调用接口中的steps字段需要结合实
 
 <div align="center">
 
-![Z-Image训练流程图](./imgs/Z-Image训练流程图.png)
+![Z-Image训练流程图](./imgs/Z-Image训练流程图.webp)
 
 </div>

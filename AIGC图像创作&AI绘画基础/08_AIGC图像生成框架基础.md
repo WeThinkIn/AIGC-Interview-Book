@@ -50,7 +50,7 @@ Rocky认为，不同AIGC图像创作框架各有特点，如下图所示。我�
 
 <div align="center">
 
-![ComfyUI、Stable Diffusion WebUI、Diffusers与Fooocus的典型图像创作方式](./imgs/frameworks_q002_4k.png)
+![ComfyUI、Stable Diffusion WebUI、Diffusers与Fooocus的典型图像创作方式](./imgs/frameworks_q002_4k.webp)
 
 </div>
 
@@ -86,7 +86,7 @@ Rocky认为，不同AIGC图像创作框架各有特点，如下图所示。我�
 
 <div align="center">
 
-![从Prompt到图像：四种框架的组织方式与典型潜空间扩散流程](./imgs/prompt_pipeline_q003_4k.png)
+![从Prompt到图像：四种框架的组织方式与典型潜空间扩散流程](./imgs/prompt_pipeline_q003_4k.webp)
 
 </div>
 
@@ -140,7 +140,7 @@ ComfyUI的节点图有四个设计关键点：
 
 <div align="center">
 
-![ComfyUI节点图与工作流执行架构，以及Stable Diffusion WebUI、Diffusers、Fooocus的组织方式对照](./imgs/comfyui_architecture_q005_4k.png)
+![ComfyUI节点图与工作流执行架构，以及Stable Diffusion WebUI、Diffusers、Fooocus的组织方式对照](./imgs/comfyui_architecture_q005_4k.webp)
 
 </div>
 
@@ -167,7 +167,7 @@ ComfyUI之所以适合复杂AIGC图像创作工作流，本质上是因为它解
 
 <div align="center">
 
-![ComfyUI复杂工作流的模板复用、批次执行与商业交付](./imgs/comfyui_commercial_q006_4k.png)
+![ComfyUI复杂工作流的模板复用、批次执行与商业交付](./imgs/comfyui_commercial_q006_4k.webp)
 
 </div>
 
@@ -209,7 +209,7 @@ Dynamic VRAM的核心思想是：**把显存管理从“静态预估占用”改
 
 <div align="center">
 
-![ComfyUI动态显存的虚拟地址、权重按需加载与物理显存回收](./imgs/comfyui_dynamic_vram_q006b_4k.png)
+![ComfyUI动态显存的虚拟地址、权重按需加载与物理显存回收](./imgs/comfyui_dynamic_vram_q006b_4k.webp)
 
 </div>
 
@@ -237,7 +237,7 @@ Dynamic VRAM的核心思想是：**把显存管理从“静态预估占用”改
 
 Diffusers是Hugging Face生态中用于扩散/生成模型推理、训练和部署的重要Python库。
 
-![diffusers](./imgs/diffusers图标.png)
+![diffusers](./imgs/diffusers图标.webp)
 
 Diffusers的核心设计是抽象一个 `DiffusionPipeline`。它把图像创作所需的多个组件封装成一个可调用对象，使用者可以先通过Pipeline运行一个完整任务，再按需要替换兼容组件、检查中间过程或修改实现：
 
@@ -267,7 +267,7 @@ Rocky认为，这种设计可以从四个方面理解：
 
 <div align="center">
 
-![Diffusers通过Pipeline组织可配置的生成组件](./imgs/diffusers_design_q013_4k.png)
+![Diffusers通过Pipeline组织可配置的生成组件](./imgs/diffusers_design_q013_4k.webp)
 
 </div>
 
@@ -308,7 +308,7 @@ Pipeline接收prompt和参数
 
 <div align="center">
 
-![Diffusers核心组件的条件编码、模型预测、采样更新与图像解码](./imgs/diffusers_components_q014_4k.png)
+![Diffusers核心组件的条件编码、模型预测、采样更新与图像解码](./imgs/diffusers_components_q014_4k.webp)
 
 </div>
 
@@ -323,7 +323,7 @@ Stable Diffusion WebUI是Stable Diffusion生态里非常重要的参数面板式
 
 <div align="center">
 
-![Stable Diffusion WebUI](./imgs/WebUI图标.png)
+![Stable Diffusion WebUI](./imgs/WebUI图标.webp)
 
 </div>
 
@@ -347,7 +347,7 @@ Stable Diffusion WebUI的创作迭代机制如下图所示：
 
 <div align="center">
 
-![Stable Diffusion WebUI的创作迭代机制：参数配置、生成编辑、结果对照与参数复用](./imgs/webui_core_value_q009_4k.png)
+![Stable Diffusion WebUI的创作迭代机制：参数配置、生成编辑、结果对照与参数复用](./imgs/webui_core_value_q009_4k.webp)
 
 </div>
 
@@ -382,7 +382,7 @@ Rocky认为，当ComfyUI已经赢得复杂AIGC图像工作流的主战场后，�
 
 <div align="center">
 
-![Forge、SD.Next与Fooocus的工程侧重点：资源管理、平台兼容与体验简化](./imgs/webui_branches_q010_4k.png)
+![Forge、SD.Next与Fooocus的工程侧重点：资源管理、平台兼容与体验简化](./imgs/webui_branches_q010_4k.webp)
 
 </div>
 
@@ -408,7 +408,7 @@ SD.Next的重点是把图像、视频、多模态等处理等能力放在一个�
 
 <div align="center">
 
-![Fooocus](./imgs/Fooocus图标.png)
+![Fooocus](./imgs/Fooocus图标.webp)
 
 </div>
 
@@ -493,7 +493,7 @@ z = tensor([[ 0.5943,  1.3634, -0.5230,  ..., -0.3883, -1.2134, -1.9688]])
 
 <div align="center">
 
-![WebUI三种控制机制：噪声插值、两阶段高分辨率生成与文本条件加权](./imgs/webui_controls_q011_4k.png)
+![WebUI三种控制机制：噪声插值、两阶段高分辨率生成与文本条件加权](./imgs/webui_controls_q011_4k.webp)
 
 </div>
 
@@ -534,7 +534,7 @@ Tiled VAE和Tiled Diffusion具体效果如下图所示：
 
 <div align="center">
 
-![Tiled VAE与Tiled Diffusion：局部中间特征、分块转换与逐步融合](./imgs/tiled_generation_q018_4k.png)
+![Tiled VAE与Tiled Diffusion：局部中间特征、分块转换与逐步融合](./imgs/tiled_generation_q018_4k.webp)
 
 </div>
 
@@ -571,7 +571,7 @@ Ultimate SD Upscale面向的是已有图像的高分辨率细化任务。它先�
 
 <div align="center">
 
-![Ultimate SD Upscale工作流程图](./imgs/ultimate_sd_upscale_q017_4k.png)
+![Ultimate SD Upscale工作流程图](./imgs/ultimate_sd_upscale_q017_4k.webp)
 
 </div>
 
@@ -618,7 +618,7 @@ Rocky认为，ADetailer最有价值的地方，是它体现了一种AIGC后处�
 
 <div align="center">
 
-![ADetailer工作流程图](./imgs/ADetailer工作流程图.png)
+![ADetailer工作流程图](./imgs/ADetailer工作流程图.webp)
 
 </div>
 
